@@ -10,7 +10,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 004 | Establish SDLC workflow | Checkpoint tool records verification and verifies every push | 003 | complete |
 | 005 | Install the frontend foundation | Lock compatible React/TypeScript/Vite dependencies and typecheck | 004 | complete |
 | 006 | Install the backend foundation | Lock FastAPI dependencies and run a liveness smoke test | 005 | complete |
-| 007 | Define strict API contracts | Reject extra fields, unsupported locales and invalid turn requests | 006 | pending |
+| 007 | Define strict API contracts | Reject extra fields, unsupported locales and invalid turn requests | 006 | complete |
 | 008 | Create language packs | English and Hinglish catalogs have identical required keys | 007 | pending |
 | 009 | Protect ephemeral sessions | Ownership, inactivity expiry and bounded storage are tested | 008 | pending |
 | 010 | Define safe errors | Invalid inputs return localizable codes without echoing private data | 009 | pending |
