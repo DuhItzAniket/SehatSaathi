@@ -21,3 +21,24 @@ it('keeps the draft and reuses a turn ID after a failed request',async()=>{
   expect(result.current.draft).toBe('')
   expect(result.current.messages).toHaveLength(1)
 })
+
+it('ignores a late reply after clearing, even if transport ignores abort',async()=>{
+  let resolve!:(response:Response)=>void
+  let body:any
+  vi.stubGlobal('fetch',vi.fn(async(path:string,options:RequestInit)=>{
+    if(path==='/api/sessions')return new Response(JSON.stringify({session_id:'s',ownership_token:'secret',expires_in_seconds:1800}))
+    if(options.method==='DELETE')return new Response(null,{status:204})
+    body=JSON.parse(options.body as string)
+    return new Promise<Response>(r=>{resolve=r})
+  }))
+  const {result}=renderHook(()=>useConversation('en'))
+  act(()=>result.current.setDraft('Synthetic old question'))
+  let pending!:Promise<void>
+  act(()=>{pending=result.current.send()})
+  await waitFor(()=>expect(body).toBeDefined())
+  act(()=>result.current.clear())
+  await act(async()=>{resolve(new Response(JSON.stringify({...body,answer_id:'a',display_text:'Late answer',evidence_items:[]})));await pending})
+  expect(result.current.messages).toEqual([])
+  expect(result.current.draft).toBe('')
+  expect(result.current.busy).toBe(false)
+})

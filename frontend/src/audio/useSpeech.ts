@@ -15,8 +15,9 @@ export function useSpeech() {
     if(!synth) return
     const update=()=>setVoices(synth.getVoices())
     const leave=()=>stop()
-    update();synth.addEventListener('voiceschanged',update);window.addEventListener('pagehide',leave)
-    return()=>{epoch.current++;synth.cancel();synth.removeEventListener('voiceschanged',update);window.removeEventListener('pagehide',leave)}
+    const hidden=()=>{if(document.hidden)stop()}
+    update();synth.addEventListener('voiceschanged',update);window.addEventListener('pagehide',leave);document.addEventListener('visibilitychange',hidden)
+    return()=>{epoch.current++;synth.cancel();synth.removeEventListener('voiceschanged',update);window.removeEventListener('pagehide',leave);document.removeEventListener('visibilitychange',hidden)}
   },[])
   const available=(answer:Answer)=>Boolean(answer.speech_text&&answer.speech_language&&matchingLocalVoice(voices,answer.speech_language))
   const play=(answer:Answer)=>{

@@ -6,6 +6,7 @@ import { VoiceSphere } from './components/VoiceSphere'
 import { useConversation } from './useConversation'
 import { useRecorder } from './audio/useRecorder'
 import { useSpeech } from './audio/useSpeech'
+import { usePrivacyExpiry } from './usePrivacyExpiry'
 
 export default function App() {
   const [language, setLanguage] = useState<Language>('en')
@@ -17,7 +18,12 @@ export default function App() {
   const [notice, setNotice] = useState('')
   const dialog = useRef<HTMLDialogElement>(null)
   const input = useRef<HTMLTextAreaElement>(null)
+  const playback = useRef<HTMLAudioElement>(null)
   const t = text(language)
+  const capturing = ['permission','recording','uploading'].includes(audio.state.status)
+  const stopMedia = () => { playback.current?.pause(); speech.stop(); audio.reset() }
+  const clear = () => { stopMedia(); chat.clear(); setPanel(null); setNotice(t.clearDone) }
+  usePrivacyExpiry(clear)
   useEffect(() => { document.documentElement.lang = packs[language].html_lang }, [language])
   useEffect(() => { if (panel) dialog.current?.showModal(); else dialog.current?.close() }, [panel])
 
@@ -30,9 +36,9 @@ export default function App() {
       </a>
       <div className="header-actions">
         <label className="language-select"><Languages size={19} aria-hidden="true"/><span className="sr-only">{t.language}</span>
-          <select disabled={chat.busy} value={language} onChange={e => setLanguage(e.target.value as Language)}>{Object.entries(packs).map(([id,p]) => <option key={id} value={id}>{p.label}</option>)}</select>
+          <select disabled={chat.busy} value={language} onChange={e => {stopMedia();setNotice('');setLanguage(e.target.value as Language)}}>{Object.entries(packs).map(([id,p]) => <option key={id} value={id}>{p.label}</option>)}</select>
         </label>
-        <button className="icon-button new-chat" aria-label={t.clear} onClick={() => {chat.clear(); setNotice(t.clearDone)}}><Plus size={22}/></button>
+        <button className="icon-button new-chat" aria-label={t.clear} onClick={clear}><Plus size={22}/></button>
       </div>
     </header>
     <main id="main" className="assistant-surface">
@@ -42,25 +48,25 @@ export default function App() {
       {audio.state.status==='recording'&&<p className="recording-notice">{t.recordingPractice}</p>}
       {audio.state.status==='permission'&&<button className="text-button" onClick={audio.reset}>{t.cancel}</button>}
       {audio.state.status==='error'&&<p className="error-notice" role="alert">{t[audio.state.error as keyof typeof t]}</p>}
-      {audio.state.status==='practice'&&<section className="practice-card"><p>{t.practiceDone}</p><audio aria-label={t.listenRecording} controls src={audio.url}/><button className="text-button" onClick={audio.reset}>{t.discardRecording}</button></section>}
-      <section className="conversation" aria-live="polite">{notice && <p className="notice">{notice}</p>}{chat.messages.map(message=><article className="exchange" key={message.id}><p className="question-bubble"><span>{t.you}</span>{message.question}</p><div className="answer-bubble"><span className="answer-author"><AudioLines size={17}/>{t.assistant}</span><p>{message.answer.display_text}</p><div className="answer-actions">{speech.speakingId===message.answer.answer_id?<button className="text-button" onClick={speech.stop}>{t.stop}</button>:<button className="text-button" disabled={!speech.available(message.answer)||audio.state.status==='recording'} title={!speech.available(message.answer)?t.audioUnavailable:undefined} onClick={()=>speech.play(message.answer)}>{t.listen}</button>}{!speech.available(message.answer)&&<small>{t.audioUnavailable}</small>}</div></div></article>)}{chat.error&&<p className="error-notice" role="alert">{t[chat.error as keyof typeof t]}</p>}{speech.error&&<p role="status">{t.audioUnavailable}</p>}</section>
-      <form className="composer" onSubmit={e => {e.preventDefault();speech.stop();setNotice('');void chat.send()}}>
+      {audio.state.status==='practice'&&<section className="practice-card"><p>{t.practiceDone}</p><audio ref={playback} aria-label={t.listenRecording} controls src={audio.url} onPlay={speech.stop}/><button className="text-button" onClick={audio.reset}>{t.discardRecording}</button></section>}
+      <section className="conversation" aria-live="polite">{notice && <p className="notice">{notice}</p>}{chat.messages.map(message=><article className="exchange" key={message.id}><p className="question-bubble"><span>{t.you}</span>{message.question}</p><div className="answer-bubble"><span className="answer-author"><AudioLines size={17}/>{t.assistant}</span><p>{message.answer.display_text}</p><div className="answer-actions">{speech.speakingId===message.answer.answer_id?<button className="text-button" onClick={speech.stop}>{t.stop}</button>:<button className="text-button" disabled={!speech.available(message.answer)||capturing} title={!speech.available(message.answer)?t.audioUnavailable:undefined} onClick={()=>{playback.current?.pause();speech.play(message.answer)}}>{t.listen}</button>}{!speech.available(message.answer)&&<small>{t.audioUnavailable}</small>}</div></div></article>)}{chat.error&&<p className="error-notice" role="alert">{t[chat.error as keyof typeof t]}</p>}{speech.error&&<p role="status">{t.audioUnavailable}</p>}</section>
+      <form className="composer" onSubmit={e => {e.preventDefault();if(capturing)return;playback.current?.pause();speech.stop();setNotice('');void chat.send()}}>
         <label htmlFor="question"><MessageCircle size={17}/>{t.typeLabel}</label>
-        <div className="input-wrap"><textarea id="question" ref={input} value={draft} disabled={chat.busy} rows={2} maxLength={2000} placeholder={t.placeholder} onChange={e => setDraft(e.target.value)}/><button className="send-button" aria-label={t.send} disabled={!draft.trim()||chat.busy} type="submit"><Send size={19}/><span>{chat.busy?t.sending:t.send}</span></button></div>
+        <div className="input-wrap"><textarea id="question" ref={input} value={draft} disabled={chat.busy||capturing} rows={2} maxLength={2000} placeholder={t.placeholder} onChange={e => setDraft(e.target.value)}/><button className="send-button" aria-label={t.send} disabled={!draft.trim()||chat.busy||capturing} type="submit"><Send size={19}/><span>{chat.busy?t.sending:t.send}</span></button></div>
         {chat.busy&&<button className="text-button" type="button" onClick={chat.cancel}>{t.cancel}</button>}
       </form>
       <div className="suggestions" aria-label={t.suggestionLabel}>
-        <button onClick={() => {setDraft(t.exampleHealth); input.current?.focus()}}><Stethoscope size={18}/>{t.health}</button>
-        <button onClick={() => {setDraft(t.exampleSchemes); input.current?.focus()}}><ShieldCheck size={18}/>{t.schemes}</button>
-        <button onClick={() => {setDraft(t.exampleHelp); input.current?.focus()}}><Sparkles size={18}/>{t.help}</button>
+        <button disabled={chat.busy||capturing} onClick={() => {setDraft(t.exampleHealth); input.current?.focus()}}><Stethoscope size={18}/>{t.health}</button>
+        <button disabled={chat.busy||capturing} onClick={() => {setDraft(t.exampleSchemes); input.current?.focus()}}><ShieldCheck size={18}/>{t.schemes}</button>
+        <button disabled={chat.busy||capturing} onClick={() => {setDraft(t.exampleHelp); input.current?.focus()}}><Sparkles size={18}/>{t.help}</button>
       </div>
       <aside className="preview-note"><span className="preview-tag">{t.preview}</span><p>{t.previewNote}</p></aside>
     </main>
-    <footer><span className="footer-note"><ShieldCheck size={15}/>{t.soundHint}</span><nav><button onClick={() => {chat.clear();setNotice(t.clearDone)}}>{t.clear}</button><button onClick={() => setPanel('coverage')}>{t.coverage}</button><button onClick={() => setPanel('privacy')}>{t.privacy}</button></nav></footer>
+    <footer><span className="footer-note"><ShieldCheck size={15}/>{t.soundHint}</span><nav><button onClick={clear}>{t.clear}</button><button onClick={() => setPanel('coverage')}>{t.coverage}</button><button onClick={() => setPanel('privacy')}>{t.privacy}</button></nav></footer>
     <dialog ref={dialog} onCancel={() => setPanel(null)} onClose={() => setPanel(null)} aria-labelledby="dialog-title">
       <div className="dialog-header"><h2 id="dialog-title">{panel==='voice'?t.voiceTitle:panel==='coverage'?t.coverage:t.privacy}</h2><button className="icon-button" onClick={() => setPanel(null)} aria-label={t.close}><X size={22}/></button></div>
       <p>{panel==='voice'?t.voiceUnavailable:panel==='coverage'?t.coverageBody:t.privacyBody}</p>
-      {panel==='voice'&&<><p className="disclosure">{t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{speech.stop();setPanel(null);audio.start()}}>{t.practice}</button></>}
+      {panel==='voice'&&<><p className="disclosure">{t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{playback.current?.pause();speech.stop();setPanel(null);audio.start()}}>{t.practice}</button></>}
       <button className="primary-button" onClick={() => {setPanel(null); input.current?.focus()}}>{panel==='voice'?t.typeInstead:t.close}</button>
     </dialog>
   </div>
