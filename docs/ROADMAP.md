@@ -20,7 +20,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 014 | Build the assistant screen | Root opens the intended mobile-first product surface | 013 | complete |
 | 015 | Animate the listening sphere | State controls appearance and measured input can drive feedback | 014 | complete |
 | 016 | Wire typed conversations | Send, pending, retry and draft preservation work against the API | 015 | complete |
-| 017 | Model transcript review | Speech text must be editable and confirmed before sending | 016 | pending |
+| 017 | Model transcript review | Speech text must be editable and confirmed before sending | 016 | complete |
 | 018 | Record bounded microphone turns | Consent, timeout, byte bounds and track cleanup work | 017 | pending |
 | 019 | Add speech playback | Matching local voices, stop and replay work or show unavailability | 018 | pending |
 | 020 | Handle cancellation and reset | Old responses and audio cannot reappear after clearing | 019 | pending |
