@@ -5,11 +5,13 @@ import './styles.css'
 import { VoiceSphere } from './components/VoiceSphere'
 import { useConversation } from './useConversation'
 import { useRecorder } from './audio/useRecorder'
+import { useSpeech } from './audio/useSpeech'
 
 export default function App() {
   const [language, setLanguage] = useState<Language>('en')
   const chat = useConversation(language)
   const audio = useRecorder()
+  const speech = useSpeech()
   const {draft,setDraft} = chat
   const [panel, setPanel] = useState<'voice' | 'coverage' | 'privacy' | null>(null)
   const [notice, setNotice] = useState('')
@@ -36,13 +38,13 @@ export default function App() {
     <main id="main" className="assistant-surface">
       <div className="welcome"><span className="welcome-line"/><span>{t.welcome}</span><span className="welcome-line"/></div>
       <h1>{t.heading}</h1><p className="intro">{t.intro}</p>
-      <VoiceSphere state={chat.busy?'processing':audio.state.status==='recording'?'recording':audio.state.status==='permission'?'permission':'ready'} level={audio.level} seconds={audio.seconds} onClick={() => audio.state.status==='recording'?audio.stop():setPanel('voice')} t={t}/>
+      <VoiceSphere state={chat.busy?'processing':audio.state.status==='recording'?'recording':audio.state.status==='permission'?'permission':speech.speakingId?'speaking':'ready'} level={audio.level} seconds={audio.seconds} onClick={() => {if(audio.state.status==='recording')audio.stop();else if(speech.speakingId)speech.stop();else setPanel('voice')}} t={t}/>
       {audio.state.status==='recording'&&<p className="recording-notice">{t.recordingPractice}</p>}
       {audio.state.status==='permission'&&<button className="text-button" onClick={audio.reset}>{t.cancel}</button>}
       {audio.state.status==='error'&&<p className="error-notice" role="alert">{t[audio.state.error as keyof typeof t]}</p>}
       {audio.state.status==='practice'&&<section className="practice-card"><p>{t.practiceDone}</p><audio aria-label={t.listenRecording} controls src={audio.url}/><button className="text-button" onClick={audio.reset}>{t.discardRecording}</button></section>}
-      <section className="conversation" aria-live="polite">{notice && <p className="notice">{notice}</p>}{chat.messages.map(message=><article className="exchange" key={message.id}><p className="question-bubble"><span>{t.you}</span>{message.question}</p><div className="answer-bubble"><span className="answer-author"><AudioLines size={17}/>{t.assistant}</span><p>{message.answer.display_text}</p></div></article>)}{chat.error&&<p className="error-notice" role="alert">{t[chat.error as keyof typeof t]}</p>}</section>
-      <form className="composer" onSubmit={e => {e.preventDefault();setNotice('');void chat.send()}}>
+      <section className="conversation" aria-live="polite">{notice && <p className="notice">{notice}</p>}{chat.messages.map(message=><article className="exchange" key={message.id}><p className="question-bubble"><span>{t.you}</span>{message.question}</p><div className="answer-bubble"><span className="answer-author"><AudioLines size={17}/>{t.assistant}</span><p>{message.answer.display_text}</p><div className="answer-actions">{speech.speakingId===message.answer.answer_id?<button className="text-button" onClick={speech.stop}>{t.stop}</button>:<button className="text-button" disabled={!speech.available(message.answer)||audio.state.status==='recording'} title={!speech.available(message.answer)?t.audioUnavailable:undefined} onClick={()=>speech.play(message.answer)}>{t.listen}</button>}{!speech.available(message.answer)&&<small>{t.audioUnavailable}</small>}</div></div></article>)}{chat.error&&<p className="error-notice" role="alert">{t[chat.error as keyof typeof t]}</p>}{speech.error&&<p role="status">{t.audioUnavailable}</p>}</section>
+      <form className="composer" onSubmit={e => {e.preventDefault();speech.stop();setNotice('');void chat.send()}}>
         <label htmlFor="question"><MessageCircle size={17}/>{t.typeLabel}</label>
         <div className="input-wrap"><textarea id="question" ref={input} value={draft} disabled={chat.busy} rows={2} maxLength={2000} placeholder={t.placeholder} onChange={e => setDraft(e.target.value)}/><button className="send-button" aria-label={t.send} disabled={!draft.trim()||chat.busy} type="submit"><Send size={19}/><span>{chat.busy?t.sending:t.send}</span></button></div>
         {chat.busy&&<button className="text-button" type="button" onClick={chat.cancel}>{t.cancel}</button>}
@@ -58,7 +60,7 @@ export default function App() {
     <dialog ref={dialog} onCancel={() => setPanel(null)} onClose={() => setPanel(null)} aria-labelledby="dialog-title">
       <div className="dialog-header"><h2 id="dialog-title">{panel==='voice'?t.voiceTitle:panel==='coverage'?t.coverage:t.privacy}</h2><button className="icon-button" onClick={() => setPanel(null)} aria-label={t.close}><X size={22}/></button></div>
       <p>{panel==='voice'?t.voiceUnavailable:panel==='coverage'?t.coverageBody:t.privacyBody}</p>
-      {panel==='voice'&&<><p className="disclosure">{t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{setPanel(null);audio.start()}}>{t.practice}</button></>}
+      {panel==='voice'&&<><p className="disclosure">{t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{speech.stop();setPanel(null);audio.start()}}>{t.practice}</button></>}
       <button className="primary-button" onClick={() => {setPanel(null); input.current?.focus()}}>{panel==='voice'?t.typeInstead:t.close}</button>
     </dialog>
   </div>
