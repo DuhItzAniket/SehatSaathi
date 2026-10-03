@@ -1,0 +1,146 @@
+# SehatSaathi implementation plan
+
+Version 2.0 · 3 October 2026 · English/Hinglish first
+
+## 1. Product decision
+
+Open directly into a calm, useful assistant. The user should understand three actions without exploring a menu: choose a language, tap the sphere to speak, or type. The first screen must not require an account, location, or medical vocabulary. Keep a clearly labelled help action available even when the assistant is unavailable.
+
+The product is an information and navigation companion. It can explain reviewed public information and official scheme steps. It cannot diagnose, prescribe, promise eligibility, or claim to submit applications. The first engineering release is explicitly a development preview. Real health/scheme coverage, automatic urgent routing, cloud voice, and generative answers become available only as their evidence and tests exist.
+
+### What changes from the supplied plan
+
+1. English is the initial language; Hinglish uses simple Roman Hindi mixed with English. UI language, input language evidence, and speech language are separate fields.
+2. The listening sphere is the main control. Its animation follows actual input/output state. A microphone glyph and text explain what tapping does; animation never carries meaning alone.
+3. First build a coherent vertical slice from typing through the API to a truthful response, with cancellation and reset. Add the rest behind the same contracts.
+4. Begin with local product-help cards and official source links. Do not manufacture medical advice to fill an attractive demo.
+5. Do not enable a cloud LLM for personal health narratives. General demo generation must receive curated public topics/evidence through a separate gated path.
+6. Build plain lexical retrieval before installing an embedding model. Add E5/FAISS only when admitted content and measured retrieval failures justify it.
+7. Use the existing private GitHub repository and numbered checkpoint records. A completed checkpoint means an actual change, its verification, a documentation entry, a commit, and a verified push.
+
+## 2. Core journeys
+
+### Speak
+
+Tap the sphere → brief explanation of the configured speech service → user permission → recording with timer and stop control → upload if the approved service is available → editable recognised words → Send → short response → optional Listen/Stop.
+
+Record no more than 30 seconds and 4 MiB. Stop microphone tracks on stop, reset, error, leaving the page, and unmount. A local microphone practice mode may display input level and let the user hear their recording; label it clearly and never invent its transcript. If transcription is not configured, explain this before asking for a microphone and offer typing.
+
+Use a staged turn-based pipeline initially. Full duplex/streaming voice requires interruption handling, early safety checks, separate latency measurements, and more provider cost control; it is a later milestone. The sphere can still feel responsive by reflecting the microphone's measured volume.
+
+### Type
+
+Select English or Hinglish → enter a short question → Send → one concise answer or one follow-up. Keep the current draft in memory during a network failure. Offer retry without duplicating a turn. Never clear the user's draft until the request succeeds. No personal question goes into the URL.
+
+### Understand an answer
+
+Show the answer first, then optional source details and supported steps. Distinguish app instructions, source links, reviewed information, missing evidence, and errors. Never show an empty source badge that implies verification. A result may be limited without being a technical failure.
+
+### Start again
+
+Clear cancels playback/recording/requests, clears visible conversation, and invalidates session context. A late reply from an old request must not reappear. Expiry and account-free ownership are enforced on the server. Changing the person clears all person-bound attributes.
+
+## 3. Visual and accessibility direction
+
+- Warm ivory surface, deep indigo text and sphere, terracotta accents. Original sparse Indian block-print art appears as a small border, with source/prompt provenance documented.
+- A large soft sphere is interactive, keyboard reachable, labelled, and visually distinct in ready, listening, working, and speaking states. Reduced-motion mode removes breathing/spinning effects.
+- Single-column mobile layout; bounded desktop workspace rather than a marketing landing page. Keep typing close to the sphere and use everyday labels.
+- At least 48-pixel primary touch targets, 16-pixel body text, visible focus, sufficient contrast, semantic forms, status announcements, and no colour-only warnings.
+- Test 360-pixel width, narrow landscape, 200% text/zoom, keyboard navigation, screen-reader announcements, and network errors. A polished desktop screenshot is not mobile acceptance.
+- No sound starts automatically. Expose stop playback. Only locally available matching voices are used by default; unavailable language audio remains visibly unavailable.
+
+## 4. Architecture
+
+```mermaid
+flowchart TD
+    UI[React assistant and language pack] -->|confirmed typed text| API[FastAPI boundary]
+    UI -->|approved audio route| ASR[Bounded transcriber adapter]
+    ASR --> REVIEW[Transcript review]
+    REVIEW --> API
+    API --> OWN[Session ownership, rate limits, idempotency]
+    OWN --> NORM[Preserved raw text plus safe normalization]
+    NORM --> SAFE[Reviewed safety rules or explicit unavailable status]
+    SAFE --> DIALOGUE[Intent, beneficiary and required fields]
+    DIALOGUE --> SCHEME[Deterministic three-valued screening]
+    DIALOGUE --> RETRIEVE[Admitted evidence only]
+    SCHEME --> COMPOSE[Local cards and supported structured fields]
+    RETRIEVE --> COMPOSE
+    RETRIEVE -->|public synthetic mode only| GENERATE[Gated provider adapter]
+    GENERATE --> VALIDATE[Schema, references, numeric and scope checks]
+    VALIDATE --> COMPOSE
+    COMPOSE --> UI
+    UI -->|user gesture| TTS[Available matching local speech voice]
+```
+
+### Components and rationale
+
+| Component | Initial implementation | Extension |
+| --- | --- | --- |
+| Client | React, TypeScript, Vite, plain CSS | PWA shell and tested language packs |
+| API | FastAPI, strict Pydantic schemas | Same API for future streaming transport |
+| Sessions | Random bearer ownership token, memory only, bounded TTL | Shared ephemeral store only when multiple workers are needed |
+| Knowledge | Versioned JSON; source and review manifests | SQLite relations, immutable search index |
+| Scheme logic | Validated AST, typed units, true/false/unknown | New reviewed rules without changing evaluator code |
+| Language | Registry and pack resources | Text, aliases, ASR hints, TTS, tests and independent review per language |
+| Retrieval | Scope-filtered lexical baseline and rank fusion interface | Pinned E5 revision, BM25/FAISS comparison |
+| Speech | MediaRecorder + provider interface; local practice | Groq after account/privacy preflight; no silent fallback |
+| Responses | Product-help cards and explicit insufficient-evidence answers | Reviewed health/scheme cards; bounded public-demo generation |
+| Budgets | SQLite aggregate reservation ledger, disabled by default | Persistent volume or manual re-arming after ephemeral-host restart |
+| Delivery | GitHub, locks, CI, one-origin container | Private demonstration deployment followed by evaluated pilot |
+
+A browser bearer token stays only in memory and is never a query parameter. Same-origin calls, a restrictive CORS policy, request size limits, no raw access logs, and no query/body logging reduce exposure. Reopening the page starts a new session. There is no permanent personal profile.
+
+## 5. Language pack contract
+
+Each pack has a stable locale key, readable label, text direction, UI catalogue, response templates, native speech strings, candidate input languages, and separate review states for UI, medical content, aliases and voices. Hinglish is a product locale (`hi-en`), not an ASR model-language identifier. It is never blindly passed to an API expecting ISO 639-1 codes. HTML uses a valid script/language tag where appropriate.
+
+Adding Kannada or another language requires: a complete UI catalogue; reviewed aliases preserving negation and units; approved answer-card translations; a speech capability check; native listeners; and the same regression suite in that language. Hidden/planned packs do not appear as supported options. Changing a pack never changes clinical numbers or scheme rules.
+
+## 6. Content and safety
+
+Admission requires exact source URL, publisher, version, retrieval date, checksum where a file exists, permitted use, jurisdiction, effective dates, reviewed fields, and reviewer evidence. Missing permissions keep a record out of distributable content. A source landing page is not proof of every linked PDF. Clinical approval cannot be replaced by an AI-written reviewer name.
+
+Health cards and urgent rules start empty. Provide verified general emergency contact information through a user-selected help action, independently of automatic classification. The app must say it cannot assess an emergency until its detector has a qualified signed-off ruleset and test suite. False negatives and negation/code-mixing remain explicit risks.
+
+Scheme screening uses all/any/not/eq/in/gte/lte operations with typed values and units. Unknown stays unknown. Source conflicts, wrong jurisdiction, expired rules, and missing reviewed fields disable the affected capability. Ask one necessary question at a time. Do not ask for Aadhaar, bank details, documents, phone numbers, or a universal profile.
+
+Generation is optional. Free general-information mode cannot transmit raw personal narratives, even after simple redaction. Any permitted generated draft needs allowed citations, exact structured critical values, a length limit, and scope checks before display or speech. Automated checks are not semantic or clinical proof. Failure returns a local card or an explicit knowledge gap.
+
+## 7. Build sequence and checkpoints
+
+The detailed **120-phase roadmap** is in [ROADMAP.md](ROADMAP.md). Phase IDs are durable checkpoints, not equal-sized days or a promise of 120 trivial commits. Order follows dependencies; independent engineering can continue around an external gate. Never mark a human review or provider experiment complete without evidence.
+
+1. **001–004:** source review, revised design, roadmap, SDLC tooling.
+2. **005–013:** reproducible client/server foundations, strict contracts, languages, sessions, safe local conversation.
+3. **014–022:** mobile interface, sphere, typed/voice states, playback, cancellation, sources and accessibility.
+4. **023–035:** knowledge admission, rules, retrieval, provider privacy/cost boundaries, transcription route, contract synchronization and offline handling.
+5. **036–042:** integrated regression tests, browser verification, CI, packaging, operations and actual evidence report.
+6. **043–070:** source and dataset acquisition, independent language/content review, first admitted health and scheme records, trained intent/retrieval experiments.
+7. **071–090:** actual provider preflight, measured speech and generation, failure/adversarial evaluation, cost and privacy review.
+8. **091–110:** target-device/usability testing, private deployment, release gates and college demo.
+9. **111–120:** language expansion process, Kannada candidate pack, reviewed extension tests, final handover and maintenance.
+
+## 8. Definition of a completed phase
+
+The phase document records the requirement, change, affected files (also visible in Git), actual command/manual check and result, limitations, next action and rollback. Tests distinguish synthetic fixtures from live-provider or human evaluation. Each commit has a plain sentence describing the change, includes its phase document and ledger update, and is pushed before proceeding. A failed push is recorded as unsynchronized work, never as completed remote delivery. No empty commits to reach a count.
+
+## 9. Release gates and unresolved inputs
+
+| Gate | Evidence needed | Current default |
+| --- | --- | --- |
+| Real health answers | Licensed/admitted source + qualified card review | Disabled |
+| Automatic urgent routing | Reviewed rules, uncertainty policy, critical suite | Disabled; explicit contact help remains available |
+| Real eligibility screening | Source comparison, current rule, unit/boundary tests | Disabled |
+| Personal cloud audio | Account/retention/terms review and disclosure | Disabled |
+| Public demo generation | Account preflight, public-only routing, validated output and caps | Disabled |
+| English/Hinglish release | Native audience copy review and device tests | Development drafts |
+| Additional languages | Complete pack and per-language release evidence | Planned |
+| Public rural pilot | Content, privacy, device, usability and operational sign-off | Not released |
+
+These are prerequisites to claiming the corresponding capability works, not reasons to stop independent implementation. No paid billing, auto-recharge, account signup, public medical launch, or official application submission is implied by the build.
+
+## 10. Evaluation and operations
+
+Automated tests cover ownership/expiry, idempotency, request bounds, unknown eligibility, unit mismatch, beneficiary reset, evidence currency, synthetic safety routing, denied provider transmission, budget restart, recorder cleanup, stale responses, and locale completeness. Browser tests cover the actual root journey and mobile geometry. Provider results require real synthetic requests; speech quality requires consented recordings and critical word/number analysis. Human usability outcomes remain blank until measured.
+
+Do not publish aggregate accuracy without the dataset, sample count, split policy and per-language breakdown. A passing synthetic suite verifies code behavior only. Maintain an incident/rollback runbook and preserve compatible code, knowledge version and configuration together. Store no personal prompts, audio, transcripts or session replay in analytics. At handoff, state what works, what is mocked, what is disabled, and the next unblocked phase.
