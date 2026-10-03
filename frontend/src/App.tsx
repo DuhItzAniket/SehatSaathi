@@ -3,10 +3,12 @@ import { AudioLines, Languages, MessageCircle, Mic, Plus, Send, ShieldCheck, Spa
 import { packs, text, type Language } from './i18n'
 import './styles.css'
 import { VoiceSphere } from './components/VoiceSphere'
+import { useConversation } from './useConversation'
 
 export default function App() {
   const [language, setLanguage] = useState<Language>('en')
-  const [draft, setDraft] = useState('')
+  const chat = useConversation(language)
+  const {draft,setDraft} = chat
   const [panel, setPanel] = useState<'voice' | 'coverage' | 'privacy' | null>(null)
   const [notice, setNotice] = useState('')
   const dialog = useRef<HTMLDialogElement>(null)
@@ -24,19 +26,20 @@ export default function App() {
       </a>
       <div className="header-actions">
         <label className="language-select"><Languages size={19} aria-hidden="true"/><span className="sr-only">{t.language}</span>
-          <select value={language} onChange={e => setLanguage(e.target.value as Language)}>{Object.entries(packs).map(([id,p]) => <option key={id} value={id}>{p.label}</option>)}</select>
+          <select disabled={chat.busy} value={language} onChange={e => setLanguage(e.target.value as Language)}>{Object.entries(packs).map(([id,p]) => <option key={id} value={id}>{p.label}</option>)}</select>
         </label>
-        <button className="icon-button new-chat" aria-label={t.clear} onClick={() => {setDraft(''); setNotice(t.clearDone)}}><Plus size={22}/></button>
+        <button className="icon-button new-chat" aria-label={t.clear} onClick={() => {chat.clear(); setNotice(t.clearDone)}}><Plus size={22}/></button>
       </div>
     </header>
     <main id="main" className="assistant-surface">
       <div className="welcome"><span className="welcome-line"/><span>{t.welcome}</span><span className="welcome-line"/></div>
       <h1>{t.heading}</h1><p className="intro">{t.intro}</p>
-      <VoiceSphere state="ready" onClick={() => setPanel('voice')} t={t}/>
-      <section className="conversation" aria-live="polite">{notice && <p className="notice">{notice}</p>}</section>
-      <form className="composer" onSubmit={e => {e.preventDefault();setNotice(t.previewNote)}}>
+      <VoiceSphere state={chat.busy?'processing':'ready'} onClick={() => setPanel('voice')} t={t}/>
+      <section className="conversation" aria-live="polite">{notice && <p className="notice">{notice}</p>}{chat.messages.map(message=><article className="exchange" key={message.id}><p className="question-bubble"><span>{t.you}</span>{message.question}</p><div className="answer-bubble"><span className="answer-author"><AudioLines size={17}/>{t.assistant}</span><p>{message.answer.display_text}</p></div></article>)}{chat.error&&<p className="error-notice" role="alert">{t[chat.error as keyof typeof t]}</p>}</section>
+      <form className="composer" onSubmit={e => {e.preventDefault();setNotice('');void chat.send()}}>
         <label htmlFor="question"><MessageCircle size={17}/>{t.typeLabel}</label>
-        <div className="input-wrap"><textarea id="question" ref={input} value={draft} rows={2} maxLength={2000} placeholder={t.placeholder} onChange={e => setDraft(e.target.value)}/><button className="send-button" disabled={!draft.trim()} type="submit"><Send size={19}/><span>{t.send}</span></button></div>
+        <div className="input-wrap"><textarea id="question" ref={input} value={draft} disabled={chat.busy} rows={2} maxLength={2000} placeholder={t.placeholder} onChange={e => setDraft(e.target.value)}/><button className="send-button" aria-label={t.send} disabled={!draft.trim()||chat.busy} type="submit"><Send size={19}/><span>{chat.busy?t.sending:t.send}</span></button></div>
+        {chat.busy&&<button className="text-button" type="button" onClick={chat.cancel}>{t.cancel}</button>}
       </form>
       <div className="suggestions" aria-label={t.suggestionLabel}>
         <button onClick={() => {setDraft(t.exampleHealth); input.current?.focus()}}><Stethoscope size={18}/>{t.health}</button>
@@ -45,7 +48,7 @@ export default function App() {
       </div>
       <aside className="preview-note"><span className="preview-tag">{t.preview}</span><p>{t.previewNote}</p></aside>
     </main>
-    <footer><span className="footer-note"><ShieldCheck size={15}/>{t.soundHint}</span><nav><button onClick={() => setPanel('coverage')}>{t.coverage}</button><button onClick={() => setPanel('privacy')}>{t.privacy}</button></nav></footer>
+    <footer><span className="footer-note"><ShieldCheck size={15}/>{t.soundHint}</span><nav><button onClick={() => {chat.clear();setNotice(t.clearDone)}}>{t.clear}</button><button onClick={() => setPanel('coverage')}>{t.coverage}</button><button onClick={() => setPanel('privacy')}>{t.privacy}</button></nav></footer>
     <dialog ref={dialog} onCancel={() => setPanel(null)} onClose={() => setPanel(null)} aria-labelledby="dialog-title">
       <div className="dialog-header"><h2 id="dialog-title">{panel==='voice'?t.voiceTitle:panel==='coverage'?t.coverage:t.privacy}</h2><button className="icon-button" onClick={() => setPanel(null)} aria-label={t.close}><X size={22}/></button></div>
       <p>{panel==='voice'?t.voiceUnavailable:panel==='coverage'?t.coverageBody:t.privacyBody}</p>
