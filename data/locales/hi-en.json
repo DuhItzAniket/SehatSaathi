@@ -91,7 +91,9 @@
     "answerLimits": "Is jawab ki seema",
     "supportingSource": "Is jawab ka srot",
     "newTab": "naye tab mein khulega",
-    "privacyExpiry": "Page chhodne par ya 30 minute tak kuch na karne par sawal aur recording screen se hat jaate hain. Nayi baat shuru karne par server se session hatane ko kaha jaata hai. Internet na ho to server 30 minute ki inactivity ke baad session hata deta hai."
+    "privacyExpiry": "Page chhodne par ya 30 minute tak kuch na karne par sawal aur recording screen se hat jaate hain. Nayi baat shuru karne par server se session hatane ko kaha jaata hai. Internet na ho to server 30 minute ki inactivity ke baad session hata deta hai.",
+    "skipToQuestion": "Sawal likhne par jaayein",
+    "conversation": "Baatcheet"
   },
   "answers": {
     "greeting": "Namaste! Aap pooch sakte hain ki app kaise kaam karta hai, ya sarkari yojana ki websites dekh sakte hain. Sehat ke reviewed jawab abhi taiyaar ho rahe hain.",
