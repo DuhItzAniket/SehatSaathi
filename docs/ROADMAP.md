@@ -32,7 +32,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 026 | Run reviewed safety policies | Synthetic tests prove priority and disabled real rules stay disabled | 025 | complete |
 | 027 | Retrieve scoped evidence | Filter before ranking; fuse ranks without confidence claims | 026 | complete |
 | 028 | Enforce provider routing policy | Personal text cannot reach a free generator | 027 | complete |
-| 029 | Persist provider budgets | Atomic reservations and restarts cannot reset caps silently | 028 | pending |
+| 029 | Persist provider budgets | Atomic reservations and restarts cannot reset caps silently | 028 | complete |
 | 030 | Implement speech provider adapter | Documented endpoint, timeout and safe provider failures are tested with mocks | 029 | pending |
 | 031 | Validate uploaded audio | Reject malformed, empty, oversized and unsupported media before forwarding | 030 | pending |
 | 032 | Expose gated transcription | Consent, ownership, budget and approval evidence precede ASR | 031 | pending |
