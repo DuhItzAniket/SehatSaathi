@@ -1,0 +1,126 @@
+# 120-phase implementation roadmap
+
+Status is evidence-based. Each completed phase has a record in `docs/phases/`. Dependencies are the default sequence; a documented independent phase may proceed around an external gate. `complete` records verified local work committed in the same change; remote synchronization is verified by the checkpoint tool, and Git remote is the authority.
+
+| Phase | Checkpoint | Acceptance | Depends on | Status |
+| --- | --- | --- | --- | --- |
+| 001 | Review the source plan | Record inspected material, verified claims and limits | — | complete |
+| 002 | Set product and architecture | Document journeys, language extension and release boundaries | 001 | complete |
+| 003 | Create the checkpoint roadmap | At least 100 unique phases with acceptance criteria and dependencies | 002 | complete |
+| 004 | Establish SDLC workflow | Checkpoint tool records verification and verifies every push | 003 | pending |
+| 005 | Install the frontend foundation | Lock compatible React/TypeScript/Vite dependencies and typecheck | 004 | pending |
+| 006 | Install the backend foundation | Lock FastAPI dependencies and run a liveness smoke test | 005 | pending |
+| 007 | Define strict API contracts | Reject extra fields, unsupported locales and invalid turn requests | 006 | pending |
+| 008 | Create language packs | English and Hinglish catalogs have identical required keys | 007 | pending |
+| 009 | Protect ephemeral sessions | Ownership, inactivity expiry and bounded storage are tested | 008 | pending |
+| 010 | Define safe errors | Invalid inputs return localizable codes without echoing private data | 009 | pending |
+| 011 | Expose capability status | Only available input, language and coverage modes are advertised | 010 | pending |
+| 012 | Build local response cards | Product-help and knowledge-gap responses contain no invented advice | 011 | pending |
+| 013 | Connect the text pipeline | Owned, idempotent requests return validated local envelopes | 012 | pending |
+| 014 | Build the assistant screen | Root opens the intended mobile-first product surface | 013 | pending |
+| 015 | Animate the listening sphere | State controls appearance and measured input can drive feedback | 014 | pending |
+| 016 | Wire typed conversations | Send, pending, retry and draft preservation work against the API | 015 | pending |
+| 017 | Model transcript review | Speech text must be editable and confirmed before sending | 016 | pending |
+| 018 | Record bounded microphone turns | Consent, timeout, byte bounds and track cleanup work | 017 | pending |
+| 019 | Add speech playback | Matching local voices, stop and replay work or show unavailability | 018 | pending |
+| 020 | Handle cancellation and reset | Old responses and audio cannot reappear after clearing | 019 | pending |
+| 021 | Show sources and limitations | Evidence provenance and missing coverage are understandable | 020 | pending |
+| 022 | Support accessible interaction | Keyboard, labels, focus and reduced motion are implemented | 021 | pending |
+| 023 | Enforce knowledge admission | Unreviewed, stale and restricted evidence is excluded | 022 | pending |
+| 024 | Evaluate scheme rules | Three-valued logic handles unknowns, types and unit mismatches | 023 | pending |
+| 025 | Isolate beneficiary context | Changing the person clears their slots and pending questions | 024 | pending |
+| 026 | Run reviewed safety policies | Synthetic tests prove priority and disabled real rules stay disabled | 025 | pending |
+| 027 | Retrieve scoped evidence | Filter before ranking; fuse ranks without confidence claims | 026 | pending |
+| 028 | Enforce provider routing policy | Personal text cannot reach a free generator | 027 | pending |
+| 029 | Persist provider budgets | Atomic reservations and restarts cannot reset caps silently | 028 | pending |
+| 030 | Implement speech provider adapter | Documented endpoint, timeout and safe provider failures are tested with mocks | 029 | pending |
+| 031 | Validate uploaded audio | Reject malformed, empty, oversized and unsupported media before forwarding | 030 | pending |
+| 032 | Expose gated transcription | Consent, ownership, budget and approval evidence precede ASR | 031 | pending |
+| 033 | Synchronize API types | Generated client contracts match current OpenAPI | 032 | pending |
+| 034 | Handle connectivity and cache boundaries | Offline UI preserves drafts and never caches API content | 033 | pending |
+| 035 | Add official help links | Verified source metadata and explicit manual emergency help are visible | 034 | pending |
+| 036 | Test the integrated local journey | Synthetic regression suite covers UI/API success and failure paths | 035 | pending |
+| 037 | Test privacy and isolation | Cross-session access, payload limits and secret/log boundaries are checked | 036 | pending |
+| 038 | Review mobile UI in browser | Inspect 360px and desktop interactions with actual rendered UI | 037 | pending |
+| 039 | Automate verification in CI | Clean checkout can install locked dependencies and run checks | 038 | pending |
+| 040 | Package the one-origin app | Production build and container recipe serve API and client separately | 039 | pending |
+| 041 | Write operating runbooks | Setup, content admission, provider preflight and rollback are executable instructions | 040 | pending |
+| 042 | Publish first-build evidence | Record actual results, limitations, commit history and next checkpoint | 041 | pending |
+| 043 | Create source acquisition inventory | Every PDF candidate has intended use and an unresolved-field list | 042 | pending |
+| 044 | Check source reuse policies | Store exact applicable terms for each selected document | 043 | pending |
+| 045 | Acquire first permitted scheme document | Record actual checksum, date, size and access method | 044 | pending |
+| 046 | Inspect scheme extraction | Compare tables, exceptions and footnotes with the original | 045 | pending |
+| 047 | Draft first scheme record | All proposed fields map to source sections; unknowns remain null | 046 | pending |
+| 048 | Review first scheme record | Independent source reviewer signs supported fields and currency | 047 | pending |
+| 049 | Acquire first permitted health document | Store provenance and permitted-use evidence | 048 | pending |
+| 050 | Inspect health extraction | Confirm reading order and medically significant qualifiers | 049 | pending |
+| 051 | Draft English health cards | Plain-language drafts have complete claim-to-source mapping | 050 | pending |
+| 052 | Obtain qualified health review | Named qualified reviewer signs each active card version | 051 | pending |
+| 053 | Draft Hinglish cards | Preserve medical meaning and critical values in Roman text | 052 | pending |
+| 054 | Review Hinglish cards | Native audience reviewer approves readability and meaning | 053 | pending |
+| 055 | Review English interface text | Target users can identify speak, stop, edit and send | 054 | pending |
+| 056 | Review Hinglish interface text | Native readers confirm language and no confusing technical terms | 055 | pending |
+| 057 | Prepare emergency source packet | Actual official guidance and uncertainty cases are assembled | 056 | pending |
+| 058 | Review emergency policy | Qualified reviewer approves assertion, negation and ambiguity behavior | 057 | pending |
+| 059 | Write independent safety cases | Positive, negative, historical and mixed-language cases are labelled | 058 | pending |
+| 060 | Admit first real ruleset | All critical signed-off cases pass before capability is enabled | 059 | pending |
+| 061 | Admit first scheme rule | Complete rule AST, field evidence and boundary tests are approved | 060 | pending |
+| 062 | Add scheme clarification flow | Only relevant missing attributes are requested one at a time | 061 | pending |
+| 063 | Add supported document checklists | Every item and allowed alternative has source evidence | 062 | pending |
+| 064 | Add supported application steps | Official channels and steps have provenance without submission claims | 063 | pending |
+| 065 | Build intent data collection pack | Twelve intents, negative examples and authorship fields are defined | 064 | pending |
+| 066 | Collect English intent examples | Human-authored utterances preserve family/speaker group identities | 065 | pending |
+| 067 | Collect Hinglish intent examples | Real mixed phrasing is authored and independently checked | 066 | pending |
+| 068 | Freeze development and test splits | Related paraphrases cannot cross the split boundary | 067 | pending |
+| 069 | Train intent baseline | Fit TF-IDF on training only and compare keyword baseline | 068 | pending |
+| 070 | Report intent evaluation | Per-language confusion matrices and sample counts are measured | 069 | pending |
+| 071 | Complete ASR account preflight | Actual account model, quota, retention and billing evidence exists | 070 | pending |
+| 072 | Review personal-audio processing | Document provider terms, consent text and processing decision | 071 | pending |
+| 073 | Enable the permitted speech route | Real synthetic English recording passes end-to-end | 072 | pending |
+| 074 | Test Hinglish transcription | Measure mixed-language and critical-word errors on consented examples | 073 | pending |
+| 075 | Test microphone-denied phones | Real device fallback remains usable and understandable | 074 | pending |
+| 076 | Test device recording formats | Android and second-browser encodings are accepted or rejected clearly | 075 | pending |
+| 077 | Review English voice output | Native listeners verify selected voice on target phones | 076 | pending |
+| 078 | Review Hinglish voice output | Native Hindi speech strings and pronunciation are approved | 077 | pending |
+| 079 | Choose a general-demo generator | Compare current documented models only after account smoke tests | 078 | pending |
+| 080 | Implement public-topic generation | Provider receives permitted canonical topic and admitted public evidence | 079 | pending |
+| 081 | Validate generated references | Invented source IDs or links never reach the UI | 080 | pending |
+| 082 | Validate critical generated fields | Changed numbers, dates, schemes and units are rejected | 081 | pending |
+| 083 | Evaluate evidence entailment | Independent reviewer checks each claim against actual evidence | 082 | pending |
+| 084 | Evaluate adversarial prompts | User and document instructions cannot override routing or source scope | 083 | pending |
+| 085 | Test provider timeouts and quota limits | Local continuation works without silent provider switching | 084 | pending |
+| 086 | Measure voice latency | Record stage-wise p50/p95 and cold/warm behavior | 085 | pending |
+| 087 | Verify budget persistence on host | Restart, retry and concurrency cannot bypass global caps | 086 | pending |
+| 088 | Resolve approved embedding revision | Record real model revision, license and compatible dimensions | 087 | pending |
+| 089 | Build permitted hybrid index | Checksum each admitted artifact and record chunker/retriever versions | 088 | pending |
+| 090 | Compare retrieval baselines | Measure answerable/unanswerable recall and abstention by language | 089 | pending |
+| 091 | Tune retrieval adequacy | Use development data only; document selected thresholds | 090 | pending |
+| 092 | Run frozen retrieval evaluation | Report wrong-source, stale-source and language failures honestly | 091 | pending |
+| 093 | Measure accessibility on target devices | Keyboard, screen reader, 200% zoom and contrast are checked | 092 | pending |
+| 094 | Measure poor-network behavior | Slow/offline interruptions retain safe input and expose limits | 093 | pending |
+| 095 | Measure shared-device privacy | Reset, idle expiry and browser back/reopen reveal no prior conversation | 094 | pending |
+| 096 | Prepare usability protocol | Consent, synthetic tasks, stopping rules and sample plan are documented | 095 | pending |
+| 097 | Recruit pilot reviewers | Real consent and language coverage exist without storing health narratives | 096 | pending |
+| 098 | Run supervised usability sessions | Record observed task completion and misunderstandings with sample size | 097 | pending |
+| 099 | Improve observed usability issues | Changes map to actual study findings and are retested | 098 | pending |
+| 100 | Prepare private deployment account | Selected host access and no-cost limits are verified | 099 | pending |
+| 101 | Deploy a private demonstration | HTTPS origin, secrets and exact code/KB versions are recorded | 100 | pending |
+| 102 | Check hosted microphone and audio | Actual HTTPS recording and playback work on declared phones | 101 | pending |
+| 103 | Verify host restart and cold start | Local fallbacks and budgets remain correct after restart | 102 | pending |
+| 104 | Exercise rollback | Restore a compatible prior code and knowledge version | 103 | pending |
+| 105 | Audit shipped dependencies and secrets | Reproducible locks and a clean client/source secret scan are recorded | 104 | pending |
+| 106 | Review release coverage | Only individually admitted topics, schemes and languages are advertised | 105 | pending |
+| 107 | Run independent final evaluation | Frozen suites run once and failures stay visible in the report | 106 | pending |
+| 108 | Prepare college demonstration script | Demonstrate real successes, uncertainty and provider-unavailable behavior | 107 | pending |
+| 109 | Write release notes | Separate measured behavior, mocked tests, disabled capabilities and unresolved risks | 108 | pending |
+| 110 | Approve the pilot release | Human content, privacy, language and operations sign-offs exist | 109 | pending |
+| 111 | Document language extension kit | A new pack can be registered without changing core business rules | 110 | pending |
+| 112 | Choose the next language with users | Document demand, source coverage and available reviewers | 111 | pending |
+| 113 | Draft Kannada interface pack | Complete catalog exists with explicit draft status | 112 | pending |
+| 114 | Review Kannada language resources | Native reviewer approves UI, aliases and canonical mapping | 113 | pending |
+| 115 | Review Kannada health and scheme translations | Qualified meaning review preserves evidence and critical fields | 114 | pending |
+| 116 | Evaluate Kannada speech options | Measure ASR and TTS on actual phones before declaring support | 115 | pending |
+| 117 | Run cross-language regression | Same canonical facts and beneficiary boundaries hold across packs | 116 | pending |
+| 118 | Plan content maintenance ownership | Named owners, refresh cadence and withdrawal process are assigned | 117 | pending |
+| 119 | Rehearse contributor handover | A second contributor reproduces setup and resumes a checkpoint | 118 | pending |
+| 120 | Archive final release evidence | Commit final measured report, handover and next-release backlog | 119 | pending |

@@ -1,0 +1,1080 @@
+[
+  {
+    "id": 1,
+    "title": "Review the source plan",
+    "acceptance": "Record inspected material, verified claims and limits",
+    "dependencies": [],
+    "status": "complete"
+  },
+  {
+    "id": 2,
+    "title": "Set product and architecture",
+    "acceptance": "Document journeys, language extension and release boundaries",
+    "dependencies": [
+      1
+    ],
+    "status": "complete"
+  },
+  {
+    "id": 3,
+    "title": "Create the checkpoint roadmap",
+    "acceptance": "At least 100 unique phases with acceptance criteria and dependencies",
+    "dependencies": [
+      2
+    ],
+    "status": "complete"
+  },
+  {
+    "id": 4,
+    "title": "Establish SDLC workflow",
+    "acceptance": "Checkpoint tool records verification and verifies every push",
+    "dependencies": [
+      3
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 5,
+    "title": "Install the frontend foundation",
+    "acceptance": "Lock compatible React/TypeScript/Vite dependencies and typecheck",
+    "dependencies": [
+      4
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 6,
+    "title": "Install the backend foundation",
+    "acceptance": "Lock FastAPI dependencies and run a liveness smoke test",
+    "dependencies": [
+      5
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 7,
+    "title": "Define strict API contracts",
+    "acceptance": "Reject extra fields, unsupported locales and invalid turn requests",
+    "dependencies": [
+      6
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 8,
+    "title": "Create language packs",
+    "acceptance": "English and Hinglish catalogs have identical required keys",
+    "dependencies": [
+      7
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 9,
+    "title": "Protect ephemeral sessions",
+    "acceptance": "Ownership, inactivity expiry and bounded storage are tested",
+    "dependencies": [
+      8
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 10,
+    "title": "Define safe errors",
+    "acceptance": "Invalid inputs return localizable codes without echoing private data",
+    "dependencies": [
+      9
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 11,
+    "title": "Expose capability status",
+    "acceptance": "Only available input, language and coverage modes are advertised",
+    "dependencies": [
+      10
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 12,
+    "title": "Build local response cards",
+    "acceptance": "Product-help and knowledge-gap responses contain no invented advice",
+    "dependencies": [
+      11
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 13,
+    "title": "Connect the text pipeline",
+    "acceptance": "Owned, idempotent requests return validated local envelopes",
+    "dependencies": [
+      12
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 14,
+    "title": "Build the assistant screen",
+    "acceptance": "Root opens the intended mobile-first product surface",
+    "dependencies": [
+      13
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 15,
+    "title": "Animate the listening sphere",
+    "acceptance": "State controls appearance and measured input can drive feedback",
+    "dependencies": [
+      14
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 16,
+    "title": "Wire typed conversations",
+    "acceptance": "Send, pending, retry and draft preservation work against the API",
+    "dependencies": [
+      15
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 17,
+    "title": "Model transcript review",
+    "acceptance": "Speech text must be editable and confirmed before sending",
+    "dependencies": [
+      16
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 18,
+    "title": "Record bounded microphone turns",
+    "acceptance": "Consent, timeout, byte bounds and track cleanup work",
+    "dependencies": [
+      17
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 19,
+    "title": "Add speech playback",
+    "acceptance": "Matching local voices, stop and replay work or show unavailability",
+    "dependencies": [
+      18
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 20,
+    "title": "Handle cancellation and reset",
+    "acceptance": "Old responses and audio cannot reappear after clearing",
+    "dependencies": [
+      19
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 21,
+    "title": "Show sources and limitations",
+    "acceptance": "Evidence provenance and missing coverage are understandable",
+    "dependencies": [
+      20
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 22,
+    "title": "Support accessible interaction",
+    "acceptance": "Keyboard, labels, focus and reduced motion are implemented",
+    "dependencies": [
+      21
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 23,
+    "title": "Enforce knowledge admission",
+    "acceptance": "Unreviewed, stale and restricted evidence is excluded",
+    "dependencies": [
+      22
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 24,
+    "title": "Evaluate scheme rules",
+    "acceptance": "Three-valued logic handles unknowns, types and unit mismatches",
+    "dependencies": [
+      23
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 25,
+    "title": "Isolate beneficiary context",
+    "acceptance": "Changing the person clears their slots and pending questions",
+    "dependencies": [
+      24
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 26,
+    "title": "Run reviewed safety policies",
+    "acceptance": "Synthetic tests prove priority and disabled real rules stay disabled",
+    "dependencies": [
+      25
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 27,
+    "title": "Retrieve scoped evidence",
+    "acceptance": "Filter before ranking; fuse ranks without confidence claims",
+    "dependencies": [
+      26
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 28,
+    "title": "Enforce provider routing policy",
+    "acceptance": "Personal text cannot reach a free generator",
+    "dependencies": [
+      27
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 29,
+    "title": "Persist provider budgets",
+    "acceptance": "Atomic reservations and restarts cannot reset caps silently",
+    "dependencies": [
+      28
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 30,
+    "title": "Implement speech provider adapter",
+    "acceptance": "Documented endpoint, timeout and safe provider failures are tested with mocks",
+    "dependencies": [
+      29
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 31,
+    "title": "Validate uploaded audio",
+    "acceptance": "Reject malformed, empty, oversized and unsupported media before forwarding",
+    "dependencies": [
+      30
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 32,
+    "title": "Expose gated transcription",
+    "acceptance": "Consent, ownership, budget and approval evidence precede ASR",
+    "dependencies": [
+      31
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 33,
+    "title": "Synchronize API types",
+    "acceptance": "Generated client contracts match current OpenAPI",
+    "dependencies": [
+      32
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 34,
+    "title": "Handle connectivity and cache boundaries",
+    "acceptance": "Offline UI preserves drafts and never caches API content",
+    "dependencies": [
+      33
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 35,
+    "title": "Add official help links",
+    "acceptance": "Verified source metadata and explicit manual emergency help are visible",
+    "dependencies": [
+      34
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 36,
+    "title": "Test the integrated local journey",
+    "acceptance": "Synthetic regression suite covers UI/API success and failure paths",
+    "dependencies": [
+      35
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 37,
+    "title": "Test privacy and isolation",
+    "acceptance": "Cross-session access, payload limits and secret/log boundaries are checked",
+    "dependencies": [
+      36
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 38,
+    "title": "Review mobile UI in browser",
+    "acceptance": "Inspect 360px and desktop interactions with actual rendered UI",
+    "dependencies": [
+      37
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 39,
+    "title": "Automate verification in CI",
+    "acceptance": "Clean checkout can install locked dependencies and run checks",
+    "dependencies": [
+      38
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 40,
+    "title": "Package the one-origin app",
+    "acceptance": "Production build and container recipe serve API and client separately",
+    "dependencies": [
+      39
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 41,
+    "title": "Write operating runbooks",
+    "acceptance": "Setup, content admission, provider preflight and rollback are executable instructions",
+    "dependencies": [
+      40
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 42,
+    "title": "Publish first-build evidence",
+    "acceptance": "Record actual results, limitations, commit history and next checkpoint",
+    "dependencies": [
+      41
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 43,
+    "title": "Create source acquisition inventory",
+    "acceptance": "Every PDF candidate has intended use and an unresolved-field list",
+    "dependencies": [
+      42
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 44,
+    "title": "Check source reuse policies",
+    "acceptance": "Store exact applicable terms for each selected document",
+    "dependencies": [
+      43
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 45,
+    "title": "Acquire first permitted scheme document",
+    "acceptance": "Record actual checksum, date, size and access method",
+    "dependencies": [
+      44
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 46,
+    "title": "Inspect scheme extraction",
+    "acceptance": "Compare tables, exceptions and footnotes with the original",
+    "dependencies": [
+      45
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 47,
+    "title": "Draft first scheme record",
+    "acceptance": "All proposed fields map to source sections; unknowns remain null",
+    "dependencies": [
+      46
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 48,
+    "title": "Review first scheme record",
+    "acceptance": "Independent source reviewer signs supported fields and currency",
+    "dependencies": [
+      47
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 49,
+    "title": "Acquire first permitted health document",
+    "acceptance": "Store provenance and permitted-use evidence",
+    "dependencies": [
+      48
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 50,
+    "title": "Inspect health extraction",
+    "acceptance": "Confirm reading order and medically significant qualifiers",
+    "dependencies": [
+      49
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 51,
+    "title": "Draft English health cards",
+    "acceptance": "Plain-language drafts have complete claim-to-source mapping",
+    "dependencies": [
+      50
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 52,
+    "title": "Obtain qualified health review",
+    "acceptance": "Named qualified reviewer signs each active card version",
+    "dependencies": [
+      51
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 53,
+    "title": "Draft Hinglish cards",
+    "acceptance": "Preserve medical meaning and critical values in Roman text",
+    "dependencies": [
+      52
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 54,
+    "title": "Review Hinglish cards",
+    "acceptance": "Native audience reviewer approves readability and meaning",
+    "dependencies": [
+      53
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 55,
+    "title": "Review English interface text",
+    "acceptance": "Target users can identify speak, stop, edit and send",
+    "dependencies": [
+      54
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 56,
+    "title": "Review Hinglish interface text",
+    "acceptance": "Native readers confirm language and no confusing technical terms",
+    "dependencies": [
+      55
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 57,
+    "title": "Prepare emergency source packet",
+    "acceptance": "Actual official guidance and uncertainty cases are assembled",
+    "dependencies": [
+      56
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 58,
+    "title": "Review emergency policy",
+    "acceptance": "Qualified reviewer approves assertion, negation and ambiguity behavior",
+    "dependencies": [
+      57
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 59,
+    "title": "Write independent safety cases",
+    "acceptance": "Positive, negative, historical and mixed-language cases are labelled",
+    "dependencies": [
+      58
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 60,
+    "title": "Admit first real ruleset",
+    "acceptance": "All critical signed-off cases pass before capability is enabled",
+    "dependencies": [
+      59
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 61,
+    "title": "Admit first scheme rule",
+    "acceptance": "Complete rule AST, field evidence and boundary tests are approved",
+    "dependencies": [
+      60
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 62,
+    "title": "Add scheme clarification flow",
+    "acceptance": "Only relevant missing attributes are requested one at a time",
+    "dependencies": [
+      61
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 63,
+    "title": "Add supported document checklists",
+    "acceptance": "Every item and allowed alternative has source evidence",
+    "dependencies": [
+      62
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 64,
+    "title": "Add supported application steps",
+    "acceptance": "Official channels and steps have provenance without submission claims",
+    "dependencies": [
+      63
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 65,
+    "title": "Build intent data collection pack",
+    "acceptance": "Twelve intents, negative examples and authorship fields are defined",
+    "dependencies": [
+      64
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 66,
+    "title": "Collect English intent examples",
+    "acceptance": "Human-authored utterances preserve family/speaker group identities",
+    "dependencies": [
+      65
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 67,
+    "title": "Collect Hinglish intent examples",
+    "acceptance": "Real mixed phrasing is authored and independently checked",
+    "dependencies": [
+      66
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 68,
+    "title": "Freeze development and test splits",
+    "acceptance": "Related paraphrases cannot cross the split boundary",
+    "dependencies": [
+      67
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 69,
+    "title": "Train intent baseline",
+    "acceptance": "Fit TF-IDF on training only and compare keyword baseline",
+    "dependencies": [
+      68
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 70,
+    "title": "Report intent evaluation",
+    "acceptance": "Per-language confusion matrices and sample counts are measured",
+    "dependencies": [
+      69
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 71,
+    "title": "Complete ASR account preflight",
+    "acceptance": "Actual account model, quota, retention and billing evidence exists",
+    "dependencies": [
+      70
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 72,
+    "title": "Review personal-audio processing",
+    "acceptance": "Document provider terms, consent text and processing decision",
+    "dependencies": [
+      71
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 73,
+    "title": "Enable the permitted speech route",
+    "acceptance": "Real synthetic English recording passes end-to-end",
+    "dependencies": [
+      72
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 74,
+    "title": "Test Hinglish transcription",
+    "acceptance": "Measure mixed-language and critical-word errors on consented examples",
+    "dependencies": [
+      73
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 75,
+    "title": "Test microphone-denied phones",
+    "acceptance": "Real device fallback remains usable and understandable",
+    "dependencies": [
+      74
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 76,
+    "title": "Test device recording formats",
+    "acceptance": "Android and second-browser encodings are accepted or rejected clearly",
+    "dependencies": [
+      75
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 77,
+    "title": "Review English voice output",
+    "acceptance": "Native listeners verify selected voice on target phones",
+    "dependencies": [
+      76
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 78,
+    "title": "Review Hinglish voice output",
+    "acceptance": "Native Hindi speech strings and pronunciation are approved",
+    "dependencies": [
+      77
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 79,
+    "title": "Choose a general-demo generator",
+    "acceptance": "Compare current documented models only after account smoke tests",
+    "dependencies": [
+      78
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 80,
+    "title": "Implement public-topic generation",
+    "acceptance": "Provider receives permitted canonical topic and admitted public evidence",
+    "dependencies": [
+      79
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 81,
+    "title": "Validate generated references",
+    "acceptance": "Invented source IDs or links never reach the UI",
+    "dependencies": [
+      80
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 82,
+    "title": "Validate critical generated fields",
+    "acceptance": "Changed numbers, dates, schemes and units are rejected",
+    "dependencies": [
+      81
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 83,
+    "title": "Evaluate evidence entailment",
+    "acceptance": "Independent reviewer checks each claim against actual evidence",
+    "dependencies": [
+      82
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 84,
+    "title": "Evaluate adversarial prompts",
+    "acceptance": "User and document instructions cannot override routing or source scope",
+    "dependencies": [
+      83
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 85,
+    "title": "Test provider timeouts and quota limits",
+    "acceptance": "Local continuation works without silent provider switching",
+    "dependencies": [
+      84
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 86,
+    "title": "Measure voice latency",
+    "acceptance": "Record stage-wise p50/p95 and cold/warm behavior",
+    "dependencies": [
+      85
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 87,
+    "title": "Verify budget persistence on host",
+    "acceptance": "Restart, retry and concurrency cannot bypass global caps",
+    "dependencies": [
+      86
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 88,
+    "title": "Resolve approved embedding revision",
+    "acceptance": "Record real model revision, license and compatible dimensions",
+    "dependencies": [
+      87
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 89,
+    "title": "Build permitted hybrid index",
+    "acceptance": "Checksum each admitted artifact and record chunker/retriever versions",
+    "dependencies": [
+      88
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 90,
+    "title": "Compare retrieval baselines",
+    "acceptance": "Measure answerable/unanswerable recall and abstention by language",
+    "dependencies": [
+      89
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 91,
+    "title": "Tune retrieval adequacy",
+    "acceptance": "Use development data only; document selected thresholds",
+    "dependencies": [
+      90
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 92,
+    "title": "Run frozen retrieval evaluation",
+    "acceptance": "Report wrong-source, stale-source and language failures honestly",
+    "dependencies": [
+      91
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 93,
+    "title": "Measure accessibility on target devices",
+    "acceptance": "Keyboard, screen reader, 200% zoom and contrast are checked",
+    "dependencies": [
+      92
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 94,
+    "title": "Measure poor-network behavior",
+    "acceptance": "Slow/offline interruptions retain safe input and expose limits",
+    "dependencies": [
+      93
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 95,
+    "title": "Measure shared-device privacy",
+    "acceptance": "Reset, idle expiry and browser back/reopen reveal no prior conversation",
+    "dependencies": [
+      94
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 96,
+    "title": "Prepare usability protocol",
+    "acceptance": "Consent, synthetic tasks, stopping rules and sample plan are documented",
+    "dependencies": [
+      95
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 97,
+    "title": "Recruit pilot reviewers",
+    "acceptance": "Real consent and language coverage exist without storing health narratives",
+    "dependencies": [
+      96
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 98,
+    "title": "Run supervised usability sessions",
+    "acceptance": "Record observed task completion and misunderstandings with sample size",
+    "dependencies": [
+      97
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 99,
+    "title": "Improve observed usability issues",
+    "acceptance": "Changes map to actual study findings and are retested",
+    "dependencies": [
+      98
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 100,
+    "title": "Prepare private deployment account",
+    "acceptance": "Selected host access and no-cost limits are verified",
+    "dependencies": [
+      99
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 101,
+    "title": "Deploy a private demonstration",
+    "acceptance": "HTTPS origin, secrets and exact code/KB versions are recorded",
+    "dependencies": [
+      100
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 102,
+    "title": "Check hosted microphone and audio",
+    "acceptance": "Actual HTTPS recording and playback work on declared phones",
+    "dependencies": [
+      101
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 103,
+    "title": "Verify host restart and cold start",
+    "acceptance": "Local fallbacks and budgets remain correct after restart",
+    "dependencies": [
+      102
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 104,
+    "title": "Exercise rollback",
+    "acceptance": "Restore a compatible prior code and knowledge version",
+    "dependencies": [
+      103
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 105,
+    "title": "Audit shipped dependencies and secrets",
+    "acceptance": "Reproducible locks and a clean client/source secret scan are recorded",
+    "dependencies": [
+      104
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 106,
+    "title": "Review release coverage",
+    "acceptance": "Only individually admitted topics, schemes and languages are advertised",
+    "dependencies": [
+      105
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 107,
+    "title": "Run independent final evaluation",
+    "acceptance": "Frozen suites run once and failures stay visible in the report",
+    "dependencies": [
+      106
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 108,
+    "title": "Prepare college demonstration script",
+    "acceptance": "Demonstrate real successes, uncertainty and provider-unavailable behavior",
+    "dependencies": [
+      107
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 109,
+    "title": "Write release notes",
+    "acceptance": "Separate measured behavior, mocked tests, disabled capabilities and unresolved risks",
+    "dependencies": [
+      108
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 110,
+    "title": "Approve the pilot release",
+    "acceptance": "Human content, privacy, language and operations sign-offs exist",
+    "dependencies": [
+      109
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 111,
+    "title": "Document language extension kit",
+    "acceptance": "A new pack can be registered without changing core business rules",
+    "dependencies": [
+      110
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 112,
+    "title": "Choose the next language with users",
+    "acceptance": "Document demand, source coverage and available reviewers",
+    "dependencies": [
+      111
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 113,
+    "title": "Draft Kannada interface pack",
+    "acceptance": "Complete catalog exists with explicit draft status",
+    "dependencies": [
+      112
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 114,
+    "title": "Review Kannada language resources",
+    "acceptance": "Native reviewer approves UI, aliases and canonical mapping",
+    "dependencies": [
+      113
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 115,
+    "title": "Review Kannada health and scheme translations",
+    "acceptance": "Qualified meaning review preserves evidence and critical fields",
+    "dependencies": [
+      114
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 116,
+    "title": "Evaluate Kannada speech options",
+    "acceptance": "Measure ASR and TTS on actual phones before declaring support",
+    "dependencies": [
+      115
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 117,
+    "title": "Run cross-language regression",
+    "acceptance": "Same canonical facts and beneficiary boundaries hold across packs",
+    "dependencies": [
+      116
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 118,
+    "title": "Plan content maintenance ownership",
+    "acceptance": "Named owners, refresh cadence and withdrawal process are assigned",
+    "dependencies": [
+      117
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 119,
+    "title": "Rehearse contributor handover",
+    "acceptance": "A second contributor reproduces setup and resumes a checkpoint",
+    "dependencies": [
+      118
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 120,
+    "title": "Archive final release evidence",
+    "acceptance": "Commit final measured report, handover and next-release backlog",
+    "dependencies": [
+      119
+    ],
+    "status": "pending"
+  }
+]
