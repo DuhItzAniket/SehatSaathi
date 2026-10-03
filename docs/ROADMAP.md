@@ -34,7 +34,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 028 | Enforce provider routing policy | Personal text cannot reach a free generator | 027 | complete |
 | 029 | Persist provider budgets | Atomic reservations and restarts cannot reset caps silently | 028 | complete |
 | 030 | Implement speech provider adapter | Documented endpoint, timeout and safe provider failures are tested with mocks | 029 | complete |
-| 031 | Validate uploaded audio | Reject malformed, empty, oversized and unsupported media before forwarding | 030 | pending |
+| 031 | Validate uploaded audio | Reject malformed, empty, oversized and unsupported media before forwarding | 030 | complete |
 | 032 | Expose gated transcription | Consent, ownership, budget and approval evidence precede ASR | 031 | pending |
 | 033 | Synchronize API types | Generated client contracts match current OpenAPI | 032 | pending |
 | 034 | Handle connectivity and cache boundaries | Offline UI preserves drafts and never caches API content | 033 | pending |
