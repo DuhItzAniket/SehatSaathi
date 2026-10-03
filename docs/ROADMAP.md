@@ -24,7 +24,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 018 | Record bounded microphone turns | Consent, timeout, byte bounds and track cleanup work | 017 | complete |
 | 019 | Add speech playback | Matching local voices, stop and replay work or show unavailability | 018 | complete |
 | 020 | Handle cancellation and reset | Old responses and audio cannot reappear after clearing | 019 | complete |
-| 021 | Show sources and limitations | Evidence provenance and missing coverage are understandable | 020 | pending |
+| 021 | Show sources and limitations | Evidence provenance and missing coverage are understandable | 020 | complete |
 | 022 | Support accessible interaction | Keyboard, labels, focus and reduced motion are implemented | 021 | pending |
 | 023 | Enforce knowledge admission | Unreviewed, stale and restricted evidence is excluded | 022 | pending |
 | 024 | Evaluate scheme rules | Three-valued logic handles unknowns, types and unit mismatches | 023 | pending |

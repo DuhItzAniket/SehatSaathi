@@ -87,7 +87,11 @@
     "clearConfirm": "Clear this conversation?",
     "clearHint": "This removes the questions and answers from your screen and ends the session.",
     "confirmClear": "Clear conversation",
-    "stateError": "Please try again or type your question."
+    "stateError": "Please try again or type your question.",
+    "answerLimits": "Limits of this answer",
+    "supportingSource": "Source used for this answer",
+    "newTab": "opens a new tab",
+    "privacyExpiry": "Visible questions and recordings clear when you leave or after 30 minutes without interaction. Starting again asks the server to delete the session; if disconnected, the server expires it after 30 minutes of inactivity."
   },
   "answers": {
     "greeting": "Namaste! You can ask how this app works or explore official government scheme websites. Reviewed health answers are still being prepared.",
