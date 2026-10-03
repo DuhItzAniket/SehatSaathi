@@ -6,6 +6,7 @@ from collections import deque
 from dataclasses import dataclass, field
 from threading import RLock
 from typing import Callable
+from backend.app.beneficiary import BeneficiaryContext
 
 
 class SessionError(Exception):
@@ -21,8 +22,7 @@ class Session:
     touched_at: float
     turns: dict = field(default_factory=dict)
     requests: deque = field(default_factory=deque)
-    slots: dict = field(default_factory=dict)
-    beneficiary: str = field(default_factory=lambda: secrets.token_urlsafe(16))
+    beneficiary: BeneficiaryContext = field(default_factory=BeneficiaryContext)
 
 
 class SessionStore:
@@ -68,6 +68,14 @@ class SessionStore:
         with self.lock:
             value = self.get(session_id, token, touch=False)
             del self._sessions[value.id]
+
+    def change_person(self, session_id: str, token: str | None, expected_revision: int) -> BeneficiaryContext:
+        with self.lock:
+            session = self.get(session_id, token)
+            session.beneficiary.check_revision(expected_revision)
+            session.beneficiary.change_person()
+            session.turns.clear()
+            return session.beneficiary
 
     def rate_limit(self, session: Session) -> None:
         now = self.clock()

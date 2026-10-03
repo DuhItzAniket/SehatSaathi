@@ -28,7 +28,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 022 | Support accessible interaction | Keyboard, labels, focus and reduced motion are implemented | 021 | complete |
 | 023 | Enforce knowledge admission | Unreviewed, stale and restricted evidence is excluded | 022 | complete |
 | 024 | Evaluate scheme rules | Three-valued logic handles unknowns, types and unit mismatches | 023 | complete |
-| 025 | Isolate beneficiary context | Changing the person clears their slots and pending questions | 024 | pending |
+| 025 | Isolate beneficiary context | Changing the person clears their slots and pending questions | 024 | complete |
 | 026 | Run reviewed safety policies | Synthetic tests prove priority and disabled real rules stay disabled | 025 | pending |
 | 027 | Retrieve scoped evidence | Filter before ranking; fuse ranks without confidence claims | 026 | pending |
 | 028 | Enforce provider routing policy | Personal text cannot reach a free generator | 027 | pending |
