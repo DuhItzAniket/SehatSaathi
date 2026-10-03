@@ -16,7 +16,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 010 | Define safe errors | Invalid inputs return localizable codes without echoing private data | 009 | complete |
 | 011 | Expose capability status | Only available input, language and coverage modes are advertised | 010 | complete |
 | 012 | Build local response cards | Product-help and knowledge-gap responses contain no invented advice | 011 | complete |
-| 013 | Connect the text pipeline | Owned, idempotent requests return validated local envelopes | 012 | pending |
+| 013 | Connect the text pipeline | Owned, idempotent requests return validated local envelopes | 012 | complete |
 | 014 | Build the assistant screen | Root opens the intended mobile-first product surface | 013 | pending |
 | 015 | Animate the listening sphere | State controls appearance and measured input can drive feedback | 014 | pending |
 | 016 | Wire typed conversations | Send, pending, retry and draft preservation work against the API | 015 | pending |
