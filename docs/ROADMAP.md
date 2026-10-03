@@ -13,7 +13,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 007 | Define strict API contracts | Reject extra fields, unsupported locales and invalid turn requests | 006 | complete |
 | 008 | Create language packs | English and Hinglish catalogs have identical required keys | 007 | complete |
 | 009 | Protect ephemeral sessions | Ownership, inactivity expiry and bounded storage are tested | 008 | complete |
-| 010 | Define safe errors | Invalid inputs return localizable codes without echoing private data | 009 | pending |
+| 010 | Define safe errors | Invalid inputs return localizable codes without echoing private data | 009 | complete |
 | 011 | Expose capability status | Only available input, language and coverage modes are advertised | 010 | pending |
 | 012 | Build local response cards | Product-help and knowledge-gap responses contain no invented advice | 011 | pending |
 | 013 | Connect the text pipeline | Owned, idempotent requests return validated local envelopes | 012 | pending |
