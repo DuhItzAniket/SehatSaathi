@@ -18,7 +18,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 012 | Build local response cards | Product-help and knowledge-gap responses contain no invented advice | 011 | complete |
 | 013 | Connect the text pipeline | Owned, idempotent requests return validated local envelopes | 012 | complete |
 | 014 | Build the assistant screen | Root opens the intended mobile-first product surface | 013 | complete |
-| 015 | Animate the listening sphere | State controls appearance and measured input can drive feedback | 014 | pending |
+| 015 | Animate the listening sphere | State controls appearance and measured input can drive feedback | 014 | complete |
 | 016 | Wire typed conversations | Send, pending, retry and draft preservation work against the API | 015 | pending |
 | 017 | Model transcript review | Speech text must be editable and confirmed before sending | 016 | pending |
 | 018 | Record bounded microphone turns | Consent, timeout, byte bounds and track cleanup work | 017 | pending |

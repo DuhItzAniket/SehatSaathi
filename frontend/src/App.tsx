@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { AudioLines, Languages, MessageCircle, Mic, Plus, Send, ShieldCheck, Sparkles, Stethoscope, X } from 'lucide-react'
 import { packs, text, type Language } from './i18n'
 import './styles.css'
+import { VoiceSphere } from './components/VoiceSphere'
 
 export default function App() {
   const [language, setLanguage] = useState<Language>('en')
@@ -31,11 +32,7 @@ export default function App() {
     <main id="main" className="assistant-surface">
       <div className="welcome"><span className="welcome-line"/><span>{t.welcome}</span><span className="welcome-line"/></div>
       <h1>{t.heading}</h1><p className="intro">{t.intro}</p>
-      <div className="voice-stage">
-        <div className="orb-halo"><button className="voice-orb" aria-label={t.readyLabel} onClick={() => setPanel('voice')}><span className="orb-inner"/><Mic size={38} strokeWidth={1.5}/></button></div>
-        <button className="voice-label" onClick={() => setPanel('voice')}>{t.tap}</button>
-        <p className="voice-caption">English <span>·</span> Hinglish</p>
-      </div>
+      <VoiceSphere state="ready" onClick={() => setPanel('voice')} t={t}/>
       <section className="conversation" aria-live="polite">{notice && <p className="notice">{notice}</p>}</section>
       <form className="composer" onSubmit={e => {e.preventDefault();setNotice(t.previewNote)}}>
         <label htmlFor="question"><MessageCircle size={17}/>{t.typeLabel}</label>
