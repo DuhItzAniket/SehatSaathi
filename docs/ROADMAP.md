@@ -1,13 +1,13 @@
 # 120-phase implementation roadmap
 
-Status is evidence-based. Each completed phase has a record in `docs/phases/`. Dependencies are the default sequence; a documented independent phase may proceed around an external gate. `complete` records verified local work committed in the same change; remote synchronization is verified by the checkpoint tool, and Git remote is the authority.
+Every completed phase has an evidence record in `docs/phases/`. Dependencies are the default sequence; document any independent work performed around an external gate. Git history and the remote commit are the synchronization authority.
 
 | Phase | Checkpoint | Acceptance | Depends on | Status |
 | --- | --- | --- | --- | --- |
 | 001 | Review the source plan | Record inspected material, verified claims and limits | — | complete |
 | 002 | Set product and architecture | Document journeys, language extension and release boundaries | 001 | complete |
 | 003 | Create the checkpoint roadmap | At least 100 unique phases with acceptance criteria and dependencies | 002 | complete |
-| 004 | Establish SDLC workflow | Checkpoint tool records verification and verifies every push | 003 | pending |
+| 004 | Establish SDLC workflow | Checkpoint tool records verification and verifies every push | 003 | complete |
 | 005 | Install the frontend foundation | Lock compatible React/TypeScript/Vite dependencies and typecheck | 004 | pending |
 | 006 | Install the backend foundation | Lock FastAPI dependencies and run a liveness smoke test | 005 | pending |
 | 007 | Define strict API contracts | Reject extra fields, unsupported locales and invalid turn requests | 006 | pending |
