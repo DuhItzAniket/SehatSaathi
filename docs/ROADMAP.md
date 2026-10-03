@@ -26,7 +26,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 020 | Handle cancellation and reset | Old responses and audio cannot reappear after clearing | 019 | complete |
 | 021 | Show sources and limitations | Evidence provenance and missing coverage are understandable | 020 | complete |
 | 022 | Support accessible interaction | Keyboard, labels, focus and reduced motion are implemented | 021 | complete |
-| 023 | Enforce knowledge admission | Unreviewed, stale and restricted evidence is excluded | 022 | pending |
+| 023 | Enforce knowledge admission | Unreviewed, stale and restricted evidence is excluded | 022 | complete |
 | 024 | Evaluate scheme rules | Three-valued logic handles unknowns, types and unit mismatches | 023 | pending |
 | 025 | Isolate beneficiary context | Changing the person clears their slots and pending questions | 024 | pending |
 | 026 | Run reviewed safety policies | Synthetic tests prove priority and disabled real rules stay disabled | 025 | pending |
