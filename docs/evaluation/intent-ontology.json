@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "status": "draft_annotation_protocol",
+  "intents": [
+    {
+      "id": "health_information",
+      "definition": "General explanation of a health topic without a personal symptom request.",
+      "illustrative_synthetic_examples": {
+        "en": "What does blood pressure mean?",
+        "hi-en": "Blood pressure ka matlab kya hai?"
+      }
+    },
+    {
+      "id": "symptom_information",
+      "definition": "Information request describing a symptom; no diagnosis or urgency label is implied.",
+      "illustrative_synthetic_examples": {
+        "en": "What information can you share about a fever?",
+        "hi-en": "Bukhar ke baare mein kya jaankari hai?"
+      }
+    },
+    {
+      "id": "maternal_child_information",
+      "definition": "General maternal or child information except the more specific immunisation intent.",
+      "illustrative_synthetic_examples": {
+        "en": "Where can I learn about pregnancy check-ups?",
+        "hi-en": "Pregnancy check-up ke baare mein kahan pata chalega?"
+      }
+    },
+    {
+      "id": "immunisation_information",
+      "definition": "Questions about vaccination information and accessing reviewed resources.",
+      "illustrative_synthetic_examples": {
+        "en": "Where can I find official vaccination information?",
+        "hi-en": "Vaccination ki sarkari jaankari kahan milegi?"
+      }
+    },
+    {
+      "id": "scheme_discovery",
+      "definition": "Find possible schemes or official discovery channels.",
+      "illustrative_synthetic_examples": {
+        "en": "Which government schemes can I explore?",
+        "hi-en": "Kaunsi sarkari yojana dekh sakte hain?"
+      }
+    },
+    {
+      "id": "scheme_eligibility",
+      "definition": "Ask whether scheme conditions apply; no official decision is implied.",
+      "illustrative_synthetic_examples": {
+        "en": "How can I check the conditions for JSY?",
+        "hi-en": "JSY ki eligibility kaise check karun?"
+      }
+    },
+    {
+      "id": "scheme_benefits",
+      "definition": "Ask what support a named scheme describes.",
+      "illustrative_synthetic_examples": {
+        "en": "What support does this scheme offer?",
+        "hi-en": "Is yojana mein kya madad milti hai?"
+      }
+    },
+    {
+      "id": "scheme_documents",
+      "definition": "Ask for an evidence-backed document checklist.",
+      "illustrative_synthetic_examples": {
+        "en": "Where can I find the document list for this scheme?",
+        "hi-en": "Is yojana ke documents ki list kahan milegi?"
+      }
+    },
+    {
+      "id": "scheme_application_steps",
+      "definition": "Ask for official application navigation or procedure without requesting submission.",
+      "illustrative_synthetic_examples": {
+        "en": "Where do I find the official application steps?",
+        "hi-en": "Apply karne ke sarkari steps kahan hain?"
+      }
+    },
+    {
+      "id": "conversational_followup",
+      "definition": "A context-dependent continuation of the same fictional scenario.",
+      "illustrative_synthetic_examples": {
+        "en": "What about the second one?",
+        "hi-en": "Doosre wale ka kya?"
+      }
+    },
+    {
+      "id": "repeat_or_language_change",
+      "definition": "Repeat an answer or request a response-language change.",
+      "illustrative_synthetic_examples": {
+        "en": "Please say that again.",
+        "hi-en": "Phir se bataiye."
+      }
+    },
+    {
+      "id": "greeting",
+      "definition": "A greeting without another primary request.",
+      "illustrative_synthetic_examples": {
+        "en": "Namaste",
+        "hi-en": "Namaste ji"
+      }
+    }
+  ],
+  "negative_outcomes": [
+    {
+      "id": "out_of_scope",
+      "definition": "A request outside the supported product role."
+    },
+    {
+      "id": "needs_clarification",
+      "definition": "Insufficient context, competing goals or unclear reference."
+    }
+  ],
+  "emergency_policy": "Separate reviewed priority policy; never an ordinary competing intent class."
+}

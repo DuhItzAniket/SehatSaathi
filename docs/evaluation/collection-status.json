@@ -1,0 +1,9 @@
+{
+  "protocol_version": 1,
+  "human_authored_samples": 0,
+  "independently_reviewed_samples": 0,
+  "synthetic_format_fixtures": 16,
+  "frozen_splits": false,
+  "trained_model": false,
+  "measured_accuracy": null
+}

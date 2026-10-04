@@ -1,0 +1,164 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+      "title": "Id",
+      "type": "string"
+    },
+    "language": {
+      "enum": [
+        "en",
+        "hi-en"
+      ],
+      "title": "Language",
+      "type": "string"
+    },
+    "text": {
+      "maxLength": 2000,
+      "minLength": 1,
+      "title": "Text",
+      "type": "string"
+    },
+    "outcome": {
+      "enum": [
+        "in_scope",
+        "out_of_scope",
+        "needs_clarification"
+      ],
+      "title": "Outcome",
+      "type": "string"
+    },
+    "intent": {
+      "anyOf": [
+        {
+          "enum": [
+            "health_information",
+            "symptom_information",
+            "maternal_child_information",
+            "immunisation_information",
+            "scheme_discovery",
+            "scheme_eligibility",
+            "scheme_benefits",
+            "scheme_documents",
+            "scheme_application_steps",
+            "conversational_followup",
+            "repeat_or_language_change",
+            "greeting"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Intent"
+    },
+    "context": {
+      "anyOf": [
+        {
+          "maxLength": 2000,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Context"
+    },
+    "origin": {
+      "enum": [
+        "human_authored",
+        "machine_drafted",
+        "synthetic_fixture"
+      ],
+      "title": "Origin",
+      "type": "string"
+    },
+    "author_id": {
+      "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+      "title": "Author Id",
+      "type": "string"
+    },
+    "speaker_group": {
+      "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+      "title": "Speaker Group",
+      "type": "string"
+    },
+    "scenario_group": {
+      "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+      "title": "Scenario Group",
+      "type": "string"
+    },
+    "paraphrase_group": {
+      "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+      "title": "Paraphrase Group",
+      "type": "string"
+    },
+    "consent_evidence_id": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Consent Evidence Id"
+    },
+    "reviewer_id": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Reviewer Id"
+    },
+    "review_evidence_id": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z0-9][a-z0-9-]{0,79}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Review Evidence Id"
+    },
+    "split": {
+      "default": "unassigned",
+      "enum": [
+        "unassigned",
+        "train",
+        "development",
+        "test"
+      ],
+      "title": "Split",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "language",
+    "text",
+    "outcome",
+    "intent",
+    "origin",
+    "author_id",
+    "speaker_group",
+    "scenario_group",
+    "paraphrase_group",
+    "consent_evidence_id",
+    "reviewer_id",
+    "review_evidence_id"
+  ],
+  "title": "IntentSample",
+  "type": "object"
+}

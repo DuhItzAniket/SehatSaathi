@@ -68,7 +68,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 062 | Add scheme clarification flow | Only relevant missing attributes are requested one at a time | 061 | pending |
 | 063 | Add supported document checklists | Every item and allowed alternative has source evidence | 062 | pending |
 | 064 | Add supported application steps | Official channels and steps have provenance without submission claims | 063 | pending |
-| 065 | Build intent data collection pack | Twelve intents, negative examples and authorship fields are defined | 064 | pending |
+| 065 | Build intent data collection pack | Twelve intents, negative examples and authorship fields are defined | 064 | complete |
 | 066 | Collect English intent examples | Human-authored utterances preserve family/speaker group identities | 065 | pending |
 | 067 | Collect Hinglish intent examples | Real mixed phrasing is authored and independently checked | 066 | pending |
 | 068 | Freeze development and test splits | Related paraphrases cannot cross the split boundary | 067 | pending |
