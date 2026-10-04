@@ -22,6 +22,45 @@
       "effective_from": null,
       "effective_until": null,
       "attribution_required": true
+    },
+    {
+      "id": "nhm-jsy-amendment-2013",
+      "source_url": "https://nhm.gov.in/images/pdf/programmes/jsy/imp-govt-orders/JSY_removal_of_conditionalities_13.5.13.pdf",
+      "final_url": "https://nhm.gov.in/images/pdf/programmes/jsy/imp-govt-orders/JSY_removal_of_conditionalities_13.5.13.pdf",
+      "retrieved_at": "2026-10-04T07:30:03.191503+00:00",
+      "bytes": 968687,
+      "sha256": "1c90b7ed7252ffa03b6ac97dbed53fce0f818876f06e1b82909515fa89ff5d39",
+      "content_type": "application/pdf",
+      "access_method": "HTTPS GET, Python urllib, certificate validation enabled",
+      "local_path": "data/raw/sources/1c90b7ed7252ffa03b6ac97dbed53fce0f818876f06e1b82909515fa89ff5d39.pdf",
+      "permission_evidence_id": "nhm-copyright-2026-10-04",
+      "source_currentness": "unresolved",
+      "admission_status": "not_admitted",
+      "pages": 5,
+      "publisher": "Government of India, Ministry of Health and Family Welfare, JSY Section",
+      "document_title": "Removal of conditionalities under JSY, 13 May 2013, with enclosed 8 May letter",
+      "printed_edition": "2013-05-13",
+      "effective_from": "2013-05-08",
+      "effective_until": null,
+      "attribution_required": true
+    },
+    {
+      "id": "nhm-jsy-landing-2026-10-04",
+      "source_url": "https://nhm.gov.in/nhm/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+      "final_url": "https://nhm.gov.in/nhm/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+      "retrieved_at": "2026-10-04T07:31:11.254048+00:00",
+      "bytes": 142435,
+      "sha256": "0dd4e0ceb246a12bdbd220e4098bbe5ce70e1fb565153a6567e1efc348ce7e6a",
+      "content_type": "text/html; charset=utf-8",
+      "access_method": "HTTPS GET, Python urllib, certificate validation enabled",
+      "local_path": "data/raw/sources/0dd4e0ceb246a12bdbd220e4098bbe5ce70e1fb565153a6567e1efc348ce7e6a.html",
+      "permission_evidence_id": "nhm-copyright-2026-10-04",
+      "source_currentness": "current_page_retrieved_rules_unreviewed",
+      "admission_status": "not_admitted",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare",
+      "document_title": "Janani Suraksha Yojana",
+      "effective_from": null,
+      "effective_until": null
     }
   ]
 }

@@ -1,0 +1,80 @@
+{
+  "reports": [
+    {
+      "artifact_id": "nhm-jsy-guideline-legacy",
+      "source_sha256": "9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953",
+      "extractor": "pypdf",
+      "extractor_version": "6.10.0",
+      "extract_path": "data/raw/extracts/9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953.json",
+      "extract_sha256": "a2c75c32304032733a04d12c458fd8907eecdec770a97bc9780ae10b6aa64b33",
+      "pages": 28,
+      "characters_by_page": [
+        203,
+        2778,
+        2828,
+        2904,
+        2591,
+        2689,
+        3651,
+        3056,
+        3261,
+        2536,
+        334,
+        1647,
+        1043,
+        2794,
+        2721,
+        1667,
+        1996,
+        2554,
+        2304,
+        1996,
+        1686,
+        2102,
+        1960,
+        1963,
+        1149,
+        1206,
+        1125,
+        1076
+      ],
+      "empty_text_pages": [],
+      "ocr_performed": false,
+      "human_review_complete": false,
+      "visually_checked_pdf_pages": [
+        1,
+        3
+      ],
+      "review_scope": "Cover and proposed eligibility/payment sections, table alignment and attached notes; other clinical annexes excluded from draft scope."
+    },
+    {
+      "artifact_id": "nhm-jsy-amendment-2013",
+      "source_sha256": "1c90b7ed7252ffa03b6ac97dbed53fce0f818876f06e1b82909515fa89ff5d39",
+      "extractor": "pypdf",
+      "extractor_version": "6.10.0",
+      "extract_path": "data/raw/extracts/1c90b7ed7252ffa03b6ac97dbed53fce0f818876f06e1b82909515fa89ff5d39.json",
+      "extract_sha256": "928417027171a78efe99a75167e594e9396192c2b1e1977019be2d8e057f9a79",
+      "pages": 5,
+      "characters_by_page": [
+        2417,
+        1802,
+        754,
+        0,
+        0
+      ],
+      "empty_text_pages": [
+        4,
+        5
+      ],
+      "ocr_performed": false,
+      "human_review_complete": false,
+      "visually_checked_pdf_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "review_scope": "Payment table and notes; garbled OCR on page 3; image-only enclosure on pages 4-5. Effective date read directly from scanned pages 3 and 4."
+    }
+  ]
+}
