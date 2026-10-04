@@ -423,11 +423,17 @@
   {
     "id": 48,
     "title": "Review first scheme record",
-    "acceptance": "Independent source reviewer signs supported fields and currency",
+    "acceptance": "AI source review records supported fields, corrections, currentness limits and exact draft digest; unresolved claims stay explicit",
     "dependencies": [
       47
     ],
-    "status": "pending"
+    "status": "complete",
+    "requirement_change": {
+      "on": "2026-10-04",
+      "authority": "Direct user instruction in this chat",
+      "previous_acceptance": "Independent source reviewer signs supported fields and currency",
+      "reason": "User removed the independent-reviewer requirement and requested an AI source review, followed by a stop for approval."
+    }
   },
   {
     "id": 49,

@@ -30,7 +30,7 @@ Poppler warned about missing Symbol/ArialUnicode display fonts on the text PDF p
 | Geography | Legacy names and current administrative boundaries need mapping and state confirmation. | No automatic LPS/HPS classification from a user's state yet. |
 | Documents and application | Old guideline includes forms and process details; current page is incomplete for present local practice. | Current checklist and application steps stay null. |
 
-This is a source comparison, not current benefit advice. A government order explains some differences but does not resolve every conflict or establish a complete current state-specific process. Phase 047 can prepare a reviewable record with explicit unknown fields; phase 048 requires actual independent review.
+This is a source comparison, not current benefit advice. A government order explains some differences but does not resolve every conflict or establish a complete current state-specific process. Phase 047 can prepare a reviewable record with explicit unknown fields; phase 048 originally required independent review. The later user-authorized AI review and current conclusions are recorded in [JSY_AI_REVIEW.md](JSY_AI_REVIEW.md).
 
 ## Reproduce the extraction
 

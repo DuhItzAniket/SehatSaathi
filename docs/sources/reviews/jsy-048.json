@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "id": "jsy-ai-review-048",
+  "phase": 48,
+  "reviewed_on": "2026-10-04",
+  "method": "ai_source_review",
+  "reviewer": {
+    "name": "Codex",
+    "type": "ai",
+    "independent": false,
+    "qualified_clinical_review": false,
+    "human_reviewer": null
+  },
+  "authorization": {
+    "source": "Direct user instruction in this chat, 4 October 2026",
+    "change": "Replace the independent-review requirement for phase 048 with an explicitly labelled AI source review. Stop after completing this phase and wait for approval."
+  },
+  "original_draft": "docs/sources/drafts/jsy-v1.json",
+  "original_draft_sha256": "759b4030181ba5ec40091e8a49403d66ba41b3512169d68f912441fd91e8f802",
+  "reviewed_draft": "docs/sources/drafts/jsy-v2.json",
+  "reviewed_draft_sha256": "6cc43ba752ede158d318c315bdcd0e44650fa2210a5657862ab064ca5703505d",
+  "source_versions": {
+    "nhm-jsy-guideline-legacy": "9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953",
+    "nhm-jsy-amendment-2013": "1c90b7ed7252ffa03b6ac97dbed53fce0f818876f06e1b82909515fa89ff5d39",
+    "nhm-jsy-landing-2026-10-04": "0dd4e0ceb246a12bdbd220e4098bbe5ce70e1fb565153a6567e1efc348ce7e6a"
+  },
+  "decision": "source_review_complete_with_unresolved_fields",
+  "admission_authorized": false,
+  "field_decisions": {
+    "official_name": {
+      "decision": "source_supported",
+      "reason": "Supported by the cited NHM description; eligible wording avoids a universal payment promise."
+    },
+    "abbreviation": {
+      "decision": "source_supported",
+      "reason": "Supported by the cited NHM description; eligible wording avoids a universal payment promise."
+    },
+    "country": {
+      "decision": "source_supported",
+      "reason": "Supported by the cited NHM description; eligible wording avoids a universal payment promise."
+    },
+    "english_summary": {
+      "decision": "source_supported",
+      "reason": "Supported by the cited NHM description; eligible wording avoids a universal payment promise."
+    },
+    "current_eligibility_rule": {
+      "decision": "unresolved",
+      "reason": "The amendment and NHM page differ on LPS private-facility conditions. A complete current jurisdiction-specific rule is not established."
+    },
+    "current_document_checklist": {
+      "decision": "unresolved",
+      "reason": "A legacy note is not a complete current state-specific checklist."
+    },
+    "current_application_steps": {
+      "decision": "unresolved",
+      "reason": "No current official application process has been verified for the intended state."
+    },
+    "official_application_url": {
+      "decision": "unresolved",
+      "reason": "The source page is informational; no verified application endpoint selected."
+    },
+    "geographic_classification": {
+      "decision": "unresolved",
+      "reason": "Historical names and the current state/UT classification have not been mapped to applicable state orders."
+    },
+    "current_effective_from": {
+      "decision": "unresolved",
+      "reason": "The 2013 amendment date is established, but validity of a complete current rule has not been established."
+    },
+    "current_effective_until": {
+      "decision": "unresolved",
+      "reason": "No official expiry is established. The project recheck date in the review record is not a scheme expiry."
+    },
+    "hinglish_summary": {
+      "decision": "unresolved",
+      "reason": "Draft translation and native meaning/readability review are separate work."
+    },
+    "home_delivery_rule": {
+      "decision": "unresolved",
+      "reason": "The 2013 branch is documented, but current operation is not established by the selected page. Keep it unavailable; do not turn a payment observation into a delivery recommendation."
+    }
+  },
+  "payment_decisions": {
+    "lps-rural-mother": {
+      "decision": "source_supported_as_observation",
+      "reason": "Amount and recipient agree between the amendment page 2 and the saved NHM table; ASHA component footnotes are retained."
+    },
+    "lps-rural-asha": {
+      "decision": "source_supported_as_observation",
+      "reason": "Amount and recipient agree between the amendment page 2 and the saved NHM table; ASHA component footnotes are retained."
+    },
+    "lps-urban-mother": {
+      "decision": "source_supported_as_observation",
+      "reason": "Amount and recipient agree between the amendment page 2 and the saved NHM table; ASHA component footnotes are retained."
+    },
+    "lps-urban-asha": {
+      "decision": "source_supported_as_observation",
+      "reason": "Amount and recipient agree between the amendment page 2 and the saved NHM table; ASHA component footnotes are retained."
+    },
+    "hps-rural-mother": {
+      "decision": "source_supported_as_observation",
+      "reason": "Amount and recipient agree between the amendment page 2 and the saved NHM table; ASHA component footnotes are retained."
+    },
+    "hps-rural-asha": {
+      "decision": "source_supported_as_observation",
+      "reason": "Amount and recipient agree between the amendment page 2 and the saved NHM table; ASHA component footnotes are retained."
+    },
+    "hps-urban-mother": {
+      "decision": "source_supported_as_observation",
+      "reason": "Amount and recipient agree between the amendment page 2 and the saved NHM table; ASHA component footnotes are retained."
+    },
+    "hps-urban-asha": {
+      "decision": "source_supported_as_observation",
+      "reason": "Amount and recipient agree between the amendment page 2 and the saved NHM table; ASHA component footnotes are retained."
+    }
+  },
+  "source_inspection": [
+    {
+      "source_id": "nhm-jsy-guideline-legacy",
+      "verified_sha256": true,
+      "pdf_pages_read": [
+        3,
+        6
+      ],
+      "method": "pypdf text and Poppler page images",
+      "limits": "Clinical annexes were excluded."
+    },
+    {
+      "source_id": "nhm-jsy-amendment-2013",
+      "verified_sha256": true,
+      "pdf_pages_read": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "method": "pypdf pages 1-2 and Poppler images of pages 2-4",
+      "limits": "Scanned date read visually; original signature is not a project review signature."
+    },
+    {
+      "source_id": "nhm-jsy-landing-2026-10-04",
+      "verified_sha256": true,
+      "method": "Saved HTML description, eligibility table, payment table and footnotes; web retrieval comparison",
+      "limits": "Same-day acquisition at 07:31 UTC. Later direct refresh returned a database error."
+    }
+  ],
+  "direct_recheck": {
+    "url": "https://nhm.gov.in/nhm/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+    "checked_at": "2026-10-04T17:36:16.555513+00:00",
+    "http_status": 200,
+    "bytes": 69,
+    "sha256": "d9fd63698c6030a668b3cf1404a80348752c44fc7ae60d5900efc7f2ae139fe3",
+    "result": "source_unavailable_database_error"
+  },
+  "search_scope": {
+    "queries": [
+      "site:pib.gov.in Janani Suraksha Yojana 2025 1400",
+      "site:nhm.gov.in JSY accredited private eligibility conditionalities"
+    ],
+    "orders_index": "https://nhm.gov.in/index1.php?lang=1&level=1&lid=557&sublinkid=805",
+    "outcome": "The NHM orders index still lists the removal-of-conditionalities item. No newer controlling replacement was established in this bounded search. This is not proof that none exists."
+  },
+  "recheck_due": "2026-11-03",
+  "recheck_basis": "Project-selected 30-day maximum review interval; recheck sooner if sources change and before activation. This is not an official validity date.",
+  "limits": [
+    "No independent or clinical sign-off occurred.",
+    "No active knowledge record or executable scheme rule is created by this review.",
+    "Private-facility conflict, state mapping, home-branch currentness and current documents/application evidence remain unresolved.",
+    "UI and clinical tests are outside this source-review phase."
+  ]
+}

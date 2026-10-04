@@ -24,9 +24,10 @@
           "basis": "MoHFW Maternal Health Division publication on cover; no separate third-party copyright notice found in extracted text. This decision covers government text only, excluding logos and art.",
           "shipping_status": "not_admitted",
           "unresolved": [
-            "Currentness and conflicting conditions",
-            "Independent scheme review"
-          ]
+            "Currentness and conflicting conditions"
+          ],
+          "source_review_record": "docs/sources/reviews/jsy-048.json",
+          "review_note": "AI source review complete under the user revision; full rule currentness remains unresolved and content is not admitted."
         },
         {
           "id": "nhm-parent-immunisation-faq-2017",
@@ -49,9 +50,10 @@
           "basis": "Government of India MoHFW JSY Section letter, 13 May 2013, with enclosed 8 May letter. Header, table, signed effective-date page and scanned enclosure inspected. Government text only; signatures and visual assets not selected.",
           "shipping_status": "not_admitted",
           "unresolved": [
-            "Current private-institution eligibility conflict with landing page",
-            "Independent scheme review and currentness"
-          ]
+            "Current private-institution eligibility conflict with landing page"
+          ],
+          "source_review_record": "docs/sources/reviews/jsy-048.json",
+          "review_note": "AI source review complete under the user revision; full rule currentness remains unresolved and content is not admitted."
         }
       ],
       "decision_type": "engineering source inspection, not independent legal or clinical sign-off"

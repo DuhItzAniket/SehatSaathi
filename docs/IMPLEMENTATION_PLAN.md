@@ -148,3 +148,7 @@ Do not publish aggregate accuracy without the dataset, sample count, split polic
 ## Independent extension, 4 October 2026
 
 The user confirmed that no independent content reviewers are available and asked to continue independent features. Phases 121–122 add optional local English speech around those gates. Existing IDs and incomplete reviews are preserved. The original 120 checkpoints remain; the roadmap now has 122. This adds experimental server-local transcription without claiming Hinglish speech accuracy, medical readiness or cloud approval.
+
+## Phase 048 review revision, 4 October 2026
+
+The user's later instruction replaces the independent-human-review requirement for the JSY source review with a documented AI source review. Codex records its own identity, method, field decisions, source conflicts, source currency limits and exact content digest. The result does not claim independence or clinical qualification. This revision takes precedence over the earlier independent-review wording for phase 048. It does not mark later human studies or implementation phases complete. The requested stopping point is immediately after committing and pushing phase 048, pending the user's approval to continue.

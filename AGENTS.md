@@ -12,6 +12,7 @@ Read `docs/IMPLEMENTATION_PLAN.md`, `docs/ROADMAP.md`, and the latest phase reco
 - After each completed phase, run relevant checks, then `python scripts/checkpoint.py PHASE --summary ... --verification ... --limitations ... --message ...`. The command commits and pushes; stop and repair any failure before claiming remote synchronization.
 - Do not create empty commits or mark review-dependent work complete. If a phase is blocked, document the actual missing input and continue independent engineering where useful.
 - Record fixes with plain commit messages and SDLC notes. Update `docs/STATUS.md` when it exists.
+- User revision on 4 October 2026: phase 048 uses an explicitly labelled AI source review; an independent human reviewer is not required for that checkpoint. Preserve actual source conflicts and do not invent human sign-off. After phase 048 is committed and pushed, stop until the user approves continuing.
 - Keep development servers bound to localhost. Test current source before handoff. Never claim an unrun test passed.
 
 No delegation is required by this file. Asset-only work may follow an applicable design skill.
