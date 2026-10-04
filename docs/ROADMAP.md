@@ -1,4 +1,4 @@
-# 120-phase implementation roadmap
+# 122-phase implementation roadmap
 
 Every completed phase has an evidence record in `docs/phases/`. Dependencies are the default sequence; document any independent work performed around an external gate. Git history and the remote commit are the synchronization authority.
 
@@ -124,3 +124,5 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 118 | Plan content maintenance ownership | Named owners, refresh cadence and withdrawal process are assigned | 117 | pending |
 | 119 | Rehearse contributor handover | A second contributor reproduces setup and resumes a checkpoint | 118 | pending |
 | 120 | Archive final release evidence | Commit final measured report, handover and next-release backlog | 119 | pending |
+| 121 | Add an optional local speech worker | Pinned local model, bounded isolated worker and synthetic speech/silence checks are reproducible | 031, 111 | complete |
+| 122 | Connect local speech to the assistant | Explicit mode, language capability, consent and transcript review work without cloud fallback | 121, 032, 033 | pending |

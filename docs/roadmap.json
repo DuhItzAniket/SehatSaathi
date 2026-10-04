@@ -1076,5 +1076,26 @@
       119
     ],
     "status": "pending"
+  },
+  {
+    "id": 121,
+    "title": "Add an optional local speech worker",
+    "acceptance": "Pinned local model, bounded isolated worker and synthetic speech/silence checks are reproducible",
+    "dependencies": [
+      31,
+      111
+    ],
+    "status": "complete"
+  },
+  {
+    "id": 122,
+    "title": "Connect local speech to the assistant",
+    "acceptance": "Explicit mode, language capability, consent and transcript review work without cloud fallback",
+    "dependencies": [
+      121,
+      32,
+      33
+    ],
+    "status": "pending"
   }
 ]

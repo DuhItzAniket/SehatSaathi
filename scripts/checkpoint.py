@@ -11,7 +11,7 @@ def git(*args: str) -> str:
     return subprocess.check_output(['git', *args], cwd=ROOT, text=True, encoding='utf-8').strip()
 
 def render(items: list[dict]) -> None:
-    lines = ['# 120-phase implementation roadmap', '',
+    lines = [f'# {len(items)}-phase implementation roadmap', '',
              'Every completed phase has an evidence record in `docs/phases/`. Dependencies are the default sequence; document any independent work performed around an external gate. Git history and the remote commit are the synchronization authority.', '',
              '| Phase | Checkpoint | Acceptance | Depends on | Status |',
              '| --- | --- | --- | --- | --- |']

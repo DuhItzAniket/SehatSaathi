@@ -83,7 +83,7 @@ flowchart TD
 | Scheme logic | Validated AST, typed units, true/false/unknown | New reviewed rules without changing evaluator code |
 | Language | Registry and pack resources | Text, aliases, ASR hints, TTS, tests and independent review per language |
 | Retrieval | Scope-filtered lexical baseline and rank fusion interface | Pinned E5 revision, BM25/FAISS comparison |
-| Speech | MediaRecorder + provider interface; local practice | Groq after account/privacy preflight; no silent fallback |
+| Speech | MediaRecorder + provider interface; local practice | Optional local CPU worker; Groq after account/privacy preflight; no silent fallback |
 | Responses | Product-help cards and explicit insufficient-evidence answers | Reviewed health/scheme cards; bounded public-demo generation |
 | Budgets | SQLite aggregate reservation ledger, disabled by default | Persistent volume or manual re-arming after ephemeral-host restart |
 | Delivery | GitHub, locks, CI, one-origin container | Private demonstration deployment followed by evaluated pilot |
@@ -108,7 +108,7 @@ Generation is optional. Free general-information mode cannot transmit raw person
 
 ## 7. Build sequence and checkpoints
 
-The detailed **120-phase roadmap** is in [ROADMAP.md](ROADMAP.md). Phase IDs are durable checkpoints, not equal-sized days or a promise of 120 trivial commits. Order follows dependencies; independent engineering can continue around an external gate. Never mark a human review or provider experiment complete without evidence.
+The detailed **122-phase roadmap** is in [ROADMAP.md](ROADMAP.md). Phase IDs are durable checkpoints, not equal-sized days or a promise of 120 trivial commits. Order follows dependencies; independent engineering can continue around an external gate. Never mark a human review or provider experiment complete without evidence.
 
 1. **001–004:** source review, revised design, roadmap, SDLC tooling.
 2. **005–013:** reproducible client/server foundations, strict contracts, languages, sessions, safe local conversation.
@@ -144,3 +144,7 @@ These are prerequisites to claiming the corresponding capability works, not reas
 Automated tests cover ownership/expiry, idempotency, request bounds, unknown eligibility, unit mismatch, beneficiary reset, evidence currency, synthetic safety routing, denied provider transmission, budget restart, recorder cleanup, stale responses, and locale completeness. Browser tests cover the actual root journey and mobile geometry. Provider results require real synthetic requests; speech quality requires consented recordings and critical word/number analysis. Human usability outcomes remain blank until measured.
 
 Do not publish aggregate accuracy without the dataset, sample count, split policy and per-language breakdown. A passing synthetic suite verifies code behavior only. Maintain an incident/rollback runbook and preserve compatible code, knowledge version and configuration together. Store no personal prompts, audio, transcripts or session replay in analytics. At handoff, state what works, what is mocked, what is disabled, and the next unblocked phase.
+
+## Independent extension, 4 October 2026
+
+The user confirmed that no independent content reviewers are available and asked to continue independent features. Phases 121–122 add optional local English speech around those gates. Existing IDs and incomplete reviews are preserved. The original 120 checkpoints remain; the roadmap now has 122. This adds experimental server-local transcription without claiming Hinglish speech accuracy, medical readiness or cloud approval.

@@ -1,0 +1,2 @@
+# Optional local CPU speech worker. Separate from the API environment.
+faster-whisper==1.2.1
