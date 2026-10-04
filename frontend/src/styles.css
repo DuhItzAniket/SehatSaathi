@@ -29,3 +29,5 @@ dialog{max-height:calc(100dvh - 32px);overflow-y:auto}
 }
 @media(max-width:340px){.brand small{display:none}.brand strong{font-size:18px}.brand-mark{display:none}.language-select{max-width:145px}}
 @media(forced-colors:active){.voice-orb{border:2px solid ButtonText}.voice-label,.send-button{border:1px solid ButtonText}.craft-border{display:none}}
+
+.offline-notice{padding:12px 16px;border:1px solid var(--terra);border-radius:12px;background:#f5eadd;text-align:left;font-size:16px}

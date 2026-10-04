@@ -5,6 +5,7 @@ import './styles.css'
 import { VoiceSphere } from './components/VoiceSphere'
 import { useConversation } from './useConversation'
 import { useRecorder } from './audio/useRecorder'
+import { useConnectivity } from './useConnectivity'
 import { useCapabilities } from './useCapabilities'
 import { TranscriptReview } from './components/TranscriptReview'
 import { useSpeech } from './audio/useSpeech'
@@ -13,6 +14,7 @@ import { usePrivacyExpiry } from './usePrivacyExpiry'
 
 export default function App() {
   const [language, setLanguage] = useState<Language>('en')
+  const online = useConnectivity()
   const chat = useConversation(language)
   const audio = useRecorder()
   const voice = useCapabilities()
@@ -25,12 +27,13 @@ export default function App() {
   const input = useRef<HTMLTextAreaElement>(null)
   const playback = useRef<HTMLAudioElement>(null)
   const t = text(language)
-  const voiceReady=voice.capabilities?.transcription_enabled===true&&voice.capabilities.transcription_provider==='Groq'&&Boolean(voice.capabilities.disclosure_version&&voice.capabilities.transcription_disclosures?.[language])
+  const voiceReady=online&&voice.capabilities?.transcription_enabled===true&&voice.capabilities.transcription_provider==='Groq'&&Boolean(voice.capabilities.disclosure_version&&voice.capabilities.transcription_disclosures?.[language])
   const openVoice=()=>{setPanel('voice');void voice.refresh()}
   const capturing = ['permission','recording','uploading'].includes(audio.state.status)
   const stopMedia = () => { playback.current?.pause(); speech.stop(); audio.reset() }
   const clear = () => { stopMedia(); chat.clear(); setPanel(null); setNotice(t.clearDone) }
   usePrivacyExpiry(clear)
+  useEffect(()=>{if(!online){audio.reset();chat.cancel()}},[online])
   useEffect(() => { document.documentElement.lang = packs[language].html_lang }, [language])
   useEffect(() => { if (panel) dialog.current?.showModal(); else dialog.current?.close() }, [panel])
 
@@ -50,6 +53,7 @@ export default function App() {
       </div>
     </header>
     <main id="main" className="assistant-surface">
+      {!online&&<p className="offline-notice" role="status">{t.offline}</p>}
       <div className="welcome"><span className="welcome-line"/><span>{t.welcome}</span><span className="welcome-line"/></div>
       <h1>{t.heading}</h1><p className="intro">{t.intro}</p>
       <VoiceSphere state={chat.busy?'processing':audio.state.status==='recording'?'recording':audio.state.status==='permission'?'permission':audio.state.status==='uploading'?'uploading':speech.speakingId?'speaking':'ready'} level={audio.level} seconds={audio.seconds} onClick={() => {if(audio.state.status==='recording')audio.stop();else if(speech.speakingId)speech.stop();else openVoice()}} t={t}/>
@@ -61,7 +65,7 @@ export default function App() {
       <section className="conversation" aria-label={t.conversation} aria-live="polite" aria-relevant="additions text">{notice && <p className="notice">{notice}</p>}{chat.messages.map(message=><article className="exchange" key={message.id}><p className="question-bubble"><span>{t.you}</span>{message.question}</p><div className="answer-bubble"><span className="answer-author"><AudioLines size={17}/>{t.assistant}</span><p>{message.answer.display_text}</p><AnswerEvidence answer={message.answer} t={t}/><div className="answer-actions">{speech.speakingId===message.answer.answer_id?<button className="text-button" onClick={speech.stop}>{t.stop}</button>:<button className="text-button" disabled={!speech.available(message.answer)||capturing} title={!speech.available(message.answer)?t.audioUnavailable:undefined} onClick={()=>{playback.current?.pause();speech.play(message.answer)}}>{t.listen}</button>}{!speech.available(message.answer)&&<small>{t.audioUnavailable}</small>}</div></div></article>)}{chat.error&&<p className="error-notice" role="alert">{t[chat.error as keyof typeof t]}</p>}{speech.error&&<p role="status">{t.audioUnavailable}</p>}</section>
       <form className="composer" onSubmit={e => {e.preventDefault();if(capturing)return;playback.current?.pause();speech.stop();setNotice('');void chat.send()}}>
         <label htmlFor="question"><MessageCircle size={17}/>{t.typeLabel}</label>
-        <div className="input-wrap"><textarea id="question" ref={input} value={draft} disabled={chat.busy||capturing} rows={2} maxLength={2000} placeholder={t.placeholder} onChange={e => setDraft(e.target.value)}/><button className="send-button" aria-label={t.send} disabled={!draft.trim()||chat.busy||capturing} type="submit"><Send size={19}/><span>{chat.busy?t.sending:t.send}</span></button></div>
+        <div className="input-wrap"><textarea id="question" ref={input} value={draft} disabled={chat.busy||capturing} rows={2} maxLength={2000} placeholder={t.placeholder} onChange={e => setDraft(e.target.value)}/><button className="send-button" aria-label={t.send} disabled={!draft.trim()||chat.busy||capturing||!online} type="submit"><Send size={19}/><span>{chat.busy?t.sending:t.send}</span></button></div>
         {chat.busy&&<button className="text-button" type="button" onClick={chat.cancel}>{t.cancel}</button>}
       </form>
       <div className="suggestions" aria-label={t.suggestionLabel}>

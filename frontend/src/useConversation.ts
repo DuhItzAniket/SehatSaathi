@@ -19,6 +19,7 @@ export function useConversation(language:Language) {
   async function send(inputMode:'text'|'voice'='text',confirmedText?:string) {
     const question = (confirmedText??draft).trim()
     if (!question || active.current) return
+    if(navigator.onLine===false){setError('offline');return}
     if (question.length>2000) {setError('tooLong');return}
     const controller = new AbortController()
     active.current=controller
