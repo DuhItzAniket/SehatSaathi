@@ -26,7 +26,7 @@ def main():
     path = ROOT / 'work/synthetic-app-help.wav'
     path.parent.mkdir(exist_ok=True)
     # Fixed command text; the path is data in an environment variable, never shell code.
-    command = """+$ErrorActionPreference = 'Stop'
+    command = """$ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Speech
 $synth = New-Object System.Speech.Synthesis.SpeechSynthesizer
 try {
