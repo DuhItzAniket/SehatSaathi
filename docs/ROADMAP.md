@@ -40,7 +40,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 034 | Handle connectivity and cache boundaries | Offline UI preserves drafts and never caches API content | 033 | complete |
 | 035 | Add official help links | Verified source metadata and explicit manual emergency help are visible | 034 | complete |
 | 036 | Test the integrated local journey | Synthetic regression suite covers UI/API success and failure paths | 035 | complete |
-| 037 | Test privacy and isolation | Cross-session access, payload limits and secret/log boundaries are checked | 036 | pending |
+| 037 | Test privacy and isolation | Cross-session access, payload limits and secret/log boundaries are checked | 036 | complete |
 | 038 | Review mobile UI in browser | Inspect 360px and desktop interactions with actual rendered UI | 037 | pending |
 | 039 | Automate verification in CI | Clean checkout can install locked dependencies and run checks | 038 | pending |
 | 040 | Package the one-origin app | Production build and container recipe serve API and client separately | 039 | pending |

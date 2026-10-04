@@ -34,6 +34,7 @@ export default function App() {
   const stopMedia = () => { playback.current?.pause(); speech.stop(); audio.reset() }
   const clear = () => { stopMedia(); chat.clear(); setPanel(null); setNotice(t.clearDone) }
   usePrivacyExpiry(clear)
+  useEffect(()=>{const hide=()=>{if(document.hidden)stopMedia()};document.addEventListener('visibilitychange',hide);return()=>document.removeEventListener('visibilitychange',hide)},[])
   useEffect(()=>{if(!online){audio.reset();chat.cancel()}},[online])
   useEffect(() => { document.documentElement.lang = packs[language].html_lang }, [language])
   useEffect(() => { if (panel) dialog.current?.showModal(); else dialog.current?.close() }, [panel])

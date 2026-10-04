@@ -9,7 +9,7 @@ from backend.app.sessions import SessionError
 def error_response(code: str, status: int, retryable: bool = False) -> JSONResponse:
     return JSONResponse(status_code=status, content={
         'error_code': code, 'message_key': code, 'request_id': str(uuid4()), 'retryable': retryable,
-    }, headers={'Cache-Control': 'no-store', **({'Retry-After': '60'} if status == 429 else {})})
+    }, headers={'Cache-Control': 'no-store', 'X-Content-Type-Options':'nosniff', 'Referrer-Policy':'no-referrer', **({'Retry-After': '60'} if status == 429 else {})})
 
 
 def install_errors(app: FastAPI) -> None:
