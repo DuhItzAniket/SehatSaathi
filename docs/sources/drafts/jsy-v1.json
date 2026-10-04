@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "id": "jsy-source-draft-v1",
+  "status": "draft",
+  "admitted": false,
+  "review": null,
+  "language": "en",
+  "source_versions": {
+    "nhm-jsy-guideline-legacy": "9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953",
+    "nhm-jsy-amendment-2013": "1c90b7ed7252ffa03b6ac97dbed53fce0f818876f06e1b82909515fa89ff5d39",
+    "nhm-jsy-landing-2026-10-04": "0dd4e0ceb246a12bdbd220e4098bbe5ce70e1fb565153a6567e1efc348ce7e6a"
+  },
+  "fields": {
+    "official_name": {
+      "value": "Janani Suraksha Yojana",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Page title",
+          "pdf_page": null
+        }
+      ],
+      "review_state": "draft",
+      "unresolved_reason": null
+    },
+    "abbreviation": {
+      "value": "JSY",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Opening description",
+          "pdf_page": null
+        }
+      ],
+      "review_state": "draft",
+      "unresolved_reason": null
+    },
+    "country": {
+      "value": "India",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Opening description: states and Union Territories",
+          "pdf_page": null
+        }
+      ],
+      "review_state": "draft",
+      "unresolved_reason": null
+    },
+    "english_summary": {
+      "value": "JSY is a government scheme that provides cash assistance linked to delivery care. An ASHA health worker connects pregnant women with the scheme.",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Opening description",
+          "pdf_page": null
+        }
+      ],
+      "review_state": "draft",
+      "unresolved_reason": null
+    },
+    "current_eligibility_rule": {
+      "value": null,
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-guideline-legacy",
+          "section": "4.3, 4.6",
+          "pdf_page": 3
+        },
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Institutional delivery criteria",
+          "pdf_page": 2
+        },
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Eligibility for Cash Assistance",
+          "pdf_page": null
+        }
+      ],
+      "review_state": "draft",
+      "unresolved_reason": "Private-facility conditions conflict. Independent currentness review and exact geographic mapping are missing."
+    },
+    "current_document_checklist": {
+      "value": null,
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-guideline-legacy",
+          "section": "4.4 note 1",
+          "pdf_page": 3
+        }
+      ],
+      "review_state": "draft",
+      "unresolved_reason": "A legacy note is not a complete current state-specific checklist."
+    },
+    "current_application_steps": {
+      "value": null,
+      "evidence": [],
+      "review_state": "draft",
+      "unresolved_reason": "No current official application process has been verified for the intended state."
+    },
+    "official_application_url": {
+      "value": null,
+      "evidence": [],
+      "review_state": "draft",
+      "unresolved_reason": "The source page is informational; no verified application endpoint selected."
+    },
+    "geographic_classification": {
+      "value": null,
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Important Features of JSY",
+          "pdf_page": null
+        }
+      ],
+      "review_state": "draft",
+      "unresolved_reason": "Current state/UT mapping and state implementation need independent review."
+    },
+    "current_effective_from": {
+      "value": null,
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Effective date in signed letter",
+          "pdf_page": 3
+        },
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Enclosed 8 May letter",
+          "pdf_page": 4
+        }
+      ],
+      "review_state": "draft",
+      "unresolved_reason": "The 2013 amendment date is established, but validity of a complete current rule has not been established."
+    },
+    "current_effective_until": {
+      "value": null,
+      "evidence": [],
+      "review_state": "draft",
+      "unresolved_reason": "No current rule expiry or review window has been approved."
+    },
+    "hinglish_summary": {
+      "value": null,
+      "evidence": [],
+      "review_state": "draft",
+      "unresolved_reason": "Draft translation and native meaning/readability review are separate work."
+    },
+    "home_delivery_rule": {
+      "value": null,
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Home delivery table",
+          "pdf_page": 2
+        }
+      ],
+      "review_state": "draft",
+      "unresolved_reason": "Historical assistance is not a delivery recommendation; currentness and public wording remain unreviewed."
+    }
+  },
+  "observed_payment_rows": [
+    {
+      "state_category": "LPS",
+      "area": "rural",
+      "recipient": "mother",
+      "amount": 1400,
+      "currency": "INR",
+      "basis": "per_delivery",
+      "review_state": "draft",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Institutional delivery table and footnotes",
+          "pdf_page": 2
+        },
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Cash Assistance for Institutional Delivery table",
+          "pdf_page": null
+        }
+      ]
+    },
+    {
+      "state_category": "LPS",
+      "area": "rural",
+      "recipient": "asha",
+      "amount": 600,
+      "currency": "INR",
+      "basis": "per_delivery",
+      "review_state": "draft",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Institutional delivery table and footnotes",
+          "pdf_page": 2
+        },
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Cash Assistance for Institutional Delivery table",
+          "pdf_page": null
+        }
+      ]
+    },
+    {
+      "state_category": "LPS",
+      "area": "urban",
+      "recipient": "mother",
+      "amount": 1000,
+      "currency": "INR",
+      "basis": "per_delivery",
+      "review_state": "draft",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Institutional delivery table and footnotes",
+          "pdf_page": 2
+        },
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Cash Assistance for Institutional Delivery table",
+          "pdf_page": null
+        }
+      ]
+    },
+    {
+      "state_category": "LPS",
+      "area": "urban",
+      "recipient": "asha",
+      "amount": 400,
+      "currency": "INR",
+      "basis": "per_delivery",
+      "review_state": "draft",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Institutional delivery table and footnotes",
+          "pdf_page": 2
+        },
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Cash Assistance for Institutional Delivery table",
+          "pdf_page": null
+        }
+      ]
+    },
+    {
+      "state_category": "HPS",
+      "area": "rural",
+      "recipient": "mother",
+      "amount": 700,
+      "currency": "INR",
+      "basis": "per_delivery",
+      "review_state": "draft",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Institutional delivery table and footnotes",
+          "pdf_page": 2
+        },
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Cash Assistance for Institutional Delivery table",
+          "pdf_page": null
+        }
+      ]
+    },
+    {
+      "state_category": "HPS",
+      "area": "rural",
+      "recipient": "asha",
+      "amount": 600,
+      "currency": "INR",
+      "basis": "per_delivery",
+      "review_state": "draft",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Institutional delivery table and footnotes",
+          "pdf_page": 2
+        },
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Cash Assistance for Institutional Delivery table",
+          "pdf_page": null
+        }
+      ]
+    },
+    {
+      "state_category": "HPS",
+      "area": "urban",
+      "recipient": "mother",
+      "amount": 600,
+      "currency": "INR",
+      "basis": "per_delivery",
+      "review_state": "draft",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Institutional delivery table and footnotes",
+          "pdf_page": 2
+        },
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Cash Assistance for Institutional Delivery table",
+          "pdf_page": null
+        }
+      ]
+    },
+    {
+      "state_category": "HPS",
+      "area": "urban",
+      "recipient": "asha",
+      "amount": 400,
+      "currency": "INR",
+      "basis": "per_delivery",
+      "review_state": "draft",
+      "evidence": [
+        {
+          "source_id": "nhm-jsy-amendment-2013",
+          "section": "Institutional delivery table and footnotes",
+          "pdf_page": 2
+        },
+        {
+          "source_id": "nhm-jsy-landing-2026-10-04",
+          "section": "Cash Assistance for Institutional Delivery table",
+          "pdf_page": null
+        }
+      ]
+    }
+  ],
+  "enabled_capabilities": {
+    "summary": false,
+    "benefits": false,
+    "eligibility": false,
+    "documents": false,
+    "application_steps": false
+  },
+  "review_questions": [
+    "Confirm current national and applicable state orders, and identify any changes after the acquired amendment.",
+    "Resolve the LPS accredited-private-facility condition: broad amendment table versus BPL/SC/ST on the current landing page.",
+    "Approve each recipient/area/category amount independently; never combine mother and ASHA as a mother benefit.",
+    "Confirm jurisdiction mapping without treating historical state names as current IDs.",
+    "Supply current document/application evidence or leave those fields unavailable.",
+    "Approve a dated source review window and exact draft digest; do not fill missing fields from memory."
+  ],
+  "attribution": "Source: National Health Mission / Government of India, Ministry of Health and Family Welfare. Exact source links and sections are in the acquisition register; retrieved 4 October 2026. Draft comparison, not approved benefit guidance."
+}
