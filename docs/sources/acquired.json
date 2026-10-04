@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "artifacts": [
+    {
+      "id": "nhm-jsy-guideline-legacy",
+      "source_url": "https://nhm.gov.in/WriteReadData/l892s/97827133331523438951.pdf",
+      "final_url": "https://nhm.gov.in/WriteReadData/l892s/97827133331523438951.pdf",
+      "retrieved_at": "2026-10-04T07:26:18.192188+00:00",
+      "bytes": 517508,
+      "sha256": "9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953",
+      "content_type": "application/pdf",
+      "access_method": "HTTPS GET, Python urllib, certificate validation enabled",
+      "local_path": "data/raw/sources/9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953.pdf",
+      "permission_evidence_id": "nhm-copyright-2026-10-04",
+      "source_currentness": "unresolved",
+      "admission_status": "not_admitted",
+      "pages": 28,
+      "publisher": "Government of India, Ministry of Health and Family Welfare, Maternal Health Division",
+      "document_title": "Janani Suraksha Yojana: Features and Frequently Asked Questions and Answers",
+      "printed_edition": null,
+      "pdf_creation_metadata": "2012-04-27 16:38:22; no timezone supplied",
+      "effective_from": null,
+      "effective_until": null,
+      "attribution_required": true
+    }
+  ]
+}

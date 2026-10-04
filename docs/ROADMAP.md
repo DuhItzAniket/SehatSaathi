@@ -48,7 +48,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 042 | Publish first-build evidence | Record actual results, limitations, commit history and next checkpoint | 041 | complete |
 | 043 | Create source acquisition inventory | Every PDF candidate has intended use and an unresolved-field list | 042 | complete |
 | 044 | Check source reuse policies | Store exact applicable terms for each selected document | 043 | complete |
-| 045 | Acquire first permitted scheme document | Record actual checksum, date, size and access method | 044 | pending |
+| 045 | Acquire first permitted scheme document | Record actual checksum, date, size and access method | 044 | complete |
 | 046 | Inspect scheme extraction | Compare tables, exceptions and footnotes with the original | 045 | pending |
 | 047 | Draft first scheme record | All proposed fields map to source sections; unknowns remain null | 046 | pending |
 | 048 | Review first scheme record | Independent source reviewer signs supported fields and currency | 047 | pending |
