@@ -74,6 +74,18 @@ class BudgetLedger:
             db.commit()
             return True
 
+    def available(self, charges: dict[str,int], now: datetime | None = None) -> bool:
+        try:
+            with self.connection() as db:
+                version,armed,expires = db.execute('SELECT version,armed,expires_at FROM control').fetchone()
+                expiry = datetime.fromisoformat(expires)
+                if version != 1 or armed != 1 or expiry.tzinfo is None or (now or datetime.now(timezone.utc)) >= expiry:
+                    return False
+                limits = {unit:(cap,used) for unit,cap,used in db.execute('SELECT unit,cap,used FROM limits')}
+                return all(unit in limits and limits[unit][0]-limits[unit][1]>=amount for unit,amount in charges.items())
+        except (BudgetDenied, ValueError, TypeError):
+            return False
+
     def disarm(self):
         with self.connection() as db:
             db.execute('UPDATE control SET armed=0')

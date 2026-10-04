@@ -1,0 +1,54 @@
+"""Deployment configuration is separate from code and browser input."""
+from datetime import datetime, timezone
+from hashlib import sha256
+import os
+from pathlib import Path
+from threading import BoundedSemaphore
+from backend.app.budget import BudgetLedger
+from backend.app.media import decoder_available
+from backend.app.provider_policy import ProviderApproval, ProviderDenied, ProviderPolicy
+from backend.app.transcriber import GroqTranscriber
+
+CHARGES = {'groq_requests':1,'groq_audio_seconds':30}
+DISCLOSURES = {
+    'en':'Your recording will be sent to Groq to turn speech into text. Groq may retain audio and text for reliability or abuse checks for up to 30 days. You can edit the text before sending your question. Avoid names, identity numbers and private details in this preview.',
+    'hi-en':'Aapki recording ko text banane ke liye Groq ko bheja jaayega. Reliability ya abuse ki jaanch ke liye Groq audio aur text ko 30 din tak rakh sakta hai. Sawal bhejne se pehle aap text sudhaar sakte hain. Is preview mein naam, ID number aur private details na bolein.',
+}
+
+
+class SpeechRuntime:
+    def __init__(self, policy=None, adapter=None, budget=None, clock=None):
+        self.policy = policy or ProviderPolicy()
+        self.adapter, self.budget = adapter, budget
+        self.clock = clock or (lambda:datetime.now(timezone.utc))
+        self.capacity = BoundedSemaphore(2)
+
+    def current_approval(self):
+        return self.policy.approval('groq','transcription',self.clock().date())
+
+    def available(self):
+        try:
+            approval = self.current_approval()
+            return bool(approval.personal_audio_allowed and self.adapter and self.budget
+                        and decoder_available() and self.budget.available(CHARGES,self.clock()))
+        except ProviderDenied:
+            return False
+
+    @classmethod
+    def from_environment(cls):
+        if os.environ.get('SEHAT_ENABLE_TRANSCRIPTION') != '1':
+            return cls()
+        try:
+            approval_bytes = Path(os.environ['SEHAT_PROVIDER_APPROVAL_FILE']).read_bytes()
+            evidence_bytes = Path(os.environ['SEHAT_APPROVAL_EVIDENCE_FILE']).read_bytes()
+            if len(approval_bytes)>16384 or len(evidence_bytes)>1048576:
+                return cls()
+            approval = ProviderApproval.model_validate_json(approval_bytes)
+            digest = sha256(evidence_bytes).hexdigest()
+            key = os.environ.get('GROQ_API_KEY','')
+            if not key or approval.evidence_id != digest:
+                return cls()
+            policy = ProviderPolicy(approvals=[approval],trusted_evidence=[digest],transcription_enabled=True)
+            return cls(policy,GroqTranscriber(key),BudgetLedger(Path(os.environ['SEHAT_BUDGET_FILE'])))
+        except (OSError, KeyError, ValueError):
+            return cls()

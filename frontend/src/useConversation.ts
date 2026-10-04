@@ -16,8 +16,8 @@ export function useConversation(language:Language) {
   const clear = () => {cancel();setDraft('');setMessages([]);setError('');retry.current=null;void api.current.clear()}
   useEffect(() => () => {epoch.current++;active.current?.abort();void api.current.clear()}, [])
 
-  async function send(inputMode:'text'|'voice'='text') {
-    const question = draft.trim()
+  async function send(inputMode:'text'|'voice'='text',confirmedText?:string) {
+    const question = (confirmedText??draft).trim()
     if (!question || active.current) return
     if (question.length>2000) {setError('tooLong');return}
     const controller = new AbortController()
@@ -33,6 +33,7 @@ export function useConversation(language:Language) {
       if(current!==epoch.current) return
       setMessages(previous=>[...previous,{id:turnId,question,answer}].slice(-6))
       setDraft('');retry.current=null
+      return true
     } catch(e) {
       if(current!==epoch.current) return
       setError(e instanceof ApiError && e.code==='rate_limited'?'limitError':e instanceof ApiError && ['session_unavailable','conversation_limit'].includes(e.code)?'expired':'connectionError')
@@ -41,5 +42,5 @@ export function useConversation(language:Language) {
       if(current===epoch.current) {active.current=null;setBusy(false)}
     }
   }
-  return {draft,setDraft,messages,busy,error,send,cancel,clear}
+  return {draft,setDraft,messages,busy,error,send,cancel,clear,transcribe:(blob:Blob,version:string,signal:AbortSignal)=>api.current.transcribe(blob,language,version,signal)}
 }

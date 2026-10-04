@@ -21,6 +21,7 @@ class Session:
     language: str
     touched_at: float
     turns: dict = field(default_factory=dict)
+    transcriptions: dict = field(default_factory=dict)
     requests: deque = field(default_factory=deque)
     beneficiary: BeneficiaryContext = field(default_factory=BeneficiaryContext)
 
@@ -75,6 +76,7 @@ class SessionStore:
             session.beneficiary.check_revision(expected_revision)
             session.beneficiary.change_person()
             session.turns.clear()
+            session.transcriptions.clear()
             return session.beneficiary
 
     def rate_limit(self, session: Session) -> None:

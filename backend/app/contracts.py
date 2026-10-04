@@ -92,6 +92,8 @@ class Capabilities(StrictModel):
     transcription_enabled: bool
     transcription_provider: str | None
     cloud_disclosure: str | None
+    disclosure_version: str | None = None
+    transcription_disclosures: dict[str, str] = Field(default_factory=dict)
     generation_enabled: bool
     clinical_rules_enabled: bool
     coverage: list[str]

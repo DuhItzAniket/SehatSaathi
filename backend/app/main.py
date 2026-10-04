@@ -8,10 +8,13 @@ from backend.app.capabilities import get_capabilities
 from backend.app.contracts import Capabilities
 from backend.app.sessions import SessionStore, SessionError
 from backend.app.answers import compose_local
+from backend.app.speech_runtime import SpeechRuntime
+from backend.app.speech_route import install_speech_route
 
 
-def create_app() -> FastAPI:
+def create_app(speech_runtime=None) -> FastAPI:
     store = SessionStore()
+    speech = speech_runtime or SpeechRuntime.from_environment()
 
     @asynccontextmanager
     async def lifespan(app):
@@ -36,7 +39,7 @@ def create_app() -> FastAPI:
 
     @app.get('/api/capabilities', response_model=Capabilities)
     def capabilities():
-        return get_capabilities()
+        return get_capabilities(speech)
 
     @app.get('/api/ready')
     def ready():
@@ -73,6 +76,7 @@ def create_app() -> FastAPI:
             session.turns[request.turn_id] = (fingerprint, result)
             return result
 
+    install_speech_route(app,store,speech,token_from)
     return app
 
 

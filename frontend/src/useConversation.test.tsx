@@ -33,7 +33,7 @@ it('ignores a late reply after clearing, even if transport ignores abort',async(
   }))
   const {result}=renderHook(()=>useConversation('en'))
   act(()=>result.current.setDraft('Synthetic old question'))
-  let pending!:Promise<void>
+  let pending!:Promise<true|undefined>
   act(()=>{pending=result.current.send()})
   await waitFor(()=>expect(body).toBeDefined())
   act(()=>result.current.clear())

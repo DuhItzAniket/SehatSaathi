@@ -1,21 +1,34 @@
 import { useEffect,useReducer,useRef,useState } from 'react'
 import { BoundedRecorder } from './recorder'
+import type { Transcript } from '../api'
 import { audioReducer,initialAudio } from './state'
 export function useRecorder() {
   const [state,dispatch]=useReducer(audioReducer,initialAudio)
   const epoch=useRef(0)
+  const upload=useRef<AbortController|null>(null)
   const recorder=useRef<BoundedRecorder|null>(null)
   const [level,setLevel]=useState(0)
   const [seconds,setSeconds]=useState(0)
   const [url,setUrl]=useState('')
-  const reset=()=>{epoch.current++;recorder.current?.cancel();dispatch({type:'RESET'});setLevel(0);setSeconds(0)}
-  const start=()=>{
+  const reset=()=>{epoch.current++;upload.current?.abort();recorder.current?.cancel();dispatch({type:'RESET'});setLevel(0);setSeconds(0)}
+  const start=(transcribe?:(blob:Blob,signal:AbortSignal)=>Promise<Transcript>)=>{
+    upload.current?.abort()
     const current=++epoch.current
     dispatch({type:'START'});setLevel(0);setSeconds(0)
     recorder.current?.cancel()
     recorder.current=new BoundedRecorder({
       onStarted:()=>dispatch({type:'RECORDING',epoch:current}),
-      onComplete:blob=>dispatch({type:'PRACTICE',epoch:current,blob}),
+      onComplete:blob=>{
+        if(epoch.current!==current)return
+        if(!transcribe){dispatch({type:'PRACTICE',epoch:current,blob});return}
+        dispatch({type:'UPLOADING',epoch:current})
+        const controller=new AbortController();upload.current=controller
+        const timeout=setTimeout(()=>controller.abort(),35000)
+        void transcribe(blob,controller.signal).then(result=>{
+          if(epoch.current===current)dispatch({type:'TRANSCRIPT',epoch:current,text:result.text})
+        }).catch(()=>{if(epoch.current===current)dispatch({type:'FAIL',epoch:current,error:'voiceError'})})
+          .finally(()=>{clearTimeout(timeout);if(upload.current===controller)upload.current=null})
+      },
       onError:error=>dispatch({type:'FAIL',epoch:current,error}),
       onMeter:(v,s)=>{if(epoch.current===current){setLevel(v);setSeconds(s)}},
     })
@@ -30,7 +43,7 @@ export function useRecorder() {
     const leave=()=>reset()
     const hidden=()=>{if(document.hidden)reset()}
     window.addEventListener('pagehide',leave);document.addEventListener('visibilitychange',hidden)
-    return()=>{epoch.current++;recorder.current?.cancel();window.removeEventListener('pagehide',leave);document.removeEventListener('visibilitychange',hidden)}
+    return()=>{epoch.current++;upload.current?.abort();recorder.current?.cancel();window.removeEventListener('pagehide',leave);document.removeEventListener('visibilitychange',hidden)}
   },[])
-  return {state,level,seconds,url,start,stop:()=>recorder.current?.stop(),reset}
+  return {state,level,seconds,url,start,edit:(text:string)=>dispatch({type:'EDIT',text}),stop:()=>recorder.current?.stop(),reset}
 }
