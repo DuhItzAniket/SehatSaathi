@@ -1,0 +1,169 @@
+{
+  "through_phase": 41,
+  "commits": [
+    {
+      "commit": "ee450be2a4d1a1cabfd85689e00e8c3788881049",
+      "subject": "Review the source plan and record the changes we need"
+    },
+    {
+      "commit": "c069b63fba7d7663daa2da7b3bf16945fc2e580c",
+      "subject": "Plan the English and Hinglish voice-first experience"
+    },
+    {
+      "commit": "ff0cb774188f77112b5246f1d942be1bab541cb5",
+      "subject": "Break the build into 120 traceable checkpoints"
+    },
+    {
+      "commit": "b7ce2afcf163f0e8d77ffa76a508f8e2ff9df76a",
+      "subject": "Add a repeatable checkpoint and documentation workflow"
+    },
+    {
+      "commit": "45e79e507ed6021fb9270aa992c541507a7656ef",
+      "subject": "Set up the typed React client and lock its dependencies"
+    },
+    {
+      "commit": "be99292f41ebb8ac3e5374b164f8c1d304d376ca",
+      "subject": "Add the API foundation with a reproducible Python environment"
+    },
+    {
+      "commit": "3b6eaf2917817a4149609cf992d41da2c2ebbc2e",
+      "subject": "Define the API boundary and require confirmed speech text"
+    },
+    {
+      "commit": "f118c3ea47aacc81e510434cd54459f4c2138426",
+      "subject": "Add English and Hinglish packs without tying languages to app logic"
+    },
+    {
+      "commit": "95f2946c02e62adfec43627dd08280ce944f83c5",
+      "subject": "Keep conversations temporary and protect them with ownership tokens"
+    },
+    {
+      "commit": "029396e5384a3101694f756f3780e481870e0d9f",
+      "subject": "Return safe errors and bound every incoming request"
+    },
+    {
+      "commit": "653994739b8b615c31c7570b0b6fe38cbdb9d4c1",
+      "subject": "Tell the client exactly which capabilities are available"
+    },
+    {
+      "commit": "2f9f6cab34b55f085cabe49f4ce0c64ca0ef8cdb",
+      "subject": "Answer local help questions and make missing knowledge clear"
+    },
+    {
+      "commit": "60227b8adfc95cc02271aa61b9f08bef2d8a0259",
+      "subject": "Connect the complete local text conversation flow"
+    },
+    {
+      "commit": "764812e0f5c798dab00b261d08d1bf7332f7ed25",
+      "subject": "Build the assistant screen with a quiet Indian craft influence"
+    },
+    {
+      "commit": "22b57e17c57cb8e8acb9288f19dc07103a7b18c8",
+      "subject": "Make the sphere reflect listening, working and playback states"
+    },
+    {
+      "commit": "71fbbbb9d573dce2f73fe0cdaa095f0b8f335930",
+      "subject": "Connect typed questions and preserve drafts when requests fail"
+    },
+    {
+      "commit": "0edeaf0a375d928881ef02720e7021386d2aec3e",
+      "subject": "Require an editable review step before sending speech text"
+    },
+    {
+      "commit": "c9b169ddcdd97ad63525af648fbdac2c21adc3a7",
+      "subject": "Add bounded microphone recording and private local practice"
+    },
+    {
+      "commit": "cdd9175831812fc5316b7c6d4bdec13d32962750",
+      "subject": "Read answers aloud only with an available local language voice"
+    },
+    {
+      "commit": "91c9e41a7e5768d83268507aa9a572ae20aeddbd",
+      "subject": "Clear pending replies and audio when a conversation ends"
+    },
+    {
+      "commit": "0ee5513ff5441a590dfbfd533c055a9bd991183e",
+      "subject": "Show where answers come from and what they can cover"
+    },
+    {
+      "commit": "efd9b37f0632581c385819cacd91629e0037857e",
+      "subject": "Make the assistant easier to use on small screens and keyboards"
+    },
+    {
+      "commit": "756d1ab5a13bf89e997c6b482f376bd8c27cc084",
+      "subject": "Keep unreviewed and expired content out of the knowledge base"
+    },
+    {
+      "commit": "0d06f74488e95c603c8409d60e466283efd3d680",
+      "subject": "Evaluate scheme rules without guessing missing facts"
+    },
+    {
+      "commit": "59e36ad419976bd3472a0ac667f8cc8384b7b2fc",
+      "subject": "Keep each persons answers separate within a shared session"
+    },
+    {
+      "commit": "020af4c10b9d21bfac3b03117968ee187d55af03",
+      "subject": "Run safety policies only when their review and scope are valid"
+    },
+    {
+      "commit": "eb206e323630b7d3d71071ae9e2239a5bcf3f233",
+      "subject": "Filter evidence by scope before ranking search results"
+    },
+    {
+      "commit": "d8c9574c16a88bf3eedc4ed67579cfd1a97745c5",
+      "subject": "Separate personal conversations from public AI generation"
+    },
+    {
+      "commit": "09fd1c6857b8b0b7775836e0c748efe0a948b2ab",
+      "subject": "Keep provider limits intact across concurrent requests and restarts"
+    },
+    {
+      "commit": "76d5317133cdf1a4f03122b6fc662fb917c95739",
+      "subject": "Add a bounded speech adapter with explicit failure handling"
+    },
+    {
+      "commit": "067f3bf8d1c6de399df9d27cf9576c132b62656c",
+      "subject": "Validate recordings before they can leave the server"
+    },
+    {
+      "commit": "7be8e90d459d860f74f40d2225642dccf3bdb57e",
+      "subject": "Connect approved voice input to editable transcripts"
+    },
+    {
+      "commit": "5a926bdcdf09d33b85b8cce156fa97928ab35f99",
+      "subject": "Generate client types from the backend API contract"
+    },
+    {
+      "commit": "6c160a6c31969a8fb75f030c1161706862a698c1",
+      "subject": "Keep drafts usable when the connection drops"
+    },
+    {
+      "commit": "4ae47c5688b447b1da0f81d4a8247b48f4d78e90",
+      "subject": "Add official emergency and scheme help links"
+    },
+    {
+      "commit": "6a9ff39143e1b806ee55313323e6abee060def4c",
+      "subject": "Test complete conversations from input through clearing"
+    },
+    {
+      "commit": "7f7cba95dd0104b4f53ff42da1b7dccd33fad691",
+      "subject": "Check privacy boundaries across requests and shared sessions"
+    },
+    {
+      "commit": "9e76bf041800555b80603db9d38823de6090130b",
+      "subject": "Record phone and desktop browser checks with screenshots"
+    },
+    {
+      "commit": "87cac4b20b4462548c06a569872bdd781b00a44a",
+      "subject": "Run reproducible project checks on every GitHub push"
+    },
+    {
+      "commit": "a3bc0bd38f14ea6f0444b8f6fc8053b1234a8777",
+      "subject": "Package the app for one-origin preview hosting"
+    },
+    {
+      "commit": "eea52b3cbcca353d5dea689ad990a7547ead3815",
+      "subject": "Document setup and recovery with safe operator commands"
+    }
+  ]
+}

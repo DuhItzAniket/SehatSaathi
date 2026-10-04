@@ -10,5 +10,7 @@ A phone-first health-information and government-scheme companion for rural India
 - [Phase evidence](docs/phases/)
 - [Setup and operator runbook](docs/OPERATIONS.md)
 - [Packaged preview](docs/PACKAGING.md)
+- [Current status](docs/STATUS.md)
+- [First build evidence](docs/FIRST_BUILD_REPORT.md)
 
 Each completed phase includes its documentation, a plain-language commit and a verified GitHub push. The runbook includes Windows and Linux setup, verification, content review, provider configuration and rollback steps.
