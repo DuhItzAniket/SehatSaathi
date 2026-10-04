@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 def git(*args: str) -> str:
-    return subprocess.check_output(['git', *args], cwd=ROOT, text=True).strip()
+    return subprocess.check_output(['git', *args], cwd=ROOT, text=True, encoding='utf-8').strip()
 
 def render(items: list[dict]) -> None:
     lines = ['# 120-phase implementation roadmap', '',
@@ -41,6 +41,10 @@ def main() -> None:
         path = line[3:].replace('\\', '/')
         if path.endswith('.env') or 'data/raw/' in path or 'data/recordings/' in path:
             raise SystemExit('Private runtime/source material is present; inspect before committing.')
+    # Catch source problems before writing a completed checkpoint into the ledger.
+    subprocess.run([__import__('sys').executable,'scripts/check_source_boundaries.py'],cwd=ROOT,check=True)
+    git('diff','--check')
+    git('diff','--cached','--check')
     stamp = datetime.now(timezone.utc).isoformat()
     phase['status'] = 'complete'
     doc = f'''# Phase {args.phase:03} — {phase['title']}
