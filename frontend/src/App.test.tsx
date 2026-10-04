@@ -1,0 +1,77 @@
+import { act,cleanup,render,screen,within } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
+import { afterEach,beforeEach,expect,it,vi } from 'vitest'
+import App from './App'
+import type { Answer,SpeechCapabilities } from './api'
+import type { RecordingCallbacks } from './audio/recorder'
+const recording=vi.hoisted(()=>({callbacks:null as RecordingCallbacks|null}))
+vi.mock('./audio/recorder',()=>({BoundedRecorder:class{constructor(callbacks:RecordingCallbacks){recording.callbacks=callbacks}start(){recording.callbacks!.onStarted()}stop(){}cancel(){}}}))
+beforeEach(()=>{
+ Object.defineProperty(HTMLDialogElement.prototype,'showModal',{configurable:true,value:vi.fn(function(this:HTMLDialogElement){this.open=true})})
+ Object.defineProperty(HTMLDialogElement.prototype,'close',{configurable:true,value:vi.fn(function(this:HTMLDialogElement){this.open=false})})
+})
+afterEach(()=>{cleanup();vi.restoreAllMocks();vi.unstubAllGlobals()})
+function network(cloud=false,failFirst=false){
+ const turns:any[]=[]
+ const capabilities:SpeechCapabilities={profile:'LOCAL_PREVIEW',languages:[],text_enabled:true,recording_practice_enabled:true,transcription_enabled:cloud,transcription_provider:cloud?'Groq':null,cloud_disclosure:cloud?'Synthetic disclosure':null,disclosure_version:cloud?'synthetic-v1':null,transcription_disclosures:cloud?{en:'Synthetic Groq disclosure'}:{},generation_enabled:false,clinical_rules_enabled:false,coverage:['app_help'],kb_version:'test',max_audio_seconds:30,max_audio_bytes:4194304,max_text_characters:2000}
+ const fetch=vi.fn(async(path:string,options:RequestInit={})=>{
+  if(path==='/api/capabilities')return new Response(JSON.stringify(capabilities))
+  if(path==='/api/sessions')return new Response(JSON.stringify({session_id:'synthetic-session',ownership_token:'synthetic-token',expires_in_seconds:1800}))
+  if(options.method==='DELETE')return new Response(null,{status:204})
+  if(path==='/api/transcriptions'){
+   const headers=options.headers as Record<string,string>
+   expect(headers['X-Voice-Consent']).toBe('yes')
+   return new Response(JSON.stringify({request_id:headers['X-Attempt-Id'],session_id:'synthetic-session',text:'Heard synthetic words',language:null,confidence:null,requires_confirmation:true}))
+  }
+  const body=JSON.parse(options.body as string);turns.push(body)
+  if(failFirst&&turns.length===1)return new Response('{}',{status:503})
+  const answer:Answer={request_id:body.request_id,turn_id:body.turn_id,session_id:body.session_id,answer_id:crypto.randomUUID(),kb_version:'test',kind:'answer',response_language:body.response_language,display_text:'Synthetic app response',speech_text:null,speech_language:null,evidence_items:[],limitations:['Synthetic test only'],next_actions:[]}
+  return new Response(JSON.stringify(answer))
+ })
+ vi.stubGlobal('fetch',fetch)
+ return {turns,fetch}
+}
+it('sends a sample question, shows the reply and clears the whole conversation',async()=>{
+ const {turns}=network()
+ const user=userEvent.setup();render(<App/>)
+ await user.click(screen.getByRole('button',{name:'How it works'}))
+ expect(screen.getByRole('textbox',{name:'Or type your question'})).toHaveValue('How does this work?')
+ await user.click(screen.getByRole('button',{name:'Send'}))
+ expect(await screen.findByText('Synthetic app response')).toBeInTheDocument()
+ expect(turns[0].input_mode).toBe('text')
+ await user.click(within(screen.getByRole('contentinfo')).getByRole('button',{name:'Start a new conversation'}))
+ expect(screen.queryByText('Synthetic app response')).toBeNull()
+ expect(screen.getByRole('textbox',{name:'Or type your question'})).toHaveValue('')
+})
+it('preserves a failed draft, retries the same turn and switches the UI language',async()=>{
+ const {turns}=network(false,true)
+ const user=userEvent.setup();render(<App/>)
+ await user.type(screen.getByRole('textbox',{name:'Or type your question'}),'Synthetic retry')
+ await user.click(screen.getByRole('button',{name:'Send'}))
+ expect(await screen.findByRole('alert')).toHaveTextContent('Your question is still here')
+ expect(screen.getByRole('textbox')).toHaveValue('Synthetic retry')
+ await user.click(screen.getByRole('button',{name:'Send'}))
+ await screen.findByText('Synthetic app response')
+ expect(turns[0].turn_id).toBe(turns[1].turn_id)
+ await user.selectOptions(screen.getByRole('combobox'), 'hi-en')
+ expect(document.documentElement.lang).toBe('hi-Latn-IN')
+ expect(screen.getByRole('heading',{level:1})).toHaveTextContent('Aaj aap')
+})
+it('requires consent, then edited transcript confirmation before sending a voice question',async()=>{
+ const {turns}=network(true)
+ const user=userEvent.setup();render(<App/>)
+ await user.click(screen.getByRole('button',{name:'Tap to speak'}))
+ await user.click(await screen.findByRole('button',{name:'I agree — start recording'}))
+ expect(turns).toHaveLength(0)
+ await act(async()=>recording.callbacks!.onComplete(new Blob(['synthetic-audio'],{type:'audio/webm'})))
+ const transcript=await screen.findByRole('textbox',{name:'Check what I heard'})
+ expect(transcript).toHaveValue('Heard synthetic words')
+ await user.clear(transcript);await user.type(transcript,'Corrected synthetic words')
+ expect(turns).toHaveLength(0)
+ await user.click(within(screen.getByRole('region',{name:'Check what I heard'})).getByRole('button',{name:'Send'}))
+ await screen.findByText('Synthetic app response')
+ expect(turns[0].text).toBe('Corrected synthetic words')
+ expect(turns[0].input_mode).toBe('voice')
+ expect(turns[0].transcript_confirmed).toBe(true)
+ expect(screen.queryByRole('textbox',{name:'Check what I heard'})).toBeNull()
+})
