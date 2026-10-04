@@ -10,7 +10,7 @@ for name in subprocess.check_output(['git','ls-files'],cwd=ROOT,text=True,encodi
     if not path.is_file():continue
     if path.name=='.env' or name.startswith(('data/raw/','data/recordings/')) or path.suffix in ('.db','.sqlite'):
         violations.append(name+': private runtime file tracked')
-    if path.suffix in ('.png','.webp','.ico'):continue
+    if path.suffix in ('.png','.webp','.ico','.jpg','.jpeg'):continue
     try:text=path.read_bytes().decode('utf-8')
     except UnicodeDecodeError:
         violations.append(name+': text is not UTF-8');continue

@@ -41,7 +41,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 035 | Add official help links | Verified source metadata and explicit manual emergency help are visible | 034 | complete |
 | 036 | Test the integrated local journey | Synthetic regression suite covers UI/API success and failure paths | 035 | complete |
 | 037 | Test privacy and isolation | Cross-session access, payload limits and secret/log boundaries are checked | 036 | complete |
-| 038 | Review mobile UI in browser | Inspect 360px and desktop interactions with actual rendered UI | 037 | pending |
+| 038 | Review mobile UI in browser | Inspect 360px and desktop interactions with actual rendered UI | 037 | complete |
 | 039 | Automate verification in CI | Clean checkout can install locked dependencies and run checks | 038 | pending |
 | 040 | Package the one-origin app | Production build and container recipe serve API and client separately | 039 | pending |
 | 041 | Write operating runbooks | Setup, content admission, provider preflight and rollback are executable instructions | 040 | pending |
