@@ -46,7 +46,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 040 | Package the one-origin app | Production build and container recipe serve API and client separately | 039 | complete |
 | 041 | Write operating runbooks | Setup, content admission, provider preflight and rollback are executable instructions | 040 | complete |
 | 042 | Publish first-build evidence | Record actual results, limitations, commit history and next checkpoint | 041 | complete |
-| 043 | Create source acquisition inventory | Every PDF candidate has intended use and an unresolved-field list | 042 | pending |
+| 043 | Create source acquisition inventory | Every PDF candidate has intended use and an unresolved-field list | 042 | complete |
 | 044 | Check source reuse policies | Store exact applicable terms for each selected document | 043 | pending |
 | 045 | Acquire first permitted scheme document | Record actual checksum, date, size and access method | 044 | pending |
 | 046 | Inspect scheme extraction | Compare tables, exceptions and footnotes with the original | 045 | pending |
