@@ -36,7 +36,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 030 | Implement speech provider adapter | Documented endpoint, timeout and safe provider failures are tested with mocks | 029 | complete |
 | 031 | Validate uploaded audio | Reject malformed, empty, oversized and unsupported media before forwarding | 030 | complete |
 | 032 | Expose gated transcription | Consent, ownership, budget and approval evidence precede ASR | 031 | complete |
-| 033 | Synchronize API types | Generated client contracts match current OpenAPI | 032 | pending |
+| 033 | Synchronize API types | Generated client contracts match current OpenAPI | 032 | complete |
 | 034 | Handle connectivity and cache boundaries | Offline UI preserves drafts and never caches API content | 033 | pending |
 | 035 | Add official help links | Verified source metadata and explicit manual emergency help are visible | 034 | pending |
 | 036 | Test the integrated local journey | Synthetic regression suite covers UI/API success and failure paths | 035 | pending |

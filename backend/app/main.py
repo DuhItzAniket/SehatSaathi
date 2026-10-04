@@ -5,7 +5,7 @@ from fastapi import FastAPI, Header, Response
 from backend.app.contracts import SessionRequest, SessionResponse, TurnRequest, AnswerEnvelope
 from backend.app.errors import RequestBoundary, install_errors
 from backend.app.capabilities import get_capabilities
-from backend.app.contracts import Capabilities
+from backend.app.contracts import Capabilities, ErrorEnvelope
 from backend.app.sessions import SessionStore, SessionError
 from backend.app.answers import compose_local
 from backend.app.speech_runtime import SpeechRuntime
@@ -28,7 +28,7 @@ def create_app(speech_runtime=None) -> FastAPI:
         with suppress(asyncio.CancelledError):
             await task
 
-    app = FastAPI(title="SehatSaathi", version="0.1.0", lifespan=lifespan)
+    app = FastAPI(title="SehatSaathi", version="0.1.0", lifespan=lifespan, responses={code:{"model":ErrorEnvelope} for code in (401,403,404,409,413,422,429,500,503)})
     app.state.sessions = store
     install_errors(app)
     app.add_middleware(RequestBoundary)

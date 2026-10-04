@@ -1,0 +1,13 @@
+{
+  "name": "sehatsaathi-contract-tools",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "generate": "openapi-typescript ../../docs/openapi.json -o ../../frontend/src/generated/api.d.ts"
+  },
+  "devDependencies": {
+    "openapi-typescript": "7.13.0",
+    "typescript": "5.9.3"
+  }
+}

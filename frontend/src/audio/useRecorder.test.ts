@@ -6,7 +6,7 @@ const fake=vi.hoisted(()=>({callbacks:null as RecordingCallbacks|null,cancel:vi.
 vi.mock('./recorder',()=>({BoundedRecorder:class {constructor(callbacks:RecordingCallbacks){fake.callbacks=callbacks}start(){fake.callbacks!.onStarted()}stop(){}cancel(){fake.cancel()}}}))
 afterEach(cleanup)
 it('keeps the returned transcript editable without sending it automatically',async()=>{
- const transcribe=vi.fn(async()=>({request_id:'test',session_id:'test',text:'Synthetic heard words',language:null,requires_confirmation:true}))
+ const transcribe=vi.fn(async()=>({request_id:'test',session_id:'test',text:'Synthetic heard words',language:null,confidence:null,requires_confirmation:true}))
  const {result}=renderHook(()=>useRecorder())
  act(()=>result.current.start(transcribe))
  await act(async()=>fake.callbacks!.onComplete(new Blob(['synthetic'])))
