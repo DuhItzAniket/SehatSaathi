@@ -99,7 +99,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 093 | Measure accessibility on target devices | Keyboard, screen reader, 200% zoom and contrast are checked | 092 | pending |
 | 094 | Measure poor-network behavior | Slow/offline interruptions retain safe input and expose limits | 093 | pending |
 | 095 | Measure shared-device privacy | Reset, idle expiry and browser back/reopen reveal no prior conversation | 094 | pending |
-| 096 | Prepare usability protocol | Consent, synthetic tasks, stopping rules and sample plan are documented | 095 | pending |
+| 096 | Prepare usability protocol | Consent, synthetic tasks, stopping rules and sample plan are documented | 095 | complete |
 | 097 | Recruit pilot reviewers | Real consent and language coverage exist without storing health narratives | 096 | pending |
 | 098 | Run supervised usability sessions | Record observed task completion and misunderstandings with sample size | 097 | pending |
 | 099 | Improve observed usability issues | Changes map to actual study findings and are retested | 098 | pending |

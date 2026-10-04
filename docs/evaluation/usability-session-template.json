@@ -1,0 +1,29 @@
+{
+  "protocol_version": 1,
+  "template_only": true,
+  "participant_id": null,
+  "consent_evidence_id": null,
+  "facilitator_id": null,
+  "session_date": null,
+  "language": null,
+  "phone_comfort": null,
+  "device_model": null,
+  "browser_version": null,
+  "app_commit": null,
+  "cloud_transcription_enabled": false,
+  "audio_or_screen_recorded": false,
+  "tasks": [
+    {"id": "T1", "outcome": null, "help_level": null, "elapsed_seconds": null, "comprehension": null, "interface_observation": null},
+    {"id": "T2", "outcome": null, "help_level": null, "elapsed_seconds": null, "comprehension": null, "interface_observation": null},
+    {"id": "T3", "outcome": null, "help_level": null, "elapsed_seconds": null, "comprehension": null, "interface_observation": null},
+    {"id": "T4", "outcome": null, "help_level": null, "elapsed_seconds": null, "comprehension": null, "interface_observation": null},
+    {"id": "T5", "outcome": null, "help_level": null, "elapsed_seconds": null, "comprehension": null, "interface_observation": null},
+    {"id": "T6", "outcome": null, "help_level": null, "elapsed_seconds": null, "comprehension": null, "interface_observation": null},
+    {"id": "T7", "outcome": null, "help_level": null, "elapsed_seconds": null, "comprehension": null, "interface_observation": null},
+    {"id": "T8", "outcome": null, "help_level": null, "elapsed_seconds": null, "comprehension": null, "interface_observation": null},
+    {"id": "T9", "outcome": null, "help_level": null, "elapsed_seconds": null, "comprehension": null, "interface_observation": null}
+  ],
+  "stopped_reason": null,
+  "protocol_deviations": [],
+  "delete_by": null
+}
