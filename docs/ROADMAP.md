@@ -43,7 +43,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 037 | Test privacy and isolation | Cross-session access, payload limits and secret/log boundaries are checked | 036 | complete |
 | 038 | Review mobile UI in browser | Inspect 360px and desktop interactions with actual rendered UI | 037 | complete |
 | 039 | Automate verification in CI | Clean checkout can install locked dependencies and run checks | 038 | complete |
-| 040 | Package the one-origin app | Production build and container recipe serve API and client separately | 039 | pending |
+| 040 | Package the one-origin app | Production build and container recipe serve API and client separately | 039 | complete |
 | 041 | Write operating runbooks | Setup, content admission, provider preflight and rollback are executable instructions | 040 | pending |
 | 042 | Publish first-build evidence | Record actual results, limitations, commit history and next checkpoint | 041 | pending |
 | 043 | Create source acquisition inventory | Every PDF candidate has intended use and an unresolved-field list | 042 | pending |

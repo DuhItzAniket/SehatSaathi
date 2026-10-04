@@ -38,3 +38,12 @@ jobs:
           npm --prefix tools/contracts ci
       - name: Verify contracts, privacy boundaries, tests and production build
         run: python scripts/verify.py
+      - name: Build the one-origin container
+        run: docker build --tag sehatsaathi:ci .
+      - name: Smoke test the container with cloud services disabled
+        run: |
+          docker run --detach --name sehatsaathi-ci --read-only --tmpfs /tmp:rw,noexec,nosuid,size=32m --memory 512m --cpus 2 --pids-limit 128 --cap-drop ALL --security-opt no-new-privileges --publish 127.0.0.1:8787:8000 sehatsaathi:ci
+          python scripts/smoke_server.py
+      - name: Remove the test container
+        if: always()
+        run: docker rm --force sehatsaathi-ci || true

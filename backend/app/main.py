@@ -1,7 +1,11 @@
 import asyncio
 import hashlib
+import os
+from pathlib import Path
 from contextlib import asynccontextmanager, suppress
 from fastapi import FastAPI, Header, Response
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from backend.app.contracts import SessionRequest, SessionResponse, TurnRequest, AnswerEnvelope
 from backend.app.errors import RequestBoundary, install_errors
 from backend.app.capabilities import get_capabilities
@@ -12,7 +16,10 @@ from backend.app.speech_runtime import SpeechRuntime
 from backend.app.speech_route import install_speech_route
 
 
-def create_app(speech_runtime=None) -> FastAPI:
+def create_app(speech_runtime=None, frontend_dir: Path | None = None) -> FastAPI:
+    production = frontend_dir is not None
+    if production and (not (frontend_dir/'index.html').is_file() or not (frontend_dir/'assets').is_dir()):
+        raise RuntimeError('Build the frontend before starting the packaged app.')
     store = SessionStore()
     speech = speech_runtime or SpeechRuntime.from_environment()
 
@@ -28,10 +35,10 @@ def create_app(speech_runtime=None) -> FastAPI:
         with suppress(asyncio.CancelledError):
             await task
 
-    app = FastAPI(title="SehatSaathi", version="0.1.0", lifespan=lifespan, responses={code:{"model":ErrorEnvelope} for code in (401,403,404,409,413,422,429,500,503)})
+    app = FastAPI(title="SehatSaathi", version="0.1.0", lifespan=lifespan, docs_url=None if production else '/docs', redoc_url=None if production else '/redoc', openapi_url=None if production else '/openapi.json', responses={code:{"model":ErrorEnvelope} for code in (401,403,404,409,413,422,429,500,503)})
     app.state.sessions = store
     install_errors(app)
-    app.add_middleware(RequestBoundary)
+    app.add_middleware(RequestBoundary,production=production,allowed_origins=() if production else ('http://127.0.0.1:5173','http://localhost:5173'),allowed_hosts=tuple(os.environ.get('SEHAT_ALLOWED_HOSTS','localhost,127.0.0.1,testserver').split(',')))
 
     @app.get('/api/health')
     def health() -> dict:
@@ -43,7 +50,7 @@ def create_app(speech_runtime=None) -> FastAPI:
 
     @app.get('/api/ready')
     def ready():
-        return {'status': 'ready', 'profile': 'LOCAL_PREVIEW', 'clinical_ready': False, 'online_ready': False}
+        return {'status': 'ready', 'profile': 'LOCAL_PREVIEW', 'clinical_ready': False, 'online_ready': speech.available()}
 
     @app.post('/api/sessions', response_model=SessionResponse, status_code=201)
     def create_session(request: SessionRequest):
@@ -77,7 +84,18 @@ def create_app(speech_runtime=None) -> FastAPI:
             return result
 
     install_speech_route(app,store,speech,token_from)
+    if production:
+        app.mount('/assets',StaticFiles(directory=frontend_dir/'assets'),name='assets')
+        @app.get('/',include_in_schema=False)
+        def home():
+            return FileResponse(frontend_dir/'index.html')
+        @app.get('/favicon.svg',include_in_schema=False)
+        def favicon():
+            return FileResponse(frontend_dir/'favicon.svg',media_type='image/svg+xml')
+        @app.get('/indian-border.webp',include_in_schema=False)
+        def border():
+            return FileResponse(frontend_dir/'indian-border.webp',media_type='image/webp')
     return app
 
 
-app = create_app()
+app = create_app(frontend_dir=Path(__file__).resolve().parents[2]/'frontend/dist' if os.environ.get('SEHAT_SERVE_FRONTEND')=='1' else None)

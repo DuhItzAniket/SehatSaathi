@@ -1,4 +1,5 @@
 from uuid import uuid4
+from urllib.parse import urlsplit
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from starlette.exceptions import HTTPException
@@ -28,13 +29,20 @@ def install_errors(app: FastAPI) -> None:
 
 
 class RequestBoundary:
-    def __init__(self, app, allowed_origins: tuple[str, ...] = ('http://127.0.0.1:5173', 'http://localhost:5173')):
+    def __init__(self, app, allowed_origins: tuple[str, ...] = ('http://127.0.0.1:5173', 'http://localhost:5173'), production=False, allowed_hosts=('localhost','127.0.0.1','testserver')):
         self.app, self.allowed_origins = app, allowed_origins
+        self.production, self.allowed_hosts = production, frozenset(allowed_hosts)
 
     async def __call__(self, scope, receive, send):
         if scope['type'] != 'http':
             return await self.app(scope, receive, send)
         headers = dict(scope['headers'])
+        try:
+            host = urlsplit('//'+headers.get(b'host',b'').decode('latin1')).hostname
+        except ValueError:
+            host = None
+        if host not in self.allowed_hosts:
+            return await error_response('host_denied',400)(scope,receive,send)
         origin = headers.get(b'origin', b'').decode('latin1')
         host_origin = scope.get('scheme', 'http')+'://'+headers.get(b'host', b'').decode('latin1')
         if origin and origin not in (*self.allowed_origins, host_origin):
@@ -62,10 +70,13 @@ class RequestBoundary:
             nonlocal started
             if event['type'] == 'http.response.start':
                 started = True
-                event['headers'] = list(event.get('headers', []))+[
-                    (b'cache-control', b'no-store'), (b'x-content-type-options', b'nosniff'),
+                cache = b'public, max-age=31536000, immutable' if self.production and scope['path'].startswith('/assets/') and event['status'] in (200,304) else b'no-store'
+                event['headers'] = [(key,value) for key,value in event.get('headers',[]) if key.lower()!=b'cache-control']+[
+                    (b'cache-control', cache), (b'x-content-type-options', b'nosniff'),
                     (b'referrer-policy', b'no-referrer'), (b'permissions-policy', b'camera=(), geolocation=(), microphone=(self)'),
                 ]
+                if self.production:
+                    event['headers'] += [(b'content-security-policy',b"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"),(b'x-frame-options',b'DENY')]
             await send(event)
         try:
             await self.app(scope, bounded_receive, safe_send)
