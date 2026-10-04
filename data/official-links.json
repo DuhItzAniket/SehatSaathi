@@ -1,0 +1,17 @@
+{
+  "emergency_india": {
+    "title": "Emergency Response Support System (ERSS)",
+    "publisher": "Ministry of Home Affairs, Government of India",
+    "url": "https://www.mha.gov.in/en/commoncontent/emergency-response-support-system-erss",
+    "checked_on": "2026-10-04",
+    "phone": "112",
+    "jurisdiction": "India"
+  },
+  "schemes": {
+    "title": "myScheme",
+    "publisher": "Digital India Corporation, MeitY",
+    "url": "https://www.myscheme.gov.in/",
+    "checked_on": "2026-10-04",
+    "purpose": "official_navigation"
+  }
+}

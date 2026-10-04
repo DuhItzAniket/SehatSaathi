@@ -1,14 +1,17 @@
 """Local preview cards. This is a transparent keyword baseline, not trained NLU."""
 import re
+import json
+from pathlib import Path
 import unicodedata
 from uuid import uuid4
 from backend.app.capabilities import KB_VERSION
 from backend.app.contracts import AnswerEnvelope, EvidenceItem, TurnRequest
 from backend.app.languages import answer_text
 
+_scheme = json.loads((Path(__file__).resolve().parents[2]/'data/official-links.json').read_text(encoding='utf-8'))['schemes']
 SCHEME_SOURCE = EvidenceItem(
-    source_id='myscheme-navigation', title='myScheme', publisher='Digital India Corporation, MeitY',
-    url='https://www.myscheme.gov.in/', verified_at='2026-10-03', section='About and FAQs',
+    source_id='myscheme-navigation', title=_scheme['title'], publisher=_scheme['publisher'],
+    url=_scheme['url'], verified_at=_scheme['checked_on'], section='About and FAQs',
     relationship='official_navigation',
 )
 

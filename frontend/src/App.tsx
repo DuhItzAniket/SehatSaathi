@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
-import { AudioLines, Languages, MessageCircle, Mic, Plus, Send, ShieldCheck, Sparkles, Stethoscope, X } from 'lucide-react'
+import { AudioLines, Languages, MessageCircle, Mic, Plus, Send, ShieldCheck, Sparkles, Stethoscope, PhoneCall, X } from 'lucide-react'
 import { packs, text, type Language } from './i18n'
 import './styles.css'
+import { EmergencyHelp } from './components/EmergencyHelp'
 import { VoiceSphere } from './components/VoiceSphere'
 import { useConversation } from './useConversation'
 import { useRecorder } from './audio/useRecorder'
@@ -21,7 +22,7 @@ export default function App() {
   const [cloudRecording,setCloudRecording]=useState(false)
   const speech = useSpeech()
   const {draft,setDraft} = chat
-  const [panel, setPanel] = useState<'voice' | 'coverage' | 'privacy' | null>(null)
+  const [panel, setPanel] = useState<'voice' | 'coverage' | 'privacy' | 'emergency' | null>(null)
   const [notice, setNotice] = useState('')
   const dialog = useRef<HTMLDialogElement>(null)
   const input = useRef<HTMLTextAreaElement>(null)
@@ -52,6 +53,7 @@ export default function App() {
         <button className="icon-button new-chat" aria-label={t.clear} onClick={clear}><Plus size={22}/></button>
       </div>
     </header>
+    <div className="quick-help"><button onClick={()=>setPanel('emergency')}><PhoneCall size={16}/>{t.emergency}</button></div>
     <main id="main" className="assistant-surface">
       {!online&&<p className="offline-notice" role="status">{t.offline}</p>}
       <div className="welcome"><span className="welcome-line"/><span>{t.welcome}</span><span className="welcome-line"/></div>
@@ -77,8 +79,9 @@ export default function App() {
     </main>
     <footer><span className="footer-note"><ShieldCheck size={15}/>{t.soundHint}</span><nav><button onClick={clear}>{t.clear}</button><button onClick={() => setPanel('coverage')}>{t.coverage}</button><button onClick={() => setPanel('privacy')}>{t.privacy}</button></nav></footer>
     <dialog ref={dialog} onCancel={() => setPanel(null)} onClose={() => setPanel(null)} aria-labelledby="dialog-title">
-      <div className="dialog-header"><h2 id="dialog-title">{panel==='voice'?t.voiceTitle:panel==='coverage'?t.coverage:t.privacy}</h2><button className="icon-button" onClick={() => setPanel(null)} aria-label={t.close}><X size={22}/></button></div>
-      <p>{panel==='voice'?(voiceReady?t.voiceConnected:t.voiceUnavailable):panel==='coverage'?t.coverageBody:t.privacyBody}</p>
+      <div className="dialog-header"><h2 id="dialog-title">{panel==='voice'?t.voiceTitle:panel==='coverage'?t.coverage:panel==='emergency'?t.emergencyTitle:t.privacy}</h2><button className="icon-button" onClick={() => setPanel(null)} aria-label={t.close}><X size={22}/></button></div>
+      <p>{panel==='voice'?(voiceReady?t.voiceConnected:t.voiceUnavailable):panel==='coverage'?t.coverageBody:panel==='emergency'?t.emergencyBody:t.privacyBody}</p>
+      {panel==='emergency'&&<EmergencyHelp t={t}/>}
       {panel==='privacy'&&<><p>{t.privacyExpiry}</p><p>{t.privacySpeech}</p></>}
       {panel==='voice'&&<><p className="disclosure">{voiceReady?voice.capabilities?.transcription_disclosures[language]:t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{playback.current?.pause();speech.stop();setPanel(null);setCloudRecording(voiceReady);audio.start(voiceReady?(blob,signal)=>chat.transcribe(blob,voice.capabilities!.disclosure_version!,signal):undefined)}}>{voiceReady?t.agreeRecord:t.practice}</button></>}
       <button className="primary-button" onClick={() => {setPanel(null); input.current?.focus()}}>{panel==='voice'?t.typeInstead:t.close}</button>
