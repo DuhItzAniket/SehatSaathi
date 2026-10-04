@@ -8,5 +8,7 @@ A phone-first health-information and government-scheme companion for rural India
 - [120-phase roadmap](docs/ROADMAP.md)
 - [Source review](docs/SOURCE_REVIEW.md)
 - [Phase evidence](docs/phases/)
+- [Setup and operator runbook](docs/OPERATIONS.md)
+- [Packaged preview](docs/PACKAGING.md)
 
-Each completed phase includes its documentation, a plain-language commit and a verified GitHub push. Setup instructions are added as the runnable components are introduced.
+Each completed phase includes its documentation, a plain-language commit and a verified GitHub push. The runbook includes Windows and Linux setup, verification, content review, provider configuration and rollback steps.

@@ -47,4 +47,6 @@ Base images use official Node 24 and Python 3.12 Debian tags. Their OS patches a
 - The browser loaded the production bundle and completed the synthetic “How does this work?” conversation. Its console reported no warning or error. See [the screenshot](qa/packaged-conversation.jpg).
 - Docker CLI was present but the local Docker engine was unavailable. Container build and read-only runtime smoke checks are added to CI; inspect the post-push result before claiming that container check passed.
 
+Follow-up verified during phase 041: [phase 040's hosted run 37184980141](https://github.com/DuhItzAniket/SehatSaathi/actions/runs/37184980141) succeeded, including the container build and read-only container smoke test. This supplies the container evidence that was pending when phase 040 was committed.
+
 For a rollback, rebuild a known verified commit with its matching dependency locks and data files. Do not reuse a newer content manifest or provider configuration without a compatibility check. Restarting clears in-memory conversations; it must not reset or recreate an armed provider budget.
