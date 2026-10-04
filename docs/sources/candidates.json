@@ -19,10 +19,11 @@
       ],
       "priority": "first-source-packet",
       "acquisition_status": "index_inspected_only",
-      "permission_status": "unresolved",
+      "permission_status": "attributed_government_text_only",
       "source_sha256": null,
       "reviewer_id": null,
-      "catalogue_checked_on": "2026-10-04"
+      "catalogue_checked_on": "2026-10-04",
+      "specific_document": "nhm-jsy-guideline-legacy"
     },
     {
       "id": "nhm-jssk",
@@ -189,10 +190,11 @@
       ],
       "priority": "first-source-packet",
       "acquisition_status": "index_inspected_only",
-      "permission_status": "unresolved",
+      "permission_status": "unresolved_third_party_scope",
       "source_sha256": null,
       "reviewer_id": null,
-      "catalogue_checked_on": "2026-10-04"
+      "catalogue_checked_on": "2026-10-04",
+      "specific_document": "nhm-parent-immunisation-faq-2017"
     },
     {
       "id": "ncdc-diabetes",

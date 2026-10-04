@@ -1,0 +1,48 @@
+{
+  "policies": [
+    {
+      "id": "nhm-copyright-2026-10-04",
+      "url": "https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=13&linkid=8",
+      "final_url": "https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=13&linkid=8",
+      "retrieved_at": "2026-10-04T07:24:58.945813+00:00",
+      "bytes": 137441,
+      "sha256": "b7b55d53db9bee9cdf99e57554f895d527993bbdfd21cecff27e35b6f3f6b369",
+      "content_type": "text/html; charset=utf-8",
+      "local_snapshot": "data/raw/permissions/nhm-copyright-2026-10-04.html",
+      "short_quote": "without duly & prominently acknowledging the source",
+      "conditions": [
+        "Prominently acknowledge the source",
+        "No misleading, objectionable or derogatory use",
+        "Third-party copyrighted material is excluded; obtain authorization from its rights holder"
+      ],
+      "selected_artifacts": [
+        {
+          "id": "nhm-jsy-guideline-legacy",
+          "url": "https://nhm.gov.in/WriteReadData/l892s/97827133331523438951.pdf",
+          "sha256": "9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953",
+          "text_reuse_decision": "permitted_with_attribution",
+          "basis": "MoHFW Maternal Health Division publication on cover; no separate third-party copyright notice found in extracted text. This decision covers government text only, excluding logos and art.",
+          "shipping_status": "not_admitted",
+          "unresolved": [
+            "Currentness and conflicting conditions",
+            "Independent scheme review"
+          ]
+        },
+        {
+          "id": "nhm-parent-immunisation-faq-2017",
+          "url": "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/FAQ_on_Immunization_for_Parents-English.pdf",
+          "sha256": "858468af49f540a80dc944d631dfa70dd3ab3aa79af4d1c734d5d327c6556d48",
+          "text_reuse_decision": "unresolved_third_party_scope",
+          "basis": "Cover identifies publication by JSI India for MoHFW; contributor page identifies JSI compilation and editing. NHM policy does not automatically resolve third-party rights.",
+          "shipping_status": "not_admitted",
+          "unresolved": [
+            "Clarify applicable rights or select a replacement source",
+            "2017 clinical currency",
+            "Qualified clinical and language review"
+          ]
+        }
+      ],
+      "decision_type": "engineering source inspection, not independent legal or clinical sign-off"
+    }
+  ]
+}
