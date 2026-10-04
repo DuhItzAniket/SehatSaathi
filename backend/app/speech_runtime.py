@@ -17,6 +17,11 @@ DISCLOSURES = {
 
 
 class SpeechRuntime:
+    mode = 'cloud'
+    provider = 'Groq'
+    languages = ('en', 'hi-en')
+    disclosures = DISCLOSURES
+
     def __init__(self, policy=None, adapter=None, budget=None, clock=None):
         self.policy = policy or ProviderPolicy()
         self.adapter, self.budget = adapter, budget
@@ -25,6 +30,17 @@ class SpeechRuntime:
 
     def current_approval(self):
         return self.policy.approval('groq','transcription',self.clock().date())
+
+    def disclosure_version(self):
+        return self.current_approval().disclosure_version
+
+    def authorize(self, *, consent, disclosure_version, language):
+        if language not in self.languages:
+            raise ProviderDenied('speech_language_unavailable')
+        return self.policy.authorize_audio(consent=consent, disclosure_version=disclosure_version, today=self.clock().date())
+
+    def reserve(self, attempt_id):
+        return self.budget.reserve(attempt_id, CHARGES, self.clock())
 
     def available(self):
         try:
@@ -37,6 +53,17 @@ class SpeechRuntime:
     @classmethod
     def from_environment(cls):
         if os.environ.get('SEHAT_ENABLE_TRANSCRIPTION') != '1':
+            return cls()
+        engine = os.environ.get('SEHAT_SPEECH_ENGINE', 'groq')
+        if engine == 'local-whisper':
+            from backend.app.local_transcriber import LocalTranscriber
+            try:
+                adapter = LocalTranscriber(Path(os.environ['SEHAT_LOCAL_SPEECH_PYTHON']),
+                                           Path(os.environ['SEHAT_LOCAL_SPEECH_MODEL']))
+                return LocalSpeechRuntime(adapter, ready=adapter.preflight())
+            except (OSError, ValueError, KeyError):
+                return cls()
+        if engine != 'groq':
             return cls()
         try:
             approval_bytes = Path(os.environ['SEHAT_PROVIDER_APPROVAL_FILE']).read_bytes()
@@ -52,3 +79,31 @@ class SpeechRuntime:
             return cls(policy,GroqTranscriber(key),BudgetLedger(Path(os.environ['SEHAT_BUDGET_FILE'])))
         except (OSError, KeyError, ValueError):
             return cls()
+
+
+class LocalSpeechRuntime(SpeechRuntime):
+    mode = 'local'
+    provider = 'Local Whisper'
+    languages = ('en',)
+    disclosures = {
+        'en': 'Your recording will be sent to the computer running SehatSaathi, where speech is turned into text. It is not sent to a cloud speech service. The app does not save the audio. The text stays in this temporary conversation until it is cleared or expires. English speech is experimental and may get words wrong. Check and edit the text before sending. Avoid names, identity numbers and private details in this preview.'
+    }
+
+    def __init__(self, adapter, *, ready=False):
+        super().__init__(adapter=adapter)
+        self.ready = ready
+        self.capacity = BoundedSemaphore(1)
+
+    def available(self):
+        return bool(self.ready and self.adapter and decoder_available())
+
+    def disclosure_version(self):
+        return 'local-whisper-en-v1'
+
+    def authorize(self, *, consent, disclosure_version, language):
+        if not self.available() or not consent or disclosure_version != self.disclosure_version() or language not in self.languages:
+            raise ProviderDenied('audio_consent_required')
+
+    def reserve(self, attempt_id):
+        # No cloud charges. Route-level ownership, attempt cache and rate caps still apply.
+        return True

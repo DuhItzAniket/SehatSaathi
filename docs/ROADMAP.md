@@ -125,4 +125,4 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 119 | Rehearse contributor handover | A second contributor reproduces setup and resumes a checkpoint | 118 | pending |
 | 120 | Archive final release evidence | Commit final measured report, handover and next-release backlog | 119 | pending |
 | 121 | Add an optional local speech worker | Pinned local model, bounded isolated worker and synthetic speech/silence checks are reproducible | 031, 111 | complete |
-| 122 | Connect local speech to the assistant | Explicit mode, language capability, consent and transcript review work without cloud fallback | 121, 032, 033 | pending |
+| 122 | Connect local speech to the assistant | Explicit mode, language capability, consent and transcript review work without cloud fallback | 121, 032, 033 | complete |

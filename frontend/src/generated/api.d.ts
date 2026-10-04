@@ -196,6 +196,10 @@ export interface components {
             };
             /** Transcription Enabled */
             transcription_enabled: boolean;
+            /** Transcription Languages */
+            transcription_languages: ("en" | "hi-en")[];
+            /** Transcription Mode */
+            transcription_mode: ("local" | "cloud") | null;
             /** Transcription Provider */
             transcription_provider: string | null;
         };

@@ -11,9 +11,9 @@ beforeEach(()=>{
  Object.defineProperty(HTMLDialogElement.prototype,'close',{configurable:true,value:vi.fn(function(this:HTMLDialogElement){this.open=false})})
 })
 afterEach(()=>{cleanup();vi.restoreAllMocks();vi.unstubAllGlobals()})
-function network(cloud=false,failFirst=false){
+function network(cloud:boolean|'local'=false,failFirst=false){
  const turns:any[]=[]
- const capabilities:SpeechCapabilities={profile:'LOCAL_PREVIEW',languages:[],text_enabled:true,recording_practice_enabled:true,transcription_enabled:cloud,transcription_provider:cloud?'Groq':null,cloud_disclosure:cloud?'Synthetic disclosure':null,disclosure_version:cloud?'synthetic-v1':null,transcription_disclosures:cloud?{en:'Synthetic Groq disclosure'}:{},generation_enabled:false,clinical_rules_enabled:false,coverage:['app_help'],kb_version:'test',max_audio_seconds:30,max_audio_bytes:4194304,max_text_characters:2000}
+ const capabilities:SpeechCapabilities={profile:'LOCAL_PREVIEW',languages:[],text_enabled:true,recording_practice_enabled:true,transcription_enabled:Boolean(cloud),transcription_mode:cloud==='local'?'local':cloud?'cloud':null,transcription_languages:cloud?['en']:[],transcription_provider:cloud==='local'?'Local Whisper':cloud?'Groq':null,cloud_disclosure:cloud?'Synthetic disclosure':null,disclosure_version:cloud?'synthetic-v1':null,transcription_disclosures:cloud?{en:cloud==='local'?'Synthetic local computer disclosure':'Synthetic Groq disclosure'}:{},generation_enabled:false,clinical_rules_enabled:false,coverage:['app_help'],kb_version:'test',max_audio_seconds:30,max_audio_bytes:4194304,max_text_characters:2000}
  const fetch=vi.fn(async(path:string,options:RequestInit={})=>{
   if(path==='/api/capabilities')return new Response(JSON.stringify(capabilities))
   if(path==='/api/sessions')return new Response(JSON.stringify({session_id:'synthetic-session',ownership_token:'synthetic-token',expires_in_seconds:1800}))
@@ -74,4 +74,27 @@ it('requires consent, then edited transcript confirmation before sending a voice
  expect(turns[0].input_mode).toBe('voice')
  expect(turns[0].transcript_confirmed).toBe(true)
  expect(screen.queryByRole('textbox',{name:'Check what I heard'})).toBeNull()
+})
+
+it('describes local processing and leaves the resulting words for confirmation',async()=>{
+ const {turns}=network('local')
+ const user=userEvent.setup();render(<App/>)
+ await user.click(screen.getByRole('button',{name:'Tap to speak'}))
+ expect(await screen.findByText('Synthetic local computer disclosure')).toBeInTheDocument()
+ await user.click(screen.getByRole('button',{name:'I agree — start recording'}))
+ expect(screen.getByText('Recording for text on the computer running this app')).toBeInTheDocument()
+ expect(screen.queryByText('Recording for transcription with Groq')).toBeNull()
+ await act(async()=>recording.callbacks!.onComplete(new Blob(['synthetic-audio'],{type:'audio/webm'})))
+ expect(await screen.findByRole('textbox',{name:'Check what I heard'})).toHaveValue('Heard synthetic words')
+ expect(turns).toHaveLength(0)
+})
+
+it('offers typing or practice when local speech has no Hinglish support',async()=>{
+ const {fetch}=network('local')
+ const user=userEvent.setup();render(<App/>)
+ await user.selectOptions(screen.getByRole('combobox'),'hi-en')
+ await user.click(screen.getByRole('button',{name:'Bolne ke liye tap karein'}))
+ expect(await screen.findByText(/Is bhasha mein voice typing/)).toBeInTheDocument()
+ expect(screen.queryByText('Synthetic local computer disclosure')).toBeNull()
+ expect(fetch.mock.calls.some(([path])=>path==='/api/transcriptions')).toBe(false)
 })

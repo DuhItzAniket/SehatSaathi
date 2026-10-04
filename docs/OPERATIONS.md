@@ -58,11 +58,11 @@ Current Starlette test-client deprecation warnings are visible and non-failing. 
 
 The maintainer must assign real content, language and operations owners before release. These roles are unassigned in the preview; this document does not invent their names.
 
-## 4. Prepare speech without enabling it accidentally
+## 4. Prepare cloud speech without enabling it accidentally
 
-`python scripts/operate.py preflight` checks the decoder and local runtime configuration. It never makes a provider request and never displays keys. `transcription_available: false` is the expected preview state.
+`python scripts/operate.py preflight` checks the decoder and local runtime configuration. It never makes a provider request and never displays keys. `transcription_available: false` is the default preview state. Optional local English speech has its own verified model/worker setup in [LOCAL_SPEECH.md](LOCAL_SPEECH.md); it does not need the cloud account or budget steps below.
 
-Before enabling speech, complete the actual account review described in [PROVIDER_POLICY.md](PROVIDER_POLICY.md): current model access, account terms, permitted personal-audio processing, retention settings, applicable region, quotas, cost limits and disclosure. Consult the linked primary provider documentation again at activation time. Store account evidence and secrets outside Git. Do not paste keys or private account screenshots into a phase record.
+Before enabling cloud speech, complete the actual account review described in [PROVIDER_POLICY.md](PROVIDER_POLICY.md): current model access, account terms, permitted personal-audio processing, retention settings, applicable region, quotas, cost limits and disclosure. Consult the linked primary provider documentation again at activation time. Store account evidence and secrets outside Git. Do not paste keys or private account screenshots into a phase record.
 
 The approval JSON must match `ProviderApproval` in `backend/app/provider_policy.py`. Its fields are `provider`, `purpose`, `account_reference`, `evidence_id`, `reviewed_on`, `expires_on`, `personal_audio_allowed`, and `disclosure_version`. For this adapter the provider/purpose are `groq`/`transcription`. Dates are ISO dates; `evidence_id` is the SHA-256 of the independently reviewed evidence file. There is deliberately no pre-approved example file.
 
@@ -79,7 +79,7 @@ Only after those prerequisites are met, configure the server-only variables list
 
 ## 5. Disable speech or handle an incident
 
-1. Set `SEHAT_ENABLE_TRANSCRIPTION=0` and restart the owned service. For an urgent stop of new reservations, run `python scripts/operate.py disarm-budget --file ABSOLUTE_PRIVATE_PATH`. This preserves accounting history. Already-transmitted audio cannot be recalled.
+1. Set `SEHAT_ENABLE_TRANSCRIPTION=0` and restart the owned service. For an urgent stop of new cloud reservations, run `python scripts/operate.py disarm-budget --file ABSOLUTE_PRIVATE_PATH`. This preserves accounting history and does not control the local worker. Already-transmitted cloud audio cannot be recalled.
 2. Verify `/api/capabilities` reports transcription disabled and the UI offers typing/local practice. Test with a synthetic question. A restarted process clears its ephemeral sessions.
 3. If a key was exposed, revoke it through the provider's own account controls. Record the incident time, affected code/config version, provider mode and remediation. Keep personal text, recordings, keys and authorization headers out of the issue.
 4. For inaccurate source content, withdraw the specific record and dependent capability as described above. Do not silently replace it with generated advice.

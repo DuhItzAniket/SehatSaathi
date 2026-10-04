@@ -97,7 +97,9 @@
     "voiceConnected": "Chhota sa sawal record karein. Bhejne se pehle shabd check kar lein.",
     "agreeRecord": "Main sahmat hoon — recording shuru karein",
     "recordingCloud": "Groq se text banane ke liye recording",
-    "previewVoiceReady": "Voice se text aur sample sawal uplabdh hain. Sehat ke reviewed jawab abhi taiyaar ho rahe hain."
+    "previewVoiceReady": "Voice se text aur sample sawal uplabdh hain. Sehat ke reviewed jawab abhi taiyaar ho rahe hain.",
+    "recordingLocal": "App chalane wale computer par text banane ke liye recording",
+    "voiceLanguageUnavailable": "Is bhasha mein voice typing abhi uplabdh nahi hai. Aap likh sakte hain, microphone try kar sakte hain, ya experimental voice typing ke liye English chun sakte hain."
   },
   "answers": {
     "greeting": "Namaste! Aap pooch sakte hain ki app kaise kaam karta hai, ya sarkari yojana ki websites dekh sakte hain. Sehat ke reviewed jawab abhi taiyaar ho rahe hain.",

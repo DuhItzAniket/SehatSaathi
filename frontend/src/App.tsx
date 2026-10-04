@@ -19,7 +19,7 @@ export default function App() {
   const chat = useConversation(language)
   const audio = useRecorder()
   const voice = useCapabilities()
-  const [cloudRecording,setCloudRecording]=useState(false)
+  const [recordingMode,setRecordingMode]=useState<'local'|'cloud'|null>(null)
   const speech = useSpeech()
   const {draft,setDraft} = chat
   const [panel, setPanel] = useState<'voice' | 'coverage' | 'privacy' | 'emergency' | null>(null)
@@ -28,7 +28,7 @@ export default function App() {
   const input = useRef<HTMLTextAreaElement>(null)
   const playback = useRef<HTMLAudioElement>(null)
   const t = text(language)
-  const voiceReady=online&&voice.capabilities?.transcription_enabled===true&&voice.capabilities.transcription_provider==='Groq'&&Boolean(voice.capabilities.disclosure_version&&voice.capabilities.transcription_disclosures?.[language])
+  const voiceReady=online&&voice.capabilities?.transcription_enabled===true&&voice.capabilities.transcription_languages.includes(language)&&Boolean(voice.capabilities.disclosure_version&&voice.capabilities.transcription_disclosures?.[language])
   const openVoice=()=>{setPanel('voice');void voice.refresh()}
   const capturing = ['permission','recording','uploading'].includes(audio.state.status)
   const stopMedia = () => { playback.current?.pause(); speech.stop(); audio.reset() }
@@ -60,7 +60,7 @@ export default function App() {
       <div className="welcome"><span className="welcome-line"/><span>{t.welcome}</span><span className="welcome-line"/></div>
       <h1>{t.heading}</h1><p className="intro">{t.intro}</p>
       <VoiceSphere state={chat.busy?'processing':audio.state.status==='recording'?'recording':audio.state.status==='permission'?'permission':audio.state.status==='uploading'?'uploading':speech.speakingId?'speaking':'ready'} level={audio.level} seconds={audio.seconds} onClick={() => {if(audio.state.status==='recording')audio.stop();else if(speech.speakingId)speech.stop();else openVoice()}} t={t}/>
-      {audio.state.status==='recording'&&<p className="recording-notice">{cloudRecording?t.recordingCloud:t.recordingPractice}</p>}
+      {audio.state.status==='recording'&&<p className="recording-notice">{recordingMode==='local'?t.recordingLocal:recordingMode==='cloud'?t.recordingCloud:t.recordingPractice}</p>}
       {['permission','uploading'].includes(audio.state.status)&&<button className="text-button" onClick={audio.reset}>{t.cancel}</button>}
       {audio.state.status==='error'&&<p className="error-notice" role="alert">{t[audio.state.error as keyof typeof t]}</p>}
       {audio.state.status==='practice'&&<section className="practice-card"><p>{t.practiceDone}</p><audio ref={playback} aria-label={t.listenRecording} controls src={audio.url} onPlay={speech.stop}/><button className="text-button" onClick={audio.reset}>{t.discardRecording}</button></section>}
@@ -81,10 +81,10 @@ export default function App() {
     <footer><span className="footer-note"><ShieldCheck size={15}/>{t.soundHint}</span><nav><button onClick={clear}>{t.clear}</button><button onClick={() => setPanel('coverage')}>{t.coverage}</button><button onClick={() => setPanel('privacy')}>{t.privacy}</button></nav></footer>
     <dialog ref={dialog} onCancel={() => setPanel(null)} onClose={() => setPanel(null)} aria-labelledby="dialog-title">
       <div className="dialog-header"><h2 id="dialog-title">{panel==='voice'?t.voiceTitle:panel==='coverage'?t.coverage:panel==='emergency'?t.emergencyTitle:t.privacy}</h2><button className="icon-button" onClick={() => setPanel(null)} aria-label={t.close}><X size={22}/></button></div>
-      <p>{panel==='voice'?(voiceReady?t.voiceConnected:t.voiceUnavailable):panel==='coverage'?t.coverageBody:panel==='emergency'?t.emergencyBody:t.privacyBody}</p>
+      <p>{panel==='voice'?(voiceReady?t.voiceConnected:voice.capabilities?.transcription_enabled&&!voice.capabilities.transcription_languages.includes(language)?t.voiceLanguageUnavailable:t.voiceUnavailable):panel==='coverage'?t.coverageBody:panel==='emergency'?t.emergencyBody:t.privacyBody}</p>
       {panel==='emergency'&&<EmergencyHelp t={t}/>}
       {panel==='privacy'&&<><p>{t.privacyExpiry}</p><p>{t.privacySpeech}</p></>}
-      {panel==='voice'&&<><p className="disclosure">{voiceReady?voice.capabilities?.transcription_disclosures[language]:t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{playback.current?.pause();speech.stop();setPanel(null);setCloudRecording(voiceReady);audio.start(voiceReady?(blob,signal)=>chat.transcribe(blob,voice.capabilities!.disclosure_version!,signal):undefined)}}>{voiceReady?t.agreeRecord:t.practice}</button></>}
+      {panel==='voice'&&<><p className="disclosure">{voiceReady?voice.capabilities?.transcription_disclosures[language]:t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{playback.current?.pause();speech.stop();setPanel(null);setRecordingMode(voiceReady?voice.capabilities!.transcription_mode:null);audio.start(voiceReady?(blob,signal)=>chat.transcribe(blob,voice.capabilities!.disclosure_version!,signal):undefined)}}>{voiceReady?t.agreeRecord:t.practice}</button></>}
       <button className="primary-button" onClick={() => {setPanel(null); input.current?.focus()}}>{panel==='voice'?t.typeInstead:t.close}</button>
     </dialog>
   </div>

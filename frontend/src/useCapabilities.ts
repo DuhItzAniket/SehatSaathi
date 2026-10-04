@@ -1,7 +1,7 @@
 import { useEffect,useRef,useState } from 'react'
-import type { SpeechCapabilities } from './api'
+import { isVoiceCapabilities, type VoiceCapabilities } from './voiceCapabilities'
 export function useCapabilities(){
-  const [capabilities,setCapabilities]=useState<SpeechCapabilities|null>(null)
+  const [capabilities,setCapabilities]=useState<VoiceCapabilities|null>(null)
   const pending=useRef<AbortController|null>(null)
   const refresh=async()=>{
     pending.current?.abort()
@@ -11,7 +11,7 @@ export function useCapabilities(){
       const response=await fetch('/api/capabilities',{signal:controller.signal,credentials:'omit',cache:'no-store'})
       const value=await response.json()
       if(pending.current!==controller)return
-      if(!response.ok||typeof value.transcription_enabled!=='boolean')throw new Error('invalid_capabilities')
+      if(!response.ok||!isVoiceCapabilities(value))throw new Error('invalid_capabilities')
       setCapabilities(value)
     }catch {if(pending.current===controller)setCapabilities(null)}
     finally{clearTimeout(timeout)}

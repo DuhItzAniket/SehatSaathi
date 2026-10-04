@@ -34,3 +34,9 @@ Viewport overrides were removed after testing. The app tab remains open on the E
 ## Not measured
 
 Actual low-end Android/iPhone behavior, browser microphone permissions/hardware, noisy/dialect speech quality, local-voice intelligibility, 200% browser zoom, screen-reader comprehension, slow-network timing and rural-user usability remain separate acceptance work. Passing these viewport checks does not establish those outcomes.
+
+## Phase 122 — local voice integration
+
+The live development preview displayed the English server-local disclosure and consent action. Switching to Hinglish displayed its unavailable-language message and on-device practice explanation, with no transcription-consent control. Saved evidence: [local disclosure](local-voice-disclosure.jpg) and [Hinglish limit](local-voice-hinglish-limit.jpg). No consent/microphone control was activated during browser inspection. Automated UI fixtures separately verified local recording copy and editable confirmation; actual synthetic audio verified the server route. These are separate checks, not a claim of end-to-end microphone hardware validation.
+
+The temporary viewport request was 360 by 800, but the browser reported 505 CSS pixels of width with a 490-pixel document and a 458.29-pixel dialog. The screenshot showed readable controls without horizontal overflow at that actual width. This run therefore does not count as a new 360-CSS-pixel device test. The override was reset. The only retained error entry was the historical Vite reload error dated 3 October; no new error was observed in this review.

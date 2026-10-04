@@ -91,6 +91,8 @@ class Capabilities(StrictModel):
     recording_practice_enabled: bool
     transcription_enabled: bool
     transcription_provider: str | None
+    transcription_mode: Literal['local', 'cloud'] | None = None
+    transcription_languages: list[Language] = Field(default_factory=list)
     cloud_disclosure: str | None
     disclosure_version: str | None = None
     transcription_disclosures: dict[str, str] = Field(default_factory=dict)

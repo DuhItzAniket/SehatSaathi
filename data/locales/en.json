@@ -97,7 +97,9 @@
     "voiceConnected": "Record a short question. Check the words before sending it.",
     "agreeRecord": "I agree — start recording",
     "recordingCloud": "Recording for transcription with Groq",
-    "previewVoiceReady": "Voice transcription and sample questions are available. Reviewed health answers are still being prepared."
+    "previewVoiceReady": "Voice transcription and sample questions are available. Reviewed health answers are still being prepared.",
+    "recordingLocal": "Recording for text on the computer running this app",
+    "voiceLanguageUnavailable": "Voice typing is not available in this language yet. You can type, try your microphone, or choose English for experimental voice typing."
   },
   "answers": {
     "greeting": "Namaste! You can ask how this app works or explore official government scheme websites. Reviewed health answers are still being prepared.",

@@ -1,20 +1,20 @@
 import asyncio
 import hashlib
+from contextlib import suppress
 from typing import Literal
 from uuid import UUID
 from fastapi import Header, Request
 from backend.app.budget import BudgetDenied
-from backend.app.contracts import TranscriptEnvelope
+from backend.app.contracts import Language, TranscriptEnvelope
 from backend.app.media import InvalidAudio, validate_audio
 from backend.app.provider_policy import ProviderDenied
 from backend.app.sessions import SessionError
-from backend.app.speech_runtime import CHARGES
 from backend.app.transcriber import SpeechFailure
 
 
 def install_speech_route(app, store, runtime, token_from):
     @app.post('/api/transcriptions',response_model=TranscriptEnvelope,openapi_extra={'requestBody':{'required':True,'content':{'application/octet-stream':{'schema':{'type':'string','format':'binary'}}}}})
-    async def transcribe(request: Request, x_session_id: str = Header(min_length=20,max_length=100), x_attempt_id: str = Header(min_length=36,max_length=36), x_language: Literal['en','hi-en'] = Header(), x_voice_consent: Literal['yes'] = Header(), x_disclosure_version: str = Header(min_length=1,max_length=100), authorization: str | None = Header(default=None)):
+    async def transcribe(request: Request, x_session_id: str = Header(min_length=20,max_length=100), x_attempt_id: str = Header(min_length=36,max_length=36), x_language: Language = Header(), x_voice_consent: Literal['yes'] = Header(), x_disclosure_version: str = Header(min_length=1,max_length=100), authorization: str | None = Header(default=None)):
         try:
             UUID(x_attempt_id)
         except ValueError:
@@ -26,7 +26,7 @@ def install_speech_route(app, store, runtime, token_from):
         if not runtime.available():
             raise SessionError('speech_unavailable',503)
         try:
-            runtime.policy.authorize_audio(consent=x_voice_consent=='yes',disclosure_version=x_disclosure_version,today=runtime.clock().date())
+            runtime.authorize(consent=x_voice_consent=='yes',disclosure_version=x_disclosure_version,language=x_language)
         except ProviderDenied:
             raise SessionError('audio_consent_required',403) from None
         if not runtime.capacity.acquire(blocking=False):
@@ -58,12 +58,30 @@ def install_speech_route(app, store, runtime, token_from):
             if await request.is_disconnected():
                 raise SessionError('request_cancelled',409)
             try:
-                runtime.policy.authorize_audio(consent=True,disclosure_version=x_disclosure_version,today=runtime.clock().date())
+                runtime.authorize(consent=True,disclosure_version=x_disclosure_version,language=x_language)
             except ProviderDenied:
                 raise SessionError('speech_unavailable',503) from None
-            if not runtime.budget.reserve(x_attempt_id,CHARGES,runtime.clock()):
+            if not runtime.reserve(x_attempt_id):
                 raise SessionError('speech_attempt_used',409)
-            result = await runtime.adapter.transcribe(validated.wav_bytes,'audio/wav',x_language)
+            job = asyncio.create_task(runtime.adapter.transcribe(validated.wav_bytes,'audio/wav',x_language))
+            try:
+                while True:
+                    done, _ = await asyncio.wait({job}, timeout=0.25)
+                    with store.lock:
+                        session = store.get(x_session_id,token,touch=False)
+                        if session.beneficiary.revision != revision:
+                            raise SessionError('session_unavailable')
+                    if await request.is_disconnected():
+                        raise SessionError('request_cancelled',409)
+                    if done:
+                        result = await job
+                        break
+            finally:
+                if not job.done():
+                    job.cancel()
+                # Retrieve failures too when a clear/disconnect wins the race.
+                with suppress(asyncio.CancelledError, SpeechFailure):
+                    await job
             with store.lock:
                 session = store.get(x_session_id,token,touch=False)
                 if session.beneficiary.revision!=revision:

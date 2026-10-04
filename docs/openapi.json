@@ -198,6 +198,32 @@
             "title": "Transcription Enabled",
             "type": "boolean"
           },
+          "transcription_languages": {
+            "items": {
+              "enum": [
+                "en",
+                "hi-en"
+              ],
+              "type": "string"
+            },
+            "title": "Transcription Languages",
+            "type": "array"
+          },
+          "transcription_mode": {
+            "anyOf": [
+              {
+                "enum": [
+                  "local",
+                  "cloud"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Transcription Mode"
+          },
           "transcription_provider": {
             "anyOf": [
               {
@@ -217,6 +243,8 @@
           "recording_practice_enabled",
           "transcription_enabled",
           "transcription_provider",
+          "transcription_mode",
+          "transcription_languages",
           "cloud_disclosure",
           "disclosure_version",
           "transcription_disclosures",

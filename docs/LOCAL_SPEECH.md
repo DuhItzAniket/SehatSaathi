@@ -2,7 +2,7 @@
 
 ## Purpose and scope
 
-The optional worker runs Whisper tiny on the computer serving the app. It provides experimental English transcription without a cloud account. It is separate from the default API environment and container. Phase 121 adds the worker; phase 122 connects it to the app. Adding the worker does not enable any cloud or medical capability.
+The optional worker runs Whisper tiny on the computer serving the app. It provides experimental English transcription without a cloud account. It is separate from the default API environment and container. Phase 121 added the worker; phase 122 connected it to the app. Adding the worker does not enable any cloud or medical capability.
 
 The model is the [SYSTRAN CTranslate2 conversion](https://huggingface.co/Systran/faster-whisper-tiny/blob/d90ca5fe260221311c53c58e660288d3deb8d356/README.md) of Whisper tiny, with revision and five artifact hashes in `tools/local-speech/model.json`. Its model card declares MIT. The original [Whisper license](https://github.com/openai/whisper/blob/main/LICENSE) and [faster-whisper license](https://github.com/SYSTRAN/faster-whisper/blob/v1.2.1/LICENSE) apply to their respective components. Model weights are downloaded separately, excluded from Git and the container, and not redistributed here. All five files total 78,205,610 bytes.
 
@@ -37,3 +37,29 @@ The retained transcript still belongs to the existing short-lived in-memory sess
 An actual local Windows run loaded the pinned model, transcribed one generated English app-help sentence exactly, and rejected two seconds of generated silence. The fixture says: “How does this app work? I want to type a question.” No microphone, human recording or cloud transcription was used. Timing is a single local smoke observation, not a latency benchmark.
 
 Eleven automated worker tests cover fragmented output, malformed/oversized output, wrong language, timeout, cancellation, model mismatch and secret-free child configuration. Real speakers, rural accents, medical terms, noise, Hinglish and target phones remain unevaluated. Whisper can produce incorrect words; local execution does not make its content trustworthy.
+
+## Start the app with local speech
+
+Stop the existing owned API process before starting its replacement. In that terminal, set these process-scoped variables and start one localhost API worker:
+
+```powershell
+$env:SEHAT_ENABLE_TRANSCRIPTION='1'
+$env:SEHAT_SPEECH_ENGINE='local-whisper'
+$env:SEHAT_LOCAL_SPEECH_PYTHON=(Join-Path (Get-Location) 'work/local-speech-venv/Scripts/python.exe')
+$env:SEHAT_LOCAL_SPEECH_MODEL=(Join-Path (Get-Location) 'data/models/whisper-tiny')
+.venv/Scripts/python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8001 --no-access-log
+```
+
+The Vite preview on port 5173 uses this API. Capabilities must report `transcription_mode: local`, `transcription_provider: Local Whisper`, and only `en` in `transcription_languages`. Missing configuration or failed model preflight keeps transcription unavailable. Unknown engine names are rejected; local errors do not call Groq. The Docker image remains a transcription-disabled preview and does not contain the optional environment or weights.
+
+In a separate terminal, verify the actual API without using a microphone:
+
+```powershell
+.venv/Scripts/python.exe scripts/smoke_local_speech.py --worker-python work/local-speech-venv/Scripts/python.exe --base-url http://127.0.0.1:8001
+```
+
+The script first checks the server advertises local mode, then submits only newly generated app-help speech. It checks repeat-upload behavior, editable transcript confirmation, a confirmed local help answer and rejection after session clear. To disable either speech mode, set `SEHAT_ENABLE_TRANSCRIPTION=0` and restart the owned API. Local mode has no billable-provider ledger; disarming a Groq ledger does not stop local work.
+
+One local job may run at a time. The route polls for disconnect, expired/cleared ownership and beneficiary changes while a job runs. Cancellation releases the worker and its capacity. Existing per-session rate and attempt limits remain in force.
+
+Phase 122 passed the full suite: 122 backend tests, 30 frontend tests, contract/type checks and a production build. Its actual HTTP smoke transcribed the 4.9084375-second synthetic clip in 1.563 seconds, including validation and worker startup, on this Windows machine. That single observation has no percentile or device-generalization claim. Browser inspection verified the local disclosure and Hinglish-unavailable message. Real microphone permission, recording hardware and the complete browser speech journey still need a user/device test.
