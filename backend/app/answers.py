@@ -6,7 +6,7 @@ import unicodedata
 from uuid import uuid4
 from backend.app.capabilities import KB_VERSION
 from backend.app.contracts import AnswerEnvelope, EvidenceItem, TurnRequest
-from backend.app.languages import answer_text
+from backend.app.languages import answer_text, speech_answer
 
 _scheme = json.loads((Path(__file__).resolve().parents[2]/'data/official-links.json').read_text(encoding='utf-8'))['schemes']
 SCHEME_SOURCE = EvidenceItem(
@@ -34,14 +34,13 @@ def route_preview(text: str) -> str:
 def compose_local(request: TurnRequest) -> AnswerEnvelope:
     route = route_preview(request.text)
     text = answer_text(request.response_language, route)
+    spoken_text, spoken_language = speech_answer(request.response_language, route)
     kind = 'insufficient_evidence' if route in ('unknown', 'health') else 'out_of_scope' if route == 'out_of_scope' else 'answer'
     return AnswerEnvelope(
         request_id=request.request_id, turn_id=request.turn_id, session_id=request.session_id,
         answer_id=str(uuid4()), kb_version=KB_VERSION, kind=kind,
         response_language=request.response_language, display_text=text,
-        # Only English app/help text currently has a matching draft speech string.
-        speech_text=text if request.response_language == 'en' else None,
-        speech_language='en-IN' if request.response_language == 'en' else None,
+        speech_text=spoken_text, speech_language=spoken_language,
         evidence_items=[SCHEME_SOURCE] if route == 'schemes' else [],
         limitations=[answer_text(request.response_language, 'limit')],
     )

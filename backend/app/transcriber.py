@@ -4,6 +4,7 @@ from dataclasses import dataclass
 import json
 import httpx
 from backend.app.contracts import Language
+from backend.app.languages import PACKS, asr_hint
 
 ENDPOINT = 'https://api.groq.com/openai/v1/audio/transcriptions'
 MIME_EXTENSIONS = {'audio/webm':'webm','audio/ogg':'ogg','audio/mp4':'mp4','audio/wav':'wav'}
@@ -30,11 +31,15 @@ class GroqTranscriber:
         mime = mime.split(';')[0].lower()
         if not self._key:
             raise SpeechFailure('speech_unavailable')
-        if mime not in MIME_EXTENSIONS or not audio or len(audio) > 4194304 or language not in ('en','hi-en'):
+        if mime not in MIME_EXTENSIONS or not audio or len(audio) > 4194304 or language not in PACKS:
             raise SpeechFailure('invalid_audio')
+        try:
+            hint = asr_hint(language)
+        except ValueError:
+            raise SpeechFailure('speech_unavailable') from None
         data = {'model':'whisper-large-v3','response_format':'json','temperature':'0'}
-        if language == 'en':
-            data['language'] = 'en'
+        if hint is not None:
+            data['language'] = hint
         # Hinglish is not an ISO-639-1 API code. Leave detection to the multilingual model.
         try:
             async with asyncio.timeout(20):

@@ -114,7 +114,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 108 | Prepare college demonstration script | Demonstrate real successes, uncertainty and provider-unavailable behavior | 107 | pending |
 | 109 | Write release notes | Separate measured behavior, mocked tests, disabled capabilities and unresolved risks | 108 | pending |
 | 110 | Approve the pilot release | Human content, privacy, language and operations sign-offs exist | 109 | pending |
-| 111 | Document language extension kit | A new pack can be registered without changing core business rules | 110 | pending |
+| 111 | Document language extension kit | A new pack can be registered without changing core business rules | 110 | complete |
 | 112 | Choose the next language with users | Document demand, source coverage and available reviewers | 111 | pending |
 | 113 | Draft Kannada interface pack | Complete catalog exists with explicit draft status | 112 | pending |
 | 114 | Review Kannada language resources | Native reviewer approves UI, aliases and canonical mapping | 113 | pending |

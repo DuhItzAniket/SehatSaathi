@@ -107,5 +107,18 @@
     "unknown": "Iska jawab dene ke liye mere paas reviewed jaankari abhi nahi hai. App kaise kaam karta hai poochhein, ya sarkari yojana ki websites dekhein.",
     "out_of_scope": "Main app aur sarkari yojana ki websites samajhne mein madad kar sakta hoon. Diagnosis, dawa, appointment booking ya application submit nahi kar sakta.",
     "limit": "Yeh development preview hai; jaankari abhi seemit hai."
+  },
+  "speech": {
+    "asr": {
+      "configured_for_preflight": true,
+      "language_hint": null,
+      "evaluation": "not_measured"
+    },
+    "playback": {
+      "mode": "disabled",
+      "language": null,
+      "answers": {},
+      "review": "missing"
+    }
   }
 }

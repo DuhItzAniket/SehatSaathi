@@ -36,7 +36,7 @@ export default function App() {
   usePrivacyExpiry(clear)
   useEffect(()=>{const hide=()=>{if(document.hidden)stopMedia()};document.addEventListener('visibilitychange',hide);return()=>document.removeEventListener('visibilitychange',hide)},[])
   useEffect(()=>{if(!online){audio.reset();chat.cancel()}},[online])
-  useEffect(() => { document.documentElement.lang = packs[language].html_lang }, [language])
+  useEffect(() => { document.documentElement.lang = packs[language].html_lang; document.documentElement.dir = packs[language].direction }, [language])
   useEffect(() => { if (panel) dialog.current?.showModal(); else dialog.current?.close() }, [panel])
 
   return <div className="app-shell">

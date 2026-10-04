@@ -5,6 +5,7 @@ from typing import Literal
 from pydantic import Field
 from backend.app.contracts import StrictModel, Language
 from backend.app.knowledge import AdmissionPolicy, KnowledgeRecord
+from typing import get_args
 
 
 class ProviderDenied(ValueError):
@@ -64,7 +65,7 @@ class ProviderPolicy:
     def prepare_public(self, topic_id: str, *, language: Language, topics: dict[str, PublicTopic], records: list[KnowledgeRecord], admission: AdmissionPolicy, today: date) -> PublicGenerationInput:
         self.approval('gemini', 'public_generation', today)
         topic = topics.get(topic_id)
-        if not topic or not topic.evidence_ids or language not in ('en','hi-en'):
+        if not topic or not topic.evidence_ids or language not in get_args(Language):
             raise ProviderDenied('public_topic_unavailable')
         eligible = {r.id:r for r in admission.admit(records,today)
                     if language in r.languages and topic.jurisdiction in r.jurisdictions and r.kind != 'urgent'}

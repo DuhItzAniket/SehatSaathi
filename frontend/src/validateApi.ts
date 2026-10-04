@@ -1,4 +1,5 @@
 import type { components } from './generated/api'
+import { isLanguage } from './i18n'
 type Answer=components['schemas']['AnswerEnvelope']
 type Transcript=components['schemas']['TranscriptEnvelope']
 const object=(value:unknown):value is Record<string,unknown>=>Boolean(value)&&typeof value==='object'&&!Array.isArray(value)
@@ -8,7 +9,7 @@ export function isAnswer(value:unknown):value is Answer {
  if(!object(value))return false
  return ['request_id','turn_id','session_id','answer_id','kb_version'].every(key=>shortString(value[key],100)&&Boolean(value[key]))
   &&['answer','clarification','urgent','insufficient_evidence','out_of_scope','error'].includes(value.kind as string)
-  &&['en','hi-en'].includes(value.response_language as string)
+  &&isLanguage(value.response_language)
   &&shortString(value.display_text,1800)&&Boolean(value.display_text.trim())
   &&(value.speech_text===null||shortString(value.speech_text,1800))
   &&(value.speech_language===null||shortString(value.speech_language,30))

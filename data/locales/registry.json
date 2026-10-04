@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "default": "en",
+  "enabled": ["en", "hi-en"],
+  "release_stage": "development_preview"
+}
