@@ -1,0 +1,109 @@
+{
+  "id": "stop-diarrhoea-extraction-050",
+  "artifact_id": "mohfw-stop-diarrhoea-2025-dhs-copy",
+  "source_sha256": "23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a",
+  "extract_sha256": "481ddafb64fe95600046981c1e849eff4664a3550d9148127c0790657cd0e24b",
+  "inspected_on": "2026-10-09",
+  "inspector": {
+    "name": "Codex",
+    "type": "ai",
+    "independent": false,
+    "qualified_clinician": false
+  },
+  "method": "pypdf 6.10.0 extraction with numbered pages; compare selected prose against Poppler-rendered page images",
+  "visually_checked_pdf_pages": [
+    1,
+    13,
+    14,
+    15,
+    16,
+    17,
+    21,
+    73
+  ],
+  "allowed_sections": [
+    {
+      "id": "child-handwashing",
+      "pdf_page": 14,
+      "printed_page": "10",
+      "section": "7.1.3(iv), Hand-washing demonstration in Schools/AWCs",
+      "scope": "Children washing hands with water and soap before meals",
+      "qualifiers": [
+        "The setting is schools and Anganwadi centres",
+        "Keep both soap and water and the before-meal timing",
+        "The linked poster steps are not reproduced or inferred"
+      ],
+      "reading_order": "Numbered paragraph iv under 7.1.3; no table-column reconstruction needed"
+    },
+    {
+      "id": "caregiver-handwashing",
+      "pdf_page": 21,
+      "printed_page": "17",
+      "section": "Key messages: caregiver handwashing bullet",
+      "scope": "Caregiver hygiene around food, feeding and cleaning child stool",
+      "qualifiers": [
+        "Keep all three situations: before food preparation, before feeding the child, after cleaning child stool",
+        "Soap is explicit in this bullet; water is supported by page 14",
+        "This prevention advice is not treatment for an ill child"
+      ],
+      "reading_order": "Single bullet inside the key-message box; the following return-to-care list is a separate bullet"
+    },
+    {
+      "id": "ask-health-worker",
+      "pdf_page": 21,
+      "printed_page": "17",
+      "section": "Key messages: contact ASHA or ANM bullet",
+      "scope": "Contact an ASHA or ANM for advice about childhood diarrhoea",
+      "qualifiers": [
+        "Do not promise an appointment, service availability or supplies",
+        "Do not suggest waiting for a community worker in an emergency",
+        "No diagnosis, treatment selection or symptom severity classification"
+      ],
+      "reading_order": "Standalone contact bullet after the nested return-to-care list"
+    }
+  ],
+  "excluded_material": [
+    {
+      "pdf_pages": [
+        13
+      ],
+      "reason": "Historical campaign distribution quantities and incentives are not a current supply guarantee or a child dose"
+    },
+    {
+      "pdf_pages": [
+        15,
+        16,
+        17
+      ],
+      "reason": "Professional facility and dehydration protocols; the charts on pages 16 and 17 are missing from the text extraction. Page 17 has only 127 extracted characters despite dense visual tables. No OCR or clinical chart interpretation was used for cards"
+    },
+    {
+      "pdf_pages": [
+        21
+      ],
+      "reason": "ORS and zinc treatment, infant feeding and symptom-based return-to-care rules are outside the first-card scope. Their qualifiers must not be removed by an automated summarizer"
+    },
+    {
+      "pdf_pages": [
+        73,
+        97
+      ],
+      "reason": "First and last page of appended statistics range; all pages 73-97 excluded from card evidence, not individually visually reviewed"
+    }
+  ],
+  "important_qualifiers_outside_card_scope": [
+    "The key-message return-to-care list concerns a child developing signs during treatment; this is not a complete initial triage algorithm.",
+    "The breastfeeding instruction refers to children already being breastfed; it is not a new feeding prescription.",
+    "The no-diarrhoea condition belongs to ORS storage, not a recommendation to give it preventively.",
+    "Professional tables separate infant age bands and rely on combinations of signs; flattened text must not create stand-alone diagnosis rules."
+  ],
+  "known_extraction_defects": [
+    "Hindi glyph substitutions in the extracted slogan; do not use this as Hinglish translation evidence",
+    "Printed page numbers are offset by four from PDF pages in the selected guideline sections",
+    "Contents includes a broken bookmark message; use verified PDF page numbers",
+    "Non-empty text does not mean all image-based content was extracted"
+  ],
+  "currentness": "Historical 2025 guidance; no finding that it is the latest clinical standard",
+  "admitted": false,
+  "runtime_enabled": false
+}
