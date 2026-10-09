@@ -20,6 +20,6 @@ export function VoiceSphere({ state, level = 0, seconds = 0, onClick, t }: {
       </button>
     </div>
     <button className="voice-label" disabled={busy} onClick={onClick}>{label}</button>
-    <p className="voice-caption" role="status">{recording ? `${t.listening} ${Math.floor(seconds)}s / 30s` : state === 'speaking' ? t.speaking : busy ? label : <>English <span>·</span> Hinglish</>}</p>
+    <p className="voice-caption" role="status">{recording ? `${t.listening} ${Math.floor(seconds)}s / 30s` : state === 'speaking' ? t.speaking : busy ? label : t.voiceHint}</p>
   </div>
 }

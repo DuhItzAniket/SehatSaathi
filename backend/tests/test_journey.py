@@ -12,7 +12,7 @@ def test_local_journey_language_sources_unknown_and_clear():
         def ask(text,language):
             return client.post('/api/turns',headers=headers,json={'request_id':str(uuid4()),'turn_id':str(uuid4()),'session_id':session['session_id'],'text':text,'response_language':language})
         help=ask('How does this work?','en')
-        assert help.status_code==200 and 'sphere' in help.json()['display_text']
+        assert help.status_code==200 and 'microphone button' in help.json()['display_text']
         scheme=ask('Sarkari yojana','hi-en').json()
         assert scheme['response_language']=='hi-en'
         assert scheme['evidence_items'][0]['relationship']=='official_navigation'

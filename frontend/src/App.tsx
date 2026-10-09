@@ -26,6 +26,7 @@ export default function App() {
   const [notice, setNotice] = useState('')
   const dialog = useRef<HTMLDialogElement>(null)
   const input = useRef<HTMLTextAreaElement>(null)
+  const focusTypingAfterClose = useRef(false)
   const playback = useRef<HTMLAudioElement>(null)
   const t = text(language)
   const voiceReady=online&&voice.capabilities?.transcription_enabled===true&&voice.capabilities.transcription_languages.includes(language)&&Boolean(voice.capabilities.disclosure_version&&voice.capabilities.transcription_disclosures?.[language])
@@ -37,7 +38,16 @@ export default function App() {
   useEffect(()=>{const hide=()=>{if(document.hidden)stopMedia()};document.addEventListener('visibilitychange',hide);return()=>document.removeEventListener('visibilitychange',hide)},[])
   useEffect(()=>{if(!online){audio.reset();chat.cancel()}},[online])
   useEffect(() => { document.documentElement.lang = packs[language].html_lang; document.documentElement.dir = packs[language].direction }, [language])
-  useEffect(() => { if (panel) dialog.current?.showModal(); else dialog.current?.close() }, [panel])
+  useEffect(() => {
+    if (panel) dialog.current?.showModal()
+    else {
+      dialog.current?.close()
+      if (focusTypingAfterClose.current) {
+        focusTypingAfterClose.current = false
+        input.current?.focus()
+      }
+    }
+  }, [panel])
 
   return <div className="app-shell">
     <a className="skip-link" href="#question">{t.skipToQuestion}</a>
@@ -85,7 +95,7 @@ export default function App() {
       {panel==='emergency'&&<EmergencyHelp t={t}/>}
       {panel==='privacy'&&<><p>{t.privacyExpiry}</p><p>{t.privacySpeech}</p></>}
       {panel==='voice'&&<><p className="disclosure">{voiceReady?voice.capabilities?.transcription_disclosures[language]:t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{playback.current?.pause();speech.stop();setPanel(null);setRecordingMode(voiceReady?voice.capabilities!.transcription_mode:null);audio.start(voiceReady?(blob,signal)=>chat.transcribe(blob,voice.capabilities!.disclosure_version!,signal):undefined)}}>{voiceReady?t.agreeRecord:t.practice}</button></>}
-      <button className="primary-button" onClick={() => {setPanel(null); input.current?.focus()}}>{panel==='voice'?t.typeInstead:t.close}</button>
+      <button className="primary-button" onClick={() => {focusTypingAfterClose.current=panel==='voice';setPanel(null)}}>{panel==='voice'?t.typeInstead:t.close}</button>
     </dialog>
   </div>
 }

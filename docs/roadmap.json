@@ -504,11 +504,17 @@
   {
     "id": 55,
     "title": "Review English interface text",
-    "acceptance": "Target users can identify speak, stop, edit and send",
+    "acceptance": "Record AI review of English speak, stop, edit, send and clear controls with browser evidence and explicit audience-validation limits",
     "dependencies": [
       54
     ],
-    "status": "pending"
+    "status": "complete",
+    "requirement_change": {
+      "on": "2026-10-09",
+      "authority": "Direct user request for AI self-review and approval to continue",
+      "previous_acceptance": "Target users can identify speak, stop, edit and send",
+      "reason": "AI copy and browser review can check wording and behavior; actual target-user comprehension has not been measured."
+    }
   },
   {
     "id": 56,
