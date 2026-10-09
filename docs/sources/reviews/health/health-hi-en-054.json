@@ -1,0 +1,69 @@
+{
+  "id": "health-hi-en-054",
+  "method": "ai_translation_review",
+  "locale": "hi-en",
+  "reviewed_on": "2026-10-09",
+  "authorization": "User asked Codex to act as reviewer on 4 October and approved resuming on 9 October. This records AI meaning review, not native audience validation.",
+  "reviewer": {
+    "name": "Codex",
+    "type": "ai",
+    "independent": false,
+    "qualified_clinician": false,
+    "human_reviewer": null
+  },
+  "original_draft": "docs/sources/drafts/health/health-hi-en-v1.json",
+  "original_draft_sha256": "b7d1045b2a125253b9392d98af771c28c54402af30cfad773c775dc483e305bc",
+  "reviewed_draft": "docs/sources/drafts/health/health-hi-en-v2.json",
+  "reviewed_draft_sha256": "3847b6f0c1024625c7ee7b60e5e09c0958483205d43518d52672c0f84b882991",
+  "source_versions": {
+    "mohfw-stop-diarrhoea-2025-dhs-copy": "23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a"
+  },
+  "inspection_sha256": "69ff2b6d25713c4147755a8ea4333babae154fbcf328d48b1d942c1b0e3d1399",
+  "english_draft_sha256": "c5ffae29ad615b2bce811c7952c1ec0d7704b7cd9a722ebcc6539f8ccc9bca76",
+  "admission_authorized": false,
+  "clinical_approval": false,
+  "method_details": [
+    "Compared each Roman-Hinglish sentence and title to reviewed English and the source scope",
+    "Back-translated each claim in the review record; checked actor, action, before/after timing, soap/water, setting and alternatives",
+    "Checked that no treatment, dosage, urgency classification, guaranteed result or service availability was added",
+    "Checked visible Roman script separately from semantic accuracy; no ASR/TTS result inferred"
+  ],
+  "card_decisions": {
+    "caregiver-handwashing": {
+      "decision": "source_supported_with_limits",
+      "reason": "Haath kab dhoyein is a question about the timing of handwashing. The claim keeps both pehle occasions and the baad occasion. Potty is colloquial; target users have not assessed it."
+    },
+    "child-handwashing": {
+      "decision": "source_supported_with_limits",
+      "reason": "The title and sentence retain children, school or Anganwadi, before food, soap and water. The helper action matches the English adaptation."
+    },
+    "ask-health-worker": {
+      "decision": "source_supported_with_limits",
+      "reason": "Salah kisse lein asks whom to ask for advice. ASHA ya ANM retains alternatives; bachche ko dast keeps the child context. Health worker is intentionally familiar English within Roman Hinglish."
+    }
+  },
+  "claim_decisions": {
+    "caregiver-wash-times": {
+      "decision": "source_supported_with_limits",
+      "reason": "Back-translation: wash hands with soap before preparing food, before feeding the child, and after cleaning the child's poo. No before/after reversal or omitted occasion."
+    },
+    "child-wash-before-meals": {
+      "decision": "source_supported_with_limits",
+      "reason": "Back-translation: at school or Anganwadi, help children wash hands with soap and water before eating. Both materials and the setting are retained."
+    },
+    "ask-asha-anm": {
+      "decision": "source_supported_with_limits",
+      "reason": "Back-translation: for advice when the child has diarrhoea, talk to your ASHA or ANM health worker. It does not add a waiting period or home-treatment instruction."
+    }
+  },
+  "corrections": [],
+  "unresolved": [
+    "No target audience or native-human comprehension study has occurred",
+    "The terms potty, dast, Anganwadi, ASHA and ANM may need audience-tested wording",
+    "Clinical currency of the 2025 source remains unresolved",
+    "A typed translation does not establish Hinglish ASR or spoken pronunciation",
+    "No active content, emergency detector or public medical release is approved"
+  ],
+  "recheck_due": "2026-11-08",
+  "recheck_basis": "Project-selected maintenance date aligned with English; review earlier for source or English wording changes and before activation"
+}

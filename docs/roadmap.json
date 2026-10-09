@@ -488,12 +488,18 @@
   },
   {
     "id": 54,
-    "title": "Review Hinglish cards",
-    "acceptance": "Native audience reviewer approves readability and meaning",
+    "title": "Review Hinglish card meaning",
+    "acceptance": "Record AI translation review against the exact English version and source scope; preserve qualifiers and disclose missing audience validation",
     "dependencies": [
       53
     ],
-    "status": "pending"
+    "status": "complete",
+    "requirement_change": {
+      "on": "2026-10-09",
+      "authority": "Direct user request for AI self-review and approval to resume",
+      "previous_acceptance": "Native audience reviewer approves readability and meaning",
+      "reason": "AI review is used for the development draft; it is not evidence of native-human or target-user approval."
+    }
   },
   {
     "id": 55,

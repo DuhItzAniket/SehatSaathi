@@ -87,6 +87,7 @@ def validate_review(draft: HealthDraft, path: Path, root: Path):
     require(pointer is not None, 'Missing AI review')
     review = read(root/'docs/sources/reviews/health'/f'{pointer.id}.json')
     require(review['id'] == pointer.id and review['method'] == pointer.method, 'Review identity mismatch')
+    require(pointer.method == ('ai_source_review' if draft.locale == 'en' else 'ai_translation_review'), 'Review method does not match language')
     require(review['reviewed_on'] == pointer.reviewed_on, 'Review date mismatch')
     require(date.fromisoformat(review['reviewed_on']) >= date.fromisoformat(draft.authored_on), 'Review predates draft')
     require(review['reviewer'] == {'name': 'Codex', 'type': 'ai', 'independent': False,
@@ -99,6 +100,8 @@ def validate_review(draft: HealthDraft, path: Path, root: Path):
     require(review['original_draft_sha256'] == sha256(original.read_bytes()).hexdigest(), 'Original draft changed')
     require(review['source_versions'] == draft.source_versions and review['inspection_sha256'] == draft.inspection_sha256, 'Review source mismatch')
     require(review['locale'] == draft.locale, 'Review language mismatch')
+    if draft.locale == 'hi-en':
+        require(draft.translation_of is not None and review['english_draft_sha256'] == draft.translation_of.sha256, 'Translation review English version mismatch')
     require(set(review['card_decisions']) == {c.id for c in draft.cards}, 'Incomplete card review')
     require(set(review['claim_decisions']) == {c.id for card in draft.cards for c in card.claims}, 'Incomplete claim review')
     for decision in [*review['card_decisions'].values(), *review['claim_decisions'].values()]:

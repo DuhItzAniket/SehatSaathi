@@ -26,6 +26,8 @@ Evidence: PDF page 21, printed page 17, contact bullet. This is general navigati
 
 ## Roman Hinglish drafts (phase 053)
 
+Update after phase 054: these translations completed an [AI meaning review](HINGLISH_HEALTH_REVIEW.md). Native-user understanding and speech quality remain unmeasured; no card was activated.
+
 - **Haath kab dhoyein?** Khana banane se pehle, bachche ko khilane se pehle, aur bachche ki potty saaf karne ke baad sabun se haath dhoyein.
 - **Bachche ke khane se pehle:** School ya Anganwadi mein bachchon ko khane se pehle sabun aur paani se haath dhone mein madad karein.
 - **Salah kisse lein?** Bachche ko dast hone par salah ke liye apni ASHA ya ANM health worker se baat karein.

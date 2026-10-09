@@ -124,3 +124,20 @@ def test_translation_rejects_evidence_or_value_drift(translated_packet, mutation
     write(path, draft)
     with pytest.raises(ValueError):
         validate_health_draft(path, root)
+
+
+def test_hinglish_review_binds_the_exact_english_version(translated_packet):
+    _, root = translated_packet
+    for name in ['drafts/health/health-hi-en-v2.json', 'reviews/health/health-hi-en-054.json']:
+        dest = root/'docs/sources'/name
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT/'docs/sources'/name, dest)
+    path = root/'docs/sources/drafts/health/health-hi-en-v2.json'
+    draft = validate_health_draft(path, root)
+    assert draft.review.method == 'ai_translation_review' and not draft.admitted
+    review_path = root/'docs/sources/reviews/health/health-hi-en-054.json'
+    review = json.loads(review_path.read_text())
+    review['english_draft_sha256'] = '0'*64
+    write(review_path, review)
+    with pytest.raises(ValueError, match='English version mismatch'):
+        validate_health_draft(path, root)
