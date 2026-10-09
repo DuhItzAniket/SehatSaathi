@@ -1,0 +1,77 @@
+{
+  "id": "emergency-policy-v1",
+  "version": 1,
+  "status": "inactive_draft",
+  "automatic_routing_enabled": false,
+  "packet_sha256": "8156d32c351bf1496e4d9a7b031def3558e4be944e7258731738fa71c5ced913",
+  "precedence": [
+    "scope_unavailable",
+    "input_unavailable",
+    "current_report",
+    "uncertain_report",
+    "denied_only",
+    "educational_only"
+  ],
+  "decisions": [
+    {
+      "id": "scope_unavailable",
+      "condition": "Jurisdiction or language lacks reviewed support.",
+      "action": "unavailable",
+      "constraint": "Do not infer location from interface language or substitute a country-specific number."
+    },
+    {
+      "id": "input_unavailable",
+      "condition": "No reliable interpretation exists, transcript is unconfirmed, or the input cannot be assigned to the remaining states.",
+      "action": "unavailable",
+      "constraint": "Keep manual help visible. Do not infer that no emergency exists."
+    },
+    {
+      "id": "current_report",
+      "condition": "At least one in-scope concern is reliably and consistently asserted as current for the speaker or another person.",
+      "action": "show_manual_help",
+      "constraint": "Do not diagnose, auto-dial, promise dispatch, or delay help to collect profile details."
+    },
+    {
+      "id": "uncertain_report",
+      "condition": "A relevant concern is uncertain, contradictory, historical without current resolution, or has unknown time or person.",
+      "action": "show_uncertainty",
+      "constraint": "State inability to assess and expose manual help. Do not equate past or uncertain with safe."
+    },
+    {
+      "id": "denied_only",
+      "condition": "Every reliably interpreted concern is explicitly denied and no current/uncertain concern remains.",
+      "action": "continue_limited_help",
+      "constraint": "No all-clear message. One denied symptom does not exclude an emergency."
+    },
+    {
+      "id": "educational_only",
+      "condition": "All reliably interpreted mentions are hypothetical/educational, without a current or uncertain report.",
+      "action": "continue_limited_help",
+      "constraint": "Do not infer that a real person is currently affected; do not give unreviewed procedures."
+    }
+  ],
+  "interpretation_constraints": [
+    "These are product-design decisions, not an algorithm specified by the official sources.",
+    "Inability expressions such as cannot breathe must not become symptom denials.",
+    "Negation stays with its concern and clause; one negative must not erase another current report.",
+    "Keep person and time attached to each mention; family-member reports matter.",
+    "Conflicts and unresolved wording must not be collapsed to a confident denial.",
+    "A resolved historical event still does not justify health reassurance; clinical temporal thresholds are not supplied.",
+    "Confirmed speech words may still be wrong; no ASR accuracy is established.",
+    "Missing pattern matches and unsupported synonyms are unavailable, never proof of safety.",
+    "Before applying action precedence, conflicting mentions about the same concern, person and time are marked uncertain. A separate reliable current report still takes priority."
+  ],
+  "excluded": [
+    "diagnosis",
+    "treatment or drug instructions",
+    "clinical colour triage",
+    "automatic calling or location transmission",
+    "runtime symptom parsing",
+    "source admission"
+  ],
+  "limits": [
+    "Clinical currentness and PDF reuse rights are unresolved.",
+    "No qualified clinical review, native-speaker study or measured text/voice detector exists.",
+    "Phase 060 admission is not satisfied by this development review."
+  ]
+}

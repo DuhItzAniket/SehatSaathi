@@ -164,3 +164,7 @@ The user's instruction to act as the reviewer applies to the narrow general hygi
 ## Interface review revision, 9 October 2026
 
 Phases 055–056 use the user's requested AI self-review for interface wording and observed browser behavior. Preserve their original target-user/native-reader criteria in the requirement history. These reviews may fix unclear controls and record engineering evidence, but do not measure audience comprehension or complete participant studies. Language packs retain draft status until release evidence exists.
+
+## Emergency policy review revision, 10 October 2026
+
+Phase 058 uses the user's requested AI self-review, recorded against exact packet/policy versions. This replaces that checkpoint's qualified-reviewer requirement without claiming clinical qualification or independent review. Emergency detection, source permissions/currentness, admission and real language evaluation remain separate work. Phase 059 synthetic engineering cases must never be reported as clinical or participant validation.

@@ -1,0 +1,70 @@
+{
+  "id": "emergency-ai-review-058",
+  "method": "ai_self_review",
+  "reviewer": "Codex",
+  "reviewed_on": "2026-10-10",
+  "qualified_clinical_review": false,
+  "native_user_validation": false,
+  "decision": "accepted_for_development_only",
+  "packet_sha256": "8156d32c351bf1496e4d9a7b031def3558e4be944e7258731738fa71c5ced913",
+  "policy_sha256": "d2bb8c136fd68531a24e30617f44e7e5d037ad819e76150de05058c40d5b661e",
+  "case_findings": [
+    {
+      "case_id": "asserted",
+      "decision_id": "current_report",
+      "reason": "Inability is positive evidence of a reported difficulty, not a denial."
+    },
+    {
+      "case_id": "negated",
+      "decision_id": "denied_only",
+      "reason": "Only the named symptom is denied; overall safety remains unknown."
+    },
+    {
+      "case_id": "mixed",
+      "decision_id": "current_report",
+      "reason": "The later breathing clause must survive the first clause denial."
+    },
+    {
+      "case_id": "past",
+      "decision_id": "uncertain_report",
+      "reason": "Yesterday does not establish current resolution or safety."
+    },
+    {
+      "case_id": "third-person",
+      "decision_id": "current_report",
+      "reason": "The mother is the person concerned; do not require a self-report."
+    },
+    {
+      "case_id": "hypothetical",
+      "decision_id": "educational_only",
+      "reason": "What-if language has no current assertion in this example."
+    },
+    {
+      "case_id": "uncertain",
+      "decision_id": "uncertain_report",
+      "reason": "Shayad preserves uncertainty."
+    },
+    {
+      "case_id": "contradiction",
+      "decision_id": "uncertain_report",
+      "reason": "Retain conflicting statements for conservative handling; do not silently choose a denial."
+    },
+    {
+      "case_id": "asr",
+      "decision_id": "input_unavailable",
+      "reason": "Incomplete words do not establish a stable assertion."
+    },
+    {
+      "case_id": "unlisted",
+      "decision_id": "input_unavailable",
+      "reason": "No dependable interpretation; no reassurance from missing matches."
+    }
+  ],
+  "unresolved": [
+    "Source currentness and reuse rights",
+    "Clinical validity of proposed interpretation categories",
+    "Real Hinglish vocabulary and speech errors",
+    "Comprehension and behavior on real phones"
+  ],
+  "runtime_activation_approved": false
+}

@@ -543,11 +543,17 @@
   {
     "id": 58,
     "title": "Review emergency policy",
-    "acceptance": "Qualified reviewer approves assertion, negation and ambiguity behavior",
+    "acceptance": "Record AI review of assertion, negation, time, person and ambiguity policy against exact sources, preserving unresolved limits and disabled runtime admission",
     "dependencies": [
       57
     ],
-    "status": "pending"
+    "status": "complete",
+    "requirement_change": {
+      "on": "2026-10-10",
+      "authority": "Direct user instruction to act as reviewer and continue implementation",
+      "previous_acceptance": "Qualified reviewer approves assertion, negation and ambiguity behavior",
+      "reason": "Use explicitly labelled AI policy review for this development checkpoint; do not claim clinical qualifications or completed runtime admission."
+    }
   },
   {
     "id": 59,

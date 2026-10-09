@@ -61,7 +61,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 055 | Review English interface text | Record AI review of English speak, stop, edit, send and clear controls with browser evidence and explicit audience-validation limits | 054 | complete |
 | 056 | Review Hinglish interface text | Record AI Hinglish wording and meaning review against English controls, with browser evidence and explicit native-audience validation limits | 055 | complete |
 | 057 | Prepare emergency source packet | Actual official guidance and uncertainty cases are assembled | 056 | complete |
-| 058 | Review emergency policy | Qualified reviewer approves assertion, negation and ambiguity behavior | 057 | pending |
+| 058 | Review emergency policy | Record AI review of assertion, negation, time, person and ambiguity policy against exact sources, preserving unresolved limits and disabled runtime admission | 057 | complete |
 | 059 | Write independent safety cases | Positive, negative, historical and mixed-language cases are labelled | 058 | pending |
 | 060 | Admit first real ruleset | All critical signed-off cases pass before capability is enabled | 059 | pending |
 | 061 | Admit first scheme rule | Complete rule AST, field evidence and boundary tests are approved | 060 | pending |

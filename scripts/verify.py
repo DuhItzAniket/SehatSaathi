@@ -11,6 +11,7 @@ steps=[
  [sys.executable,'scripts/validate_source_drafts.py'],
  [sys.executable,'scripts/validate_health_cards.py'],
  [sys.executable,'scripts/validate_emergency_packet.py'],
+ [sys.executable,'-m','scripts.validate_emergency_review'],
  [sys.executable,'scripts/export_openapi.py','--check'],
  [sys.executable,'-m','pytest','backend/tests'],
  [npm,'--prefix','frontend','run','api:types'],
