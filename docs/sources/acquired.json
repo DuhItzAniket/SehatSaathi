@@ -91,6 +91,25 @@
       ],
       "national_copy_url": "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/RMNCHA/CH/Schemes/IDCF/IDCF-2025/Guidance_Document_on-STOP_Diarrhoea_Campaign_2025.pdf",
       "national_copy_comparison": "Web retrieval reports 72 pages; local direct acquisition timed out. This 97-page compilation has its own digest; no byte-identity claim."
+    },
+    {
+      "id": "mohfw-emergency-odisha-copy",
+      "source_url": "https://nhmodisha.gov.in/wp-content/uploads/2024/02/Emergency-OGs-at-HWC.pdf",
+      "final_url": "https://nhmodisha.gov.in/wp-content/uploads/2024/02/Emergency-OGs-at-HWC.pdf",
+      "retrieved_at": "2026-10-09T21:41:52.584876+00:00",
+      "sha256": "7091a0da2b42db36389e343c1709eeb28c9d9b96395e1b5fb83f2d20e30f1329",
+      "bytes": 863167,
+      "content_type": "application/pdf",
+      "local_path": "data/raw/emergency/7091a0da2b42db36389e343c1709eeb28c9d9b96395e1b5fb83f2d20e30f1329.pdf",
+      "pages": 98,
+      "publisher": "Ministry of Health and Family Welfare, Government of India; hosted by NHM Odisha",
+      "document_title": "Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level",
+      "access_method": "HTTPS GET, Python urllib, certificate validation enabled",
+      "source_currentness": "unresolved; PDF metadata is March 2021, not an effective date",
+      "admission_status": "not_admitted",
+      "permission_evidence_id": null,
+      "effective_from": null,
+      "effective_until": null
     }
   ]
 }

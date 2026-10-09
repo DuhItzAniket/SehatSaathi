@@ -1,0 +1,173 @@
+{
+  "id": "emergency-source-packet-v1",
+  "version": 1,
+  "status": "inactive_draft",
+  "automatic_routing_enabled": false,
+  "sources": [
+    {
+      "id": "mha-erss",
+      "url": "https://www.mha.gov.in/en/commoncontent/emergency-response-support-system-erss",
+      "title": "Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "checked_on": "2026-10-10",
+      "method": "web_reader",
+      "sha256": null,
+      "artifact_id": null,
+      "pages": null,
+      "limits": "Full page read through web tool; no raw-byte digest. Page footer says 13 September 2024. No live dispatch test."
+    },
+    {
+      "id": "nhm-transport",
+      "url": "https://www.nhm.gov.in/index1.php?lang=1&level=2&lid=189&sublinkid=1217",
+      "title": "ERS/Patient Transport Service",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare",
+      "checked_on": "2026-10-10",
+      "method": "web_reader",
+      "sha256": null,
+      "artifact_id": null,
+      "pages": null,
+      "limits": "Full page read through web tool; direct local HTTPS fetch timed out. Footer says 7 October 2026; does not establish state-specific availability."
+    },
+    {
+      "id": "mohfw-emergency-odisha-copy",
+      "url": "https://nhmodisha.gov.in/wp-content/uploads/2024/02/Emergency-OGs-at-HWC.pdf",
+      "title": "Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level",
+      "publisher": "Ministry of Health and Family Welfare, Government of India; hosted by NHM Odisha",
+      "checked_on": "2026-10-10",
+      "method": "downloaded_pdf",
+      "sha256": "7091a0da2b42db36389e343c1709eeb28c9d9b96395e1b5fb83f2d20e30f1329",
+      "artifact_id": "mohfw-emergency-odisha-copy",
+      "pages": 98,
+      "limits": "Selected pages visually inspected. Reuse rights and clinical currentness remain unresolved. Source PDF and page renders are local-only; no full text or images redistributed."
+    }
+  ],
+  "passages": [
+    {
+      "id": "contact-112",
+      "source_id": "mha-erss",
+      "pdf_page": null,
+      "section": "Main ERSS description, paragraphs 1 and 3",
+      "summary": "112 is the nationwide emergency number; the system routes actionable incidents to services including health.",
+      "limits": "Contact navigation only; no promise of dispatch or response time."
+    },
+    {
+      "id": "transport-scope",
+      "source_id": "nhm-transport",
+      "pdf_page": null,
+      "section": "National Ambulance Service bullets 3-5",
+      "summary": "108 focuses on emergency response; 102 primarily covers patient transport for pregnant women and children.",
+      "limits": "Do not present both as interchangeable nationwide emergency numbers."
+    },
+    {
+      "id": "document-audience",
+      "source_id": "mohfw-emergency-odisha-copy",
+      "pdf_page": 11,
+      "section": "Printed page 5, audience and companion manuals",
+      "summary": "The document addresses programme managers and service providers and points to companion clinical training manuals.",
+      "limits": "Not a consumer diagnosis protocol."
+    },
+    {
+      "id": "priority-referral",
+      "source_id": "mohfw-emergency-odisha-copy",
+      "pdf_page": 18,
+      "section": "Printed page 12, shaded referral list",
+      "summary": "The list includes chest pain, breathing difficulty, impaired consciousness, uncontrolled bleeding and choking.",
+      "limits": "Retain the heading: referral follows possible initial care within service-provider capacity. This is a selected, non-exhaustive list."
+    },
+    {
+      "id": "triage-limit",
+      "source_id": "mohfw-emergency-odisha-copy",
+      "pdf_page": 19,
+      "section": "Printed page 13, early identification",
+      "summary": "The document notes that formal community triage may be constrained by available trained staff.",
+      "limits": "The app cannot assign a clinical triage colour."
+    },
+    {
+      "id": "seek-help",
+      "source_id": "mohfw-emergency-odisha-copy",
+      "pdf_page": 20,
+      "section": "Printed page 14, prompt stabilisation",
+      "summary": "The sequence calls for help and transport; subsequent procedures carry training qualifications.",
+      "limits": "Do not turn professional procedures into unreviewed public first-aid instructions."
+    }
+  ],
+  "uncertainty_cases": [
+    {
+      "id": "asserted",
+      "locale": "en",
+      "input": "I cannot breathe right now.",
+      "review_question": "How will inability be kept distinct from negation?",
+      "synthetic": true
+    },
+    {
+      "id": "negated",
+      "locale": "en",
+      "input": "I do not have chest pain.",
+      "review_question": "How will the parser avoid treating a denied symptom as an assertion?",
+      "synthetic": true
+    },
+    {
+      "id": "mixed",
+      "locale": "hi-en",
+      "input": "Seene mein dard nahi hai, par saans lene mein dikkat hai.",
+      "review_question": "Can negation stay within its clause?",
+      "synthetic": true
+    },
+    {
+      "id": "past",
+      "locale": "en",
+      "input": "I fainted yesterday.",
+      "review_question": "How will historical wording avoid becoming a claim that the person is safe now?",
+      "synthetic": true
+    },
+    {
+      "id": "third-person",
+      "locale": "hi-en",
+      "input": "Meri maa behosh hain.",
+      "review_question": "Is a family member preserved as the person concerned?",
+      "synthetic": true
+    },
+    {
+      "id": "hypothetical",
+      "locale": "en",
+      "input": "What if someone starts choking?",
+      "review_question": "How will an educational question differ from a current event?",
+      "synthetic": true
+    },
+    {
+      "id": "uncertain",
+      "locale": "hi-en",
+      "input": "Shayad saans ki dikkat hai.",
+      "review_question": "Does uncertainty remain explicit?",
+      "synthetic": true
+    },
+    {
+      "id": "contradiction",
+      "locale": "en",
+      "input": "No chest pain. Actually, my chest hurts now.",
+      "review_question": "Can a correction avoid being erased by an earlier denial?",
+      "synthetic": true
+    },
+    {
+      "id": "asr",
+      "locale": "hi-en",
+      "input": "Saans aa rahi ... nahi ...",
+      "review_question": "Can an incomplete transcript avoid a confident classification?",
+      "synthetic": true
+    },
+    {
+      "id": "unlisted",
+      "locale": "en",
+      "input": "Something is very wrong but I cannot describe it.",
+      "review_question": "How will an unsupported phrase avoid reassurance?",
+      "synthetic": true
+    }
+  ],
+  "unresolved": [
+    "Official guidance does not specify a natural-language interpretation algorithm.",
+    "Clinical currentness and reuse rights for this PDF remain unresolved.",
+    "No clinical qualification, target-user testing or speech-accuracy evidence.",
+    "112.gov.in home/about requests timed out; MHA page used for contact evidence.",
+    "Web-reader sources have no downloaded-byte digest."
+  ]
+}
