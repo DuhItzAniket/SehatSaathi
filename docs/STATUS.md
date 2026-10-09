@@ -1,9 +1,9 @@
 # Current project status
 
-Updated 9 October 2026. Latest checkpoint: **050 — selected health extraction inspected**. Phases 001–050, 065, 096, 111, 121 and 122 are complete (55 of 122). See [ROADMAP.md](ROADMAP.md) for the complete 122-phase ledger and Git history for synchronization.
+Updated 9 October 2026. Latest checkpoint: **051 — English health card drafts mapped to sources**. Phases 001–051, 065, 096, 111, 121 and 122 are complete (56 of 122). See [ROADMAP.md](ROADMAP.md) for the complete 122-phase ledger and Git history for synchronization.
 
 - The English/Hinglish assistant preview runs locally with the sphere, typing, Indian artwork, source details and explicit coverage limits.
-- The latest full local check passed 127 backend tests and 30 frontend tests, plus contract/type checks and build.
+- The latest full local check passed 136 backend tests and 30 frontend tests, plus contract/type checks and build.
 - GitHub verified the container build and read-only smoke test in phase 040.
 - Reviewed health content, scheme eligibility, automatic emergency assessment and cloud AI are still disabled. No live provider or real-phone study has been completed.
 - Phase **048 is complete as an AI source review**. [Findings](sources/JSY_AI_REVIEW.md) cover all 13 fields and eight payment rows. ASHA component details were corrected; nine fields remain unresolved. No source is admitted.
@@ -14,4 +14,4 @@ Read [FIRST_BUILD_REPORT.md](FIRST_BUILD_REPORT.md) for evidence and limitations
 
 The optional local CPU speech worker has passed actual synthetic English and silence checks plus 11 worker boundary tests. The local preview on port 5173 is explicitly running experimental English transcription with editable words and consent. Hinglish transcription and cloud speech remain unavailable; the default unconfigured app/container still has transcription disabled. See [LOCAL_SPEECH.md](LOCAL_SPEECH.md).
 
-The user approved resuming on 9 October. Phase 049 acquired a distinct 97-page DHS Kerala copy of the 2025 national STOP Diarrhoea guidance, with selected-text reuse evidence and verified bytes. No health content is active. Phase 050 compared selected passages and surrounding pages with the rendered PDF, identified missing chart extraction, and bounded three candidate topics. Next: phase 051, source-mapped English card drafts.
+The user approved resuming on 9 October. Phase 049 acquired a distinct 97-page DHS Kerala copy of the 2025 national STOP Diarrhoea guidance, with selected-text reuse evidence and verified bytes. No health content is active. Phase 050 compared selected passages and surrounding pages with the rendered PDF, identified missing chart extraction, and bounded three candidate topics. Phase 051 adds three inactive English hygiene/navigation cards with sentence-level evidence and an automated source-scope validator. Next: phase 052, transparently recorded AI card review under the user's instruction to self-review.

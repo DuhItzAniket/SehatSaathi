@@ -1,0 +1,62 @@
+"""Mutations of the real inactive packet check provenance and admission boundaries."""
+import json
+from pathlib import Path
+import shutil
+
+import pytest
+
+from scripts.validate_health_cards import ROOT, validate_health_draft
+
+
+@pytest.fixture
+def packet(tmp_path):
+    for name in ['acquired.json', 'permissions.json', 'health-extraction-review.json', 'drafts/health/health-en-v1.json']:
+        dest = tmp_path/'docs/sources'/name
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT/'docs/sources'/name, dest)
+    return tmp_path/'docs/sources/drafts/health/health-en-v1.json', tmp_path
+
+
+def write(path, content):
+    path.write_text(json.dumps(content), encoding='utf-8')
+
+
+def test_health_packet_is_source_mapped_and_inactive(packet):
+    path, root = packet
+    draft = validate_health_draft(path, root)
+    assert draft.locale == 'en' and not draft.admitted
+    assert json.loads((ROOT/'data/knowledge/manifest.json').read_text())['records'] == []
+
+
+@pytest.mark.parametrize('mutation', ['activate', 'unmapped', 'excluded', 'wrong_page', 'changed_source', 'duplicate', 'unknown_field'])
+def test_health_draft_rejects_broken_boundaries(packet, mutation):
+    path, root = packet
+    draft = json.loads(path.read_text())
+    claim = draft['cards'][0]['claims'][0]
+    if mutation == 'activate': draft['enabled_capabilities']['health_answers'] = True
+    if mutation == 'unmapped': claim['evidence'] = []
+    if mutation == 'excluded': claim['evidence'][0]['section_id'] = 'dehydration-chart'
+    if mutation == 'wrong_page': claim['evidence'][0]['pdf_page'] = 17
+    if mutation == 'changed_source': draft['source_versions'][next(iter(draft['source_versions']))] = '0'*64
+    if mutation == 'duplicate': draft['cards'].append(draft['cards'][0])
+    if mutation == 'unknown_field': claim['unmapped_advice'] = 'An unsupported extra instruction'
+    write(path, draft)
+    with pytest.raises(ValueError):
+        validate_health_draft(path, root)
+
+
+def test_changed_inspection_and_withdrawn_permission_fail(packet):
+    path, root = packet
+    permissions_path = root/'docs/sources/permissions.json'
+    permissions = json.loads(permissions_path.read_text())
+    artifact = next(a for p in permissions['policies'] for a in p['selected_artifacts'] if a['id'] == 'mohfw-stop-diarrhoea-2025-dhs-copy')
+    artifact['text_reuse_decision'] = 'restricted'
+    write(permissions_path, permissions)
+    with pytest.raises(ValueError, match='permission missing'):
+        validate_health_draft(path, root)
+    artifact['text_reuse_decision'] = 'permitted_with_attribution'
+    write(permissions_path, permissions)
+    inspection = root/'docs/sources/health-extraction-review.json'
+    inspection.write_text(inspection.read_text()+' ', encoding='utf-8')
+    with pytest.raises(ValueError, match='Inspection changed'):
+        validate_health_draft(path, root)
