@@ -54,9 +54,40 @@
           ],
           "source_review_record": "docs/sources/reviews/jsy-048.json",
           "review_note": "AI source review complete under the user revision; full rule currentness remains unresolved and content is not admitted."
+        },
+        {
+          "id": "mohfw-stop-diarrhoea-2025-dhs-copy",
+          "url": "https://dhs.kerala.gov.in/wp-content/uploads/2025/06/document-4-100.pdf",
+          "sha256": "23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a",
+          "text_reuse_decision": "permitted_with_attribution",
+          "basis": "The cover identifies MoHFW, Government of India. NHM publishes the same titled national guidance; its attribution policy is the basis for selected government-authored prose. This 97-page DHS Kerala compilation is a distinct artifact, not asserted byte-identical to the 72-page NHM file. No separate third-party rights notice was found in the extracted guideline text; cover and selected key-message page were visually inspected.",
+          "scope": {
+            "permitted": "Attributed government-authored prose in sections 7.1.2, 7.1.3 and the key messages on PDF pages 14 and 21 only",
+            "excluded": [
+              "Logos, artwork, screenshots and signatures",
+              "Appendices and appended statistics, including PDF pages 73-97",
+              "Professional treatment tables and dosage instructions",
+              "Other pages pending their own scope review"
+            ]
+          },
+          "shipping_status": "not_admitted",
+          "unresolved": [
+            "Clinical currentness of the 2025 document",
+            "Any 2026 replacement guidance",
+            "Full byte comparison with the inaccessible NHM-hosted PDF",
+            "Source-mapped card drafting and AI review"
+          ]
         }
       ],
-      "decision_type": "engineering source inspection, not independent legal or clinical sign-off"
+      "decision_type": "engineering source inspection, not independent legal or clinical sign-off",
+      "rechecks": [
+        {
+          "on": "2026-10-09",
+          "url": "https://nhm.gov.in/index4.php?lang=1&level=0&lid=13&linkid=8",
+          "method": "Web text retrieval; compared permission paragraph with the hash-verified 4 October local snapshot",
+          "result": "Same attribution, non-misleading-use and third-party exclusion terms observed; direct local refresh timed out, so the original snapshot is retained."
+        }
+      ]
     }
   ]
 }

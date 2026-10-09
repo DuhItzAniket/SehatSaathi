@@ -1,6 +1,6 @@
 # Current project status
 
-Updated 4 October 2026. Latest checkpoint: **048 — JSY AI source review**, completed under the user-revised criterion. Phases 001–048, 065, 096, 111, 121 and 122 are complete (53 of 122). See [ROADMAP.md](ROADMAP.md) for the complete 122-phase ledger and Git history for synchronization.
+Updated 9 October 2026. Latest checkpoint: **049 — first permitted health document acquired**. Phases 001–049, 065, 096, 111, 121 and 122 are complete (54 of 122). See [ROADMAP.md](ROADMAP.md) for the complete 122-phase ledger and Git history for synchronization.
 
 - The English/Hinglish assistant preview runs locally with the sphere, typing, Indian artwork, source details and explicit coverage limits.
 - The latest full local check passed 127 backend tests and 30 frontend tests, plus contract/type checks and build.
@@ -14,4 +14,4 @@ Read [FIRST_BUILD_REPORT.md](FIRST_BUILD_REPORT.md) for evidence and limitations
 
 The optional local CPU speech worker has passed actual synthetic English and silence checks plus 11 worker boundary tests. The local preview on port 5173 is explicitly running experimental English transcription with editable words and consent. Hinglish transcription and cloud speech remain unavailable; the default unconfigured app/container still has transcription disabled. See [LOCAL_SPEECH.md](LOCAL_SPEECH.md).
 
-The user explicitly requested a stop after phase 048. Wait for their approval before starting phase 049 or any other phase. The next sequential checkpoint is 049, acquisition of a permitted health source; it has not been started.
+The user approved resuming on 9 October. Phase 049 acquired a distinct 97-page DHS Kerala copy of the 2025 national STOP Diarrhoea guidance, with selected-text reuse evidence and verified bytes. No health content is active. The next sequential checkpoint is 050: inspect the selected extraction and preserve all important qualifiers.

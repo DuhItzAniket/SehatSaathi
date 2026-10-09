@@ -61,6 +61,36 @@
       "document_title": "Janani Suraksha Yojana",
       "effective_from": null,
       "effective_until": null
+    },
+    {
+      "id": "mohfw-stop-diarrhoea-2025-dhs-copy",
+      "source_url": "https://dhs.kerala.gov.in/wp-content/uploads/2025/06/document-4-100.pdf",
+      "final_url": "https://dhs.kerala.gov.in/wp-content/uploads/2025/06/document-4-100.pdf",
+      "retrieved_at": "2026-10-09T13:51:32.147686+00:00",
+      "bytes": 2735347,
+      "sha256": "23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a",
+      "content_type": "application/pdf",
+      "access_method": "HTTPS GET, Python urllib, certificate validation enabled",
+      "local_path": "data/raw/sources/23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a.pdf",
+      "permission_evidence_id": "nhm-copyright-2026-10-04",
+      "source_currentness": "2025_campaign_document_current_clinical_status_unresolved",
+      "admission_status": "not_admitted",
+      "pages": 97,
+      "publisher": "Government of India, Ministry of Health and Family Welfare",
+      "hosting_authority": "Directorate of Health Services, Government of Kerala",
+      "document_title": "STOP Diarrhoea 2025 Campaign: Operational Guidelines (DHS Kerala compilation with statistical appendices)",
+      "printed_edition": "2025",
+      "pdf_creation_metadata": null,
+      "pdf_modification_metadata": "2025-06-06T12:15:31Z; iLovePDF producer; not a policy effective date",
+      "effective_from": null,
+      "effective_until": null,
+      "attribution_required": true,
+      "selected_pdf_pages": [
+        14,
+        21
+      ],
+      "national_copy_url": "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/RMNCHA/CH/Schemes/IDCF/IDCF-2025/Guidance_Document_on-STOP_Diarrhoea_Campaign_2025.pdf",
+      "national_copy_comparison": "Web retrieval reports 72 pages; local direct acquisition timed out. This 97-page compilation has its own digest; no byte-identity claim."
     }
   ]
 }

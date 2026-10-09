@@ -4,6 +4,8 @@ This inventory transcribes candidate sources from pages 26-28 of the supplied pl
 
 ## Acquisition order
 
+Update, 9 October 2026: the parent FAQ remains held for third-party rights. The first health source is now the [scoped STOP Diarrhoea guidance](HEALTH_ACQUISITION.md), acquired through its official DHS Kerala copy. The original ordering below records the initial choice.
+
 Start with the NHM JSY guideline and an English parent-facing immunisation document. The official indices were opened on 4 October 2026; the next phase must resolve exact files and permission applicability. The JSY landing page is also needed for comparison with older guideline conditions. The JSSK catalogue timed out; no contents were inferred.
 
 ## Candidates

@@ -52,7 +52,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 046 | Inspect scheme extraction | Compare tables, exceptions and footnotes with the original | 045 | complete |
 | 047 | Draft first scheme record | All proposed fields map to source sections; unknowns remain null | 046 | complete |
 | 048 | Review first scheme record | AI source review records supported fields, corrections, currentness limits and exact draft digest; unresolved claims stay explicit | 047 | complete |
-| 049 | Acquire first permitted health document | Store provenance and permitted-use evidence | 048 | pending |
+| 049 | Acquire first permitted health document | Store provenance and permitted-use evidence | 048 | complete |
 | 050 | Inspect health extraction | Confirm reading order and medically significant qualifiers | 049 | pending |
 | 051 | Draft English health cards | Plain-language drafts have complete claim-to-source mapping | 050 | pending |
 | 052 | Obtain qualified health review | Named qualified reviewer signs each active card version | 051 | pending |

@@ -152,3 +152,7 @@ The user confirmed that no independent content reviewers are available and asked
 ## Phase 048 review revision, 4 October 2026
 
 The user's later instruction replaces the independent-human-review requirement for the JSY source review with a documented AI source review. Codex records its own identity, method, field decisions, source conflicts, source currency limits and exact content digest. The result does not claim independence or clinical qualification. This revision takes precedence over the earlier independent-review wording for phase 048. It does not mark later human studies or implementation phases complete. The requested stopping point is immediately after committing and pushing phase 048, pending the user's approval to continue.
+
+## Resumption, 9 October 2026
+
+The user approved proceeding from phase 049. The earlier stop after phase 048 is satisfied. Health-source work starts with scoped government-authored prevention and health-worker navigation text in the 2025 STOP Diarrhoea guidance. The parent immunisation FAQ remains held for unresolved rights. Each later source/card checkpoint keeps its own evidence and commit.

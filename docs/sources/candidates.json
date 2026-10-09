@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-10-04",
+  "updated_on": "2026-10-09",
   "records": [
     {
       "id": "nhm-jsy",
@@ -158,20 +158,20 @@
       "catalogue_url": "https://www.nhm.gov.in/index4.php?lang=1&level=0&lid=839&linkid=540",
       "origin": "supplied plan pp. 26-28",
       "intended_use": "Candidate patient information; English/Hindi before Kannada",
-      "specific_unresolved": "Exact leaflet/poster bytes, medical currency, logos/third-party rights and dosing exclusions",
+      "specific_unresolved": "2025 campaign guidance acquired through official DHS Kerala copy. Currentness, later guidance and card review remain open; statistics, treatment tables and third-party visuals excluded.",
       "unresolved_fields": [
-        "exact_document_or_revision",
-        "retrieved_bytes_and_sha256",
-        "source_version_and_effective_dates",
-        "applicable_reuse_evidence",
-        "scope_and_language_review"
+        "clinical_currency_and_replacements",
+        "card_source_mapping",
+        "ai_content_review",
+        "language_review"
       ],
-      "priority": "later-candidate",
-      "acquisition_status": "index_inspected_only",
-      "permission_status": "unresolved",
-      "source_sha256": null,
+      "priority": "first-health-source-packet",
+      "acquisition_status": "exact_pdf_acquired_unadmitted",
+      "permission_status": "attributed_selected_government_text_only",
+      "source_sha256": "23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a",
       "reviewer_id": null,
-      "catalogue_checked_on": "2026-10-04"
+      "catalogue_checked_on": "2026-10-09",
+      "specific_document": "mohfw-stop-diarrhoea-2025-dhs-copy"
     },
     {
       "id": "nhm-immunisation",

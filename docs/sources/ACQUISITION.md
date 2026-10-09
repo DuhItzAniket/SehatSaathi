@@ -1,5 +1,7 @@
 # Acquired source register
 
+Phase 049 adds the [first health-source acquisition](HEALTH_ACQUISITION.md): a distinct DHS Kerala compilation of the 2025 MoHFW STOP Diarrhoea guidance. Exact bytes and scoped reuse evidence are recorded separately from the JSY sources below.
+
 The first scheme artifact is the official 28-page JSY features/FAQ PDF. [acquired.json](acquired.json) records its exact URL, final URL, UTC retrieval time, 517,508-byte size, SHA-256, access method, local path and permission evidence. The printed edition and official effective dates are unknown. Its 2012 PDF creation metadata must not be treated as an effective date.
 
 Original bytes are stored locally under ignored `data/raw/sources`, named by their checksum. They are not bundled into the web app or pushed to GitHub. For reproducible acquisition from the repository root:
