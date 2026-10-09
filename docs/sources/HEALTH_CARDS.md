@@ -2,6 +2,8 @@
 
 Version 1, 9 October 2026. Written by Codex (AI). These drafts are inactive and have not yet completed the card review. They cover general hygiene and health-worker navigation; they are not a treatment library.
 
+Update after phase 052: the English wording completed an [explicit AI source review](HEALTH_AI_REVIEW.md). The original version remains unchanged for traceability. No card was activated.
+
 ## English drafts
 
 ### When should I wash my hands?

@@ -41,15 +41,21 @@ class Capabilities(Strict):
     treatment_advice: Literal[False]
 
 
+class ReviewPointer(Strict):
+    id: str = Field(pattern=r'^[a-z][a-z0-9-]+$')
+    method: Literal['ai_source_review', 'ai_translation_review']
+    reviewed_on: str
+
+
 class HealthDraft(Strict):
-    schema_version: Literal[1]
+    schema_version: Literal[1, 2]
     id: str = Field(pattern=r'^[a-z][a-z0-9-]+$')
     kind: Literal['health_card_drafts']
     locale: Literal['en', 'hi-en']
     authored_by: Literal['Codex (AI)']
     authored_on: str
-    status: Literal['draft']
-    review: None
+    status: Literal['draft', 'ai_reviewed']
+    review: ReviewPointer | None
     admitted: Literal[False]
     enabled_capabilities: Capabilities
     source_versions: dict[str, str] = Field(min_length=1)
@@ -68,9 +74,37 @@ def read(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
 
+def validate_review(draft: HealthDraft, path: Path, root: Path):
+    pointer = draft.review
+    require(pointer is not None, 'Missing AI review')
+    review = read(root/'docs/sources/reviews/health'/f'{pointer.id}.json')
+    require(review['id'] == pointer.id and review['method'] == pointer.method, 'Review identity mismatch')
+    require(review['reviewed_on'] == pointer.reviewed_on, 'Review date mismatch')
+    require(date.fromisoformat(review['reviewed_on']) >= date.fromisoformat(draft.authored_on), 'Review predates draft')
+    require(review['reviewer'] == {'name': 'Codex', 'type': 'ai', 'independent': False,
+                                 'qualified_clinician': False, 'human_reviewer': None}, 'Review must disclose AI authorship')
+    require(review['admission_authorized'] is False and review['clinical_approval'] is False, 'Review cannot activate content')
+    require(review['reviewed_draft'] == path.relative_to(root).as_posix(), 'Reviewed path mismatch')
+    require(review['reviewed_draft_sha256'] == sha256(path.read_bytes()).hexdigest(), 'Reviewed draft changed')
+    original = (root/review['original_draft']).resolve()
+    require(original.is_relative_to((root/'docs/sources/drafts/health').resolve()) and original != path.resolve(), 'Invalid original draft path')
+    require(review['original_draft_sha256'] == sha256(original.read_bytes()).hexdigest(), 'Original draft changed')
+    require(review['source_versions'] == draft.source_versions and review['inspection_sha256'] == draft.inspection_sha256, 'Review source mismatch')
+    require(review['locale'] == draft.locale, 'Review language mismatch')
+    require(set(review['card_decisions']) == {c.id for c in draft.cards}, 'Incomplete card review')
+    require(set(review['claim_decisions']) == {c.id for card in draft.cards for c in card.claims}, 'Incomplete claim review')
+    for decision in [*review['card_decisions'].values(), *review['claim_decisions'].values()]:
+        require(decision['decision'] == 'source_supported_with_limits' and decision['reason'].strip(), 'Missing review finding')
+    require(review['unresolved'] and all(x.strip() for x in review['unresolved']), 'Missing review limits')
+
+
 def validate_health_draft(path: Path, root: Path = ROOT) -> HealthDraft:
     draft = HealthDraft.model_validate(read(path))
     date.fromisoformat(draft.authored_on)
+    if draft.schema_version == 1:
+        require(draft.status == 'draft' and draft.review is None, 'Draft cannot imply review')
+    else:
+        require(draft.status == 'ai_reviewed' and draft.review is not None, 'Missing AI review status')
     require(draft.attribution.strip(), 'Missing attribution')
     artifacts = {a['id']: a for a in read(root/'docs/sources/acquired.json')['artifacts']}
     permissions = [a for p in read(root/'docs/sources/permissions.json')['policies'] for a in p['selected_artifacts']]
@@ -98,6 +132,8 @@ def validate_health_draft(path: Path, root: Path = ROOT) -> HealthDraft:
                 require(ref.section_id in sections, 'Section outside inspected scope')
                 require(ref.pdf_page == sections[ref.section_id]['pdf_page'], 'Section page mismatch')
                 require(ref.pdf_page <= artifacts[ref.source_id]['pages'], 'Source page outside document')
+    if draft.schema_version == 2:
+        validate_review(draft, path, root)
     return draft
 
 

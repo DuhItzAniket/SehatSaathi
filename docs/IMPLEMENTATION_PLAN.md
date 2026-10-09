@@ -156,3 +156,7 @@ The user's later instruction replaces the independent-human-review requirement f
 ## Resumption, 9 October 2026
 
 The user approved proceeding from phase 049. The earlier stop after phase 048 is satisfied. Health-source work starts with scoped government-authored prevention and health-worker navigation text in the 2025 STOP Diarrhoea guidance. The parent immunisation FAQ remains held for unresolved rights. Each later source/card checkpoint keeps its own evidence and commit.
+
+## Scoped card review revision, 9 October 2026
+
+The user's instruction to act as the reviewer applies to the narrow general hygiene/navigation cards as well as the earlier scheme draft. Phase 052 records an AI source and wording review; phase 054 will record an AI translation review. Original human-review criteria remain in the requirement-change history. These checkpoints cannot be described as qualified clinical review or native-user validation, and they do not activate clinical answers or mark human studies complete. The production admission policy remains unchanged.

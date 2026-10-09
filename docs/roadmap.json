@@ -464,12 +464,18 @@
   },
   {
     "id": 52,
-    "title": "Obtain qualified health review",
-    "acceptance": "Named qualified reviewer signs each active card version",
+    "title": "Review English health card sources",
+    "acceptance": "Document AI source and wording review of each scoped card version with exact digests and unresolved limits; do not claim human clinical qualification",
     "dependencies": [
       51
     ],
-    "status": "pending"
+    "status": "complete",
+    "requirement_change": {
+      "on": "2026-10-09",
+      "authority": "Direct user instruction to self-review (4 October), reaffirmed by resumption (9 October)",
+      "previous_acceptance": "Named qualified reviewer signs each active card version",
+      "reason": "The project uses explicit AI review for these general hygiene/navigation drafts. No active clinical card or human sign-off is claimed."
+    }
   },
   {
     "id": 53,

@@ -1,0 +1,67 @@
+{
+  "id": "health-en-052",
+  "method": "ai_source_review",
+  "locale": "en",
+  "reviewed_on": "2026-10-09",
+  "authorization": "User instruction on 4 October to self-review instead of requiring an independent reviewer; approval to resume on 9 October. Scope here is three general hygiene/navigation cards, not clinical certification.",
+  "reviewer": {
+    "name": "Codex",
+    "type": "ai",
+    "independent": false,
+    "qualified_clinician": false,
+    "human_reviewer": null
+  },
+  "original_draft": "docs/sources/drafts/health/health-en-v1.json",
+  "original_draft_sha256": "c954b51362567c8f610bd4d0721933b32eb819cb1828dcc1823cd83cbbe524d9",
+  "reviewed_draft": "docs/sources/drafts/health/health-en-v2.json",
+  "reviewed_draft_sha256": "c5ffae29ad615b2bce811c7952c1ec0d7704b7cd9a722ebcc6539f8ccc9bca76",
+  "source_versions": {
+    "mohfw-stop-diarrhoea-2025-dhs-copy": "23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a"
+  },
+  "inspection_sha256": "69ff2b6d25713c4147755a8ea4333babae154fbcf328d48b1d942c1b0e3d1399",
+  "admission_authorized": false,
+  "clinical_approval": false,
+  "method_details": [
+    "Read each claim against rendered PDF pages 14 and 21 and the saved page extraction",
+    "Check title, audience and limits together with the displayed sentence",
+    "Check before/after wording, soap/water, child/caregiver setting and health-worker alternatives",
+    "Check for unsupported doses, timing, diagnosis, guarantees, availability or urgency routing; none introduced"
+  ],
+  "card_decisions": {
+    "caregiver-handwashing": {
+      "decision": "source_supported_with_limits",
+      "reason": "The question title matches the three hygiene occasions; caregiver audience and the prevention-only limit are explicit. Poo is a plain-language substitution for stool; real-user comprehension is not measured."
+    },
+    "child-handwashing": {
+      "decision": "source_supported_with_limits",
+      "reason": "The school/Anganwadi audience, soap and water, and before-eating timing are preserved. Help children is an accessible adaptation of teaching children, not a new treatment claim."
+    },
+    "ask-health-worker": {
+      "decision": "source_supported_with_limits",
+      "reason": "The card remains childhood-diarrhoea navigation. It names ASHA and ANM as health workers without claiming availability, a booking, a treatment plan or permission to wait."
+    }
+  },
+  "claim_decisions": {
+    "caregiver-wash-times": {
+      "decision": "source_supported_with_limits",
+      "reason": "Matches the caregiver handwashing bullet on PDF 21; retains soap, before food preparation, before feeding and after stool cleaning, with no cure claim."
+    },
+    "child-wash-before-meals": {
+      "decision": "source_supported_with_limits",
+      "reason": "Matches PDF 14 section 7.1.3(iv): children, school/Anganwadi setting, water and soap, before meals. No uninspected poster steps or duration added."
+    },
+    "ask-asha-anm": {
+      "decision": "source_supported_with_limits",
+      "reason": "Matches the standalone ASHA-or-ANM contact bullet on PDF 21. Not interpreted as an emergency rule or personal clinical recommendation."
+    }
+  },
+  "corrections": [],
+  "unresolved": [
+    "Clinical currentness of the 2025 source and comparison with 2026 guidance",
+    "Real-user understanding of poo, diarrhoea, ASHA and ANM",
+    "Any runtime routing must keep these general topics separate from symptoms and urgent assessment",
+    "No clinical qualification, independent review or public release claim"
+  ],
+  "recheck_due": "2026-11-08",
+  "recheck_basis": "Project-chosen 30-day source check, earlier if evidence changes and before activation; not an official medical expiry date"
+}

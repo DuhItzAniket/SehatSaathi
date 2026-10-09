@@ -60,3 +60,38 @@ def test_changed_inspection_and_withdrawn_permission_fail(packet):
     inspection.write_text(inspection.read_text()+' ', encoding='utf-8')
     with pytest.raises(ValueError, match='Inspection changed'):
         validate_health_draft(path, root)
+
+
+@pytest.fixture
+def reviewed_packet(packet):
+    _, root = packet
+    for name in ['drafts/health/health-en-v2.json', 'reviews/health/health-en-052.json']:
+        dest = root/'docs/sources'/name
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT/'docs/sources'/name, dest)
+    return root/'docs/sources/drafts/health/health-en-v2.json', root/'docs/sources/reviews/health/health-en-052.json', root
+
+
+def test_reviewed_packet_stays_inactive(reviewed_packet):
+    path, _, root = reviewed_packet
+    draft = validate_health_draft(path, root)
+    assert draft.status == 'ai_reviewed' and not draft.admitted
+
+
+@pytest.mark.parametrize('mutation', ['text_changed', 'claim_missing', 'clinical', 'independent', 'original_changed'])
+def test_review_cannot_survive_changes_or_claim_human_approval(reviewed_packet, mutation):
+    path, review_path, root = reviewed_packet
+    review = json.loads(review_path.read_text())
+    if mutation == 'text_changed':
+        draft = json.loads(path.read_text())
+        draft['cards'][0]['claims'][0]['text'] = 'Changed after review'
+        write(path, draft)
+    if mutation == 'claim_missing': review['claim_decisions'].pop(next(iter(review['claim_decisions'])))
+    if mutation == 'clinical': review['clinical_approval'] = True
+    if mutation == 'independent': review['reviewer']['independent'] = True
+    if mutation == 'original_changed':
+        original = root/review['original_draft']
+        original.write_text(original.read_text()+' ', encoding='utf-8')
+    write(review_path, review)
+    with pytest.raises(ValueError):
+        validate_health_draft(path, root)
