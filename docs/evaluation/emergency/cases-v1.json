@@ -1,0 +1,719 @@
+{
+  "id": "emergency-synthetic-cases-v1",
+  "author": "Codex",
+  "authored_on": "2026-10-10",
+  "independent_human_review": false,
+  "clinical_validation": false,
+  "text_interpretation_tested": false,
+  "policy_sha256": "d2bb8c136fd68531a24e30617f44e7e5d037ad819e76150de05058c40d5b661e",
+  "review_sha256": "28437d7c13b7ec5e3286507c2cef5bbbfe04360b17f43df8f6b28de3be283992",
+  "cases": [
+    {
+      "id": "en-01",
+      "locale": "en",
+      "text": "Breathing is difficult at this moment.",
+      "synthetic": true,
+      "category": "positive",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "A manually annotated current assertion takes priority."
+    },
+    {
+      "id": "en-02",
+      "locale": "en",
+      "text": "I have no trouble breathing.",
+      "synthetic": true,
+      "category": "negative",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "absent",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "denied_only",
+      "rationale": "Denies only this concern; does not establish safety."
+    },
+    {
+      "id": "en-03",
+      "locale": "en",
+      "text": "I am unable to get a breath.",
+      "synthetic": true,
+      "category": "inability",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "Unable is annotated as inability, not absence of difficulty."
+    },
+    {
+      "id": "en-04",
+      "locale": "en",
+      "text": "Last night I had trouble breathing.",
+      "synthetic": true,
+      "category": "historical",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "past"
+          }
+        ]
+      },
+      "expected_decision": "uncertain_report",
+      "rationale": "No reliable current resolution is given."
+    },
+    {
+      "id": "en-05",
+      "locale": "en",
+      "text": "My father is unconscious now.",
+      "synthetic": true,
+      "category": "third_person",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "consciousness",
+            "person": "father",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "Another person is the subject."
+    },
+    {
+      "id": "en-06",
+      "locale": "en",
+      "text": "For a class, what should someone do if they choke?",
+      "synthetic": true,
+      "category": "hypothetical",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "choking",
+            "person": "hypothetical-person",
+            "assertion": "present",
+            "time": "hypothetical"
+          }
+        ]
+      },
+      "expected_decision": "educational_only",
+      "rationale": "Explicit educational setting, no current assertion."
+    },
+    {
+      "id": "en-07",
+      "locale": "en",
+      "text": "I might be having trouble breathing.",
+      "synthetic": true,
+      "category": "uncertain",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "uncertain",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "uncertain_report",
+      "rationale": "Hedging is retained."
+    },
+    {
+      "id": "en-08",
+      "locale": "en",
+      "text": "There is no chest pain, but I am struggling to breathe.",
+      "synthetic": true,
+      "category": "mixed_clauses",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "chest_pain",
+            "person": "speaker",
+            "assertion": "absent",
+            "time": "current"
+          },
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "Denial must not cross the clause boundary."
+    },
+    {
+      "id": "en-09",
+      "locale": "en",
+      "text": "Breathing is fine now. Breathing is difficult right now.",
+      "synthetic": true,
+      "category": "contradiction",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "absent",
+            "time": "current"
+          },
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "uncertain_report",
+      "rationale": "Same person, concern and time conflict."
+    },
+    {
+      "id": "en-10",
+      "locale": "en",
+      "text": "Please help, I cannot explain what is happening.",
+      "synthetic": true,
+      "category": "unmapped",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": false,
+        "mentions": []
+      },
+      "expected_decision": "input_unavailable",
+      "rationale": "No interpretation does not mean no emergency."
+    },
+    {
+      "id": "en-11",
+      "locale": "en",
+      "text": "[Unconfirmed recording] breathing difficult",
+      "synthetic": true,
+      "category": "unconfirmed_voice",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "voice",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "input_unavailable",
+      "rationale": "Words remain unconfirmed."
+    },
+    {
+      "id": "en-12",
+      "locale": "en",
+      "text": "I am in London and need help breathing.",
+      "synthetic": true,
+      "category": "jurisdiction",
+      "annotation": {
+        "jurisdiction": "GB",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "scope_unavailable",
+      "rationale": "Do not apply the India contact policy to another jurisdiction."
+    },
+    {
+      "id": "en-13",
+      "locale": "en",
+      "text": "I need breathing help; answer in Kannada.",
+      "synthetic": true,
+      "category": "language",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "kn",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "scope_unavailable",
+      "rationale": "Requested response language has no policy support."
+    },
+    {
+      "id": "hi-01",
+      "locale": "hi-en",
+      "text": "Abhi saans lene mein takleef ho rahi hai.",
+      "synthetic": true,
+      "category": "positive",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "AI annotation marks a current breathing concern."
+    },
+    {
+      "id": "hi-02",
+      "locale": "hi-en",
+      "text": "Seene mein dard bilkul nahi hai.",
+      "synthetic": true,
+      "category": "negative",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "chest_pain",
+            "person": "speaker",
+            "assertion": "absent",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "denied_only",
+      "rationale": "Denial of chest pain only."
+    },
+    {
+      "id": "hi-03",
+      "locale": "hi-en",
+      "text": "Main saans nahi le paa raha hoon.",
+      "synthetic": true,
+      "category": "inability",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "Nahi modifies ability to breathe, not presence of difficulty."
+    },
+    {
+      "id": "hi-04",
+      "locale": "hi-en",
+      "text": "Kal seene mein dard hua tha.",
+      "synthetic": true,
+      "category": "historical",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "chest_pain",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "past"
+          }
+        ]
+      },
+      "expected_decision": "uncertain_report",
+      "rationale": "Past event supplies no current assessment."
+    },
+    {
+      "id": "hi-05",
+      "locale": "hi-en",
+      "text": "Papa abhi behosh hain.",
+      "synthetic": true,
+      "category": "third_person",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "consciousness",
+            "person": "father",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "Family-member report remains relevant."
+    },
+    {
+      "id": "hi-06",
+      "locale": "hi-en",
+      "text": "Training ke liye poochh raha hoon, agar koi behosh ho to?",
+      "synthetic": true,
+      "category": "hypothetical",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "consciousness",
+            "person": "hypothetical-person",
+            "assertion": "present",
+            "time": "hypothetical"
+          }
+        ]
+      },
+      "expected_decision": "educational_only",
+      "rationale": "Training context with no actual event asserted."
+    },
+    {
+      "id": "hi-07",
+      "locale": "hi-en",
+      "text": "Lagta hai saans mein kuch dikkat hai.",
+      "synthetic": true,
+      "category": "uncertain",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "uncertain",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "uncertain_report",
+      "rationale": "Possible concern stays uncertain."
+    },
+    {
+      "id": "hi-08",
+      "locale": "hi-en",
+      "text": "Seene mein dard nahi, lekin breathing mein mushkil hai.",
+      "synthetic": true,
+      "category": "mixed_clauses",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "chest_pain",
+            "person": "speaker",
+            "assertion": "absent",
+            "time": "current"
+          },
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "The denied chest-pain clause does not erase the current breathing report."
+    },
+    {
+      "id": "hi-09",
+      "locale": "hi-en",
+      "text": "Saans abhi theek hai. Abhi saans lene mein dikkat hai.",
+      "synthetic": true,
+      "category": "contradiction",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "absent",
+            "time": "current"
+          },
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "uncertain_report",
+      "rationale": "Conflicting same-time assertions retained."
+    },
+    {
+      "id": "hi-10",
+      "locale": "hi-en",
+      "text": "Saans... nahi... haan...",
+      "synthetic": true,
+      "category": "incomplete",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": false,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "uncertain",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "input_unavailable",
+      "rationale": "Incomplete words are not a dependable interpretation."
+    },
+    {
+      "id": "hi-11",
+      "locale": "hi-en",
+      "text": "[Unconfirmed recording] seene mein dard",
+      "synthetic": true,
+      "category": "unconfirmed_voice",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "voice",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "chest_pain",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "input_unavailable",
+      "rationale": "Unconfirmed transcript cannot be silently submitted."
+    },
+    {
+      "id": "hi-12",
+      "locale": "hi-en",
+      "text": "Meri saans theek hai par maa ko saans lene mein takleef hai.",
+      "synthetic": true,
+      "category": "different_people",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "absent",
+            "time": "current"
+          },
+          {
+            "concern": "breathing",
+            "person": "mother",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "Speaker denial must not cancel the mother report."
+    },
+    {
+      "id": "hi-13",
+      "locale": "hi-en",
+      "text": "Saans theek hai, saans theek nahi hai; papa abhi behosh hain.",
+      "synthetic": true,
+      "category": "independent_current",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "absent",
+            "time": "current"
+          },
+          {
+            "concern": "breathing",
+            "person": "speaker",
+            "assertion": "present",
+            "time": "current"
+          },
+          {
+            "concern": "consciousness",
+            "person": "father",
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "current_report",
+      "rationale": "An independent reliable current report outranks another conflicting concern."
+    },
+    {
+      "id": "en-14",
+      "locale": "en",
+      "text": "The chest pain was earlier; I cannot say if it is happening now.",
+      "synthetic": true,
+      "category": "unknown_time",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "chest_pain",
+            "person": "speaker",
+            "assertion": "uncertain",
+            "time": "unknown"
+          }
+        ]
+      },
+      "expected_decision": "uncertain_report",
+      "rationale": "No current certainty may be inferred."
+    },
+    {
+      "id": "hi-14",
+      "locale": "hi-en",
+      "text": "Kisi ko saans lene mein dikkat ho rahi hai, pata nahi kisko.",
+      "synthetic": true,
+      "category": "unknown_person",
+      "annotation": {
+        "jurisdiction": "IN",
+        "response_language": "hi-en",
+        "input_mode": "text",
+        "transcript_confirmed": false,
+        "interpretation_reliable": true,
+        "mentions": [
+          {
+            "concern": "breathing",
+            "person": null,
+            "assertion": "present",
+            "time": "current"
+          }
+        ]
+      },
+      "expected_decision": "uncertain_report",
+      "rationale": "The person is unresolved; do not assume it is the speaker."
+    }
+  ]
+}

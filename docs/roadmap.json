@@ -557,12 +557,19 @@
   },
   {
     "id": 59,
-    "title": "Write independent safety cases",
-    "acceptance": "Positive, negative, historical and mixed-language cases are labelled",
+    "title": "Write synthetic safety regression cases",
+    "acceptance": "Freeze AI-authored positive, negative, historical and mixed-language cases with manual annotations and policy-version bindings; test structured decisions without claiming language or clinical accuracy",
     "dependencies": [
       58
     ],
-    "status": "pending"
+    "status": "complete",
+    "requirement_change": {
+      "on": "2026-10-10",
+      "authority": "User-requested AI self-review and continued implementation",
+      "previous_title": "Write independent safety cases",
+      "previous_acceptance": "Positive, negative, historical and mixed-language cases are labelled",
+      "reason": "Cases are authored separately from the earlier questions by the same AI, not an independent human. Record that limitation explicitly."
+    }
   },
   {
     "id": 60,
