@@ -56,7 +56,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 050 | Inspect health extraction | Confirm reading order and medically significant qualifiers | 049 | complete |
 | 051 | Draft English health cards | Plain-language drafts have complete claim-to-source mapping | 050 | complete |
 | 052 | Review English health card sources | Document AI source and wording review of each scoped card version with exact digests and unresolved limits; do not claim human clinical qualification | 051 | complete |
-| 053 | Draft Hinglish cards | Preserve medical meaning and critical values in Roman text | 052 | pending |
+| 053 | Draft Hinglish cards | Preserve medical meaning and critical values in Roman text | 052 | complete |
 | 054 | Review Hinglish cards | Native audience reviewer approves readability and meaning | 053 | pending |
 | 055 | Review English interface text | Target users can identify speak, stop, edit and send | 054 | pending |
 | 056 | Review Hinglish interface text | Native readers confirm language and no confusing technical terms | 055 | pending |

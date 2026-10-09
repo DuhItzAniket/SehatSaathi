@@ -24,6 +24,16 @@ For advice about diarrhoea in your child, contact your ASHA or ANM health worker
 
 Evidence: PDF page 21, printed page 17, contact bullet. This is general navigation. It must not act as automated urgent assessment, advice to wait, a booking confirmation or a promise of supplies.
 
+## Roman Hinglish drafts (phase 053)
+
+- **Haath kab dhoyein?** Khana banane se pehle, bachche ko khilane se pehle, aur bachche ki potty saaf karne ke baad sabun se haath dhoyein.
+- **Bachche ke khane se pehle:** School ya Anganwadi mein bachchon ko khane se pehle sabun aur paani se haath dhone mein madad karein.
+- **Salah kisse lein?** Bachche ko dast hone par salah ke liye apni ASHA ya ANM health worker se baat karein.
+
+The [Hinglish packet](drafts/health/health-hi-en-v1.json) keeps the English card/claim IDs, audiences, source references and scope limits. Its translation pointer records the exact reviewed English digest. Display text uses Roman letters; the language is still `hi-en`, separate from any speech-provider language code. This adds no Hinglish transcription or playback capability.
+
+Checks reject missing cards/claims, changed page mappings, a changed English source, added digit-based numeric values and non-Roman display letters. Numbers written as words, missing negation and other meaning errors still require the phase 054 review; a structural pass cannot certify translation quality.
+
 ## Attribution and traceability
 
 Adapted from Government of India, Ministry of Health and Family Welfare, *STOP Diarrhoea 2025 Campaign: Operational Guidelines*, [official DHS Kerala copy](https://dhs.kerala.gov.in/wp-content/uploads/2025/06/document-4-100.pdf), acquired 9 October 2026. This is an attributed adaptation, without an endorsement claim. The exact original file and scope are documented in [HEALTH_ACQUISITION.md](HEALTH_ACQUISITION.md).

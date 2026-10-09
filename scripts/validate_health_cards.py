@@ -3,7 +3,9 @@ from datetime import date
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 from typing import Literal
+import unicodedata
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -47,6 +49,11 @@ class ReviewPointer(Strict):
     reviewed_on: str
 
 
+class TranslationSource(Strict):
+    draft: str
+    sha256: str = Field(pattern=r'^[a-f0-9]{64}$')
+
+
 class HealthDraft(Strict):
     schema_version: Literal[1, 2]
     id: str = Field(pattern=r'^[a-z][a-z0-9-]+$')
@@ -62,6 +69,7 @@ class HealthDraft(Strict):
     inspection_id: str
     inspection_sha256: str = Field(pattern=r'^[a-f0-9]{64}$')
     attribution: str = Field(min_length=1)
+    translation_of: TranslationSource | None = None
     cards: list[Card] = Field(min_length=1, max_length=20)
 
 
@@ -98,7 +106,34 @@ def validate_review(draft: HealthDraft, path: Path, root: Path):
     require(review['unresolved'] and all(x.strip() for x in review['unresolved']), 'Missing review limits')
 
 
+def validate_translation(draft: HealthDraft, root: Path):
+    if draft.locale == 'en':
+        require(draft.translation_of is None, 'English source cannot be a translation')
+        return
+    pointer = draft.translation_of
+    require(pointer is not None, 'Missing English translation source')
+    source = (root/pointer.draft).resolve()
+    require(source.is_relative_to((root/'docs/sources/drafts/health').resolve()), 'Invalid translation path')
+    require(sha256(source.read_bytes()).hexdigest() == pointer.sha256, 'English source changed')
+    original = read(source)
+    require(original['locale'] == 'en' and original['status'] == 'ai_reviewed', 'Translation needs reviewed English')
+    english = validate_health_draft(source, root.resolve())
+    require(english.source_versions == draft.source_versions and english.inspection_sha256 == draft.inspection_sha256, 'Translation evidence changed')
+    originals = {card.id: card for card in english.cards}
+    require(set(originals) == {card.id for card in draft.cards}, 'Translation card coverage changed')
+    for card in draft.cards:
+        claims = {claim.id: claim for claim in originals[card.id].claims}
+        require(set(claims) == {claim.id for claim in card.claims}, 'Translation claim coverage changed')
+        for text in [card.title, *[claim.text for claim in card.claims]]:
+            require(all(not ch.isalpha() or 'LATIN' in unicodedata.name(ch, '') for ch in text), 'Hinglish display text must use Roman letters')
+        for claim in card.claims:
+            require(claim.evidence == claims[claim.id].evidence, 'Translation source mapping changed')
+            require(re.findall(r'\d+(?:\.\d+)?', claim.text) == re.findall(r'\d+(?:\.\d+)?', claims[claim.id].text), 'Translation numeric values changed')
+
+
 def validate_health_draft(path: Path, root: Path = ROOT) -> HealthDraft:
+    root = root.resolve()
+    path = path.resolve()
     draft = HealthDraft.model_validate(read(path))
     date.fromisoformat(draft.authored_on)
     if draft.schema_version == 1:
@@ -134,6 +169,7 @@ def validate_health_draft(path: Path, root: Path = ROOT) -> HealthDraft:
                 require(ref.pdf_page <= artifacts[ref.source_id]['pages'], 'Source page outside document')
     if draft.schema_version == 2:
         validate_review(draft, path, root)
+    validate_translation(draft, root)
     return draft
 
 

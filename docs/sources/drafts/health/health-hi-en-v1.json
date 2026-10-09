@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "health-hi-en-v1",
+  "kind": "health_card_drafts",
+  "locale": "hi-en",
+  "authored_by": "Codex (AI)",
+  "authored_on": "2026-10-09",
+  "status": "draft",
+  "review": null,
+  "admitted": false,
+  "enabled_capabilities": {
+    "health_answers": false,
+    "urgent_routing": false,
+    "treatment_advice": false
+  },
+  "source_versions": {
+    "mohfw-stop-diarrhoea-2025-dhs-copy": "23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a"
+  },
+  "inspection_id": "stop-diarrhoea-extraction-050",
+  "inspection_sha256": "69ff2b6d25713c4147755a8ea4333babae154fbcf328d48b1d942c1b0e3d1399",
+  "attribution": "Adapted from Ministry of Health and Family Welfare, Government of India, STOP Diarrhoea 2025 Campaign: Operational Guidelines, PDF pages 14 and 21, DHS Kerala copy retrieved 9 October 2026. https://dhs.kerala.gov.in/wp-content/uploads/2025/06/document-4-100.pdf",
+  "cards": [
+    {
+      "id": "caregiver-handwashing",
+      "title": "Haath kab dhoyein?",
+      "audience": "People caring for a child; hygiene information only",
+      "claims": [
+        {
+          "id": "caregiver-wash-times",
+          "text": "Khana banane se pehle, bachche ko khilane se pehle, aur bachche ki potty saaf karne ke baad sabun se haath dhoyein.",
+          "evidence": [
+            {
+              "source_id": "mohfw-stop-diarrhoea-2025-dhs-copy",
+              "section_id": "caregiver-handwashing",
+              "pdf_page": 21
+            }
+          ],
+          "qualifier_notes": [
+            "Preserves soap and all three occasions in their correct before/after order",
+            "Caregiver wording includes the mother addressed in the original; poo is plain English for stool",
+            "Does not claim handwashing treats diarrhoea or guarantees prevention",
+            "AI Roman-Hinglish draft; human audience understanding has not been measured"
+          ]
+        }
+      ],
+      "use_limits": [
+        "General hygiene only; not an answer to a request for treatment",
+        "No invented duration, technique, sanitizer alternative or clinical outcome"
+      ]
+    },
+    {
+      "id": "child-handwashing",
+      "title": "Bachche ke khane se pehle",
+      "audience": "Children at school or an Anganwadi centre",
+      "claims": [
+        {
+          "id": "child-wash-before-meals",
+          "text": "School ya Anganwadi mein bachchon ko khane se pehle sabun aur paani se haath dhone mein madad karein.",
+          "evidence": [
+            {
+              "source_id": "mohfw-stop-diarrhoea-2025-dhs-copy",
+              "section_id": "child-handwashing",
+              "pdf_page": 14
+            }
+          ],
+          "qualifier_notes": [
+            "Preserves soap and water, the before-meal timing and school/Anganwadi setting",
+            "Does not add unseen poster steps or a duration",
+            "AI Roman-Hinglish draft; human audience understanding has not been measured"
+          ]
+        }
+      ],
+      "use_limits": [
+        "General hygiene only; not treatment advice",
+        "No claim that washing eliminates all infection risk"
+      ]
+    },
+    {
+      "id": "ask-health-worker",
+      "title": "Salah kisse lein?",
+      "audience": "Caregivers seeking advice about childhood diarrhoea",
+      "claims": [
+        {
+          "id": "ask-asha-anm",
+          "text": "Bachche ko dast hone par salah ke liye apni ASHA ya ANM health worker se baat karein.",
+          "evidence": [
+            {
+              "source_id": "mohfw-stop-diarrhoea-2025-dhs-copy",
+              "section_id": "ask-health-worker",
+              "pdf_page": 21
+            }
+          ],
+          "qualifier_notes": [
+            "Preserves both ASHA and ANM and the childhood-diarrhoea context",
+            "Offers navigation without diagnosis, a home-treatment plan or a waiting period",
+            "AI Roman-Hinglish draft; human audience understanding has not been measured"
+          ]
+        }
+      ],
+      "use_limits": [
+        "Must not be used as automated emergency triage or advice to wait in an urgent situation",
+        "Does not promise availability, an appointment, medicine or supplies"
+      ]
+    }
+  ],
+  "translation_of": {
+    "draft": "docs/sources/drafts/health/health-en-v2.json",
+    "sha256": "c5ffae29ad615b2bce811c7952c1ec0d7704b7cd9a722ebcc6539f8ccc9bca76"
+  }
+}

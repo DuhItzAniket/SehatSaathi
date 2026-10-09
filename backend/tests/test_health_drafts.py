@@ -95,3 +95,32 @@ def test_review_cannot_survive_changes_or_claim_human_approval(reviewed_packet, 
     write(review_path, review)
     with pytest.raises(ValueError):
         validate_health_draft(path, root)
+
+
+@pytest.fixture
+def translated_packet(reviewed_packet):
+    _, _, root = reviewed_packet
+    path = root/'docs/sources/drafts/health/health-hi-en-v1.json'
+    shutil.copyfile(ROOT/'docs/sources/drafts/health/health-hi-en-v1.json', path)
+    return path, root
+
+
+def test_translation_preserves_claim_identity_and_evidence(translated_packet):
+    path, root = translated_packet
+    draft = validate_health_draft(path, root)
+    assert draft.locale == 'hi-en' and draft.review is None and not draft.admitted
+
+
+@pytest.mark.parametrize('mutation', ['english_changed', 'missing_card', 'changed_mapping', 'new_number', 'wrong_script'])
+def test_translation_rejects_evidence_or_value_drift(translated_packet, mutation):
+    path, root = translated_packet
+    draft = json.loads(path.read_text())
+    claim = draft['cards'][0]['claims'][0]
+    if mutation == 'english_changed': draft['translation_of']['sha256'] = '0'*64
+    if mutation == 'missing_card': draft['cards'].pop()
+    if mutation == 'changed_mapping': claim['evidence'][0]['section_id'] = 'ask-health-worker'
+    if mutation == 'new_number': claim['text'] += ' 20 seconds.'
+    if mutation == 'wrong_script': claim['text'] = '\u0939\u093e\u0925'
+    write(path, draft)
+    with pytest.raises(ValueError):
+        validate_health_draft(path, root)
