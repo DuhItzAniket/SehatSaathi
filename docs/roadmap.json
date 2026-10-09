@@ -519,11 +519,17 @@
   {
     "id": 56,
     "title": "Review Hinglish interface text",
-    "acceptance": "Native readers confirm language and no confusing technical terms",
+    "acceptance": "Record AI Hinglish wording and meaning review against English controls, with browser evidence and explicit native-audience validation limits",
     "dependencies": [
       55
     ],
-    "status": "pending"
+    "status": "complete",
+    "requirement_change": {
+      "on": "2026-10-09",
+      "authority": "Direct user request for AI self-review and approval to continue",
+      "previous_acceptance": "Native readers confirm language and no confusing technical terms",
+      "reason": "AI wording and meaning review checks a development draft; no native-reader or target-user study has taken place."
+    }
   },
   {
     "id": 57,

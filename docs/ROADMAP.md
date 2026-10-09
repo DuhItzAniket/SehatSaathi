@@ -59,7 +59,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 053 | Draft Hinglish cards | Preserve medical meaning and critical values in Roman text | 052 | complete |
 | 054 | Review Hinglish card meaning | Record AI translation review against the exact English version and source scope; preserve qualifiers and disclose missing audience validation | 053 | complete |
 | 055 | Review English interface text | Record AI review of English speak, stop, edit, send and clear controls with browser evidence and explicit audience-validation limits | 054 | complete |
-| 056 | Review Hinglish interface text | Native readers confirm language and no confusing technical terms | 055 | pending |
+| 056 | Review Hinglish interface text | Record AI Hinglish wording and meaning review against English controls, with browser evidence and explicit native-audience validation limits | 055 | complete |
 | 057 | Prepare emergency source packet | Actual official guidance and uncertainty cases are assembled | 056 | pending |
 | 058 | Review emergency policy | Qualified reviewer approves assertion, negation and ambiguity behavior | 057 | pending |
 | 059 | Write independent safety cases | Positive, negative, historical and mixed-language cases are labelled | 058 | pending |
