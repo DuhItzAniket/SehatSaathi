@@ -8,6 +8,7 @@ from backend.app.capabilities import KB_VERSION
 from backend.app.contracts import AnswerEnvelope, EvidenceItem, TurnRequest
 from backend.app.languages import answer_text, speech_answer
 from backend.app.emergency_navigation import load_rule, matches_request
+from backend.app.scheme_screening import load_scheme
 
 _scheme = json.loads((Path(__file__).resolve().parents[2]/'data/official-links.json').read_text(encoding='utf-8'))['schemes']
 SCHEME_SOURCE = EvidenceItem(
@@ -34,7 +35,7 @@ def route_preview(text: str) -> str:
         return 'help'
     if re.fullmatch(r'(hello|hi|hey|namaste)[!. ]*', normalized):
         return 'greeting'
-    if re.search(r'\b(schemes?|yojana|sarkari|ayushman|pm-?jay)\b', normalized):
+    if re.search(r'\b(schemes?|yojana|sarkari|ayushman|pm-?jay|jsy|janani suraksha)\b', normalized):
         return 'schemes'
     if re.search(r'\b(health|sehat|symptoms?|fever|bukhar|pain|dard)\b', normalized):
         return 'health'
@@ -53,5 +54,6 @@ def compose_local(request: TurnRequest) -> AnswerEnvelope:
         speech_text=spoken_text, speech_language=spoken_language,
         evidence_items=[SCHEME_SOURCE] if route == 'schemes' else [EMERGENCY_SOURCE] if route == 'emergencyNavigation' else [],
         limitations=[answer_text(request.response_language, 'limit')],
-        next_actions=['open_emergency_help'] if route == 'emergencyNavigation' else [],
+        next_actions=['open_emergency_help'] if route == 'emergencyNavigation' else
+            ['open_jsy_check'] if route == 'schemes' and load_scheme() else [],
     )

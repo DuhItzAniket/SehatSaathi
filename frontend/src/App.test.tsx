@@ -11,9 +11,10 @@ beforeEach(()=>{
  Object.defineProperty(HTMLDialogElement.prototype,'close',{configurable:true,value:vi.fn(function(this:HTMLDialogElement){this.open=false})})
 })
 afterEach(()=>{cleanup();vi.restoreAllMocks();vi.unstubAllGlobals()})
-function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=false){
+function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=false,scheme=false){
  const turns:any[]=[]
  const capabilities:SpeechCapabilities={profile:'LOCAL_PREVIEW',languages:[],text_enabled:true,recording_practice_enabled:true,transcription_enabled:Boolean(cloud),transcription_mode:cloud==='local'?'local':cloud?'cloud':null,transcription_languages:cloud?['en']:[],transcription_provider:cloud==='local'?'Local Whisper':cloud?'Groq':null,cloud_disclosure:cloud?'Synthetic disclosure':null,disclosure_version:cloud?'synthetic-v1':null,transcription_disclosures:cloud?{en:cloud==='local'?'Synthetic local computer disclosure':'Synthetic Groq disclosure'}:{},generation_enabled:false,clinical_rules_enabled:false,coverage:['app_help'],kb_version:'test',max_audio_seconds:30,max_audio_bytes:4194304,max_text_characters:2000}
+ if(scheme)capabilities.coverage.push('jsy_up_public_screen_api')
  const fetch=vi.fn(async(path:string,options:RequestInit={})=>{
   if(path==='/api/capabilities')return new Response(JSON.stringify(capabilities))
   if(path==='/api/sessions')return new Response(JSON.stringify({session_id:'synthetic-session',ownership_token:'synthetic-token',expires_in_seconds:1800}))
@@ -24,6 +25,7 @@ function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=fal
    return new Response(JSON.stringify({request_id:headers['X-Attempt-Id'],session_id:'synthetic-session',text:'Heard synthetic words',language:null,confidence:null,requires_confirmation:true}))
   }
   const body=JSON.parse(options.body as string);turns.push(body)
+  if(path==='/api/schemes/jsy-up-public/screen')return new Response(JSON.stringify({request_id:body.request_id,scheme_id:'jsy-up-public-v1',rule_version:'a'.repeat(64),status:'needs_information',response_language:body.response_language,display_text:'Synthetic missing facts',missing_fields:['delivery_state'],limitations:['Synthetic limit'],evidence_items:[{source_id:'s',title:'Synthetic source',publisher:'Test',url:'https://example.org',verified_at:'2026-10-10',section:'test',relationship:'supports_answer'}]}))
   if(failFirst&&turns.length===1)return new Response('{}',{status:503})
   const answer:Answer={request_id:body.request_id,turn_id:body.turn_id,session_id:body.session_id,answer_id:crypto.randomUUID(),kb_version:'test',kind:'answer',response_language:body.response_language,display_text:'Synthetic app response',speech_text:null,speech_language:null,evidence_items:[],limitations:['Synthetic test only'],next_actions:emergencyAction?['open_emergency_help']:[]}
   return new Response(JSON.stringify(answer))
@@ -31,6 +33,15 @@ function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=fal
  vi.stubGlobal('fetch',fetch)
  return {turns,fetch}
 }
+it('opens the guided check from its capability and clears it with the conversation',async()=>{
+ const {fetch}=network(false,false,false,true)
+ const user=userEvent.setup();render(<App/>)
+ await user.click(await screen.findByRole('button',{name:'Check JSY childbirth support'}))
+ await screen.findByRole('heading',{name:'In which state is the delivery care?'})
+ await user.click(within(screen.getByRole('contentinfo')).getByRole('button',{name:'Clear and start again'}))
+ expect(screen.queryByRole('heading',{name:'JSY childbirth support'})).toBeNull()
+ expect(fetch.mock.calls.some(([,options])=>options?.method==='DELETE')).toBe(true)
+})
 it('opens contact options from an answer only after a user click',async()=>{
  network(false,false,true)
  const user=userEvent.setup();render(<App/>)

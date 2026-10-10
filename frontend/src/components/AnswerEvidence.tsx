@@ -7,7 +7,7 @@ function safeLink(value:string):string|undefined {
     if(url.protocol==='https:'&&!url.username&&!url.password)return url.href
   }catch { /* Malformed links remain plain text. */ }
 }
-export function AnswerEvidence({answer,t}:{answer:Answer;t:Copy}) {
+export function AnswerEvidence({answer,t}:{answer:Pick<Answer,'limitations'|'evidence_items'>;t:Copy}) {
   return <div className="answer-evidence">
     {answer.limitations.length>0&&<ul className="answer-limits" aria-label={t.answerLimits}>{answer.limitations.map((limit,index)=><li key={index}>{limit}</li>)}</ul>}
     {answer.evidence_items.length>0&&<details><summary>{t.source}</summary><ul className="sources">{answer.evidence_items.map((source,index)=><li key={`${source.source_id}-${index}`}>

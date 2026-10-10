@@ -1,11 +1,13 @@
 import type { Language } from './i18n'
 import type { components } from './generated/api'
-import { isAnswer, isTranscript } from './validateApi'
+import { isAnswer, isTranscript, isScreening } from './validateApi'
 export type Evidence = components['schemas']['EvidenceItem']
 export type Answer = components['schemas']['AnswerEnvelope']
 export type SpeechCapabilities = components['schemas']['Capabilities']
 export type Transcript = components['schemas']['TranscriptEnvelope']
 export type Session = components['schemas']['SessionResponse']
+export type Screening = components['schemas']['ScreeningResponse']
+export type ScreeningFacts = components['schemas']['ScreeningFacts']
 export class ApiError extends Error { constructor(public code:string) { super(code) } }
 
 async function json<T>(path:string, options:RequestInit = {}):Promise<T> {
@@ -38,6 +40,15 @@ export class ConversationApi {
       body:JSON.stringify({request_id:crypto.randomUUID(),turn_id:turnId,session_id:session.session_id,text,response_language:language,input_mode:inputMode,transcript_confirmed:true})})
     if (!isAnswer(answer) || answer.turn_id !== turnId || answer.session_id !== session.session_id || answer.response_language !== language || typeof answer.display_text !== 'string' || !Array.isArray(answer.evidence_items)) throw new ApiError('invalid_response')
     return answer
+  }
+  async screen(facts:ScreeningFacts, language:Language, signal:AbortSignal):Promise<Screening> {
+    const session=await this.ensureSession(language,signal)
+    const requestId=crypto.randomUUID()
+    const result=await json<unknown>('/api/schemes/jsy-up-public/screen',{method:'POST',signal,
+      headers:{'Content-Type':'application/json',Authorization:`Bearer ${session.ownership_token}`},
+      body:JSON.stringify({request_id:requestId,session_id:session.session_id,response_language:language,facts})})
+    if(!isScreening(result)||result.request_id!==requestId||result.response_language!==language)throw new ApiError('invalid_response')
+    return result
   }
   async transcribe(blob:Blob, language:Language, disclosureVersion:string, signal:AbortSignal):Promise<Transcript> {
     const session=await this.ensureSession(language,signal)

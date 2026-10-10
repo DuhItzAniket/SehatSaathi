@@ -177,3 +177,15 @@ def test_source_ledger_and_selected_permission_are_checked(packet_root,mutation)
         assert validate(packet_root)
     else:
         with pytest.raises(ValueError):validate(packet_root)
+
+
+@pytest.mark.parametrize('available', [True,False])
+def test_scheme_chat_offer_follows_admission_without_inventing_facts(monkeypatch,available):
+    from backend.app import answers
+    from backend.app.contracts import TurnRequest
+    monkeypatch.setattr(answers,'load_scheme',lambda:screening.load_scheme() if available else None)
+    body=TurnRequest(request_id=str(uuid4()),turn_id=str(uuid4()),session_id='s'*24,text='JSY')
+    result=answers.compose_local(body)
+    assert answers.route_preview('JSY')=='schemes'
+    assert result.next_actions==(['open_jsy_check'] if available else [])
+    assert result.evidence_items[0].relationship=='official_navigation'

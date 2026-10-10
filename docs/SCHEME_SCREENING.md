@@ -1,6 +1,12 @@
 # Scheme screening API
 
-Phase 061 provides a stateless, session-owned information check. The guided assistant journey is phase 062. Its API contract is generated into `docs/openapi.json` and the client types.
+Phase 061 provides a stateless, session-owned information check. Phase 062 connects it to a guided assistant journey. Its API contract is generated into `docs/openapi.json` and the client types.
+
+## Guided assistant journey
+
+Choose **Check JSY childbirth support**, or open it from a scheme-related reply. The assistant asks one necessary question at a time using explicit choices. **Not sure** stops without guessing; an unsupported state or situation ends the check without rejecting someone from the wider scheme. Source limits stay visible. The check uses buttons; typed or spoken answers are not converted into attributes.
+
+Start again for another person. Closing, global clear, expiry or changing language clears this separate check and its temporary session. Changing language deliberately starts with no facts, as explained in the UI. See [the interface review and browser evidence](evaluation/SCHEME_FLOW_REVIEW.md).
 
 ## Request
 
