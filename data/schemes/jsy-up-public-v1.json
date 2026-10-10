@@ -1,0 +1,50 @@
+{
+  "id": "jsy-up-public-v1",
+  "purpose": "published_criteria_screen",
+  "title": "JSY: childbirth in government facilities in Uttar Pradesh",
+  "rule": {
+    "op": "all",
+    "children": [
+      {"op": "eq", "field": "delivery_state", "value": "IN-UP"},
+      {"op": "eq", "field": "pregnancy_delivery", "value": true},
+      {"op": "in", "field": "delivery_facility", "value": ["government_subcentre", "government_phc", "government_chc", "government_fru", "government_district_general_ward", "government_state_general_ward"]}
+    ]
+  },
+  "fields": {
+    "delivery_state": {"meaning": "State where delivery care is sought. IN-UP means Uttar Pradesh; other places are outside this first rule.", "source_id": "nhm-jsy-landing-2026-10-04", "section": "Important Features of JSY: Uttar Pradesh in the LPS list"},
+    "pregnancy_delivery": {"meaning": "The question concerns a pregnant woman's delivery. This is supplied explicitly, never inferred from a name, voice or medical narrative.", "source_id": "nhm-jsy-landing-2026-10-04", "section": "Eligibility for Cash Assistance: LPS row"},
+    "delivery_facility": {"meaning": "Facility for delivery care, using only government types explicitly listed in the source. District and state hospitals are restricted to general wards.", "source_id": "nhm-jsy-landing-2026-10-04", "section": "Eligibility for Cash Assistance: LPS row and listed government facility types"}
+  },
+  "sources": [
+    {
+      "id": "nhm-jsy-landing-2026-10-04",
+      "title": "Janani Suraksha Yojana — published national criteria",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/nhm/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+      "sha256": "0dd4e0ceb246a12bdbd220e4098bbe5ce70e1fb565153a6567e1efc348ce7e6a",
+      "retrieved_on": "2026-10-04",
+      "section": "Important Features of JSY; Eligibility for Cash Assistance, LPS government-facility branch"
+    }
+  ],
+  "permission": "permitted_with_attribution",
+  "permission_url": "https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=13&linkid=8",
+  "permission_snapshot_sha256": "b7b55d53db9bee9cdf99e57554f895d527993bbdfd21cecff27e35b6f3f6b369",
+  "effective_from": null,
+  "effective_until": null,
+  "messages": {
+    "en": {
+      "potential_match": "These answers match the published JSY criteria for childbirth in the listed government facilities in Uttar Pradesh. Ask the health facility to confirm eligibility and payment. This check does not approve a benefit.",
+      "needs_information": "More information is needed to compare this situation with the published JSY criteria for government facilities in Uttar Pradesh. An unanswered question does not mean someone is ineligible.",
+      "outside_supported_scope": "This situation is outside the JSY branch this app can check. That does not mean the person is ineligible. Ask the health facility about the applicable rules."
+    },
+    "hi-en": {
+      "potential_match": "In jawaabon ke hisaab se Uttar Pradesh ke bataye gaye sarkari health centres mein delivery ke liye JSY ke prakashit niyam mel khaate hain. Yojana ka fayda aur payment milega ya nahi, health centre se pakka karein. Yeh check fayda milne ki manzoori nahi hai.",
+      "needs_information": "Uttar Pradesh ke sarkari health centres ke JSY niyamon se milaan ke liye thodi aur jaankari chahiye. Jawab na hone ka matlab yeh nahi ki yojana ka fayda nahi mil sakta.",
+      "outside_supported_scope": "Yeh sthiti JSY ke us hisse se bahar hai jise app check kar sakta hai. Iska matlab yeh nahi ki vyakti ko fayda nahi mil sakta. Lagu niyamon ke liye health centre se poochhein."
+    }
+  },
+  "limitations": {
+    "en": ["Based on the national source saved on 4 October 2026; current local implementation is not confirmed.", "This check covers only the stated Uttar Pradesh government-facility branch. It does not check private or home delivery, other states, payment amounts, documents or application steps."],
+    "hi-en": ["Yeh jaankari 4 October 2026 ko save kiye gaye rashtriya source par aadharit hai; aaj ke sthaniya amal ki pushti nahi hui hai.", "Yeh check sirf Uttar Pradesh ke bataye gaye sarkari health centres ke liye hai. Private ya ghar par delivery, doosre rajya, payment ki rakam, kagaz aur aavedan ke steps ismein check nahi hote."]
+  }
+}

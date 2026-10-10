@@ -14,6 +14,7 @@ from backend.app.sessions import SessionStore, SessionError
 from backend.app.answers import compose_local
 from backend.app.speech_runtime import SpeechRuntime
 from backend.app.speech_route import install_speech_route
+from backend.app.scheme_screening import ScreeningRequest, ScreeningResponse, screen
 
 
 def create_app(speech_runtime=None, frontend_dir: Path | None = None) -> FastAPI:
@@ -82,6 +83,14 @@ def create_app(speech_runtime=None, frontend_dir: Path | None = None) -> FastAPI
             session.language = request.response_language
             session.turns[request.turn_id] = (fingerprint, result)
             return result
+
+    @app.post('/api/schemes/jsy-up-public/screen', response_model=ScreeningResponse)
+    def screen_scheme(request: ScreeningRequest, authorization: str | None = Header(default=None)):
+        with store.lock:
+            session = store.get(request.session_id, token_from(authorization))
+            store.rate_limit(session)
+            # Stateless checks cannot retain or carry facts to another beneficiary.
+            return screen(request)
 
     install_speech_route(app,store,speech,token_from)
     if production:

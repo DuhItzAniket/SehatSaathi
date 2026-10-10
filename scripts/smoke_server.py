@@ -5,6 +5,7 @@ import re
 import time
 import urllib.error
 import urllib.request
+from uuid import uuid4
 from urllib.parse import urlparse
 parser=argparse.ArgumentParser()
 parser.add_argument('--url',default='http://127.0.0.1:8787')
@@ -30,6 +31,22 @@ for path in assets:
 with get('/api/capabilities') as response:
     capabilities=json.load(response)
     assert capabilities['text_enabled'] and not capabilities['clinical_rules_enabled'] and not capabilities['transcription_enabled']
+def post(path,body,token=None):
+    headers={'Content-Type':'application/json'}
+    if token:headers['Authorization']='Bearer '+token
+    request=urllib.request.Request(args.url+path,data=json.dumps(body).encode(),headers=headers,method='POST')
+    with urllib.request.urlopen(request,timeout=3) as response:
+        assert response.headers['cache-control']=='no-store'
+        return json.load(response)
+session=post('/api/sessions',{})
+screen=post('/api/schemes/jsy-up-public/screen',{
+    'request_id':str(uuid4()),'session_id':session['session_id'],
+    'facts':{'delivery_state':'IN-UP','pregnancy_delivery':True,'delivery_facility':'government_phc'},
+},session['ownership_token'])
+expected='potential_match' if 'jsy_up_public_screen_api' in capabilities['coverage'] else 'unavailable'
+assert screen['status']==expected
+request=urllib.request.Request(args.url+'/api/sessions/'+session['session_id'],method='DELETE',headers={'Authorization':'Bearer '+session['ownership_token']})
+with urllib.request.urlopen(request,timeout=3) as response:assert response.status==204
 for path in ('/api/missing','/.env'):
     try:get(path);raise AssertionError('Unexpected public route')
     except urllib.error.HTTPError as error:assert error.code==404

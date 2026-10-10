@@ -1,0 +1,19 @@
+{
+  "method": "ai_scheme_review",
+  "reviewer": "Codex",
+  "independent": false,
+  "official_approval": false,
+  "admitted_purpose": "published_criteria_screen",
+  "approved_on": "2026-10-10",
+  "refresh_by": "2026-11-03",
+  "packet_digest": "4ccab640f133ee4bf7ce919fc40199048527b9d94cc8625bb21a7043416683af",
+  "field_decisions": {
+    "delivery_state": "supported_in_scope",
+    "pregnancy_delivery": "supported_in_scope",
+    "delivery_facility": "supported_in_scope"
+  },
+  "languages_reviewed": [
+    "en",
+    "hi-en"
+  ]
+}

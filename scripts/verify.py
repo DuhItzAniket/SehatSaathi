@@ -13,6 +13,7 @@ steps=[
  [sys.executable,'scripts/validate_emergency_packet.py'],
  [sys.executable,'-m','scripts.validate_emergency_review'],
  [sys.executable,'-m','scripts.emergency_policy_harness'],
+ [sys.executable,'-m','scripts.validate_scheme_admission'],
  [sys.executable,'scripts/export_openapi.py','--check'],
  [sys.executable,'-m','pytest','backend/tests'],
  [npm,'--prefix','frontend','run','api:types'],

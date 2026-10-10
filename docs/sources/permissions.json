@@ -77,6 +77,16 @@
             "Full byte comparison with the inaccessible NHM-hosted PDF",
             "Source-mapped card drafting and AI review"
           ]
+        },
+        {
+          "id": "nhm-jsy-landing-2026-10-04",
+          "url": "https://nhm.gov.in/nhm/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+          "sha256": "0dd4e0ceb246a12bdbd220e4098bbe5ce70e1fb565153a6567e1efc348ce7e6a",
+          "text_reuse_decision": "permitted_with_attribution",
+          "basis": "Government-owned JSY page text, original short paraphrases and structured public-facility criteria only. NHM attribution policy snapshot re-inspected on 10 October. No artwork, logos, PDF text or third-party material selected.",
+          "shipping_status": "scoped_published_criteria_screen",
+          "scope": "Uttar Pradesh listed government-facility branch only; no payment award, private/home branch, amounts or application instructions.",
+          "source_review_record": "docs/sources/JSY_RULE_ADMISSION.md"
         }
       ],
       "decision_type": "engineering source inspection, not independent legal or clinical sign-off",

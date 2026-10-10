@@ -55,6 +55,23 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/schemes/jsy-up-public/screen": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Screen Scheme */
+        post: operations["screen_scheme_api_schemes_jsy_up_public_screen_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/sessions": {
         parameters: {
             query?: never;
@@ -257,6 +274,56 @@ export interface components {
              * @enum {string}
              */
             ui_review: "draft" | "reviewed";
+        };
+        /** ScreeningFacts */
+        ScreeningFacts: {
+            /** Delivery Facility */
+            delivery_facility?: ("government_subcentre" | "government_phc" | "government_chc" | "government_fru" | "government_district_general_ward" | "government_state_general_ward" | "private" | "home" | "other") | null;
+            /** Delivery State */
+            delivery_state?: ("IN-UP" | "other") | null;
+            /** Pregnancy Delivery */
+            pregnancy_delivery?: boolean | null;
+        };
+        /** ScreeningRequest */
+        ScreeningRequest: {
+            facts: components["schemas"]["ScreeningFacts"];
+            /** Request Id */
+            request_id: string;
+            /**
+             * Response Language
+             * @default en
+             * @enum {string}
+             */
+            response_language: "en" | "hi-en";
+            /** Session Id */
+            session_id: string;
+        };
+        /** ScreeningResponse */
+        ScreeningResponse: {
+            /** Display Text */
+            display_text: string;
+            /** Evidence Items */
+            evidence_items: components["schemas"]["EvidenceItem"][];
+            /** Limitations */
+            limitations: string[];
+            /** Missing Fields */
+            missing_fields: string[];
+            /** Request Id */
+            request_id: string;
+            /**
+             * Response Language
+             * @enum {string}
+             */
+            response_language: "en" | "hi-en";
+            /** Rule Version */
+            rule_version: string | null;
+            /** Scheme Id */
+            scheme_id: string;
+            /**
+             * Status
+             * @enum {string}
+             */
+            status: "potential_match" | "needs_information" | "outside_supported_scope" | "unavailable";
         };
         /** SessionRequest */
         SessionRequest: {
@@ -551,6 +618,113 @@ export interface operations {
                 };
                 content: {
                     "application/json": unknown;
+                };
+            };
+            /** @description Unauthorized */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Forbidden */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Request Entity Too Large */
+            413: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Unprocessable Entity */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Too Many Requests */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Internal Server Error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Service Unavailable */
+            503: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+        };
+    };
+    screen_scheme_api_schemes_jsy_up_public_screen_post: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string | null;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ScreeningRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ScreeningResponse"];
                 };
             };
             /** @description Unauthorized */

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "nhm-jsy",
+    "url": "https://nhm.gov.in/nhm/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+    "result": "URLError"
+  },
+  {
+    "id": "nhm-copyright",
+    "url": "https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=13&linkid=8",
+    "result": "URLError"
+  },
+  {
+    "id": "pib-jsy-2020",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602361&lang=2&reg=48",
+    "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602361&lang=2&reg=48",
+    "retrieved_at": "2026-10-10T04:16:26.776904+00:00",
+    "bytes": 135358,
+    "sha256": "0cae4bbfa4d0fa6f5d171366112fc919c2fa6f042170e57833fd523f615b30f9",
+    "content_type": "text/html; charset=utf-8",
+    "local_path": "data/raw/scheme061/0cae4bbfa4d0fa6f5d171366112fc919c2fa6f042170e57833fd523f615b30f9.html"
+  }
+]
