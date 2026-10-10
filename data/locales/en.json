@@ -109,7 +109,8 @@
     "health": "Reviewed health information is not available in this preview yet. I cannot assess symptoms or suggest treatment. A qualified health professional can help with a personal health concern.",
     "unknown": "I don’t have reviewed information to answer that yet. You can ask how this app works or explore official scheme websites.",
     "out_of_scope": "I can help you explore this app and official scheme websites. I cannot diagnose, prescribe medicines, book appointments or submit applications.",
-    "limit": "This is a development preview with limited coverage."
+    "limit": "This is a development preview with limited coverage.",
+    "emergencyNavigation": "For an emergency in India, call 112. I cannot place the call or assess the emergency. Choose Need urgent help? below to open the contact options. Outside India, use the local emergency number."
   },
   "speech": {
     "asr": {
@@ -127,7 +128,8 @@
         "health": "Reviewed health information is not available in this preview yet. I cannot assess symptoms or suggest treatment. A qualified health professional can help with a personal health concern.",
         "unknown": "I don’t have reviewed information to answer that yet. You can ask how this app works or explore official scheme websites.",
         "out_of_scope": "I can help you explore this app and official scheme websites. I cannot diagnose, prescribe medicines, book appointments or submit applications.",
-        "limit": "This is a development preview with limited coverage."
+        "limit": "This is a development preview with limited coverage.",
+        "emergencyNavigation": "For an emergency in India, call 112. I cannot place the call or assess the emergency. Choose Need urgent help? below to open the contact options. Outside India, use the local emergency number."
       },
       "review": "draft"
     }

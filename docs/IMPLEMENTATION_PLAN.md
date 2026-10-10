@@ -168,3 +168,7 @@ Phases 055–056 use the user's requested AI self-review for interface wording a
 ## Emergency policy review revision, 10 October 2026
 
 Phase 058 uses the user's requested AI self-review, recorded against exact packet/policy versions. This replaces that checkpoint's qualified-reviewer requirement without claiming clinical qualification or independent review. Emergency detection, source permissions/currentness, admission and real language evaluation remain separate work. Phase 059 synthetic engineering cases must never be reported as clinical or participant validation.
+
+## First ruleset scope, 10 October 2026
+
+Phase 060 admits explicit emergency-contact requests in English/Hinglish, with source-bound AI review, raw-text regression cases and a manual contact action. See [the admission record](sources/emergency/NAVIGATION_ADMISSION.md). This is an implementation scope decision within the user's continued-build instruction, not a user waiver of clinical evidence. The original clinical symptom-assessment admission remains pending: source scope/currentness, a text interpretation layer and clinical detection evidence are still required. The phase ledger preserves the previous criterion. `clinical_rules_enabled` stays false; capabilities advertise only the narrower `explicit_emergency_navigation` route.

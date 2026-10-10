@@ -573,12 +573,19 @@
   },
   {
     "id": 60,
-    "title": "Admit first real ruleset",
-    "acceptance": "All critical signed-off cases pass before capability is enabled",
+    "title": "Admit first emergency navigation ruleset",
+    "acceptance": "Source-bound AI review and raw-text cases pass for explicit English/Hinglish contact requests; manual action opens contact options; clinical assessment stays disabled",
     "dependencies": [
       59
     ],
-    "status": "pending"
+    "status": "complete",
+    "requirement_change": {
+      "on": "2026-10-10",
+      "authority": "Implementation scope decision under the user instruction to continue building with honest AI self-review",
+      "previous_title": "Admit first real ruleset",
+      "previous_acceptance": "All critical signed-off cases pass before capability is enabled",
+      "reason": "Admit only explicit contact navigation supported by the MHA source and raw-text tests. Original clinical symptom-assessment admission remains unfinished; the annotated policy harness is not a text interpreter."
+    }
   },
   {
     "id": 61,

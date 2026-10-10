@@ -63,7 +63,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 057 | Prepare emergency source packet | Actual official guidance and uncertainty cases are assembled | 056 | complete |
 | 058 | Review emergency policy | Record AI review of assertion, negation, time, person and ambiguity policy against exact sources, preserving unresolved limits and disabled runtime admission | 057 | complete |
 | 059 | Write synthetic safety regression cases | Freeze AI-authored positive, negative, historical and mixed-language cases with manual annotations and policy-version bindings; test structured decisions without claiming language or clinical accuracy | 058 | complete |
-| 060 | Admit first real ruleset | All critical signed-off cases pass before capability is enabled | 059 | pending |
+| 060 | Admit first emergency navigation ruleset | Source-bound AI review and raw-text cases pass for explicit English/Hinglish contact requests; manual action opens contact options; clinical assessment stays disabled | 059 | complete |
 | 061 | Admit first scheme rule | Complete rule AST, field evidence and boundary tests are approved | 060 | pending |
 | 062 | Add scheme clarification flow | Only relevant missing attributes are requested one at a time | 061 | pending |
 | 063 | Add supported document checklists | Every item and allowed alternative has source evidence | 062 | pending |

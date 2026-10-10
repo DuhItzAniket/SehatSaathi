@@ -7,6 +7,7 @@ from uuid import uuid4
 from backend.app.capabilities import KB_VERSION
 from backend.app.contracts import AnswerEnvelope, EvidenceItem, TurnRequest
 from backend.app.languages import answer_text, speech_answer
+from backend.app.emergency_navigation import load_rule, matches_request
 
 _scheme = json.loads((Path(__file__).resolve().parents[2]/'data/official-links.json').read_text(encoding='utf-8'))['schemes']
 SCHEME_SOURCE = EvidenceItem(
@@ -14,9 +15,18 @@ SCHEME_SOURCE = EvidenceItem(
     url=_scheme['url'], verified_at=_scheme['checked_on'], section='About and FAQs',
     relationship='official_navigation',
 )
+_emergency = json.loads((Path(__file__).resolve().parents[2]/'data/official-links.json').read_text(encoding='utf-8'))['emergency_india']
+EMERGENCY_SOURCE = EvidenceItem(
+    source_id='mha-emergency-navigation', title=_emergency['title'], publisher=_emergency['publisher'],
+    url=_emergency['url'], verified_at=_emergency['checked_on'], section='Emergency Response Support System',
+    relationship='official_navigation',
+)
 
 
 def route_preview(text: str) -> str:
+    navigation = load_rule()
+    if navigation and matches_request(text, navigation):
+        return navigation.answer_key
     normalized = ' '.join(unicodedata.normalize('NFC', text).casefold().split())
     if re.search(r'\b(diagnos\w*|prescri\w*|dose|dosage|medicine|dawa|book appointment|submit application)\b', normalized):
         return 'out_of_scope'
@@ -41,6 +51,7 @@ def compose_local(request: TurnRequest) -> AnswerEnvelope:
         answer_id=str(uuid4()), kb_version=KB_VERSION, kind=kind,
         response_language=request.response_language, display_text=text,
         speech_text=spoken_text, speech_language=spoken_language,
-        evidence_items=[SCHEME_SOURCE] if route == 'schemes' else [],
+        evidence_items=[SCHEME_SOURCE] if route == 'schemes' else [EMERGENCY_SOURCE] if route == 'emergencyNavigation' else [],
         limitations=[answer_text(request.response_language, 'limit')],
+        next_actions=['open_emergency_help'] if route == 'emergencyNavigation' else [],
     )

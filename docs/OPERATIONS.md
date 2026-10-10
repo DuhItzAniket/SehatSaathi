@@ -92,3 +92,9 @@ Select a known verified commit and review its dependent migrations and data vers
 Verify health, capabilities, synthetic typing, fresh sessions and the UI's limits. Record the restored commit, build digest when available, data version and actual results. A rehearsal on the eventual host is a later phase; writing these instructions does not claim that rehearsal happened.
 
 To resume development, read `AGENTS.md`, `docs/ROADMAP.md`, the latest phase record and `git status`. Continue the next unblocked checkpoint. Preserve unresolved human-review and device-test gates, and document any independent work performed around them.
+
+## 7. Refresh emergency contact navigation
+
+Read [the admission record](sources/emergency/NAVIGATION_ADMISSION.md) before changing this route. Revisit the official MHA ERSS source and record what was actually checked. Review every changed alias and both answer strings, keeping English playback equal to its display answer. Recompute the canonical digest with `backend.app.emergency_navigation.content_digest` over the rule JSON, `emergency_india` source object and the `emergencyNavigation` answers keyed by `en` and `hi-en`. Record the reviewer/method honestly and set a documented maintenance window; never extend dates or recompute a digest as a substitute for review.
+
+Run `python scripts/verify.py`, inspect the contact flow and restart the API with matching code/data. Files are deployment inputs, not hot-editable configuration. Confirm `explicit_emergency_navigation` is present only with valid review evidence and `clinical_rules_enabled` remains false. Removing the review or letting it expire withdraws this route; restart after deliberate content withdrawal and verify the result. The existing manual emergency control remains available. Do not place real emergency calls during testing.

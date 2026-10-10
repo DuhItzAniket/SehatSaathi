@@ -11,7 +11,7 @@ beforeEach(()=>{
  Object.defineProperty(HTMLDialogElement.prototype,'close',{configurable:true,value:vi.fn(function(this:HTMLDialogElement){this.open=false})})
 })
 afterEach(()=>{cleanup();vi.restoreAllMocks();vi.unstubAllGlobals()})
-function network(cloud:boolean|'local'=false,failFirst=false){
+function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=false){
  const turns:any[]=[]
  const capabilities:SpeechCapabilities={profile:'LOCAL_PREVIEW',languages:[],text_enabled:true,recording_practice_enabled:true,transcription_enabled:Boolean(cloud),transcription_mode:cloud==='local'?'local':cloud?'cloud':null,transcription_languages:cloud?['en']:[],transcription_provider:cloud==='local'?'Local Whisper':cloud?'Groq':null,cloud_disclosure:cloud?'Synthetic disclosure':null,disclosure_version:cloud?'synthetic-v1':null,transcription_disclosures:cloud?{en:cloud==='local'?'Synthetic local computer disclosure':'Synthetic Groq disclosure'}:{},generation_enabled:false,clinical_rules_enabled:false,coverage:['app_help'],kb_version:'test',max_audio_seconds:30,max_audio_bytes:4194304,max_text_characters:2000}
  const fetch=vi.fn(async(path:string,options:RequestInit={})=>{
@@ -25,12 +25,23 @@ function network(cloud:boolean|'local'=false,failFirst=false){
   }
   const body=JSON.parse(options.body as string);turns.push(body)
   if(failFirst&&turns.length===1)return new Response('{}',{status:503})
-  const answer:Answer={request_id:body.request_id,turn_id:body.turn_id,session_id:body.session_id,answer_id:crypto.randomUUID(),kb_version:'test',kind:'answer',response_language:body.response_language,display_text:'Synthetic app response',speech_text:null,speech_language:null,evidence_items:[],limitations:['Synthetic test only'],next_actions:[]}
+  const answer:Answer={request_id:body.request_id,turn_id:body.turn_id,session_id:body.session_id,answer_id:crypto.randomUUID(),kb_version:'test',kind:'answer',response_language:body.response_language,display_text:'Synthetic app response',speech_text:null,speech_language:null,evidence_items:[],limitations:['Synthetic test only'],next_actions:emergencyAction?['open_emergency_help']:[]}
   return new Response(JSON.stringify(answer))
  })
  vi.stubGlobal('fetch',fetch)
  return {turns,fetch}
 }
+it('opens contact options from an answer only after a user click',async()=>{
+ network(false,false,true)
+ const user=userEvent.setup();render(<App/>)
+ await user.type(screen.getByRole('textbox',{name:'Or type your question'}),'emergency number')
+ await user.click(screen.getByRole('button',{name:'Send'}))
+ await screen.findByText('Synthetic app response')
+ expect(screen.queryByRole('dialog')).toBeNull()
+ await user.click(within(screen.getByRole('region',{name:'Conversation'})).getByRole('button',{name:'Need urgent help?'}))
+ const dialog=screen.getByRole('dialog')
+ expect(within(dialog).getByRole('link',{name:'Call 112'})).toHaveAttribute('href','tel:112')
+})
 it('sends a sample question, shows the reply and clears the whole conversation',async()=>{
  const {turns}=network()
  const user=userEvent.setup();render(<App/>)

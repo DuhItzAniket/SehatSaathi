@@ -1,0 +1,34 @@
+{
+  "id": "emergency-navigation-v1",
+  "purpose": "explicit_contact_navigation",
+  "aliases": {
+    "en": [
+      "emergency",
+      "emergency help",
+      "i need emergency help",
+      "please help with an emergency",
+      "emergency number",
+      "what is the emergency number",
+      "ambulance",
+      "call an ambulance",
+      "please call an ambulance",
+      "i need an ambulance",
+      "call 112",
+      "how do i call 112"
+    ],
+    "hi-en": [
+      "emergency mein madad chahiye",
+      "turant madad chahiye",
+      "ambulance chahiye",
+      "ambulance bulao",
+      "ambulance bulaiye",
+      "ambulance bula do",
+      "emergency ka number",
+      "emergency number kya hai",
+      "112 par call karo",
+      "112 par call kaise karein"
+    ]
+  },
+  "answer_key": "emergencyNavigation",
+  "action": "open_emergency_help"
+}

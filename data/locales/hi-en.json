@@ -109,7 +109,8 @@
     "health": "Is preview mein reviewed sehat ki jaankari abhi nahi hai. Main symptoms jaanch nahi sakta ya treatment nahi bata sakta. Apni sehat ki pareshani ke liye qualified health professional se madad lein.",
     "unknown": "Iska jawab dene ke liye mere paas reviewed jaankari abhi nahi hai. App kaise kaam karta hai poochhein, ya sarkari yojana ki websites dekhein.",
     "out_of_scope": "Main app aur sarkari yojana ki websites samajhne mein madad kar sakta hoon. Diagnosis, dawa, appointment booking ya application submit nahi kar sakta.",
-    "limit": "Yeh development preview hai; jaankari abhi seemit hai."
+    "limit": "Yeh development preview hai; jaankari abhi seemit hai.",
+    "emergencyNavigation": "India mein emergency ke liye 112 par call karein. Main call nahi kar sakta aur emergency ko jaanch nahi sakta. Neeche Turant madad chahiye? chunein aur call ka option dekhein. India ke bahar wahan ka emergency number use karein."
   },
   "speech": {
     "asr": {
