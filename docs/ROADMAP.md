@@ -66,7 +66,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 060 | Admit first emergency navigation ruleset | Source-bound AI review and raw-text cases pass for explicit English/Hinglish contact requests; manual action opens contact options; clinical assessment stays disabled | 059 | complete |
 | 061 | Admit first scheme rule | Complete rule AST, field evidence and boundary tests are approved | 060 | complete |
 | 062 | Add scheme clarification flow | Only relevant missing attributes are requested one at a time | 061 | complete |
-| 063 | Add supported document checklists | Every item and allowed alternative has source evidence | 062 | pending |
+| 063 | Add supported document checklists | Every item and allowed alternative has source evidence | 062 | complete |
 | 064 | Add supported application steps | Official channels and steps have provenance without submission claims | 063 | pending |
 | 065 | Build intent data collection pack | Twelve intents, negative examples and authorship fields are defined | 064 | complete |
 | 066 | Collect English intent examples | Human-authored utterances preserve family/speaker group identities | 065 | pending |

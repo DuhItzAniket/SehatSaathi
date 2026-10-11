@@ -259,6 +259,101 @@
         "title": "Capabilities",
         "type": "object"
       },
+      "DocumentChecklist": {
+        "additionalProperties": false,
+        "properties": {
+          "introduction": {
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Introduction",
+            "type": "string"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/DocumentItem"
+            },
+            "maxItems": 12,
+            "minItems": 1,
+            "title": "Items",
+            "type": "array"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 8,
+            "minItems": 1,
+            "title": "Limitations",
+            "type": "array"
+          },
+          "scope": {
+            "const": "partial_source_notes",
+            "title": "Scope",
+            "type": "string"
+          }
+        },
+        "required": [
+          "scope",
+          "introduction",
+          "items",
+          "limitations"
+        ],
+        "title": "DocumentChecklist",
+        "type": "object"
+      },
+      "DocumentChoice": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence": {
+            "$ref": "#/components/schemas/EvidenceItem"
+          },
+          "id": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Id",
+            "type": "string"
+          },
+          "label": {
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Label",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "evidence"
+        ],
+        "title": "DocumentChoice",
+        "type": "object"
+      },
+      "DocumentItem": {
+        "additionalProperties": false,
+        "properties": {
+          "choices": {
+            "items": {
+              "$ref": "#/components/schemas/DocumentChoice"
+            },
+            "maxItems": 8,
+            "minItems": 1,
+            "title": "Choices",
+            "type": "array"
+          },
+          "id": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "choices"
+        ],
+        "title": "DocumentItem",
+        "type": "object"
+      },
       "ErrorEnvelope": {
         "additionalProperties": false,
         "properties": {
@@ -480,6 +575,16 @@
             "title": "Display Text",
             "type": "string"
           },
+          "document_checklist": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DocumentChecklist"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "evidence_items": {
             "items": {
               "$ref": "#/components/schemas/EvidenceItem"
@@ -548,7 +653,8 @@
           "display_text",
           "missing_fields",
           "evidence_items",
-          "limitations"
+          "limitations",
+          "document_checklist"
         ],
         "title": "ScreeningResponse",
         "type": "object"

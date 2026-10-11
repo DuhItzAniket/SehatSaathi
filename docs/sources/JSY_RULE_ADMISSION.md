@@ -2,6 +2,8 @@
 
 AI self-review by Codex on 10 October 2026, under the user's instruction to continue and act as reviewer. No independent, official or clinical approval is claimed.
 
+**11 October update:** Phase 063 extends the digest-bound packet with two partial document notes and renews its AI review date while preserving the 3 November deadline. The predicate and its field evidence are unchanged. The historical phase 061 observations below describe its original scope; [JSY_DOCUMENT_REVIEW.md](JSY_DOCUMENT_REVIEW.md) records the later notes, separate legacy-source attribution and exclusions.
+
 ## Admission decision
 
 Admit `jsy-up-public-v1` for comparison with published national criteria: a pregnant woman's delivery at one of the listed government facilities in Uttar Pradesh. This is a complete predicate for that bounded branch, not the complete JSY programme. The response is a possible match for information purposes; the health facility must confirm actual eligibility and payment. The original JSY v1/v2 drafts and unresolved branches remain inactive.

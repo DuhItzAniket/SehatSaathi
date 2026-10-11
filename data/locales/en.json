@@ -130,7 +130,9 @@
     "schemeUnknownBody": "This check stays incomplete. It does not mean the person is ineligible. Ask the health facility for help, or start again when you know the answer.",
     "schemeResult": "Your check",
     "schemeRestart": "Start again / another person",
-    "schemeClose": "Close this check"
+    "schemeClose": "Close this check",
+    "schemeDocuments": "Documents to ask about",
+    "schemeDocumentOptions": "One of these source-listed options"
   },
   "answers": {
     "greeting": "Namaste! You can ask how this app works or explore official government scheme websites. Reviewed health answers are still being prepared.",

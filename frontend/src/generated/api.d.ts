@@ -220,6 +220,35 @@ export interface components {
             /** Transcription Provider */
             transcription_provider: string | null;
         };
+        /** DocumentChecklist */
+        DocumentChecklist: {
+            /** Introduction */
+            introduction: string;
+            /** Items */
+            items: components["schemas"]["DocumentItem"][];
+            /** Limitations */
+            limitations: string[];
+            /**
+             * Scope
+             * @constant
+             */
+            scope: "partial_source_notes";
+        };
+        /** DocumentChoice */
+        DocumentChoice: {
+            evidence: components["schemas"]["EvidenceItem"];
+            /** Id */
+            id: string;
+            /** Label */
+            label: string;
+        };
+        /** DocumentItem */
+        DocumentItem: {
+            /** Choices */
+            choices: components["schemas"]["DocumentChoice"][];
+            /** Id */
+            id: string;
+        };
         /** ErrorEnvelope */
         ErrorEnvelope: {
             /** Error Code */
@@ -302,6 +331,7 @@ export interface components {
         ScreeningResponse: {
             /** Display Text */
             display_text: string;
+            document_checklist: components["schemas"]["DocumentChecklist"] | null;
             /** Evidence Items */
             evidence_items: components["schemas"]["EvidenceItem"][];
             /** Limitations */

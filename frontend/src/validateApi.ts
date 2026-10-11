@@ -25,9 +25,30 @@ export function isScreening(value:unknown):value is Screening {
  if(!shortString(value.request_id,100)||!value.request_id||value.scheme_id!=='jsy-up-public-v1'||!isLanguage(value.response_language))return false
  if(!shortString(value.display_text,1800)||!value.display_text.trim()||!list(value.limitations)||!evidence(value.evidence_items))return false
  if(!list(value.missing_fields)||new Set(value.missing_fields).size!==value.missing_fields.length||value.missing_fields.some(v=>!['delivery_state','pregnancy_delivery','delivery_facility'].includes(v)))return false
+ if(value.document_checklist!==null&&(value.status!=='potential_match'||!isChecklist(value.document_checklist)))return false
  return (value.status==='needs_information'?value.missing_fields.length>0:value.missing_fields.length===0)
   &&(value.status==='unavailable'?value.rule_version===null&&Array.isArray(value.evidence_items)&&value.evidence_items.length===0:
     typeof value.rule_version==='string'&&/^[a-f0-9]{64}$/.test(value.rule_version)&&Array.isArray(value.evidence_items)&&value.evidence_items.length>0&&value.limitations.length>0)
+}
+function isChecklist(value:unknown):boolean {
+ if(!object(value)||value.scope!=='partial_source_notes'||!shortString(value.introduction,1000)||!value.introduction.trim())return false
+ if(!list(value.limitations)||!value.limitations.length||value.limitations.length>8||value.limitations.some(v=>!v.trim()))return false
+ if(!Array.isArray(value.items)||!value.items.length||value.items.length>12)return false
+ const items=new Set<string>(),choices=new Set<string>()
+ for(const item of value.items){
+  if(!object(item)||!shortString(item.id,80)||!item.id.trim()||items.has(item.id))return false
+  items.add(item.id)
+  if(!Array.isArray(item.choices)||!item.choices.length||item.choices.length>8)return false
+  for(const choice of item.choices){
+   if(!object(choice)||!shortString(choice.id,80)||!choice.id.trim()||choices.has(choice.id)||!shortString(choice.label,200)||!choice.label.trim())return false
+   choices.add(choice.id)
+   const source=choice.evidence
+   if(!object(source)||!evidence([source])||source.relationship!=='supports_answer')return false
+   if(!['source_id','title','publisher','section','verified_at'].every(k=>typeof source[k]==='string'&&Boolean(source[k].trim())))return false
+   try{const url=new URL(source.url as string);if(url.protocol!=='https:'||url.hostname!=='nhm.gov.in'||url.username||url.password)return false}catch{return false}
+  }
+ }
+ return true
 }
 export function isTranscript(value:unknown):value is Transcript {
  return object(value)&&shortString(value.request_id,100)&&shortString(value.session_id,100)

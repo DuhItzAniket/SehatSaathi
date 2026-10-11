@@ -45,6 +45,14 @@ screen=post('/api/schemes/jsy-up-public/screen',{
 },session['ownership_token'])
 expected='potential_match' if 'jsy_up_public_screen_api' in capabilities['coverage'] else 'unavailable'
 assert screen['status']==expected
+if expected=='potential_match':
+    checklist=screen['document_checklist']
+    assert checklist['scope']=='partial_source_notes'
+    assert [item['id'] for item in checklist['items']]==['jsy-card','mch-card']
+    assert all(choice['evidence']['section'] and choice['evidence']['relationship']=='supports_answer'
+        for item in checklist['items'] for choice in item['choices'])
+else:
+    assert screen['document_checklist'] is None
 request=urllib.request.Request(args.url+'/api/sessions/'+session['session_id'],method='DELETE',headers={'Authorization':'Bearer '+session['ownership_token']})
 with urllib.request.urlopen(request,timeout=3) as response:assert response.status==204
 for path in ('/api/missing','/.env'):

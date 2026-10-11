@@ -18,7 +18,7 @@ function network({failAt=0,delayAt=0,unavailable=false}={}) {
   if(n===failAt)return new Response(JSON.stringify({error_code:'request_failed'}),{status:503})
   const missing=['delivery_state','pregnancy_delivery','delivery_facility'].filter(k=>body.facts[k]===undefined)
   const status=unavailable?'unavailable':body.facts.delivery_state==='other'?'outside_supported_scope':missing.length?'needs_information':'potential_match'
-  const result:Screening={request_id:body.request_id,scheme_id:'jsy-up-public-v1',rule_version:unavailable?null:'a'.repeat(64),response_language:body.response_language,status,
+  const result:Screening={document_checklist:status==='potential_match'?{scope:'partial_source_notes',introduction:'Synthetic document introduction.',items:[{id:'test-card',choices:[{id:'test-card',label:'Synthetic test card',evidence:{source_id:'test',title:'Synthetic document source',publisher:'Synthetic',url:'https://nhm.gov.in/synthetic-test',section:'Synthetic section',verified_at:'2026-10-11',relationship:'supports_answer'}}]}],limitations:['Synthetic partial list; confirm locally.']}:null,request_id:body.request_id,scheme_id:'jsy-up-public-v1',rule_version:unavailable?null:'a'.repeat(64),response_language:body.response_language,status,
    display_text:status==='potential_match'?'Synthetic possible match; not approval.':status==='outside_supported_scope'?'Synthetic unsupported branch; not rejection.':'Synthetic incomplete or unavailable.',
    missing_fields:status==='needs_information'?missing:[],limitations:unavailable?[]:['Synthetic source limit.'],evidence_items:unavailable?[]:[{source_id:'synthetic',title:'Synthetic source',publisher:'Test publisher',url:'https://example.org/synthetic',section:'Test section',verified_at:'2026-10-10',relationship:'supports_answer'}]}
   return new Response(JSON.stringify(result))
@@ -40,7 +40,13 @@ it('asks one relevant question at a time and keeps source limits with the result
  expect(await screen.findByText('Synthetic possible match; not approval.')).toBeInTheDocument()
  expect(screen.queryByRole('button',{name:'Not sure'})).toBeNull()
  expect(screen.getByText('Synthetic source limit.')).toBeInTheDocument()
+ expect(screen.getByRole('heading',{name:'Documents to ask about'})).toBeInTheDocument()
+ expect(screen.getByText('Synthetic test card')).toBeInTheDocument()
+ expect(screen.getByText('Synthetic partial list; confirm locally.')).toBeInTheDocument()
  expect(requests.map(r=>r.facts)).toEqual([{}, {delivery_state:'IN-UP'}, {delivery_state:'IN-UP',pregnancy_delivery:true}, {delivery_state:'IN-UP',pregnancy_delivery:true,delivery_facility:'government_phc'}])
+ await user.click(screen.getByRole('button',{name:'Start again / another person'}))
+ await screen.findByRole('button',{name:'Uttar Pradesh'})
+ expect(screen.queryByText('Synthetic test card')).toBeNull()
 })
 it('stops at an unsupported state without asking about pregnancy',async()=>{
  const {requests}=network();const user=setup()

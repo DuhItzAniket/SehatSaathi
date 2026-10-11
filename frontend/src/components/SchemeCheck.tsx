@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { ApiError, ConversationApi, type Screening, type ScreeningFacts } from '../api'
 import { text, type Language } from '../i18n'
 import { AnswerEvidence } from './AnswerEvidence'
+import { SchemeDocuments } from './SchemeDocuments'
 
 type Field = keyof ScreeningFacts
 export function SchemeCheck({language,online,onClose}:{language:Language;online:boolean;onClose:()=>void}) {
@@ -63,6 +64,7 @@ export function SchemeCheck({language,online,onClose}:{language:Language;online:
         <button onClick={()=>setPaused(true)}>{t.schemeUnsure}</button>
       </div>:result?<p role="status">{result.display_text}</p>:null}
       {result&&<AnswerEvidence answer={result} t={t}/>}
+      {!error&&!paused&&result?.status==='potential_match'&&result.document_checklist&&<SchemeDocuments checklist={result.document_checklist} t={t}/>}
     </>}
     <div className="scheme-controls">
       <button className="text-button" onClick={restart}>{t.schemeRestart}</button>

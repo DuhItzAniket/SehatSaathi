@@ -5,15 +5,46 @@
   "rule": {
     "op": "all",
     "children": [
-      {"op": "eq", "field": "delivery_state", "value": "IN-UP"},
-      {"op": "eq", "field": "pregnancy_delivery", "value": true},
-      {"op": "in", "field": "delivery_facility", "value": ["government_subcentre", "government_phc", "government_chc", "government_fru", "government_district_general_ward", "government_state_general_ward"]}
+      {
+        "op": "eq",
+        "field": "delivery_state",
+        "value": "IN-UP"
+      },
+      {
+        "op": "eq",
+        "field": "pregnancy_delivery",
+        "value": true
+      },
+      {
+        "op": "in",
+        "field": "delivery_facility",
+        "value": [
+          "government_subcentre",
+          "government_phc",
+          "government_chc",
+          "government_fru",
+          "government_district_general_ward",
+          "government_state_general_ward"
+        ]
+      }
     ]
   },
   "fields": {
-    "delivery_state": {"meaning": "State where delivery care is sought. IN-UP means Uttar Pradesh; other places are outside this first rule.", "source_id": "nhm-jsy-landing-2026-10-04", "section": "Important Features of JSY: Uttar Pradesh in the LPS list"},
-    "pregnancy_delivery": {"meaning": "The question concerns a pregnant woman's delivery. This is supplied explicitly, never inferred from a name, voice or medical narrative.", "source_id": "nhm-jsy-landing-2026-10-04", "section": "Eligibility for Cash Assistance: LPS row"},
-    "delivery_facility": {"meaning": "Facility for delivery care, using only government types explicitly listed in the source. District and state hospitals are restricted to general wards.", "source_id": "nhm-jsy-landing-2026-10-04", "section": "Eligibility for Cash Assistance: LPS row and listed government facility types"}
+    "delivery_state": {
+      "meaning": "State where delivery care is sought. IN-UP means Uttar Pradesh; other places are outside this first rule.",
+      "source_id": "nhm-jsy-landing-2026-10-04",
+      "section": "Important Features of JSY: Uttar Pradesh in the LPS list"
+    },
+    "pregnancy_delivery": {
+      "meaning": "The question concerns a pregnant woman's delivery. This is supplied explicitly, never inferred from a name, voice or medical narrative.",
+      "source_id": "nhm-jsy-landing-2026-10-04",
+      "section": "Eligibility for Cash Assistance: LPS row"
+    },
+    "delivery_facility": {
+      "meaning": "Facility for delivery care, using only government types explicitly listed in the source. District and state hospitals are restricted to general wards.",
+      "source_id": "nhm-jsy-landing-2026-10-04",
+      "section": "Eligibility for Cash Assistance: LPS row and listed government facility types"
+    }
   },
   "sources": [
     {
@@ -24,6 +55,15 @@
       "sha256": "0dd4e0ceb246a12bdbd220e4098bbe5ce70e1fb565153a6567e1efc348ce7e6a",
       "retrieved_on": "2026-10-04",
       "section": "Important Features of JSY; Eligibility for Cash Assistance, LPS government-facility branch"
+    },
+    {
+      "id": "nhm-jsy-guideline-legacy",
+      "title": "JSY national guideline — saved legacy copy",
+      "publisher": "Government of India, Ministry of Health and Family Welfare, Maternal Health Division",
+      "url": "https://nhm.gov.in/WriteReadData/l892s/97827133331523438951.pdf",
+      "sha256": "9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953",
+      "retrieved_on": "2026-10-04",
+      "section": "PDF page 3, section 4.2: Tracking Each Pregnancy"
     }
   ],
   "permission": "permitted_with_attribution",
@@ -44,7 +84,62 @@
     }
   },
   "limitations": {
-    "en": ["Based on the national source saved on 4 October 2026; current local implementation is not confirmed.", "This check covers only the stated Uttar Pradesh government-facility branch. It does not check private or home delivery, other states, payment amounts, documents or application steps."],
-    "hi-en": ["Yeh jaankari 4 October 2026 ko save kiye gaye rashtriya source par aadharit hai; aaj ke sthaniya amal ki pushti nahi hui hai.", "Yeh check sirf Uttar Pradesh ke bataye gaye sarkari health centres ke liye hai. Private ya ghar par delivery, doosre rajya, payment ki rakam, kagaz aur aavedan ke steps ismein check nahi hote."]
+    "en": [
+      "Based on the national source saved on 4 October 2026; current local implementation is not confirmed.",
+      "This check covers only the stated Uttar Pradesh government-facility branch. It does not check private or home delivery, other states, payment amounts or application steps. Document notes are partial and shown separately."
+    ],
+    "hi-en": [
+      "Yeh jaankari 4 October 2026 ko save kiye gaye rashtriya source par aadharit hai; aaj ke sthaniya amal ki pushti nahi hui hai.",
+      "Yeh check sirf Uttar Pradesh ke bataye gaye sarkari health centres ke liye hai. Private ya ghar par delivery, doosre rajya, payment ki rakam aur aavedan ke steps ismein check nahi hote. Kagazon ki adhoori jaankari alag dikhayi gayi hai."
+    ]
+  },
+  "documents": {
+    "scope": "partial_source_notes",
+    "introductions": {
+      "en": "The saved national guideline names these cards for registered JSY beneficiaries. Ask your ASHA or government health centre about them and the current local document list.",
+      "hi-en": "Save ki gayi rashtriya guideline mein JSY mein registered mahilaon ke liye in cards ka zikr hai. Apni ASHA ya sarkari health centre se inke baare mein aur abhi ke sthaniya kagazon ki list poochhein."
+    },
+    "items": [
+      {
+        "id": "jsy-card",
+        "choices": [
+          {
+            "id": "jsy-card",
+            "labels": {
+              "en": "JSY card",
+              "hi-en": "JSY card"
+            },
+            "source_id": "nhm-jsy-guideline-legacy",
+            "section": "PDF page 3, section 4.2: Tracking Each Pregnancy"
+          }
+        ]
+      },
+      {
+        "id": "mch-card",
+        "choices": [
+          {
+            "id": "mch-card",
+            "labels": {
+              "en": "MCH card",
+              "hi-en": "MCH card"
+            },
+            "source_id": "nhm-jsy-guideline-legacy",
+            "section": "PDF page 3, section 4.2: Tracking Each Pregnancy"
+          }
+        ]
+      }
+    ],
+    "limitations": {
+      "en": [
+        "This is a partial list from an older guideline saved on 4 October 2026, not a confirmed current Uttar Pradesh checklist.",
+        "Accepted replacements for these cards are not verified here. If you do not have one or do not recognise its name, ask the health worker; this app cannot decide eligibility from missing documents.",
+        "Keep cards and personal numbers with you. This app does not collect document photos or numbers."
+      ],
+      "hi-en": [
+        "Yeh 4 October 2026 ko save ki gayi purani guideline ki adhoori list hai. Uttar Pradesh mein abhi lagu poori list ki pushti nahi hui hai.",
+        "In cards ki jagah kaunse kagaz maane jaate hain, iski pushti yahan nahi hai. Card na ho ya naam samajh na aaye toh health worker se poochhein; kagaz na hone se app fayda milne ya na milne ka faisla nahi kar sakta.",
+        "Cards aur niji number apne paas rakhein. Yeh app kagazon ki photo ya number nahi leta."
+      ]
+    }
   }
 }

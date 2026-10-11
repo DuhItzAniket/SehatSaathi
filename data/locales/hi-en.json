@@ -130,7 +130,9 @@
     "schemeUnknownBody": "Yeh check abhi adhoora rahega. Iska matlab yeh nahi ki vyakti ko fayda nahi mil sakta. Health centre se madad lein, ya jawab pata hone par phir shuru karein.",
     "schemeResult": "Aapka check",
     "schemeRestart": "Phir shuru karein / doosra vyakti",
-    "schemeClose": "Yeh check band karein"
+    "schemeClose": "Yeh check band karein",
+    "schemeDocuments": "In kagazon ke baare mein poochhein",
+    "schemeDocumentOptions": "Source mein diye in vikalpon mein se ek"
   },
   "answers": {
     "greeting": "Namaste! Aap pooch sakte hain ki app kaise kaam karta hai, ya sarkari yojana ki websites dekh sakte hain. Sehat ke reviewed jawab abhi taiyaar ho rahe hain.",

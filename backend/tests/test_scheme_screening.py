@@ -12,7 +12,7 @@ from backend.app import capabilities, scheme_screening as screening
 from backend.app.main import create_app
 from backend.app.speech_runtime import SpeechRuntime
 
-TODAY = date(2026, 10, 10)
+TODAY = date(2026, 10, 11)
 MATCH = dict(delivery_state='IN-UP', pregnancy_delivery=True, delivery_facility='government_phc')
 
 
@@ -85,7 +85,7 @@ def packet_root(tmp_path):
     'approval_claim', 'missing_field_review', 'missing_language', 'expired', 'future', 'long_window', 'invalid_ast'])
 def test_admission_rejects_unreviewed_or_invalid_packages(packet_root, mutation):
     if mutation in ('expired', 'future'):
-        assert screening.load_scheme(packet_root, date(2026,11,4) if mutation=='expired' else date(2026,10,9)) is None
+        assert screening.load_scheme(packet_root, date(2026,11,4) if mutation=='expired' else date(2026,10,10)) is None
         return
     if mutation=='missing_review':
         (packet_root/screening.REVIEW_PATH).unlink()
@@ -112,7 +112,7 @@ def test_admission_rejects_unreviewed_or_invalid_packages(packet_root, mutation)
 
 
 def test_review_dates_are_inclusive(packet_root):
-    assert screening.load_scheme(packet_root, date(2026,10,10))
+    assert screening.load_scheme(packet_root, date(2026,10,11))
     assert screening.load_scheme(packet_root, date(2026,11,3))
 
 
@@ -189,3 +189,76 @@ def test_scheme_chat_offer_follows_admission_without_inventing_facts(monkeypatch
     assert answers.route_preview('JSY')=='schemes'
     assert result.next_actions==(['open_jsy_check'] if available else [])
     assert result.evidence_items[0].relationship=='official_navigation'
+
+
+@pytest.mark.parametrize('language', ['en','hi-en'])
+def test_document_notes_have_item_sources_and_preserve_uncertainty(language):
+    result=screening.screen(request(language=language))
+    docs=result.document_checklist
+    assert docs and docs.scope=='partial_source_notes'
+    assert [item.id for item in docs.items]==['jsy-card','mch-card']
+    for item in docs.items:
+        assert len(item.choices)==1  # No verified alternative is currently admitted.
+        evidence=item.choices[0].evidence
+        assert evidence.source_id=='nhm-jsy-guideline-legacy'
+        assert evidence.section=='PDF page 3, section 4.2: Tracking Each Pregnancy'
+        assert evidence.verified_at=='2026-10-04'
+    assert '4 October 2026' in docs.limitations[0]
+    assert ('not a confirmed' if language=='en' else 'pushti nahi') in docs.limitations[0]
+    # The legacy PDF supports document notes only, never the present screening predicate.
+    assert [e.source_id for e in result.evidence_items]==['nhm-jsy-landing-2026-10-04']
+
+
+@pytest.mark.parametrize('facts', [{}, {'delivery_state':'other'}, {**MATCH,'delivery_facility':'private'}])
+def test_documents_do_not_leak_into_unknown_or_unsupported_branch(facts):
+    assert screening.screen(request(facts)).document_checklist is None
+
+
+@pytest.mark.parametrize('mutation', ['unreviewed_label','missing_choice_review','missing_source',
+    'missing_section','missing_language','blank_label','duplicate_item','duplicate_choice','empty_choices','missing_limits'])
+def test_document_admission_requires_each_item_and_alternative_evidence(packet_root,mutation):
+    path=packet_root/screening.PACKET_PATH
+    raw=json.loads(path.read_text(encoding='utf-8'))
+    docs=raw['documents'];choice=docs['items'][0]['choices'][0]
+    review_path=packet_root/screening.REVIEW_PATH
+    review=json.loads(review_path.read_text(encoding='utf-8'))
+    if mutation=='unreviewed_label':choice['labels']['en']='Unreviewed copy'
+    if mutation=='missing_choice_review':review['document_decisions'].pop(choice['id'])
+    if mutation=='missing_source':choice['source_id']='invented'
+    if mutation=='missing_section':choice['section']=' '
+    if mutation=='missing_language':choice['labels'].pop('hi-en')
+    if mutation=='blank_label':choice['labels']['en']=' '
+    if mutation=='duplicate_item':docs['items'].append(docs['items'][0])
+    if mutation=='duplicate_choice':docs['items'][0]['choices'].append(choice)
+    if mutation=='empty_choices':docs['items'][0]['choices']=[]
+    if mutation=='missing_limits':docs['limitations']['hi-en']=[]
+    path.write_text(json.dumps(raw),encoding='utf-8')
+    if mutation!='unreviewed_label':review['packet_digest']=screening.packet_digest(raw)
+    review_path.write_text(json.dumps(review),encoding='utf-8')
+    assert screening.load_scheme(packet_root) is None
+
+
+def test_synthetic_alternative_needs_own_review_and_source(packet_root,monkeypatch):
+    path=packet_root/screening.PACKET_PATH
+    raw=json.loads(path.read_text(encoding='utf-8'))
+    alternative=dict(raw['documents']['items'][0]['choices'][0],id='synthetic-alternative',
+        labels={'en':'Synthetic test option','hi-en':'Synthetic test vikalp'})
+    raw['documents']['items'][0]['choices'].append(alternative)
+    path.write_text(json.dumps(raw),encoding='utf-8')
+    review_path=packet_root/screening.REVIEW_PATH
+    review=json.loads(review_path.read_text(encoding='utf-8'))
+    review['packet_digest']=screening.packet_digest(raw)
+    review_path.write_text(json.dumps(review),encoding='utf-8')
+    assert screening.load_scheme(packet_root) is None
+    review['document_decisions']['synthetic-alternative']='supported_as_source_note'
+    review_path.write_text(json.dumps(review),encoding='utf-8')
+    packet=screening.load_scheme(packet_root)
+    assert packet
+    monkeypatch.setattr(screening,'load_scheme',lambda:packet)
+    result=screening.screen(request())
+    assert len(result.document_checklist.items[0].choices)==2
+
+
+def test_withdrawn_admission_never_returns_a_checklist(monkeypatch):
+    monkeypatch.setattr(screening,'load_scheme',lambda:None)
+    assert screening.screen(request()).document_checklist is None

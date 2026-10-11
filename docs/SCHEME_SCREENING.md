@@ -2,6 +2,10 @@
 
 Phase 061 provides a stateless, session-owned information check. Phase 062 connects it to a guided assistant journey. Its API contract is generated into `docs/openapi.json` and the client types.
 
+Phase 063 adds `document_checklist`: a nullable structured response field. A matching result includes dated, partial notes about the JSY and MCH cards named in the saved national guideline. Other results return null. This is a checklist of documents to ask about, not a complete current Uttar Pradesh requirements list. No accepted substitutes have been verified. See [the document source review](sources/JSY_DOCUMENT_REVIEW.md).
+
+Every item has an ID and one or more `choices`; choices within an item are alternatives, each with its own label and `supports_answer` evidence. The current packet has one choice per item and makes no equivalence claim. `scope` is always `partial_source_notes`. Render the introduction, each choice's source and all limitations together. Do not turn these notes into eligibility fields or request document uploads/numbers. The clinical knowledge manifest and source of the screening predicate are unchanged.
+
 ## Guided assistant journey
 
 Choose **Check JSY childbirth support**, or open it from a scheme-related reply. The assistant asks one necessary question at a time using explicit choices. **Not sure** stops without guessing; an unsupported state or situation ends the check without rejecting someone from the wider scheme. Source limits stay visible. The check uses buttons; typed or spoken answers are not converted into attributes.

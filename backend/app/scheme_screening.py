@@ -39,6 +39,24 @@ class ScreeningRequest(StrictModel):
         return value
 
 
+class DocumentChoice(StrictModel):
+    id: str = Field(min_length=1, max_length=80)
+    label: str = Field(min_length=1, max_length=200)
+    evidence: EvidenceItem
+
+
+class DocumentItem(StrictModel):
+    id: str = Field(min_length=1, max_length=80)
+    choices: list[DocumentChoice] = Field(min_length=1, max_length=8)
+
+
+class DocumentChecklist(StrictModel):
+    scope: Literal['partial_source_notes']
+    introduction: str = Field(min_length=1, max_length=1000)
+    items: list[DocumentItem] = Field(min_length=1, max_length=12)
+    limitations: list[str] = Field(min_length=1, max_length=8)
+
+
 class ScreeningResponse(StrictModel):
     request_id: str
     scheme_id: str
@@ -49,6 +67,7 @@ class ScreeningResponse(StrictModel):
     missing_fields: list[str]
     evidence_items: list[EvidenceItem]
     limitations: list[str]
+    document_checklist: DocumentChecklist | None = None
 
 
 class SchemeSource(StrictModel):
@@ -67,6 +86,25 @@ class FieldEvidence(StrictModel):
     section: str
 
 
+class DocumentChoiceSource(StrictModel):
+    id: str = Field(min_length=1, max_length=80)
+    labels: dict[Language, str]
+    source_id: str
+    section: str = Field(min_length=1, max_length=300)
+
+
+class DocumentItemSource(StrictModel):
+    id: str = Field(min_length=1, max_length=80)
+    choices: list[DocumentChoiceSource] = Field(min_length=1, max_length=8)
+
+
+class DocumentPacket(StrictModel):
+    scope: Literal['partial_source_notes']
+    introductions: dict[Language, str]
+    items: list[DocumentItemSource] = Field(min_length=1, max_length=12)
+    limitations: dict[Language, list[str]]
+
+
 class SchemePacket(StrictModel):
     id: Literal['jsy-up-public-v1']
     purpose: Literal['published_criteria_screen']
@@ -81,6 +119,7 @@ class SchemePacket(StrictModel):
     effective_until: None
     messages: dict[str, dict[str, str]]
     limitations: dict[str, list[str]]
+    documents: DocumentPacket
 
 
 class SchemeReview(StrictModel):
@@ -94,6 +133,7 @@ class SchemeReview(StrictModel):
     packet_digest: str = Field(pattern=r'^[a-f0-9]{64}$')
     field_decisions: dict[str, Literal['supported_in_scope']]
     languages_reviewed: list[Language]
+    document_decisions: dict[str, Literal['supported_as_source_note']]
 
 
 def packet_digest(raw: dict) -> str:
@@ -130,7 +170,24 @@ def load_scheme(root: Path = ROOT, today: date | None = None) -> SchemePacket | 
             return None
         if set(review.languages_reviewed) != {'en', 'hi-en'} or set(packet.messages) != {'en', 'hi-en'} or set(packet.limitations) != {'en', 'hi-en'}:
             return None
+        docs = packet.documents
+        if set(docs.introductions) != {'en', 'hi-en'} or set(docs.limitations) != {'en', 'hi-en'}:
+            return None
+        item_ids = [item.id for item in docs.items]
+        choices = [choice for item in docs.items for choice in item.choices]
+        choice_ids = [choice.id for choice in choices]
+        if any(not i.strip() for i in item_ids+choice_ids) or len(set(item_ids)) != len(item_ids) or len(set(choice_ids)) != len(choice_ids) or set(choice_ids) != set(review.document_decisions):
+            return None
+        for choice in choices:
+            if choice.source_id not in source_ids or not choice.section.strip() or set(choice.labels) != {'en', 'hi-en'}:
+                return None
+            if any(not label.strip() or len(label) > 200 for label in choice.labels.values()):
+                return None
         for language in ('en', 'hi-en'):
+            if not docs.introductions[language].strip() or len(docs.introductions[language]) > 1000:
+                return None
+            if not 1 <= len(docs.limitations[language]) <= 8 or any(not t.strip() or len(t)>2000 for t in docs.limitations[language]):
+                return None
             messages = packet.messages[language]
             if set(messages) != {'potential_match', 'needs_information', 'outside_supported_scope'}:
                 return None
@@ -156,9 +213,20 @@ def screen(request: ScreeningRequest) -> ScreeningResponse:
     decision = evaluate(parse_rule(packet.rule), facts)
     # FALSE is outside this published branch, never rejection from the whole scheme.
     status = {Truth.TRUE:'potential_match', Truth.UNKNOWN:'needs_information', Truth.FALSE:'outside_supported_scope'}[decision.truth]
+    def evidence(source: SchemeSource, section: str | None = None) -> EvidenceItem:
+        return EvidenceItem(source_id=source.id, title=source.title, publisher=source.publisher, url=source.url,
+            verified_at=source.retrieved_on, section=section or source.section, relationship='supports_answer')
+    checklist = None
+    if status == 'potential_match':
+        sources = {source.id: source for source in packet.sources}
+        docs = packet.documents
+        checklist = DocumentChecklist(scope=docs.scope, introduction=docs.introductions[request.response_language],
+            items=[DocumentItem(id=item.id, choices=[DocumentChoice(id=choice.id,
+                label=choice.labels[request.response_language], evidence=evidence(sources[choice.source_id], choice.section))
+                for choice in item.choices]) for item in docs.items], limitations=docs.limitations[request.response_language])
+    rule_source_ids = {field.source_id for field in packet.fields.values()}
     return ScreeningResponse(request_id=request.request_id, scheme_id=SCHEME_ID, rule_version=packet_digest(packet.model_dump()),
         status=status, response_language=request.response_language,
         display_text=packet.messages[request.response_language][status], missing_fields=list(decision.missing),
-        evidence_items=[EvidenceItem(source_id=s.id, title=s.title, publisher=s.publisher, url=s.url,
-            verified_at=s.retrieved_on, section=s.section, relationship='supports_answer') for s in packet.sources],
-        limitations=packet.limitations[request.response_language])
+        evidence_items=[evidence(s) for s in packet.sources if s.id in rule_source_ids],
+        limitations=packet.limitations[request.response_language], document_checklist=checklist)
