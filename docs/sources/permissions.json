@@ -22,14 +22,14 @@
           "sha256": "9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953",
           "text_reuse_decision": "permitted_with_attribution",
           "basis": "MoHFW Maternal Health Division publication on cover; no separate third-party copyright notice found in extracted text. This decision covers government text only, excluding logos and art.",
-          "shipping_status": "selected_document_notes_admitted",
+          "shipping_status": "selected_document_and_navigation_notes_admitted",
           "unresolved": [
             "Currentness and conflicting conditions"
           ],
-          "source_review_record": "docs/sources/JSY_DOCUMENT_REVIEW.md",
-          "review_note": "Phase 063 admits only the two card names in PDF page 3 section 4.2 as dated, partial source notes with attribution. The full legacy rule and current local checklist remain unresolved.",
+          "source_review_record": "docs/sources/JSY_APPLICATION_REVIEW.md",
+          "review_note": "Phase 064 adds ASHA registration and government-facility navigation roles from PDF page 2 section 3.1. Phase 063 card names remain supported. Current local procedures remain unverified.",
           "scope": {
-            "permitted": "JSY and MCH card names in PDF page 3 section 4.2, presented as older-source notes to confirm locally",
+            "permitted": "JSY and MCH card names in PDF page 3 section 4.2, presented as older-source notes to confirm locally; attributed ASHA registration and government-facility navigation roles from page 2 section 3.1",
             "excluded": "All eligibility/payment/clinical provisions, private-facility certificates/referral slips, artwork and signatures; no replacement documents inferred"
           }
         },

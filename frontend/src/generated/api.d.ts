@@ -179,6 +179,33 @@ export interface components {
             /** Turn Id */
             turn_id: string;
         };
+        /** ApplicationGuidance */
+        ApplicationGuidance: {
+            /**
+             * Channel
+             * @constant
+             */
+            channel: "asha_in_person";
+            /** Limitations */
+            limitations: string[];
+            /**
+             * Scope
+             * @constant
+             */
+            scope: "local_registration_help";
+            /** Steps */
+            steps: components["schemas"]["ApplicationStep"][];
+        };
+        /** ApplicationStep */
+        ApplicationStep: {
+            evidence: components["schemas"]["EvidenceItem"];
+            /** Id */
+            id: string;
+            /** Text */
+            text: string;
+            /** Title */
+            title: string;
+        };
         /** Capabilities */
         Capabilities: {
             /** Clinical Rules Enabled */
@@ -329,6 +356,7 @@ export interface components {
         };
         /** ScreeningResponse */
         ScreeningResponse: {
+            application_guidance: components["schemas"]["ApplicationGuidance"] | null;
             /** Display Text */
             display_text: string;
             document_checklist: components["schemas"]["DocumentChecklist"] | null;

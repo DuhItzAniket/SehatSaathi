@@ -132,7 +132,8 @@
     "schemeRestart": "Phir shuru karein / doosra vyakti",
     "schemeClose": "Yeh check band karein",
     "schemeDocuments": "In kagazon ke baare mein poochhein",
-    "schemeDocumentOptions": "Source mein diye in vikalpon mein se ek"
+    "schemeDocumentOptions": "Source mein diye in vikalpon mein se ek",
+    "schemeApplication": "JSY registration mein madad kahan milegi"
   },
   "answers": {
     "greeting": "Namaste! Aap pooch sakte hain ki app kaise kaam karta hai, ya sarkari yojana ki websites dekh sakte hain. Sehat ke reviewed jawab abhi taiyaar ho rahe hain.",

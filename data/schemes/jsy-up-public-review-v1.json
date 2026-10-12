@@ -4,9 +4,9 @@
   "independent": false,
   "official_approval": false,
   "admitted_purpose": "published_criteria_screen",
-  "approved_on": "2026-10-11",
+  "approved_on": "2026-10-12",
   "refresh_by": "2026-11-03",
-  "packet_digest": "7628166f437bc2be0a9a7c81bc7300a7979aaac16424ec60e34ec2ca3b3ba3a5",
+  "packet_digest": "bb3c8c6e8fcd8e526506ad80d2218c8e1ed07b81b1b586fab780877d45e64773",
   "field_decisions": {
     "delivery_state": "supported_in_scope",
     "pregnancy_delivery": "supported_in_scope",
@@ -19,5 +19,9 @@
   "document_decisions": {
     "jsy-card": "supported_as_source_note",
     "mch-card": "supported_as_source_note"
+  },
+  "application_decisions": {
+    "ask-asha-registration": "supported_as_navigation",
+    "ask-asha-facility": "supported_as_navigation"
   }
 }

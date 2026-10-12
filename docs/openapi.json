@@ -112,6 +112,81 @@
         "title": "AnswerEnvelope",
         "type": "object"
       },
+      "ApplicationGuidance": {
+        "additionalProperties": false,
+        "properties": {
+          "channel": {
+            "const": "asha_in_person",
+            "title": "Channel",
+            "type": "string"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 8,
+            "minItems": 1,
+            "title": "Limitations",
+            "type": "array"
+          },
+          "scope": {
+            "const": "local_registration_help",
+            "title": "Scope",
+            "type": "string"
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/ApplicationStep"
+            },
+            "maxItems": 8,
+            "minItems": 1,
+            "title": "Steps",
+            "type": "array"
+          }
+        },
+        "required": [
+          "scope",
+          "channel",
+          "steps",
+          "limitations"
+        ],
+        "title": "ApplicationGuidance",
+        "type": "object"
+      },
+      "ApplicationStep": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence": {
+            "$ref": "#/components/schemas/EvidenceItem"
+          },
+          "id": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Id",
+            "type": "string"
+          },
+          "text": {
+            "maxLength": 700,
+            "minLength": 1,
+            "title": "Text",
+            "type": "string"
+          },
+          "title": {
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Title",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "text",
+          "evidence"
+        ],
+        "title": "ApplicationStep",
+        "type": "object"
+      },
       "Capabilities": {
         "additionalProperties": false,
         "properties": {
@@ -571,6 +646,16 @@
       "ScreeningResponse": {
         "additionalProperties": false,
         "properties": {
+          "application_guidance": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ApplicationGuidance"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "display_text": {
             "title": "Display Text",
             "type": "string"
@@ -654,7 +739,8 @@
           "missing_fields",
           "evidence_items",
           "limitations",
-          "document_checklist"
+          "document_checklist",
+          "application_guidance"
         ],
         "title": "ScreeningResponse",
         "type": "object"

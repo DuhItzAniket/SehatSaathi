@@ -51,8 +51,11 @@ if expected=='potential_match':
     assert [item['id'] for item in checklist['items']]==['jsy-card','mch-card']
     assert all(choice['evidence']['section'] and choice['evidence']['relationship']=='supports_answer'
         for item in checklist['items'] for choice in item['choices'])
+    assert screen['application_guidance']['channel']=='asha_in_person'
+    assert len(screen['application_guidance']['steps'])==2
 else:
     assert screen['document_checklist'] is None
+    assert screen['application_guidance'] is None
 request=urllib.request.Request(args.url+'/api/sessions/'+session['session_id'],method='DELETE',headers={'Authorization':'Bearer '+session['ownership_token']})
 with urllib.request.urlopen(request,timeout=3) as response:assert response.status==204
 for path in ('/api/missing','/.env'):

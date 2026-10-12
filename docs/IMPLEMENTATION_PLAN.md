@@ -184,3 +184,7 @@ Phase 062 exposes the admitted rule through one explicit choice at a time. The A
 ## Supported document notes, 11 October 2026
 
 Phase 063 adds a partial checklist after a matching government-facility result. Two card names from the saved national guideline have individual source bindings and AI review in both languages. The UI directs users to confirm their local list with the health worker; it does not turn an older national passage into a complete current Uttar Pradesh requirement. No alternative documents are admitted. Future alternatives need their own evidence and review decisions. Document possession is not collected or used in the eligibility predicate. The review deadline remains 3 November; changing the rule or notes invalidates the combined admission. See [the review and exclusions](sources/JSY_DOCUMENT_REVIEW.md). Phase 064 remains the separate application-navigation checkpoint.
+
+## Registration navigation and independent checks, 12 October 2026
+
+Phase 064 adds two sourced ASHA registration/facility navigation actions, with individual evidence and local-confirmation limits. It supplies no online application channel or submission function. The next sequential collection phases still require actual human-authored examples; none are available. Continue independent output-validation engineering in phases 081–082 while preserving the incomplete provider/account and dataset phases. Those validators must have synthetic tests and cannot imply a live generator, semantic accuracy or completed provider smoke tests.

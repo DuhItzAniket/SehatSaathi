@@ -8,6 +8,8 @@ Every item has an ID and one or more `choices`; choices within an item are alter
 
 ## Guided assistant journey
 
+Phase 064 adds nullable `application_guidance` for matching results only. It contains `scope: local_registration_help`, `channel: asha_in_person`, ordered steps with individual source evidence, and limitations. The UI offers **Where to get JSY registration help** as a disclosure. It directs the user to a local worker; it has no form or submission endpoint. See [the source and wording review](sources/JSY_APPLICATION_REVIEW.md). Source links are evidence links, not application destinations.
+
 Choose **Check JSY childbirth support**, or open it from a scheme-related reply. The assistant asks one necessary question at a time using explicit choices. **Not sure** stops without guessing; an unsupported state or situation ends the check without rejecting someone from the wider scheme. Source limits stay visible. The check uses buttons; typed or spoken answers are not converted into attributes.
 
 Start again for another person. Closing, global clear, expiry or changing language clears this separate check and its temporary session. Changing language deliberately starts with no facts, as explained in the UI. See [the interface review and browser evidence](evaluation/SCHEME_FLOW_REVIEW.md).

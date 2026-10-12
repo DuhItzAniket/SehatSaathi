@@ -86,11 +86,11 @@
   "limitations": {
     "en": [
       "Based on the national source saved on 4 October 2026; current local implementation is not confirmed.",
-      "This check covers only the stated Uttar Pradesh government-facility branch. It does not check private or home delivery, other states, payment amounts or application steps. Document notes are partial and shown separately."
+      "This check covers only the stated Uttar Pradesh government-facility branch. Private or home delivery, other states and payment amounts are outside its scope. Any document notes and registration guidance are partial."
     ],
     "hi-en": [
       "Yeh jaankari 4 October 2026 ko save kiye gaye rashtriya source par aadharit hai; aaj ke sthaniya amal ki pushti nahi hui hai.",
-      "Yeh check sirf Uttar Pradesh ke bataye gaye sarkari health centres ke liye hai. Private ya ghar par delivery, doosre rajya, payment ki rakam aur aavedan ke steps ismein check nahi hote. Kagazon ki adhoori jaankari alag dikhayi gayi hai."
+      "Yeh check sirf Uttar Pradesh ke bataye gaye sarkari health centres ke liye hai. Private ya ghar par delivery, doosre rajya aur payment ki rakam iske daayre mein nahi hain. Kagazon aur registration ki jaankari adhoori hai."
     ]
   },
   "documents": {
@@ -139,6 +139,48 @@
         "Yeh 4 October 2026 ko save ki gayi purani guideline ki adhoori list hai. Uttar Pradesh mein abhi lagu poori list ki pushti nahi hui hai.",
         "In cards ki jagah kaunse kagaz maane jaate hain, iski pushti yahan nahi hai. Card na ho ya naam samajh na aaye toh health worker se poochhein; kagaz na hone se app fayda milne ya na milne ka faisla nahi kar sakta.",
         "Cards aur niji number apne paas rakhein. Yeh app kagazon ki photo ya number nahi leta."
+      ]
+    }
+  },
+  "application": {
+    "scope": "local_registration_help",
+    "channel": "asha_in_person",
+    "steps": [
+      {
+        "id": "ask-asha-registration",
+        "titles": {
+          "en": "Ask your ASHA about registration",
+          "hi-en": "Registration ke liye ASHA se baat karein"
+        },
+        "texts": {
+          "en": "Speak with your ASHA, the village health worker, about JSY and help with registration for pregnancy care. The saved national guideline assigns this support role to ASHA workers.",
+          "hi-en": "Apni ASHA, gaon ki health worker, se JSY aur garbhavastha ki dekhbhaal ke registration mein madad ke liye baat karein. Save ki gayi rashtriya guideline mein ASHA ka yeh kaam bataya gaya hai."
+        },
+        "source_id": "nhm-jsy-guideline-legacy",
+        "section": "PDF page 2, section 3.1: registration support"
+      },
+      {
+        "id": "ask-asha-facility",
+        "titles": {
+          "en": "Ask which government health centre to approach",
+          "hi-en": "Kis sarkari health centre par jaana hai, poochhein"
+        },
+        "texts": {
+          "en": "Ask the ASHA to help identify a government health centre for delivery. Confirm the current JSY registration process there.",
+          "hi-en": "Delivery ke liye sarkari health centre pehchaanne mein ASHA se madad maangein. Wahan JSY registration ka abhi ka tareeqa pakka karein."
+        },
+        "source_id": "nhm-jsy-guideline-legacy",
+        "section": "PDF page 2, section 3.1: identifying a functional government health centre"
+      }
+    ],
+    "limitations": {
+      "en": [
+        "These are starting points from an older national guideline saved on 4 October 2026. Current local steps, contacts and an online application channel have not been verified.",
+        "Nothing is submitted by this app. Registration help does not confirm eligibility or guarantee payment."
+      ],
+      "hi-en": [
+        "Yeh 4 October 2026 ko save ki gayi purani rashtriya guideline se shuruaati madad hai. Abhi ke sthaniya steps, sampark aur online aavedan ki jagah ki pushti nahi hui hai.",
+        "Yeh app koi aavedan jama nahi karta. Registration mein madad ka matlab fayda ya payment milne ki guarantee nahi hai."
       ]
     }
   }

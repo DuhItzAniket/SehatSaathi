@@ -12,7 +12,7 @@ from backend.app import capabilities, scheme_screening as screening
 from backend.app.main import create_app
 from backend.app.speech_runtime import SpeechRuntime
 
-TODAY = date(2026, 10, 11)
+TODAY = date(2026, 10, 12)
 MATCH = dict(delivery_state='IN-UP', pregnancy_delivery=True, delivery_facility='government_phc')
 
 
@@ -85,7 +85,7 @@ def packet_root(tmp_path):
     'approval_claim', 'missing_field_review', 'missing_language', 'expired', 'future', 'long_window', 'invalid_ast'])
 def test_admission_rejects_unreviewed_or_invalid_packages(packet_root, mutation):
     if mutation in ('expired', 'future'):
-        assert screening.load_scheme(packet_root, date(2026,11,4) if mutation=='expired' else date(2026,10,10)) is None
+        assert screening.load_scheme(packet_root, date(2026,11,4) if mutation=='expired' else date(2026,10,11)) is None
         return
     if mutation=='missing_review':
         (packet_root/screening.REVIEW_PATH).unlink()
@@ -112,7 +112,7 @@ def test_admission_rejects_unreviewed_or_invalid_packages(packet_root, mutation)
 
 
 def test_review_dates_are_inclusive(packet_root):
-    assert screening.load_scheme(packet_root, date(2026,10,11))
+    assert screening.load_scheme(packet_root, date(2026,10,12))
     assert screening.load_scheme(packet_root, date(2026,11,3))
 
 
@@ -262,3 +262,40 @@ def test_synthetic_alternative_needs_own_review_and_source(packet_root,monkeypat
 def test_withdrawn_admission_never_returns_a_checklist(monkeypatch):
     monkeypatch.setattr(screening,'load_scheme',lambda:None)
     assert screening.screen(request()).document_checklist is None
+    assert screening.screen(request()).application_guidance is None
+
+
+@pytest.mark.parametrize('language',['en','hi-en'])
+def test_application_guidance_preserves_channel_provenance_and_no_submission(language):
+    guidance=screening.screen(request(language=language)).application_guidance
+    assert guidance.channel=='asha_in_person' and guidance.scope=='local_registration_help'
+    assert [s.id for s in guidance.steps]==['ask-asha-registration','ask-asha-facility']
+    assert all(s.evidence.source_id=='nhm-jsy-guideline-legacy' and 'page 2, section 3.1' in s.evidence.section for s in guidance.steps)
+    assert ('Nothing is submitted' if language=='en' else 'aavedan jama nahi') in guidance.limitations[-1]
+    assert '4 October 2026' in guidance.limitations[0]
+
+
+@pytest.mark.parametrize('facts',[{}, {'delivery_state':'other'}, {**MATCH,'delivery_facility':'private'}])
+def test_application_guidance_is_hidden_outside_a_matching_result(facts):
+    assert screening.screen(request(facts)).application_guidance is None
+
+
+@pytest.mark.parametrize('mutation',['copy','source','section','review','language','duplicates','channel','empty','limits','extra_submission'])
+def test_application_steps_need_exact_review_and_source(packet_root,mutation):
+    path=packet_root/screening.PACKET_PATH
+    raw=json.loads(path.read_text(encoding='utf-8'));app=raw['application'];step=app['steps'][0]
+    rp=packet_root/screening.REVIEW_PATH;review=json.loads(rp.read_text(encoding='utf-8'))
+    if mutation=='copy':step['texts']['en']='Unreviewed claim'
+    if mutation=='source':step['source_id']='invented'
+    if mutation=='section':step['section']=' '
+    if mutation=='review':review['application_decisions'].pop(step['id'])
+    if mutation=='language':step['texts'].pop('hi-en')
+    if mutation=='duplicates':app['steps'].append(step)
+    if mutation=='channel':app['channel']='online_submission'
+    if mutation=='empty':app['steps']=[]
+    if mutation=='limits':app['limitations']['en']=[]
+    if mutation=='extra_submission':app['submit_url']='https://example.org/synthetic'
+    path.write_text(json.dumps(raw),encoding='utf-8')
+    if mutation!='copy':review['packet_digest']=screening.packet_digest(raw)
+    rp.write_text(json.dumps(review),encoding='utf-8')
+    assert screening.load_scheme(packet_root) is None

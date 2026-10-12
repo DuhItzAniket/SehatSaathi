@@ -1,3 +1,4 @@
+import { useId } from 'react'
 import type { Screening } from '../api'
 import type { Copy } from '../i18n'
 import { AnswerEvidence } from './AnswerEvidence'
@@ -17,4 +18,3 @@ export function SchemeDocuments({checklist,t}:{checklist:NonNullable<Screening['
     <AnswerEvidence answer={{limitations:checklist.limitations,evidence_items:[]}} t={t}/>
   </section>
 }
-import { useId } from 'react'
