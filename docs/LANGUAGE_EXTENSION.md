@@ -70,3 +70,9 @@ To withdraw a language, remove it from the registry, API literal and frontend im
 ## Verification in phase 111
 
 Regression checks cover incomplete packs, invalid Hinglish-as-ISO hints, separate speech strings, unregistered candidates remaining hidden, existing English/Hinglish answers and mocked provider payloads. No next language has been selected, translated, reviewed or measured by this phase.
+
+## Regional suggestions (phase 123)
+
+`frontend/src/languageSuggestions.ts` contains candidate metadata and pure selection functions. It does not register packs. Calls default to the actual enabled UI registry; the explicit enabled-set argument exists for capability integration and hypothetical test configurations. Runtime callers must pass only actual enabled packs, never the candidate catalogue. `initialLanguage` is a startup-only decision using an explicit choice, supported browser tags, then English (or the first enabled locale if English is withdrawn). It has no region parameter. `languageSuggestions` returns visual order only and retains the selected enabled locale among at most five unique choices. Unknown region profiles use enabled choices. Karnataka/Bengaluru priorities are authored product suggestions, not speaker statistics.
+
+The policy has no browser storage, geolocation, network, scheme facts or UI effects. It is intentionally not wired into App yet; phase 124 provides the accessible selector and later phases implement manual region and opt-in persistence. Planned locale metadata cannot enable ASR, TTS, content or an API language. See [the rollout and acceptance cases](LANGUAGE_REGION_PLAN.md).

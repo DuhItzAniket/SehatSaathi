@@ -1,9 +1,9 @@
 # Current project status
 
-Updated 12 October 2026. Latest checkpoint: **112 — language and region expansion plan**. Phases 001–065, 081, 096, 111–112, 121 and 122 are complete (71 of 136). See [ROADMAP.md](ROADMAP.md) for the complete 136-phase ledger and Git history for synchronization.
+Updated 12 October 2026. Latest checkpoint: **123 — regional language suggestion policy**. Phases 001–065, 081, 096, 111–112 and 121–123 are complete (72 of 136). See [ROADMAP.md](ROADMAP.md) for the complete 136-phase ledger and Git history for synchronization.
 
 - The English/Hinglish assistant preview runs locally with the sphere, typing, Indian artwork, source details and explicit coverage limits.
-- The latest full local check passed 315 backend tests and 50 frontend tests, plus contract/type checks and build.
+- The latest full local check passed 315 backend tests and 66 frontend tests, plus contract/type checks and build.
 - GitHub verified the container build and read-only smoke test in phase 040.
 - Reviewed health content, official benefit decisions, automatic emergency assessment and cloud AI are still disabled. The JSY API now compares explicitly supplied facts with one published Uttar Pradesh government-facility branch; the assistant now offers one guided question at a time in English/Hinglish. No live provider or real-phone study has been completed.
 - Phase **048 is complete as an AI source review**. [Findings](sources/JSY_AI_REVIEW.md) cover all 13 fields and eight payment rows. ASHA component details were corrected; nine fields remain unresolved. No source is admitted.
@@ -19,3 +19,5 @@ The user approved resuming on 9 October. Phase 049 acquired a distinct 97-page D
 Phase 064 GitHub CI passed, including container build and smoke. Phase 081 adds an [offline reference validator](GENERATION_VALIDATION.md) with bounded JSON, per-claim source IDs, exact prepared-record bindings and current admission checks. Source links are resolved from server metadata; raw model links are rejected. This internal stage does not render answers or enable a provider. Its synthetic tests include an explicit case showing that reference identity is not semantic entailment. Next independent checkpoint: 082, critical generated fields.
 
 Phase 081 GitHub CI passed. On 12 October the user approved preparing and proceeding with multilingual regional changes. [The expansion plan](LANGUAGE_REGION_PLAN.md) selects Kannada first and Hindi early, records all eleven requested languages, and separates language preference, browsing region and scheme location. New phases 123–136 preserve existing IDs. Phase 112 is a product decision with no participant-research claim. Next: 123 suggestion policy, then 113 inactive Kannada draft; UI integration follows in 124. Phase 082 remains pending.
+
+Phase 123 implements pure language preference/suggestion policy with fourteen candidate locale identities and authored Karnataka/Bengaluru profiles. Tests cover current enabled-only behavior, five-button ordering, selection retention, malformed preferences, browser script hints and all candidate-set sizes. All 315 backend and 66 frontend tests plus contract/type/build checks passed. The App is unchanged; region/location, persistence and quick buttons are not active. Next: phase 113 inactive Kannada draft.

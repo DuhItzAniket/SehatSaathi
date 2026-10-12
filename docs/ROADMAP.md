@@ -126,7 +126,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 120 | Archive final release evidence | Commit final measured report, handover and next-release backlog | 119 | pending |
 | 121 | Add an optional local speech worker | Pinned local model, bounded isolated worker and synthetic speech/silence checks are reproducible | 031, 111 | complete |
 | 122 | Connect local speech to the assistant | Explicit mode, language capability, consent and transcript review work without cloud fallback | 121, 032, 033 | complete |
-| 123 | Build regional language suggestion policy | Only enabled locales are suggested; explicit preference survives region changes; Hindi and Hinglish remain distinct | 112 | pending |
+| 123 | Build regional language suggestion policy | Only enabled locales are suggested; explicit preference survives region changes; Hindi and Hinglish remain distinct | 112 | complete |
 | 124 | Add quick language choices below the sphere | Accessible native labels, selected state and all-languages control pass phone, keyboard and enlarged-text checks | 123 | pending |
 | 125 | Add manual browsing-region selection | Skip/change region work without setting scheme facts or changing the active language | 124 | pending |
 | 126 | Remember an explicit language choice | Opt-in locale storage, forget action and invalid/unavailable storage cases work without persisting conversation data | 125 | pending |
