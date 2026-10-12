@@ -86,3 +86,7 @@ Phase 082 critical-value generation validation remains pending and can proceed i
 ## Evidence and limits
 
 Existing English/Hinglish UI packs and API registry were inspected; they are separately wired and reject unregistered languages. Region selection/geolocation do not yet exist. The language extension kit is the starting point. Human reviewers, authored training samples and target-device measurements remain unavailable. AI-authored Kannada text will be a draft, not a claim of native fluency or clinical approval. This plan introduces no new medical or eligibility facts.
+
+## Priority update after user review
+
+On 12 October the user asked to prioritize earlier unfinished work where better for the project. Finish 082 before 124, then follow [BUILD_PRIORITY.md](BUILD_PRIORITY.md). The language rollout and capability boundaries above remain unchanged; the new order avoids leaving the reference/critical-text foundation half finished.

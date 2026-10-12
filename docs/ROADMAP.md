@@ -85,7 +85,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 079 | Choose a general-demo generator | Compare current documented models only after account smoke tests | 078 | pending |
 | 080 | Implement public-topic generation | Provider receives permitted canonical topic and admitted public evidence | 079 | pending |
 | 081 | Validate generated references | Invented source IDs or links never reach the UI | 080 | complete |
-| 082 | Validate critical generated fields | Changed numbers, dates, schemes and units are rejected | 081 | pending |
+| 082 | Validate critical generated fields | Changed numbers, dates, schemes and units are rejected | 081 | complete |
 | 083 | Evaluate evidence entailment | Independent reviewer checks each claim against actual evidence | 082 | pending |
 | 084 | Evaluate adversarial prompts | User and document instructions cannot override routing or source scope | 083 | pending |
 | 085 | Test provider timeouts and quota limits | Local continuation works without silent provider switching | 084 | pending |
