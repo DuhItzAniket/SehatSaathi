@@ -108,7 +108,7 @@ Generation is optional. Free general-information mode cannot transmit raw person
 
 ## 7. Build sequence and checkpoints
 
-The detailed **122-phase roadmap** is in [ROADMAP.md](ROADMAP.md). Phase IDs are durable checkpoints, not equal-sized days or a promise of 120 trivial commits. Order follows dependencies; independent engineering can continue around an external gate. Never mark a human review or provider experiment complete without evidence.
+The detailed **136-phase roadmap** is in [ROADMAP.md](ROADMAP.md). Phase IDs are durable checkpoints, not equal-sized days or a promise of 120 trivial commits. Order follows dependencies; independent engineering can continue around an external gate. Never mark a human review or provider experiment complete without evidence.
 
 1. **001–004:** source review, revised design, roadmap, SDLC tooling.
 2. **005–013:** reproducible client/server foundations, strict contracts, languages, sessions, safe local conversation.
@@ -188,3 +188,7 @@ Phase 063 adds a partial checklist after a matching government-facility result. 
 ## Registration navigation and independent checks, 12 October 2026
 
 Phase 064 adds two sourced ASHA registration/facility navigation actions, with individual evidence and local-confirmation limits. It supplies no online application channel or submission function. The next sequential collection phases still require actual human-authored examples; none are available. Continue independent output-validation engineering in phases 081–082 while preserving the incomplete provider/account and dataset phases. Those validators must have synthetic tests and cannot imply a live generator, semantic accuracy or completed provider smoke tests.
+
+## Language and region expansion, 12 October 2026
+
+The user requested preparation and implementation of the discussed multilingual and regional experience. Follow [LANGUAGE_REGION_PLAN.md](LANGUAGE_REGION_PLAN.md): Kannada first, Hindi as a separate early addition, then the other requested languages in documented waves. Append phases 123–136 without renumbering existing checkpoints. Phase 112 records product selection and evidence gaps rather than claiming participant research. Regional suggestions never override explicit language choice, and browsing location never supplies scheme facts. The five-button design initially displays only enabled languages. New packs, speech modes and state-specific schemes need their own actual implementation and verification. Resume this independent language work before returning to phase 082.

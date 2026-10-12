@@ -1049,11 +1049,13 @@
   {
     "id": 112,
     "title": "Choose the next language with users",
-    "acceptance": "Document demand, source coverage and available reviewers",
+    "acceptance": "Record the user-directed language order, separate region and language policies, implementation checkpoints and actual evidence gaps",
     "dependencies": [
       111
     ],
-    "status": "pending"
+    "status": "complete",
+    "previous_acceptance": "Document demand, source coverage and available reviewers",
+    "requirement_revision": "12 October 2026: user requested preparation and implementation of the discussed language/region expansion; product selection does not claim participant research."
   },
   {
     "id": 113,
@@ -1147,5 +1149,139 @@
       33
     ],
     "status": "complete"
+  },
+  {
+    "id": 123,
+    "title": "Build regional language suggestion policy",
+    "acceptance": "Only enabled locales are suggested; explicit preference survives region changes; Hindi and Hinglish remain distinct",
+    "dependencies": [
+      112
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 124,
+    "title": "Add quick language choices below the sphere",
+    "acceptance": "Accessible native labels, selected state and all-languages control pass phone, keyboard and enlarged-text checks",
+    "dependencies": [
+      123
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 125,
+    "title": "Add manual browsing-region selection",
+    "acceptance": "Skip/change region work without setting scheme facts or changing the active language",
+    "dependencies": [
+      124
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 126,
+    "title": "Remember an explicit language choice",
+    "acceptance": "Opt-in locale storage, forget action and invalid/unavailable storage cases work without persisting conversation data",
+    "dependencies": [
+      125
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 127,
+    "title": "Offer optional device location",
+    "acceptance": "User-triggered location with documented geocoding, confirmation, coordinate disposal and denial/offline fallback is verified",
+    "dependencies": [
+      125
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 128,
+    "title": "Select scheme coverage by relevant location",
+    "acceptance": "Confirmed scheme location selects only admitted packets; browsing region cannot alter eligibility facts",
+    "dependencies": [
+      125,
+      61
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 129,
+    "title": "Draft Hindi in Devanagari",
+    "acceptance": "Complete inactive Hindi UI/help pack has baseline bindings and disabled unmeasured speech",
+    "dependencies": [
+      112
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 130,
+    "title": "Integrate a bounded Hindi text preview",
+    "acceptance": "Hindi has honest review records, supported-flow contracts and browser regression separate from Hinglish",
+    "dependencies": [
+      129,
+      124
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 131,
+    "title": "Draft Tamil and Telugu text packs",
+    "acceptance": "Both complete inactive packs have per-language baseline bindings and explicit authorship",
+    "dependencies": [
+      113
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 132,
+    "title": "Draft Marathi and Bengali text packs",
+    "acceptance": "Both complete inactive packs have per-language baseline bindings and explicit authorship",
+    "dependencies": [
+      131
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 133,
+    "title": "Draft Gujarati Malayalam and Punjabi text packs",
+    "acceptance": "All three complete inactive packs have per-language baseline bindings and declared scripts",
+    "dependencies": [
+      132
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 134,
+    "title": "Draft Odia Assamese and Maithili text packs",
+    "acceptance": "All three complete inactive packs have per-language baseline bindings and explicit authorship",
+    "dependencies": [
+      133
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 135,
+    "title": "Integrate additional text languages by capability",
+    "acceptance": "Each activated locale has reviewed supported flows and per-language regression; inactive capabilities remain excluded",
+    "dependencies": [
+      130,
+      131,
+      132,
+      133,
+      134,
+      117
+    ],
+    "status": "pending"
+  },
+  {
+    "id": 136,
+    "title": "Evaluate speech for additional languages",
+    "acceptance": "Actual language and device evidence supports each advertised ASR/TTS mode; unmeasured modes remain disabled",
+    "dependencies": [
+      135,
+      116
+    ],
+    "status": "pending"
   }
 ]

@@ -1,0 +1,88 @@
+# Language and region expansion
+
+Decision: 12 October 2026. Prepared by Codex under the user's request to prepare and proceed with regional language support. This is a product decision and engineering plan; no participant demand study or native-speaker review has occurred.
+
+## Rollout
+
+Keep English and Roman Hinglish working. Kannada is the first additional language, based on the original Karnataka focus and the user's Bengaluru example. Prepare Hindi in Devanagari early; it is a separate locale from Hinglish. Follow with Tamil/Telugu, Marathi/Bengali, Gujarati/Malayalam/Punjabi, then Odia/Assamese/Maithili. These are development waves, not population rankings. Change priority if actual pilot users need another language.
+
+| Product ID | Display name | Document tag | Wave |
+| --- | --- | --- | --- |
+| en | English | en-IN | Existing |
+| hi-en | Hinglish | hi-Latn-IN | Existing |
+| kn | ಕನ್ನಡ | kn-IN | First |
+| hi | हिन्दी | hi-IN | Early companion |
+| ta | தமிழ் | ta-IN | Second |
+| te | తెలుగు | te-IN | Second |
+| mr | मराठी | mr-IN | Third |
+| bn | বাংলা | bn-IN | Third |
+| gu | ગુજરાતી | gu-IN | Fourth |
+| ml | മലയാളം | ml-IN | Fourth |
+| pa | ਪੰਜਾਬੀ | pa-Guru-IN | Fourth |
+| or | ଓଡ଼ିଆ | or-IN | Fifth |
+| as | অসমীয়া | as-IN | Fifth |
+| mai | मैथिली | mai-IN | Fifth |
+
+Malayalam is the language name. Punjabi initially means the Gurmukhi script variant; another script needs its own pack. Product IDs and document tags are not provider model IDs. No ASR/TTS support is inferred from this table.
+
+## Separate three choices
+
+1. **Language preference:** what the person chooses to read/use. An explicit choice wins over browser hints and all location changes.
+2. **Browsing region:** optional state/city used for language suggestions and service discovery. Unknown is valid. No mandatory location prompt on entry.
+3. **Scheme location:** the place relevant to the particular question, such as delivery care. Ask explicitly in the scheme flow; never populate eligibility facts from GPS, IP, browser language or browsing region.
+
+Example: a Kannada speaker visiting Bengaluru can ask about childbirth support for someone receiving care in Uttar Pradesh. All three choices must coexist. Region changes must not clear or silently reinterpret the current scheme facts. Changing language currently resets the scheme check with an explanation; preserve that behavior until a separately tested migration exists.
+
+## Language suggestions below the sphere
+
+Use native-script labels below “Tap to speak”, an obvious selected state, and an always-visible “All languages” control. Show only enabled UI languages. Planned packs must not masquerade as working options. Voice availability is reported separately.
+
+The Bengaluru product example uses preference order Kannada, English, Telugu, Tamil, Hindi. It is manually authored, not a demographic top-five claim. At five available choices, visual positions are priority 4, 2, 1, 3, 5. This yields Tamil / English / Kannada / Telugu / Hindi. The first regional suggestion occupies the centre initially; it need not be the user's chosen language. Keep selection visually distinct from regional suggestion.
+
+Filter unavailable languages before filling from enabled choices, remove duplicates, and retain the selected language even if it falls outside the five suggestions. With fewer than five enabled locales, show fewer buttons. Never substitute Hinglish for Hindi implicitly. Keep the same ordering during conversation turns. Recompute only after an explicit region/language change or a new capability configuration, not from continuous location updates. DOM and visual order must match. Use at least 48px touch targets, visible focus and wrapping at narrow widths/large text; do not shrink labels to force one row.
+
+## Initial language and persistence
+
+During the first load, choose a supported browser language if there is no explicit saved choice; otherwise use English. Region alone never changes the active language. Match only deliberate browser-tag aliases; in particular, `hi-IN` cannot activate Roman Hinglish. Once a person picks a language, do not re-run initial selection after asynchronous region discovery.
+
+Persistence is a separate phase: remember only the chosen locale when the user opts in, with a visible forget action for shared devices. Keep browsing region in memory initially. Never persist conversations, scheme facts, transcripts or precise coordinates. Revalidate saved locale IDs against enabled packs; storage unavailable/malformed must not break startup.
+
+## Region selection and optional device location
+
+Build manual state selection first, with “Skip” and “Change region”. Initially offer only authored region profiles; do not invent a nationwide ranking table. Unknown/unlisted places get general enabled-language suggestions.
+
+Later, “Use my location” may request browser permission after a clear user action. Choose and document a geocoding method before implementation: coordinates must not be silently sent to an external service. Reduce the result to a state/city suggestion, ask the user to confirm it, then discard coordinates. Permission denied, timeout, offline, inaccurate/border results and unsupported places all retain manual selection. Do not use IP-based location by default. No background tracking.
+
+## Regional scheme coverage
+
+The existing `jsy-up-public` packet concerns one Uttar Pradesh government-facility branch. Keep its ID, evidence and rule scope intact. A future scheme catalogue may list records by confirmed relevant location plus admitted language/content availability. Translation or region selection cannot expand a rule's jurisdiction. Another state's rule needs actual source acquisition and field-level review. Unsupported region means coverage missing, not ineligibility. No new state rule is claimed by this plan.
+
+## Implementation checkpoints
+
+Preserve existing phase IDs. Complete 112 as the product selection/plan decision; its original participant-demand wording is retained in roadmap history. Work independently of blocked provider/data phases.
+
+- **123:** typed suggestion policy and candidate catalogue, with regression tests; no UI activation or geolocation.
+- **113:** complete inactive Kannada interface/help draft with exact English baseline binding, disabled speech and explicit AI authorship.
+- **114–117:** language review, separate content review, actual speech evaluation and cross-language tests. AI review may be recorded under the user's earlier instruction, but actual audience/speech observations cannot be invented.
+- **124–126:** accessible quick buttons, manual browsing-region selection, and explicit preference persistence. Test reset/races, device width, zoom, keyboard and offline flows.
+- **127:** optional location only after the geocoding choice and privacy behavior are documented and tested.
+- **128:** catalogue selection by confirmed scheme location without changing eligibility predicates or admitting unsupported states.
+- **129–130:** Hindi draft and bounded preview integration/review, separate from Hinglish.
+- **131–134:** remaining language draft waves with individual pack manifests; a batch is complete only when every named draft is complete.
+- **135:** per-language text integration and cross-language regression; publish capability matrices, not a blanket multilingual claim.
+- **136:** per-language speech evaluation with actual provider/device evidence; leave unmeasured modes disabled.
+
+Phase 082 critical-value generation validation remains pending and can proceed independently. None of the language work completes the human dataset, provider, clinical admission or pilot phases.
+
+## Acceptance examples
+
+- English chosen explicitly + Karnataka selected: English remains active, suggestions may change.
+- Kannada planned but inactive + Bengaluru: no Kannada button or Kannada API request.
+- Browser `hi-IN` while only English/Hinglish are enabled: English fallback, not a Hinglish assumption.
+- Saved unsupported locale, denied location or unknown region: app remains usable with enabled choices.
+- Bengaluru browsing region + Uttar Pradesh delivery answer: the scheme evaluates the explicit delivery answer only.
+- All supported scripts must fit without clipped labels at 360px and enlarged text before activation.
+
+## Evidence and limits
+
+Existing English/Hinglish UI packs and API registry were inspected; they are separately wired and reject unregistered languages. Region selection/geolocation do not yet exist. The language extension kit is the starting point. Human reviewers, authored training samples and target-device measurements remain unavailable. AI-authored Kannada text will be a draft, not a claim of native fluency or clinical approval. This plan introduces no new medical or eligibility facts.

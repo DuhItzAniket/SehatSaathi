@@ -1,4 +1,4 @@
-# 122-phase implementation roadmap
+# 136-phase implementation roadmap
 
 Every completed phase has an evidence record in `docs/phases/`. Dependencies are the default sequence; document any independent work performed around an external gate. Git history and the remote commit are the synchronization authority.
 
@@ -115,7 +115,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 109 | Write release notes | Separate measured behavior, mocked tests, disabled capabilities and unresolved risks | 108 | pending |
 | 110 | Approve the pilot release | Human content, privacy, language and operations sign-offs exist | 109 | pending |
 | 111 | Document language extension kit | A new pack can be registered without changing core business rules | 110 | complete |
-| 112 | Choose the next language with users | Document demand, source coverage and available reviewers | 111 | pending |
+| 112 | Choose the next language with users | Record the user-directed language order, separate region and language policies, implementation checkpoints and actual evidence gaps | 111 | complete |
 | 113 | Draft Kannada interface pack | Complete catalog exists with explicit draft status | 112 | pending |
 | 114 | Review Kannada language resources | Native reviewer approves UI, aliases and canonical mapping | 113 | pending |
 | 115 | Review Kannada health and scheme translations | Qualified meaning review preserves evidence and critical fields | 114 | pending |
@@ -126,3 +126,17 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 120 | Archive final release evidence | Commit final measured report, handover and next-release backlog | 119 | pending |
 | 121 | Add an optional local speech worker | Pinned local model, bounded isolated worker and synthetic speech/silence checks are reproducible | 031, 111 | complete |
 | 122 | Connect local speech to the assistant | Explicit mode, language capability, consent and transcript review work without cloud fallback | 121, 032, 033 | complete |
+| 123 | Build regional language suggestion policy | Only enabled locales are suggested; explicit preference survives region changes; Hindi and Hinglish remain distinct | 112 | pending |
+| 124 | Add quick language choices below the sphere | Accessible native labels, selected state and all-languages control pass phone, keyboard and enlarged-text checks | 123 | pending |
+| 125 | Add manual browsing-region selection | Skip/change region work without setting scheme facts or changing the active language | 124 | pending |
+| 126 | Remember an explicit language choice | Opt-in locale storage, forget action and invalid/unavailable storage cases work without persisting conversation data | 125 | pending |
+| 127 | Offer optional device location | User-triggered location with documented geocoding, confirmation, coordinate disposal and denial/offline fallback is verified | 125 | pending |
+| 128 | Select scheme coverage by relevant location | Confirmed scheme location selects only admitted packets; browsing region cannot alter eligibility facts | 125, 061 | pending |
+| 129 | Draft Hindi in Devanagari | Complete inactive Hindi UI/help pack has baseline bindings and disabled unmeasured speech | 112 | pending |
+| 130 | Integrate a bounded Hindi text preview | Hindi has honest review records, supported-flow contracts and browser regression separate from Hinglish | 129, 124 | pending |
+| 131 | Draft Tamil and Telugu text packs | Both complete inactive packs have per-language baseline bindings and explicit authorship | 113 | pending |
+| 132 | Draft Marathi and Bengali text packs | Both complete inactive packs have per-language baseline bindings and explicit authorship | 131 | pending |
+| 133 | Draft Gujarati Malayalam and Punjabi text packs | All three complete inactive packs have per-language baseline bindings and declared scripts | 132 | pending |
+| 134 | Draft Odia Assamese and Maithili text packs | All three complete inactive packs have per-language baseline bindings and explicit authorship | 133 | pending |
+| 135 | Integrate additional text languages by capability | Each activated locale has reviewed supported flows and per-language regression; inactive capabilities remain excluded | 130, 131, 132, 133, 134, 117 | pending |
+| 136 | Evaluate speech for additional languages | Actual language and device evidence supports each advertised ASR/TTS mode; unmeasured modes remain disabled | 135, 116 | pending |
