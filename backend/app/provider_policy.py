@@ -37,6 +37,8 @@ class PublicGenerationInput:
     language: str
     canonical_question: str
     evidence: tuple[tuple[str, str], ...]
+    jurisdiction: str
+    record_digests: tuple[tuple[str, str], ...]
 
 
 class ProviderPolicy:
@@ -65,7 +67,7 @@ class ProviderPolicy:
     def prepare_public(self, topic_id: str, *, language: Language, topics: dict[str, PublicTopic], records: list[KnowledgeRecord], admission: AdmissionPolicy, today: date) -> PublicGenerationInput:
         self.approval('gemini', 'public_generation', today)
         topic = topics.get(topic_id)
-        if not topic or not topic.evidence_ids or language not in get_args(Language):
+        if not topic or topic.id != topic_id or not topic.evidence_ids or len(set(topic.evidence_ids)) != len(topic.evidence_ids) or language not in get_args(Language):
             raise ProviderDenied('public_topic_unavailable')
         eligible = {r.id:r for r in admission.admit(records,today)
                     if language in r.languages and topic.jurisdiction in r.jurisdictions and r.kind != 'urgent'}
@@ -73,4 +75,5 @@ class ProviderPolicy:
             raise ProviderDenied('public_evidence_unavailable')
         # Only a maintainer-curated canonical topic and admitted excerpts cross this boundary.
         # No argument exists for raw questions, sessions, transcripts or beneficiary facts.
-        return PublicGenerationInput(topic.id,language,topic.canonical_question,tuple((id,eligible[id].body) for id in topic.evidence_ids))
+        return PublicGenerationInput(topic.id,language,topic.canonical_question,tuple((id,eligible[id].body) for id in topic.evidence_ids),
+            topic.jurisdiction,tuple((id,eligible[id].digest()) for id in topic.evidence_ids))
