@@ -69,7 +69,7 @@
     "microphoneError": "I couldn’t use the microphone. You can check permission or type instead.",
     "voiceError": "I could not turn that recording into words. Please try again or type.",
     "emptyRecording": "I didn’t receive a recording. Please try again or type.",
-    "tooLong": "Please keep your question under 2,000 characters.",
+    "tooLong": "Please keep your question to 2,000 characters or fewer.",
     "limitError": "Please wait a minute before trying again.",
     "expired": "This session ended. Choose Clear and start again to continue.",
     "retry": "Try again",

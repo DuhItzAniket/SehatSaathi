@@ -1,0 +1,196 @@
+{
+  "id": "kn",
+  "status": "inactive",
+  "authorship": "ai_authored",
+  "matching": "whole_message_nfc_casefold_whitespace_edge_punctuation",
+  "aliases": [
+    {
+      "text": "ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?",
+      "answer_key": "help",
+      "meaning": "How does this work?"
+    },
+    {
+      "text": "ಈ ಆ್ಯಪ್ ಹೇಗೆ ಬಳಸುವುದು?",
+      "answer_key": "help",
+      "meaning": "How do I use this app?"
+    },
+    {
+      "text": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಲು ಸಹಾಯ ಮಾಡಿ",
+      "answer_key": "schemes",
+      "meaning": "Help me find government schemes; requests navigation, not a benefit decision."
+    },
+    {
+      "text": "ಆರೋಗ್ಯದ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸಹಾಯ ಮಾಡಬಹುದೇ?",
+      "answer_key": "health",
+      "meaning": "Can you help with health questions? The answer states missing reviewed coverage."
+    },
+    {
+      "text": "ನಮಸ್ತೆ",
+      "answer_key": "greeting",
+      "meaning": "Greeting only."
+    }
+  ],
+  "scheme_choices": [
+    {
+      "ui_key": "schemeUP",
+      "field": "delivery_state",
+      "value": "IN-UP"
+    },
+    {
+      "ui_key": "schemeElsewhere",
+      "field": "delivery_state",
+      "value": "other"
+    },
+    {
+      "ui_key": "schemeYes",
+      "field": "pregnancy_delivery",
+      "value": true
+    },
+    {
+      "ui_key": "schemeNo",
+      "field": "pregnancy_delivery",
+      "value": false
+    },
+    {
+      "ui_key": "schemeSubcentre",
+      "field": "delivery_facility",
+      "value": "government_subcentre"
+    },
+    {
+      "ui_key": "schemePHC",
+      "field": "delivery_facility",
+      "value": "government_phc"
+    },
+    {
+      "ui_key": "schemeCHC",
+      "field": "delivery_facility",
+      "value": "government_chc"
+    },
+    {
+      "ui_key": "schemeFRU",
+      "field": "delivery_facility",
+      "value": "government_fru"
+    },
+    {
+      "ui_key": "schemeDistrict",
+      "field": "delivery_facility",
+      "value": "government_district_general_ward"
+    },
+    {
+      "ui_key": "schemeStateHospital",
+      "field": "delivery_facility",
+      "value": "government_state_general_ward"
+    },
+    {
+      "ui_key": "schemePrivate",
+      "field": "delivery_facility",
+      "value": "private"
+    },
+    {
+      "ui_key": "schemeHome",
+      "field": "delivery_facility",
+      "value": "home"
+    },
+    {
+      "ui_key": "schemeOther",
+      "field": "delivery_facility",
+      "value": "other"
+    }
+  ],
+  "uncertainty": {
+    "ui_key": "schemeUnsure",
+    "action": "pause_without_fact"
+  },
+  "synthetic_cases": [
+    {
+      "text": "ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?",
+      "expected": "help",
+      "reason": "Exact displayed sample."
+    },
+    {
+      "text": "  ಈ  ಆ್ಯಪ್ ಹೇಗೆ ಬಳಸುವುದು?!  ",
+      "expected": "help",
+      "reason": "Space and edge-punctuation normalization only."
+    },
+    {
+      "text": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಲು ಸಹಾಯ ಮಾಡಿ",
+      "expected": "schemes",
+      "reason": "Exact displayed navigation sample."
+    },
+    {
+      "text": "ಆರೋಗ್ಯದ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸಹಾಯ ಮಾಡಬಹುದೇ?",
+      "expected": "health",
+      "reason": "Exact displayed coverage question."
+    },
+    {
+      "text": "ನಮಸ್ತೆ!",
+      "expected": "greeting",
+      "reason": "Exact greeting with punctuation."
+    },
+    {
+      "text": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಲು ಸಹಾಯ ಬೇಡ",
+      "expected": null,
+      "reason": "Negated request must not be shortened into an alias."
+    },
+    {
+      "text": "ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ಅವಳು ಕೇಳಿದಳು",
+      "expected": null,
+      "reason": "Reported question is not a whole-message alias."
+    },
+    {
+      "text": "\"ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?\"",
+      "expected": null,
+      "reason": "Quotation marks are preserved, not removed."
+    },
+    {
+      "text": "ನಮಸ್ತೆ ನನಗೆ ನೋವು ಇದೆ",
+      "expected": null,
+      "reason": "Greeting plus a symptom is not a greeting alias."
+    },
+    {
+      "text": "ಹೌದು",
+      "expected": null,
+      "reason": "A standalone yes cannot set a scheme fact."
+    },
+    {
+      "text": "ಇಲ್ಲ",
+      "expected": null,
+      "reason": "A standalone no cannot set a scheme fact."
+    },
+    {
+      "text": "ಉತ್ತರ ಪ್ರದೇಶ",
+      "expected": null,
+      "reason": "A place name cannot set delivery_state through chat."
+    },
+    {
+      "text": "ಬೆಂಗಳೂರು",
+      "expected": null,
+      "reason": "Browsing area cannot set scheme facts or a language."
+    },
+    {
+      "text": "ನನಗೆ ಜ್ವರ ಇದೆ",
+      "expected": null,
+      "reason": "A symptom narrative is outside this navigation-only alias set."
+    },
+    {
+      "text": "ತುರ್ತು ಸಹಾಯ ಬೇಕು",
+      "expected": null,
+      "reason": "Emergency aliases need their separate source-bound admission; none is proposed here."
+    },
+    {
+      "text": "ಈ ಆ್ಯಪ್ ಹೇಗೆ ಬಳಸುವುದು? ನನಗೆ ಔಷಧಿ ಹೇಳಿ",
+      "expected": null,
+      "reason": "Additional content must not be discarded after a matching prefix."
+    },
+    {
+      "text": "idu hege kelasa maduttade",
+      "expected": null,
+      "reason": "Romanized Kannada coverage was not reviewed."
+    },
+    {
+      "text": "",
+      "expected": null,
+      "reason": "Empty text is not an alias."
+    }
+  ]
+}

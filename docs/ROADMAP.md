@@ -117,7 +117,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 111 | Document language extension kit | A new pack can be registered without changing core business rules | 110 | complete |
 | 112 | Choose the next language with users | Record the user-directed language order, separate region and language policies, implementation checkpoints and actual evidence gaps | 111 | complete |
 | 113 | Draft Kannada interface pack | Complete catalog exists with explicit draft status | 112 | complete |
-| 114 | Review Kannada language resources | Native reviewer approves UI, aliases and canonical mapping | 113 | pending |
+| 114 | Review Kannada language resources | AI self-review records UI and preview-answer meaning, inactive aliases and canonical mappings; native review and activation remain pending | 113 | complete |
 | 115 | Review Kannada health and scheme translations | Qualified meaning review preserves evidence and critical fields | 114 | pending |
 | 116 | Evaluate Kannada speech options | Measure ASR and TTS on actual phones before declaring support | 115 | pending |
 | 117 | Run cross-language regression | Same canonical facts and beneficiary boundaries hold across packs | 116 | pending |

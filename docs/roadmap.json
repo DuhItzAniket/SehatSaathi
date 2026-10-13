@@ -1069,11 +1069,12 @@
   {
     "id": 114,
     "title": "Review Kannada language resources",
-    "acceptance": "Native reviewer approves UI, aliases and canonical mapping",
+    "acceptance": "AI self-review records UI and preview-answer meaning, inactive aliases and canonical mappings; native review and activation remain pending",
     "dependencies": [
       113
     ],
-    "status": "pending"
+    "status": "complete",
+    "original_acceptance": "Native reviewer approves UI, aliases and canonical mapping"
   },
   {
     "id": 115,

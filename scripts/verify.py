@@ -9,6 +9,7 @@ if not npm:raise SystemExit('npm is required')
 steps=[
  [sys.executable,'scripts/check_source_boundaries.py'],
  [sys.executable,'scripts/validate_locale_drafts.py'],
+ [sys.executable,'scripts/validate_locale_review.py'],
  [sys.executable,'scripts/validate_source_drafts.py'],
  [sys.executable,'scripts/validate_health_cards.py'],
  [sys.executable,'scripts/validate_emergency_packet.py'],

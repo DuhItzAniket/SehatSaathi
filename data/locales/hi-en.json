@@ -69,7 +69,7 @@
     "microphoneError": "Microphone use nahi ho saka. Permission check karein ya sawal likhein.",
     "voiceError": "Recording se shabd nahi likhe ja sake. Phir koshish karein ya sawal likhein.",
     "emptyRecording": "Recording nahi mili. Phir try karein ya likhein.",
-    "tooLong": "Sawal 2,000 characters se chhota rakhein.",
+    "tooLong": "Sawal mein 2,000 characters ya usse kam rakhein.",
     "limitError": "Ek minute rukkar phir try karein.",
     "expired": "Yeh session khatam ho gaya. Baatcheet hataakar phir shuru karein chunein.",
     "retry": "Phir try karein",
