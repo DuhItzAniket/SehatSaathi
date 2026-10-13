@@ -29,4 +29,6 @@ This is useful engineering for future generation, but generated answers still ha
 
 ## Next completion target
 
-After 082, complete phase 124 with the two enabled languages, preserving a single language state and existing media/cancellation/session behavior. Do not wait for all candidate languages to show the selector improvement. Add manual region in 125, then activate additional text locales only with their supported-flow evidence. Each phase retains its own verification, SDLC entry, commit and push.
+Update, 13 October: 082, 124 and 125 are complete. English/Hinglish buttons are below the sphere, and a separate optional manual area choice works without changing the active language or scheme facts. The team is collecting English, Hindi, Kannada, Telugu and Tamil material; Hinglish remains an existing separate pack.
+
+Next, perform phase 114 against the current inactive Kannada draft, then its bounded content/text integration. Keep the review explicitly AI-authored and incorporate real team evidence when it arrives. Do not activate speech or manufacture human examples to advance a phase. Phase 126 preference persistence is independent engineering, but the first complete additional text journey remains the next product priority. Each phase retains its own verification, SDLC entry, commit and push.

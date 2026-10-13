@@ -134,7 +134,16 @@
     "schemeDocuments": "In kagazon ke baare mein poochhein",
     "schemeDocumentOptions": "Source mein diye in vikalpon mein se ek",
     "schemeApplication": "JSY registration mein madad kahan milegi",
-    "allLanguages": "Sabhi bhashayein"
+    "allLanguages": "Sabhi bhashayein",
+    "regionChoose": "Ilaaka chunein (zaroori nahin)",
+    "regionChange": "Ilaaka badlein",
+    "regionLabel": "Bhasha ke sujhav ke liye ilaaka",
+    "regionNone": "Doosra ilaaka / koi pasand nahin",
+    "regionSkip": "Ilaaka chunna chhodein",
+    "regionHelp": "Apni bolne wali bhasha aap chunein. Yeh ilaaka sirf bhasha ke button lagane mein madad karta hai. Yojana ki jaanch mein uski jagah alag se poochhi jaayegi.",
+    "regionSessionOnly": "Yeh pasand kuch der ke liye hai. Baatcheet hatane ya yeh page chhodne par yeh bhi hat jaati hai.",
+    "regionKarnataka": "Karnataka",
+    "regionBengaluru": "Bengaluru, Karnataka"
   },
   "answers": {
     "greeting": "Namaste! Aap pooch sakte hain ki app kaise kaam karta hai, ya sarkari yojana ki websites dekh sakte hain. Sehat ke reviewed jawab abhi taiyaar ho rahe hain.",

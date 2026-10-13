@@ -134,7 +134,16 @@
     "schemeDocuments": "Documents to ask about",
     "schemeDocumentOptions": "One of these source-listed options",
     "schemeApplication": "Where to get JSY registration help",
-    "allLanguages": "All languages"
+    "allLanguages": "All languages",
+    "regionChoose": "Choose an area (optional)",
+    "regionChange": "Change area",
+    "regionLabel": "Area for language suggestions",
+    "regionNone": "Other area / no preference",
+    "regionSkip": "Skip area choice",
+    "regionHelp": "You choose the language you speak. This area only helps arrange language buttons. Scheme checks ask for their location separately.",
+    "regionSessionOnly": "This choice is temporary and clears with this conversation or when you leave this page.",
+    "regionKarnataka": "Karnataka",
+    "regionBengaluru": "Bengaluru, Karnataka"
   },
   "answers": {
     "greeting": "Namaste! You can ask how this app works or explore official government scheme websites. Reviewed health answers are still being prepared.",

@@ -4,7 +4,7 @@ Phase 113, 12 October 2026. Authored by Codex as an **AI translation draft**. Ka
 
 ## Inventory and provenance
 
-- `data/locale-drafts/kn.json`: 130 UI strings and 8 local help/coverage answers after phase 124, matching the English catalogues exactly by key.
+- `data/locale-drafts/kn.json`: 139 UI strings and 8 local help/coverage answers after phase 125, matching the English catalogues exactly by key.
 - `data/locale-drafts/manifest.json`: author, date, pending review, canonical JSON SHA-256 for both the complete English baseline and complete Kannada draft.
 - `scripts/validate_locale_drafts.py`: checks those bindings, completeness, literal numbers and named technical tokens, draft status and disabled speech. Runs in the standard verification command and CI.
 - The baseline is the repository's `data/locales/en.json`, not an independently acquired clinical or scheme source. This draft adds no new benefit rule, health card or contact number.
@@ -33,3 +33,5 @@ The scope sentence continues to say Uttar Pradesh. Kannada language does not tur
 The catalogue structure and version bindings pass. Synthetic mutation tests reject changed baseline text, changed draft text, altered literal values/names and false speech/review flags. These checks cannot establish naturalness, correct clinical meaning, understanding of Kannada input or pronunciation.
 
 `registry.json`, API `Language`, frontend `packs` and enabled capabilities remain English/Hinglish only. A candidate file and regional suggestion metadata cannot enable Kannada. On eventual registration, migrate/archive this inactive manifest entry with explicit activation evidence; do not remove the draft-status checks just to make activation pass.
+
+Phase 125 maintenance, 13 October: nine region-panel UI keys were added as AI draft translations, including Karnataka/Bengaluru labels and the separation between browsing region and scheme location. English/draft hashes were explicitly rebound to these catalogue additions. The pending phase 114 review must include these new strings; no meaning review, native-language test or activation is implied by matching hashes.

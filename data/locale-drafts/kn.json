@@ -134,7 +134,16 @@
     "schemeClose": "ಈ ಪರಿಶೀಲನೆ ಮುಚ್ಚಿ",
     "schemeDocuments": "ವಿಚಾರಿಸಬೇಕಾದ ದಾಖಲೆಗಳು",
     "schemeDocumentOptions": "ಮೂಲದಲ್ಲಿ ಪಟ್ಟಿ ಮಾಡಿರುವ ಈ ಆಯ್ಕೆಗಳಲ್ಲಿ ಒಂದು",
-    "schemeApplication": "JSY ನೋಂದಣಿಗೆ ಸಹಾಯ ಎಲ್ಲಿ ಪಡೆಯಬಹುದು?"
+    "schemeApplication": "JSY ನೋಂದಣಿಗೆ ಸಹಾಯ ಎಲ್ಲಿ ಪಡೆಯಬಹುದು?",
+    "regionChoose": "ಪ್ರದೇಶ ಆಯ್ಕೆಮಾಡಿ (ಐಚ್ಛಿಕ)",
+    "regionChange": "ಪ್ರದೇಶ ಬದಲಿಸಿ",
+    "regionLabel": "ಭಾಷೆಯ ಸಲಹೆಗಳಿಗಾಗಿ ಪ್ರದೇಶ",
+    "regionNone": "ಬೇರೆ ಪ್ರದೇಶ / ಆಯ್ಕೆ ಇಲ್ಲ",
+    "regionSkip": "ಪ್ರದೇಶದ ಆಯ್ಕೆ ಬಿಟ್ಟುಬಿಡಿ",
+    "regionHelp": "ನೀವು ಮಾತನಾಡುವ ಭಾಷೆಯನ್ನು ನೀವೇ ಆಯ್ಕೆಮಾಡಿ. ಈ ಪ್ರದೇಶವು ಭಾಷೆಯ ಬಟನ್‌ಗಳನ್ನು ಜೋಡಿಸಲು ಮಾತ್ರ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಯೋಜನೆಯ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಅದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಸ್ಥಳವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಕೇಳಲಾಗುತ್ತದೆ.",
+    "regionSessionOnly": "ಈ ಆಯ್ಕೆ ತಾತ್ಕಾಲಿಕ. ಈ ಸಂಭಾಷಣೆಯನ್ನು ಅಳಿಸಿದಾಗ ಅಥವಾ ಈ ಪುಟದಿಂದ ಹೊರಹೋದಾಗ ಈ ಆಯ್ಕೆಯೂ ಅಳಿಯುತ್ತದೆ.",
+    "regionKarnataka": "ಕರ್ನಾಟಕ",
+    "regionBengaluru": "ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ"
   },
   "answers": {
     "greeting": "ನಮಸ್ತೆ! ಈ ಆ್ಯಪ್ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ಕೇಳಬಹುದು ಅಥವಾ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ನೋಡಬಹುದು. ಪರಿಶೀಲಿಸಿದ ಆರೋಗ್ಯದ ಉತ್ತರಗಳನ್ನು ಇನ್ನೂ ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ.",
@@ -147,7 +156,16 @@
     "emergencyNavigation": "ಭಾರತದಲ್ಲಿ ತುರ್ತು ಪರಿಸ್ಥಿತಿಗೆ 112ಕ್ಕೆ ಕರೆ ಮಾಡಿ. ನಿಮ್ಮ ಪರವಾಗಿ ಕರೆ ಮಾಡಲು ಅಥವಾ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯನ್ನು ನಿರ್ಣಯಿಸಲು ನನಗೆ ಸಾಧ್ಯವಿಲ್ಲ. ಸಂಪರ್ಕ ಆಯ್ಕೆಗಳನ್ನು ತೆರೆಯಲು ಕೆಳಗೆ ತುರ್ತು ಸಹಾಯ ಬೇಕೇ? ಆಯ್ಕೆಮಾಡಿ. ಭಾರತದ ಹೊರಗಿದ್ದರೆ ಅಲ್ಲಿನ ತುರ್ತು ಸಹಾಯ ಸಂಖ್ಯೆಯನ್ನು ಬಳಸಿ."
   },
   "speech": {
-    "asr": { "configured_for_preflight": false, "language_hint": null, "evaluation": "not_measured" },
-    "playback": { "mode": "disabled", "language": null, "answers": {}, "review": "missing" }
+    "asr": {
+      "configured_for_preflight": false,
+      "language_hint": null,
+      "evaluation": "not_measured"
+    },
+    "playback": {
+      "mode": "disabled",
+      "language": null,
+      "answers": {},
+      "review": "missing"
+    }
   }
 }

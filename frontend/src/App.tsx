@@ -14,9 +14,12 @@ import { AnswerEvidence } from './components/AnswerEvidence'
 import { usePrivacyExpiry } from './usePrivacyExpiry'
 import { SchemeCheck } from './components/SchemeCheck'
 import { LanguagePicker } from './components/LanguagePicker'
+import { RegionPicker } from './components/RegionPicker'
+import type { RegionId } from './languageSuggestions'
 
 export default function App() {
   const [language, setLanguage] = useState<Language>('en')
+  const [regionId, setRegionId] = useState<RegionId | null>(null)
   const online = useConnectivity()
   const chat = useConversation(language)
   const audio = useRecorder()
@@ -40,7 +43,7 @@ export default function App() {
     if (chat.busy || next === language) return
     stopMedia(); setNotice(''); setLanguage(next)
   }
-  const clear = () => { stopMedia(); chat.clear(); setSchemeOpen(false); setPanel(null); setNotice(t.clearDone) }
+  const clear = () => { stopMedia(); chat.clear(); setRegionId(null); setSchemeOpen(false); setPanel(null); setNotice(t.clearDone) }
   const openScheme=()=>{stopMedia();setSchemeOpen(true)}
   usePrivacyExpiry(clear)
   useEffect(()=>{const hide=()=>{if(document.hidden)stopMedia()};document.addEventListener('visibilitychange',hide);return()=>document.removeEventListener('visibilitychange',hide)},[])
@@ -75,7 +78,8 @@ export default function App() {
       <div className="welcome"><span className="welcome-line"/><span>{t.welcome}</span><span className="welcome-line"/></div>
       <h1>{t.heading}</h1><p className="intro">{t.intro}</p>
       <VoiceSphere state={chat.busy?'processing':audio.state.status==='recording'?'recording':audio.state.status==='permission'?'permission':audio.state.status==='uploading'?'uploading':speech.speakingId?'speaking':'ready'} level={audio.level} seconds={audio.seconds} onClick={() => {if(audio.state.status==='recording')audio.stop();else if(speech.speakingId)speech.stop();else openVoice()}} t={t}/>
-      <LanguagePicker language={language} onChange={chooseLanguage} disabled={chat.busy} t={t}/>
+      <LanguagePicker language={language} onChange={chooseLanguage} disabled={chat.busy} t={t} regionId={regionId}/>
+      <RegionPicker regionId={regionId} onChange={setRegionId} t={t}/>
       {audio.state.status==='recording'&&<p className="recording-notice">{recordingMode==='local'?t.recordingLocal:recordingMode==='cloud'?t.recordingCloud:t.recordingPractice}</p>}
       {['permission','uploading'].includes(audio.state.status)&&<button className="text-button" onClick={audio.reset}>{t.cancel}</button>}
       {audio.state.status==='error'&&<p className="error-notice" role="alert">{t[audio.state.error as keyof typeof t]}</p>}

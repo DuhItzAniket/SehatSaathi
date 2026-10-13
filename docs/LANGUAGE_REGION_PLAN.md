@@ -72,7 +72,7 @@ Preserve existing phase IDs. Complete 112 as the product selection/plan decision
 - **135:** per-language text integration and cross-language regression; publish capability matrices, not a blanket multilingual claim.
 - **136:** per-language speech evaluation with actual provider/device evidence; leave unmeasured modes disabled.
 
-Phase 082 critical-value generation validation remains pending and can proceed independently. None of the language work completes the human dataset, provider, clinical admission or pilot phases.
+Phase 082 critical-value generation validation is complete as an offline module. None of the language work completes the human dataset, provider, clinical admission or pilot phases.
 
 ## Acceptance examples
 
@@ -85,7 +85,7 @@ Phase 082 critical-value generation validation remains pending and can proceed i
 
 ## Evidence and limits
 
-Existing English/Hinglish UI packs and API registry were inspected; they are separately wired and reject unregistered languages. Region selection/geolocation do not yet exist. The language extension kit is the starting point. Human reviewers, authored training samples and target-device measurements remain unavailable. AI-authored Kannada text will be a draft, not a claim of native fluency or clinical approval. This plan introduces no new medical or eligibility facts.
+Existing English/Hinglish UI packs and API registry were inspected; they are separately wired and reject unregistered languages. As of 13 October, phases 124–125 supply quick language choices and an optional manual region; geolocation and saved preferences remain pending. The authored Karnataka/Bengaluru profiles currently resolve to the same two enabled languages, so no five-language or regional demographic ranking is shown. Unknown/unlisted places use general suggestions. Human training samples and target-device measurements remain unavailable while the team collects material. Kannada remains an inactive AI draft. This plan introduces no new medical or eligibility facts.
 
 ## Priority update after user review
 

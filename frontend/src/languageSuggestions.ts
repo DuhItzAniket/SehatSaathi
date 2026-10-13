@@ -26,6 +26,7 @@ export const regionProfiles = [
   { id: 'IN-KA-BENGALURU', label: 'Bengaluru, Karnataka', priority: ['kn', 'en', 'te', 'ta', 'hi'] },
 ] as const satisfies readonly { id: string; label: string; priority: readonly CandidateLanguage[] }[]
 // These are product suggestions, not measured speaker rankings or scheme jurisdictions.
+export type RegionId = typeof regionProfiles[number]['id']
 
 function availableLanguages(enabled?: readonly CandidateLanguage[]): CandidateLanguage[] {
   const values = enabled ?? Object.keys(packs).filter(isLanguage)
