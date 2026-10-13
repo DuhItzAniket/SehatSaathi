@@ -1079,11 +1079,12 @@
   {
     "id": 115,
     "title": "Review Kannada health and scheme translations",
-    "acceptance": "Qualified meaning review preserves evidence and critical fields",
+    "acceptance": "AI meaning review binds inactive health and scheme translations to exact evidence and critical fields; qualified approval and activation remain pending",
     "dependencies": [
       114
     ],
-    "status": "pending"
+    "status": "complete",
+    "original_acceptance": "Qualified meaning review preserves evidence and critical fields"
   },
   {
     "id": 116,

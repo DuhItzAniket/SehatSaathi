@@ -1,0 +1,111 @@
+{
+  "schema_version": 2,
+  "id": "health-kn-v2",
+  "kind": "health_card_drafts",
+  "locale": "kn",
+  "authored_by": "Codex (AI)",
+  "authored_on": "2026-10-13",
+  "status": "ai_reviewed",
+  "review": {
+    "id": "health-kn-115",
+    "method": "ai_translation_review",
+    "reviewed_on": "2026-10-13"
+  },
+  "admitted": false,
+  "enabled_capabilities": {
+    "health_answers": false,
+    "urgent_routing": false,
+    "treatment_advice": false
+  },
+  "source_versions": {
+    "mohfw-stop-diarrhoea-2025-dhs-copy": "23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a"
+  },
+  "inspection_id": "stop-diarrhoea-extraction-050",
+  "inspection_sha256": "69ff2b6d25713c4147755a8ea4333babae154fbcf328d48b1d942c1b0e3d1399",
+  "attribution": "Adapted from Ministry of Health and Family Welfare, Government of India, STOP Diarrhoea 2025 Campaign: Operational Guidelines, PDF pages 14 and 21, DHS Kerala copy retrieved 9 October 2026. https://dhs.kerala.gov.in/wp-content/uploads/2025/06/document-4-100.pdf",
+  "cards": [
+    {
+      "id": "caregiver-handwashing",
+      "title": "ನಾನು ಯಾವಾಗ ಕೈ ತೊಳೆಯಬೇಕು?",
+      "audience": "ಮಗುವನ್ನು ನೋಡಿಕೊಳ್ಳುವವರು; ಸ್ವಚ್ಛತೆಯ ಬಗ್ಗೆ ಮಾಹಿತಿ ಮಾತ್ರ",
+      "claims": [
+        {
+          "id": "caregiver-wash-times",
+          "text": "ಅಡುಗೆ ಮಾಡುವ ಮೊದಲು, ನಿಮ್ಮ ಮಗುವಿಗೆ ಊಟ ತಿನ್ನಿಸುವ ಮೊದಲು ಮತ್ತು ಮಗುವಿನ ಮಲವನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿದ ನಂತರ ನಿಮ್ಮ ಕೈಗಳನ್ನು ಸಾಬೂನಿನಿಂದ ತೊಳೆಯಿರಿ.",
+          "evidence": [
+            {
+              "source_id": "mohfw-stop-diarrhoea-2025-dhs-copy",
+              "section_id": "caregiver-handwashing",
+              "pdf_page": 21
+            }
+          ],
+          "qualifier_notes": [
+            "Preserves soap and all three occasions in their correct before/after order",
+            "Caregiver wording includes the mother addressed in the original; poo is plain English for stool",
+            "Does not claim handwashing treats diarrhoea or guarantees prevention"
+          ]
+        }
+      ],
+      "use_limits": [
+        "ಸಾಮಾನ್ಯ ಸ್ವಚ್ಛತೆಯ ಮಾಹಿತಿ ಮಾತ್ರ; ಚಿಕಿತ್ಸೆಯನ್ನು ಕೇಳುವವರಿಗೆ ನೀಡುವ ಉತ್ತರ ಅಲ್ಲ",
+        "ಕೈ ತೊಳೆಯುವ ಅವಧಿ, ವಿಧಾನ, ಸ್ಯಾನಿಟೈಸರ್ ಪರ್ಯಾಯ ಅಥವಾ ಆರೋಗ್ಯದ ಫಲಿತಾಂಶವನ್ನು ಸೇರಿಸಬಾರದು"
+      ]
+    },
+    {
+      "id": "child-handwashing",
+      "title": "ನಿಮ್ಮ ಮಗು ಊಟ ಮಾಡುವ ಮೊದಲು",
+      "audience": "ಶಾಲೆ ಅಥವಾ ಅಂಗನವಾಡಿ ಕೇಂದ್ರದಲ್ಲಿರುವ ಮಕ್ಕಳು",
+      "claims": [
+        {
+          "id": "child-wash-before-meals",
+          "text": "ಶಾಲೆ ಅಥವಾ ಅಂಗನವಾಡಿ ಕೇಂದ್ರದಲ್ಲಿ, ಊಟ ಮಾಡುವ ಮೊದಲು ಮಕ್ಕಳು ಸಾಬೂನು ಮತ್ತು ನೀರಿನಿಂದ ಕೈ ತೊಳೆಯಲು ಸಹಾಯ ಮಾಡಿ.",
+          "evidence": [
+            {
+              "source_id": "mohfw-stop-diarrhoea-2025-dhs-copy",
+              "section_id": "child-handwashing",
+              "pdf_page": 14
+            }
+          ],
+          "qualifier_notes": [
+            "Preserves soap and water, the before-meal timing and school/Anganwadi setting",
+            "Does not add unseen poster steps or a duration"
+          ]
+        }
+      ],
+      "use_limits": [
+        "ಸಾಮಾನ್ಯ ಸ್ವಚ್ಛತೆಯ ಮಾಹಿತಿ ಮಾತ್ರ; ಚಿಕಿತ್ಸೆಯ ಸಲಹೆ ಅಲ್ಲ",
+        "ಕೈ ತೊಳೆಯುವುದರಿಂದ ಸೋಂಕಿನ ಅಪಾಯ ಸಂಪೂರ್ಣವಾಗಿ ಹೋಗುತ್ತದೆ ಎಂದು ಹೇಳಬಾರದು"
+      ]
+    },
+    {
+      "id": "ask-health-worker",
+      "title": "ಸಲಹೆಗಾಗಿ ಯಾರನ್ನು ಕೇಳಬಹುದು?",
+      "audience": "ಮಕ್ಕಳ ಭೇದಿ ಬಗ್ಗೆ ಸಲಹೆ ಬೇಕಿರುವ ಆರೈಕೆದಾರರು",
+      "claims": [
+        {
+          "id": "ask-asha-anm",
+          "text": "ನಿಮ್ಮ ಮಗುವಿನ ಭೇದಿ ಬಗ್ಗೆ ಸಲಹೆಗಾಗಿ, ನಿಮ್ಮ ASHA ಅಥವಾ ANM ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+          "evidence": [
+            {
+              "source_id": "mohfw-stop-diarrhoea-2025-dhs-copy",
+              "section_id": "ask-health-worker",
+              "pdf_page": 21
+            }
+          ],
+          "qualifier_notes": [
+            "Preserves both ASHA and ANM and the childhood-diarrhoea context",
+            "Offers navigation without diagnosis, a home-treatment plan or a waiting period"
+          ]
+        }
+      ],
+      "use_limits": [
+        "ತುರ್ತು ಪರಿಸ್ಥಿತಿಯ ಗಂಭೀರತೆಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಿರ್ಧರಿಸಲು ಅಥವಾ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಕಾಯಲು ಹೇಳಲು ಇದನ್ನು ಬಳಸಬಾರದು",
+        "ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರ ಲಭ್ಯತೆ, ಭೇಟಿಯ ಸಮಯ, ಔಷಧಿ ಅಥವಾ ಸಾಮಗ್ರಿಗಳು ಸಿಗುತ್ತವೆ ಎಂದು ಭರವಸೆ ನೀಡುವುದಿಲ್ಲ"
+      ]
+    }
+  ],
+  "translation_of": {
+    "draft": "docs/sources/drafts/health/health-en-v2.json",
+    "sha256": "c5ffae29ad615b2bce811c7952c1ec0d7704b7cd9a722ebcc6539f8ccc9bca76"
+  }
+}

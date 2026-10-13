@@ -1,0 +1,120 @@
+{
+  "method": "ai_content_translation_self_review",
+  "reviewer": "Codex",
+  "locale": "kn",
+  "reviewed_on": "2026-10-13",
+  "native_speaker_approval": false,
+  "qualified_clinical_approval": false,
+  "official_scheme_approval": false,
+  "runtime_activation": false,
+  "speech_evaluated": false,
+  "scheme_draft_digest": "95141b08d11c87770f5267b434d180f41e7de28f0aa998f60a2d476927756ff6",
+  "consumer_digest": "2dd1802e8364c7046c7d677bac9ff47e0cfda085f7007ee5e13b2cd98986d6b8",
+  "health_review_digest": "2bf805b64610a9f8f916d6b2a5419bb3f12324ce6c4111d5799a3d0d273fdfdd",
+  "document_digest": "64b7ba11f0c88682c8267bda40a9971c62f2a4cc66ffea3f0cc6946e82c39cb2",
+  "scheme_refresh_by": "2026-11-03",
+  "health_recheck_due": "2026-11-08",
+  "decisions": {
+    "title": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "JSY: delivery in government health facilities in Uttar Pradesh.",
+      "checked": "Government setting and Uttar Pradesh retained. Kannada does not imply Karnataka coverage."
+    },
+    "unavailable": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "This scheme check is unavailable now. Ask at a government health facility about JSY.",
+      "checked": "No guessed decision or silent Hinglish fallback. This is a prepared translation only; current screen() still supports en/hi-en."
+    },
+    "messages.potential_match": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Your answers match published JSY rules for delivery in listed government facilities in Uttar Pradesh. Confirm eligibility and payment at the facility. This check does not grant the benefit.",
+      "checked": "Potential match remains separate from approval. Explicit facility confirmation and the negative final sentence remain."
+    },
+    "messages.needs_information": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "More information is needed to compare this situation with published JSY rules for Uttar Pradesh government facilities. An unanswered question does not mean the person is ineligible.",
+      "checked": "Missing information is not a rejection. No fact inferred from absence."
+    },
+    "messages.outside_supported_scope": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "This situation is outside the JSY part the app can check. That does not mean the person is ineligible. Ask the facility about applicable rules.",
+      "checked": "Unsupported scope is not denial of eligibility; preserves the referral for applicable rules."
+    },
+    "limitations.0": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Based on the national source saved on 4 October 2026; current local implementation is unconfirmed.",
+      "checked": "Exact saved date retained. Translation review does not refresh policy."
+    },
+    "limitations.1": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Only the specified Uttar Pradesh government facility branch is checked. Private or home delivery, other states and payment amounts are outside scope. Document information and registration help are partial.",
+      "checked": "All exclusions preserved, including private OR home, other states, amounts and partial guidance."
+    },
+    "documents.introduction": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "The saved national guideline names these cards for registered JSY beneficiaries. Ask your ASHA or government health centre about them and the current local document list.",
+      "checked": "Registered beneficiaries and saved guideline retained. ASHA OR government centre remains an alternative."
+    },
+    "documents.jsy-card.jsy-card.label": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "JSY card.",
+      "checked": "Exact JSY identity; no newly required item or alternative."
+    },
+    "documents.mch-card.mch-card.label": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "MCH card.",
+      "checked": "MCH is preserved, not replaced with MCP or an identity document."
+    },
+    "documents.limitations.0": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "This is a partial list from an old guideline saved on 4 October 2026, not a verified current Uttar Pradesh document list.",
+      "checked": "Partial, older, saved date and lack of current local verification are retained."
+    },
+    "documents.limitations.1": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Accepted replacements for these cards are not confirmed here. If you do not have a card or know its name, ask the health worker; this app does not determine eligibility from missing documents.",
+      "checked": "Both lack of a document and unfamiliar names lead to asking a worker, not ineligibility. No substitute invented."
+    },
+    "documents.limitations.2": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Keep cards and personal numbers with you. The app does not collect document photos or numbers.",
+      "checked": "Privacy instruction and both no-collection objects retained."
+    },
+    "application.ask-asha-registration.title": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Ask your ASHA about registration.",
+      "checked": "Advice to ask, without pretending the app submits an application."
+    },
+    "application.ask-asha-registration.text": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Talk to ASHA, your village health worker, about JSY and help registering for pregnancy care. The saved national guideline assigns this support role to ASHA workers.",
+      "checked": "Pregnancy care, registration help, source age and ASHA role retained. No appointment or payment promise."
+    },
+    "application.ask-asha-facility.title": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Ask which government health centre to go to.",
+      "checked": "Government setting retained; no named or verified local provider invented."
+    },
+    "application.ask-asha-facility.text": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Ask ASHA for help identifying a government health centre for delivery. Confirm the current JSY registration process there.",
+      "checked": "Delivery facility and on-site current-process confirmation retained."
+    },
+    "application.limitations.0": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "These are starting points from the old national guideline saved on 4 October 2026. Current local steps, contact details and an online application route have not been verified.",
+      "checked": "All three unverified items and exact saved date retained; no fabricated online portal."
+    },
+    "application.limitations.1": {
+      "decision": "meaning_preserved_with_limits",
+      "back_translation": "Nothing is submitted through this app. Registration help does not mean eligibility is confirmed and does not guarantee payment.",
+      "checked": "All three negatives remain: no submission, no eligibility confirmation, no payment guarantee."
+    }
+  },
+  "unresolved": [
+    "AI comparison does not establish native fluency, audience comprehension or qualified clinical approval.",
+    "No current local Uttar Pradesh checklist, payment, contact or application process has been confirmed.",
+    "Runtime integration and browser checks are pending, including explicit handling of stale or unavailable schemes in Kannada.",
+    "Kannada emergency-contact navigation, health admission, ASR and TTS are not enabled or evaluated here."
+  ]
+}

@@ -58,7 +58,7 @@ class HealthDraft(Strict):
     schema_version: Literal[1, 2]
     id: str = Field(pattern=r'^[a-z][a-z0-9-]+$')
     kind: Literal['health_card_drafts']
-    locale: Literal['en', 'hi-en']
+    locale: Literal['en', 'hi-en', 'kn']
     authored_by: Literal['Codex (AI)']
     authored_on: str
     status: Literal['draft', 'ai_reviewed']
@@ -100,13 +100,22 @@ def validate_review(draft: HealthDraft, path: Path, root: Path):
     require(review['original_draft_sha256'] == sha256(original.read_bytes()).hexdigest(), 'Original draft changed')
     require(review['source_versions'] == draft.source_versions and review['inspection_sha256'] == draft.inspection_sha256, 'Review source mismatch')
     require(review['locale'] == draft.locale, 'Review language mismatch')
-    if draft.locale == 'hi-en':
+    if draft.locale != 'en':
         require(draft.translation_of is not None and review['english_draft_sha256'] == draft.translation_of.sha256, 'Translation review English version mismatch')
     require(set(review['card_decisions']) == {c.id for c in draft.cards}, 'Incomplete card review')
     require(set(review['claim_decisions']) == {c.id for card in draft.cards for c in card.claims}, 'Incomplete claim review')
     for decision in [*review['card_decisions'].values(), *review['claim_decisions'].values()]:
         require(decision['decision'] == 'source_supported_with_limits' and decision['reason'].strip(), 'Missing review finding')
     require(review['unresolved'] and all(x.strip() for x in review['unresolved']), 'Missing review limits')
+
+
+def validate_kannada_text(text: str):
+    """Script sanity only; this cannot establish meaning or native fluency."""
+    require(any(ch.isalpha() and 'KANNADA' in unicodedata.name(ch, '') for ch in text),
+            'Kannada display text must contain Kannada letters')
+    require(all(not ch.isalpha() or any(script in unicodedata.name(ch, '')
+                                       for script in ('KANNADA', 'LATIN')) for ch in text),
+            'Kannada display text contains an unexpected script')
 
 
 def validate_translation(draft: HealthDraft, root: Path):
@@ -128,10 +137,14 @@ def validate_translation(draft: HealthDraft, root: Path):
         claims = {claim.id: claim for claim in originals[card.id].claims}
         require(set(claims) == {claim.id for claim in card.claims}, 'Translation claim coverage changed')
         for text in [card.title, *[claim.text for claim in card.claims]]:
-            require(all(not ch.isalpha() or 'LATIN' in unicodedata.name(ch, '') for ch in text), 'Hinglish display text must use Roman letters')
+            if draft.locale == 'hi-en':
+                require(all(not ch.isalpha() or 'LATIN' in unicodedata.name(ch, '') for ch in text), 'Hinglish display text must use Roman letters')
+            else:
+                validate_kannada_text(text)
         for claim in card.claims:
             require(claim.evidence == claims[claim.id].evidence, 'Translation source mapping changed')
             require(re.findall(r'\d+(?:\.\d+)?', claim.text) == re.findall(r'\d+(?:\.\d+)?', claims[claim.id].text), 'Translation numeric values changed')
+            require(re.findall(r'\b(?:ASHA|ANM)\b', claim.text) == re.findall(r'\b(?:ASHA|ANM)\b', claims[claim.id].text), 'Translation health worker names changed')
 
 
 def validate_health_draft(path: Path, root: Path = ROOT) -> HealthDraft:

@@ -1,0 +1,70 @@
+{
+  "id": "health-kn-115",
+  "method": "ai_translation_review",
+  "locale": "kn",
+  "reviewed_on": "2026-10-13",
+  "authorization": "User authorized AI self-review and continued independent implementation while the team collects language data.",
+  "reviewer": {
+    "name": "Codex",
+    "type": "ai",
+    "independent": false,
+    "qualified_clinician": false,
+    "human_reviewer": null
+  },
+  "native_speaker_approval": false,
+  "original_draft": "docs/sources/drafts/health/health-kn-v1.json",
+  "original_draft_sha256": "695051997bc2c21ef1c1df633ea28a1e22d2ae41d66dd69d74d313e4a87c5a7f",
+  "reviewed_draft": "docs/sources/drafts/health/health-kn-v2.json",
+  "reviewed_draft_sha256": "c56bb676d5ffe2ac9b3dadbd019d4ea0967bf03db6a8e56298b0a9efce1c82f5",
+  "source_versions": {
+    "mohfw-stop-diarrhoea-2025-dhs-copy": "23ee04d34ea9bf385ae3bdc8b95b87975ac99631872722b5fcfbe8df3809092a"
+  },
+  "inspection_sha256": "69ff2b6d25713c4147755a8ea4333babae154fbcf328d48b1d942c1b0e3d1399",
+  "english_draft_sha256": "c5ffae29ad615b2bce811c7952c1ec0d7704b7cd9a722ebcc6539f8ccc9bca76",
+  "admission_authorized": false,
+  "clinical_approval": false,
+  "method_details": [
+    "Compared all three titles, claims, audience descriptions and use limits against the reviewed English packet and saved source boundaries.",
+    "Back-translated each claim; checked actors, timing, materials, setting, alternatives and exclusions. Engineering qualifier notes and source attribution remain in English.",
+    "Re-opened the official 2025 PDF on 13 October and checked the selected school and caregiver passages. This did not establish current clinical policy or replace the saved source version.",
+    "Checked Kannada script separately from meaning; no native participant, pronunciation, speech or clinical result is claimed."
+  ],
+  "card_decisions": {
+    "caregiver-handwashing": {
+      "decision": "source_supported_with_limits",
+      "reason": "The title asks when to wash hands. The audience remains child caregivers. Both use limits retain general hygiene only, no treatment answer, and no added duration, technique, sanitizer substitute or promised outcome. Malavu means stool; local comprehension has not been measured."
+    },
+    "child-handwashing": {
+      "decision": "source_supported_with_limits",
+      "reason": "The title keeps before the child eats. Audience remains school/Anganwadi children; both use limits exclude treatment and any claim that washing removes all infection risk."
+    },
+    "ask-health-worker": {
+      "decision": "source_supported_with_limits",
+      "reason": "Added salahegagi (for advice) in the final title to make the navigation purpose explicit. Audience remains caregivers asking about childhood diarrhoea. Use limits forbid emergency classification or waiting advice and promise no staff availability, appointment, medicine or supplies."
+    }
+  },
+  "claim_decisions": {
+    "caregiver-wash-times": {
+      "decision": "source_supported_with_limits",
+      "reason": "Back-translation: wash your hands with soap before preparing food, before feeding your child, and after cleaning the child's stool. Modalu occurs for both before occasions; nantara preserves after cleaning. No treatment or prevention guarantee."
+    },
+    "child-wash-before-meals": {
+      "decision": "source_supported_with_limits",
+      "reason": "Back-translation: at school or an Anganwadi centre, help children wash their hands with soap and water before eating. Both materials, before timing and the bounded setting remain."
+    },
+    "ask-asha-anm": {
+      "decision": "source_supported_with_limits",
+      "reason": "Back-translation: for advice about your child's diarrhoea, contact your ASHA or ANM health worker. Athava preserves OR. Bhedi is the selected common term; no home treatment, diagnosis or waiting time is added."
+    }
+  },
+  "corrections": [
+    "The original title Who can I ask? became Whom can I ask for advice? in Kannada; the claim and evidence did not change."
+  ],
+  "unresolved": [
+    "Native audience comprehension of bhedi, malavu, ASHA and ANM has not been evaluated.",
+    "AI self-review cannot establish medical accuracy or currentness of the 2025 source.",
+    "No active health answers, clinical triage, provider experiment, ASR or TTS evaluation is authorized by this record."
+  ],
+  "recheck_due": "2026-11-08",
+  "recheck_basis": "Retains the English maintenance date; review earlier for source, English or Kannada changes and before activation."
+}
