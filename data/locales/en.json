@@ -133,11 +133,12 @@
     "schemeClose": "Close this check",
     "schemeDocuments": "Documents to ask about",
     "schemeDocumentOptions": "One of these source-listed options",
-    "schemeApplication": "Where to get JSY registration help"
+    "schemeApplication": "Where to get JSY registration help",
+    "allLanguages": "All languages"
   },
   "answers": {
     "greeting": "Namaste! You can ask how this app works or explore official government scheme websites. Reviewed health answers are still being prepared.",
-    "help": "Tap the round microphone button for voice options, or type a question and press Send. Choose English or Hinglish at the top. Use Clear and start again to remove this conversation.",
+    "help": "Tap the round microphone button for voice options, or type a question and press Send. Choose your language below the round button. Use Clear and start again to remove this conversation.",
     "schemes": "You can explore government schemes on the official myScheme website. Eligibility and application details need to be checked there; this preview cannot decide whether you qualify.",
     "health": "Reviewed health information is not available in this preview yet. I cannot assess symptoms or suggest treatment. A qualified health professional can help with a personal health concern.",
     "unknown": "I don’t have reviewed information to answer that yet. You can ask how this app works or explore official scheme websites.",
@@ -156,7 +157,7 @@
       "language": "en-IN",
       "answers": {
         "greeting": "Namaste! You can ask how this app works or explore official government scheme websites. Reviewed health answers are still being prepared.",
-        "help": "Tap the round microphone button for voice options, or type a question and press Send. Choose English or Hinglish at the top. Use Clear and start again to remove this conversation.",
+        "help": "Tap the round microphone button for voice options, or type a question and press Send. Choose your language below the round button. Use Clear and start again to remove this conversation.",
         "schemes": "You can explore government schemes on the official myScheme website. Eligibility and application details need to be checked there; this preview cannot decide whether you qualify.",
         "health": "Reviewed health information is not available in this preview yet. I cannot assess symptoms or suggest treatment. A qualified health professional can help with a personal health concern.",
         "unknown": "I don’t have reviewed information to answer that yet. You can ask how this app works or explore official scheme websites.",

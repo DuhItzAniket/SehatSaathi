@@ -11,6 +11,28 @@ beforeEach(()=>{
  Object.defineProperty(HTMLDialogElement.prototype,'close',{configurable:true,value:vi.fn(function(this:HTMLDialogElement){this.open=false})})
 })
 afterEach(()=>{cleanup();vi.restoreAllMocks();vi.unstubAllGlobals()})
+it('quick language choices preserve a typed draft and send using the chosen locale', async()=>{
+ const {turns}=network(); const user=userEvent.setup(); render(<App/>)
+ await user.type(screen.getByRole('textbox',{name:'Or type your question'}),'Synthetic unsent question')
+ await user.click(screen.getByRole('button',{name:'Hinglish'}))
+ expect(screen.getByRole('textbox',{name:'Ya apna sawal likhein'})).toHaveValue('Synthetic unsent question')
+ expect(screen.getByRole('combobox')).toHaveValue('hi-en')
+ expect(document.documentElement.lang).toBe('hi-Latn-IN')
+ await user.click(screen.getByRole('button',{name:'Bhejein'}))
+ await screen.findByText('Synthetic app response')
+ expect(turns[0].response_language).toBe('hi-en')
+})
+it('does not interrupt media for the same language but stops it on a language change', async()=>{
+ network(); const user=userEvent.setup(); render(<App/>)
+ await user.click(screen.getByRole('button',{name:'Tap to speak'}))
+ await user.click(await screen.findByRole('button',{name:'Try my microphone'}))
+ expect(screen.getByText('Microphone practice · on this device only')).toBeInTheDocument()
+ await user.click(screen.getByRole('button',{name:'English'}))
+ expect(screen.getByText('Microphone practice · on this device only')).toBeInTheDocument()
+ await user.click(screen.getByRole('button',{name:'Hinglish'}))
+ expect(screen.queryByText('Microphone practice · on this device only')).toBeNull()
+ expect(screen.getByRole('button',{name:'Bolne ke liye tap karein'})).toBeInTheDocument()
+})
 function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=false,scheme=false){
  const turns:any[]=[]
  const capabilities:SpeechCapabilities={profile:'LOCAL_PREVIEW',languages:[],text_enabled:true,recording_practice_enabled:true,transcription_enabled:Boolean(cloud),transcription_mode:cloud==='local'?'local':cloud?'cloud':null,transcription_languages:cloud?['en']:[],transcription_provider:cloud==='local'?'Local Whisper':cloud?'Groq':null,cloud_disclosure:cloud?'Synthetic disclosure':null,disclosure_version:cloud?'synthetic-v1':null,transcription_disclosures:cloud?{en:cloud==='local'?'Synthetic local computer disclosure':'Synthetic Groq disclosure'}:{},generation_enabled:false,clinical_rules_enabled:false,coverage:['app_help'],kb_version:'test',max_audio_seconds:30,max_audio_bytes:4194304,max_text_characters:2000}

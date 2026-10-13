@@ -4,7 +4,7 @@ Phase 113, 12 October 2026. Authored by Codex as an **AI translation draft**. Ka
 
 ## Inventory and provenance
 
-- `data/locale-drafts/kn.json`: 129 UI strings and 8 local help/coverage answers, matching the English catalogues exactly by key.
+- `data/locale-drafts/kn.json`: 130 UI strings and 8 local help/coverage answers after phase 124, matching the English catalogues exactly by key.
 - `data/locale-drafts/manifest.json`: author, date, pending review, canonical JSON SHA-256 for both the complete English baseline and complete Kannada draft.
 - `scripts/validate_locale_drafts.py`: checks those bindings, completeness, literal numbers and named technical tokens, draft status and disabled speech. Runs in the standard verification command and CI.
 - The baseline is the repository's `data/locales/en.json`, not an independently acquired clinical or scheme source. This draft adds no new benefit rule, health card or contact number.
@@ -21,7 +21,7 @@ The scope sentence continues to say Uttar Pradesh. Kannada language does not tur
 
 1. Phase 114 must examine meaning, plainness and interface vocabulary against this exact baseline; label any AI review honestly. Actual Kannada audience comprehension remains unmeasured.
 2. Check terms for assessment, recording, referral unit, published rules and eligibility with intended users when available. Matching names/numbers cannot detect a mistranslated negation, unit or qualifier.
-3. The help answer still describes the baseline's English/Hinglish selector at the top. Before Kannada activation and the quick-button change, update the shared instruction and all affected packs together. Do not publish the inactive draft with this obsolete navigation instruction.
+3. Phase 124 updates the help answer to point below the round button in all three packs and adds the all-languages label. The exact English/draft hashes were rebound on 13 October for these two intentional text changes (including English playback help). This is draft maintenance, not phase 114 meaning review or activation.
 4. The baseline contains generic coverage wording alongside a narrow JSY information check. Review this scope wording across all languages before expanding available flows; preserve that the app makes no benefit decision.
 5. The draft's scheme labels do not translate the backend packet's questions/results, source limitations, document notes or application guidance. Phase 115 must handle those separately, or Kannada must explicitly lack that capability when activated. Do not silently show an English scheme flow.
 6. The example questions are translated display text, not admitted Kannada intent aliases. Add explicit mappings or source-bound aliases and tests before promising they produce the intended route. No human training examples have been created.

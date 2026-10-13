@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { AudioLines, Languages, MessageCircle, Mic, Plus, Send, ShieldCheck, Sparkles, Stethoscope, PhoneCall, X } from 'lucide-react'
+import { AudioLines, MessageCircle, Mic, Plus, Send, ShieldCheck, Sparkles, Stethoscope, PhoneCall, X } from 'lucide-react'
 import { packs, text, type Language } from './i18n'
 import './styles.css'
 import { EmergencyHelp } from './components/EmergencyHelp'
@@ -13,6 +13,7 @@ import { useSpeech } from './audio/useSpeech'
 import { AnswerEvidence } from './components/AnswerEvidence'
 import { usePrivacyExpiry } from './usePrivacyExpiry'
 import { SchemeCheck } from './components/SchemeCheck'
+import { LanguagePicker } from './components/LanguagePicker'
 
 export default function App() {
   const [language, setLanguage] = useState<Language>('en')
@@ -35,6 +36,10 @@ export default function App() {
   const openVoice=()=>{setPanel('voice');void voice.refresh()}
   const capturing = ['permission','recording','uploading'].includes(audio.state.status)
   const stopMedia = () => { playback.current?.pause(); speech.stop(); audio.reset() }
+  const chooseLanguage = (next: Language) => {
+    if (chat.busy || next === language) return
+    stopMedia(); setNotice(''); setLanguage(next)
+  }
   const clear = () => { stopMedia(); chat.clear(); setSchemeOpen(false); setPanel(null); setNotice(t.clearDone) }
   const openScheme=()=>{stopMedia();setSchemeOpen(true)}
   usePrivacyExpiry(clear)
@@ -61,9 +66,6 @@ export default function App() {
         <span><strong>Sehat<span>Saathi</span></strong><small>{t.brandSubtitle}</small></span>
       </a>
       <div className="header-actions">
-        <label className="language-select"><Languages size={19} aria-hidden="true"/><span className="sr-only">{t.language}</span>
-          <select disabled={chat.busy} value={language} onChange={e => {stopMedia();setNotice('');setLanguage(e.target.value as Language)}}>{Object.entries(packs).map(([id,p]) => <option key={id} value={id}>{p.label}</option>)}</select>
-        </label>
         <button className="icon-button new-chat" aria-label={t.clear} onClick={clear}><Plus size={22}/></button>
       </div>
     </header>
@@ -73,6 +75,7 @@ export default function App() {
       <div className="welcome"><span className="welcome-line"/><span>{t.welcome}</span><span className="welcome-line"/></div>
       <h1>{t.heading}</h1><p className="intro">{t.intro}</p>
       <VoiceSphere state={chat.busy?'processing':audio.state.status==='recording'?'recording':audio.state.status==='permission'?'permission':audio.state.status==='uploading'?'uploading':speech.speakingId?'speaking':'ready'} level={audio.level} seconds={audio.seconds} onClick={() => {if(audio.state.status==='recording')audio.stop();else if(speech.speakingId)speech.stop();else openVoice()}} t={t}/>
+      <LanguagePicker language={language} onChange={chooseLanguage} disabled={chat.busy} t={t}/>
       {audio.state.status==='recording'&&<p className="recording-notice">{recordingMode==='local'?t.recordingLocal:recordingMode==='cloud'?t.recordingCloud:t.recordingPractice}</p>}
       {['permission','uploading'].includes(audio.state.status)&&<button className="text-button" onClick={audio.reset}>{t.cancel}</button>}
       {audio.state.status==='error'&&<p className="error-notice" role="alert">{t[audio.state.error as keyof typeof t]}</p>}

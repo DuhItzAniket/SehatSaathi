@@ -133,11 +133,12 @@
     "schemeClose": "Yeh check band karein",
     "schemeDocuments": "In kagazon ke baare mein poochhein",
     "schemeDocumentOptions": "Source mein diye in vikalpon mein se ek",
-    "schemeApplication": "JSY registration mein madad kahan milegi"
+    "schemeApplication": "JSY registration mein madad kahan milegi",
+    "allLanguages": "Sabhi bhashayein"
   },
   "answers": {
     "greeting": "Namaste! Aap pooch sakte hain ki app kaise kaam karta hai, ya sarkari yojana ki websites dekh sakte hain. Sehat ke reviewed jawab abhi taiyaar ho rahe hain.",
-    "help": "Bolne ke options ke liye gol microphone button dabayein, ya sawal likhkar Bhejein dabayein. Upar English ya Hinglish chunein. Baatcheet hatane ke liye Baatcheet hataakar phir shuru karein chunein.",
+    "help": "Voice options ke liye gol microphone button dabayein, ya sawal likhkar Bhejein dabayein. Gol button ke neeche apni bhasha chunein. Baatcheet hataane ke liye Baatcheet hataakar phir shuru karein chunein.",
     "schemes": "Sarkari yojana ki jaankari official myScheme website par dekh sakte hain. Eligibility aur apply karne ki details wahin check karein; yeh preview eligibility decide nahi kar sakta.",
     "health": "Is preview mein reviewed sehat ki jaankari abhi nahi hai. Main symptoms jaanch nahi sakta ya treatment nahi bata sakta. Apni sehat ki pareshani ke liye qualified health professional se madad lein.",
     "unknown": "Iska jawab dene ke liye mere paas reviewed jaankari abhi nahi hai. App kaise kaam karta hai poochhein, ya sarkari yojana ki websites dekhein.",
