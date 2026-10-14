@@ -10,6 +10,8 @@
 !data/
 !data/locales/
 !data/locales/**
+!data/regions/
+!data/regions/**
 !data/knowledge/
 !data/knowledge/manifest.json
 !data/official-links.json
@@ -17,3 +19,4 @@
 **/__pycache__/**
 **/.env*
 frontend/dist/**
+frontend/work/**
