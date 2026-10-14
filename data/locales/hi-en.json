@@ -143,7 +143,17 @@
     "regionHelp": "Apni bolne wali bhasha aap chunein. Yeh ilaaka sirf bhasha ke button lagane mein madad karta hai. Yojana ki jaanch mein uski jagah alag se poochhi jaayegi.",
     "regionSessionOnly": "Yeh pasand kuch der ke liye hai. Baatcheet hatane ya yeh page chhodne par yeh bhi hat jaati hai.",
     "regionKarnataka": "Karnataka",
-    "regionBengaluru": "Bengaluru, Karnataka"
+    "regionBengaluru": "Bengaluru, Karnataka",
+    "languageRemember": "Yeh bhasha yaad rakhein",
+    "languageForget": "Save ki hui bhasha bhool jayein",
+    "languageSaved": "Agli baar ke liye save hai:",
+    "languageMemoryHelp": "Is browser mein agli baar ke liye sirf yeh bhasha save karein.",
+    "languageSavedInvalid": "Save ki hui bhasha istemaal nahi ho saki. Bhasha chunein ya save ki hui pasand hata dein.",
+    "languageReadFailed": "Is browser mein save ki hui bhasha padh nahi sake. Is baar ke liye aap bhasha chun sakte hain.",
+    "languageForgotten": "Save ki hui bhasha hata di. Is baar aapki abhi ki bhasha rahegi.",
+    "languageSaveFailed": "Yeh bhasha save nahi ho saki. Pehle ki save ki hui pasand abhi bhi ho sakti hai.",
+    "languageForgetFailed": "Save ki hui bhasha hata nahi sake. Dobara koshish karein, ya browser mein is site ka data saaf karein.",
+    "privacyLanguage": "Sirf aapke kehne par yeh browser agli baar ke liye chuni hui bhasha yaad rakhta hai. Bhasha badalne par nayi pasand save karne ke liye yaad rakhne wala button dobara dabayein. Baatcheet saaf karne se save ki hui bhasha nahi hategi; use hatane ke liye Save ki hui bhasha bhool jayein dabayein. Sawal, audio, chuna hua ilaaka aur yojana ke jawab is pasand ke saath kabhi save nahi hote."
   },
   "answers": {
     "greeting": "Namaste! Aap pooch sakte hain ki app kaise kaam karta hai, ya sarkari yojana ki websites dekh sakte hain. Sehat ke reviewed jawab abhi taiyaar ho rahe hain.",

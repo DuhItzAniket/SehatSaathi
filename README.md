@@ -12,6 +12,7 @@ A phone-first health-information and government-scheme companion for rural India
 - [Packaged preview](docs/PACKAGING.md)
 - [Current status](docs/STATUS.md)
 - [Kannada text preview and verification](docs/evaluation/KANNADA_TEXT_PREVIEW.md)
+- [Optional language memory and privacy](docs/privacy/LANGUAGE_PREFERENCE.md)
 - [First build evidence](docs/FIRST_BUILD_REPORT.md)
 
 Each completed phase includes its documentation, a plain-language commit and a verified GitHub push. The runbook includes Windows and Linux setup, verification, content review, provider configuration and rollback steps.

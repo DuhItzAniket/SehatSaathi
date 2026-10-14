@@ -143,7 +143,17 @@
     "regionHelp": "You choose the language you speak. This area only helps arrange language buttons. Scheme checks ask for their location separately.",
     "regionSessionOnly": "This choice is temporary and clears with this conversation or when you leave this page.",
     "regionKarnataka": "Karnataka",
-    "regionBengaluru": "Bengaluru, Karnataka"
+    "regionBengaluru": "Bengaluru, Karnataka",
+    "languageRemember": "Remember this language",
+    "languageForget": "Forget saved language",
+    "languageSaved": "Saved for your next visit:",
+    "languageMemoryHelp": "Save just this language for your next visit in this browser.",
+    "languageSavedInvalid": "The saved language could not be used. Choose a language or forget the saved choice.",
+    "languageReadFailed": "This browser could not read the saved language. You can still choose one for this visit.",
+    "languageForgotten": "Saved language forgotten. Your current language stays for this visit.",
+    "languageSaveFailed": "Could not save this language. Your previous saved choice may still be there.",
+    "languageForgetFailed": "Could not forget the saved language. Try again, or clear this site’s data in your browser.",
+    "privacyLanguage": "Only when you ask, this browser remembers the chosen language for your next visit. If you change languages, press Remember again to save the new choice. Clearing the conversation keeps the saved language; use Forget saved language to remove it. Questions, audio, area choices and scheme answers are never saved with this preference."
   },
   "answers": {
     "greeting": "Namaste! You can ask how this app works or explore official government scheme websites. Reviewed health answers are still being prepared.",

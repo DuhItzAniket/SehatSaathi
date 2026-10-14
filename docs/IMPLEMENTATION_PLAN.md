@@ -90,6 +90,8 @@ flowchart TD
 
 A browser bearer token stays only in memory and is never a query parameter. Same-origin calls, a restrictive CORS policy, request size limits, no raw access logs, and no query/body logging reduce exposure. Reopening the page starts a new session. There is no permanent personal profile.
 
+Phase 126 amendment, 14 October 2026: an explicit Remember action may save one enabled locale code in this browser. A separate Forget removes it. Current language changes alone do not overwrite the saved choice, and conversation clearing keeps it. No conversation, token, audio, area or scheme facts are stored with the preference. English remains the fallback for missing, unavailable or invalid saved choices. See [the reviewed storage scope](privacy/LANGUAGE_PREFERENCE.md).
+
 ## 5. Language pack contract
 
 Each pack has a stable locale key, readable label, text direction, UI catalogue, response templates, native speech strings, candidate input languages, and separate review states for UI, medical content, aliases and voices. Hinglish is a product locale (`hi-en`), not an ASR model-language identifier. It is never blindly passed to an API expecting ISO 639-1 codes. HTML uses a valid script/language tag where appropriate.

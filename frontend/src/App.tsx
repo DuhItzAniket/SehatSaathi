@@ -16,9 +16,12 @@ import { SchemeCheck } from './components/SchemeCheck'
 import { LanguagePicker } from './components/LanguagePicker'
 import { RegionPicker } from './components/RegionPicker'
 import type { RegionId } from './languageSuggestions'
+import { useLanguagePreference } from './useLanguagePreference'
+import { LanguageMemory } from './components/LanguageMemory'
 
 export default function App() {
-  const [language, setLanguage] = useState<Language>('en')
+  const languageMemory = useLanguagePreference()
+  const [language, setLanguage] = useState<Language>(languageMemory.initialLanguage)
   const [regionId, setRegionId] = useState<RegionId | null>(null)
   const online = useConnectivity()
   const chat = useConversation(language)
@@ -79,6 +82,7 @@ export default function App() {
       <h1>{t.heading}</h1><p className="intro">{t.intro}</p>
       <VoiceSphere state={chat.busy?'processing':audio.state.status==='recording'?'recording':audio.state.status==='permission'?'permission':audio.state.status==='uploading'?'uploading':speech.speakingId?'speaking':'ready'} level={audio.level} seconds={audio.seconds} onClick={() => {if(audio.state.status==='recording')audio.stop();else if(speech.speakingId)speech.stop();else openVoice()}} t={t}/>
       <LanguagePicker language={language} onChange={chooseLanguage} disabled={chat.busy} t={t} regionId={regionId}/>
+      <LanguageMemory preference={languageMemory.preference} onRemember={()=>languageMemory.remember(language)} onForget={languageMemory.forget} t={t}/>
       <RegionPicker regionId={regionId} onChange={setRegionId} t={t}/>
       {audio.state.status==='recording'&&<p className="recording-notice">{recordingMode==='local'?t.recordingLocal:recordingMode==='cloud'?t.recordingCloud:t.recordingPractice}</p>}
       {['permission','uploading'].includes(audio.state.status)&&<button className="text-button" onClick={audio.reset}>{t.cancel}</button>}
@@ -105,7 +109,7 @@ export default function App() {
       <div className="dialog-header"><h2 id="dialog-title">{panel==='voice'?t.voiceTitle:panel==='coverage'?t.coverage:panel==='emergency'?t.emergencyTitle:t.privacy}</h2><button className="icon-button" onClick={() => setPanel(null)} aria-label={t.close}><X size={22}/></button></div>
       <p>{panel==='voice'?(voiceReady?t.voiceConnected:voice.capabilities?.transcription_enabled&&!voice.capabilities.transcription_languages.includes(language)?t.voiceLanguageUnavailable:t.voiceUnavailable):panel==='coverage'?t.coverageBody:panel==='emergency'?t.emergencyBody:t.privacyBody}</p>
       {panel==='emergency'&&<EmergencyHelp t={t}/>}
-      {panel==='privacy'&&<><p>{t.privacyExpiry}</p><p>{t.privacySpeech}</p></>}
+      {panel==='privacy'&&<><p>{t.privacyLanguage}</p><p>{t.privacyExpiry}</p><p>{t.privacySpeech}</p></>}
       {panel==='voice'&&<><p className="disclosure">{voiceReady?voice.capabilities?.transcription_disclosures[language]:t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{playback.current?.pause();speech.stop();setPanel(null);setRecordingMode(voiceReady?voice.capabilities!.transcription_mode:null);audio.start(voiceReady?(blob,signal)=>chat.transcribe(blob,voice.capabilities!.disclosure_version!,signal):undefined)}}>{voiceReady?t.agreeRecord:t.practice}</button></>}
       <button className="primary-button" onClick={() => {focusTypingAfterClose.current=panel==='voice';setPanel(null)}}>{panel==='voice'?t.typeInstead:t.close}</button>
     </dialog>

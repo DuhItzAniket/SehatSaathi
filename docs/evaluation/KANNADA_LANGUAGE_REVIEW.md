@@ -1,5 +1,19 @@
 # Kannada language review — phase 114
 
+## Phase 126 addendum — optional language memory
+
+14 October 2026, Codex AI self-review. The phase 114 findings below describe the original inactive draft; phase 117 separately admitted the Kannada development text preview. This addendum reviews ten new interface strings against English and the actual preference controls. The current inventory contains 149 UI strings and eight unchanged answers. Native-reader comprehension and Kannada speech remain unmeasured.
+
+| New keys | English reading of the Kannada and review decision |
+| --- | --- |
+| `languageRemember`, `languageForget`, `languageSaved`, `languageMemoryHelp` | Remember this language; delete the saved language; language saved for the next visit; save only this language for the next visit in this browser. These refer to a browser preference, not a conversation or an account. |
+| `languageSavedInvalid`, `languageReadFailed` | The saved language could not be used/read. Choose a language for this visit, or delete an unusable saved choice. Neither error claims deletion or successful persistence. |
+| `languageForgotten` | The saved language was deleted; the current language remains for this visit. Deletion leaves the active draft intact. |
+| `languageSaveFailed`, `languageForgetFailed` | Saving failed and a previous choice may remain; deletion failed, so retry or clear this site's browser data. Neither claims that a failed write/remove succeeded. |
+| `privacyLanguage` | Remember only on request; a new language needs another press of Remember. Clearing conversation retains the preference; the separate delete-saved-language button removes it. Questions, audio, area and scheme answers are not saved with the preference. |
+
+The same product meaning was compared in English and Hinglish. The saved label uses the catalogue's native language name. No numbers, medical claims, scheme values, source rules, aliases or answer strings changed. The complete baseline, retained draft, review inventory and separately admitted preview bindings were deliberately updated together after this comparison. This remains AI review, not native, clinical or official approval.
+
 Reviewed 13 October 2026 by Codex, **AI self-review**. Kannada remains inactive. This review compares language and interface intent; it does not establish native-speaker approval, medical accuracy, rural-user comprehension or speech quality.
 
 ## Requirement and exact scope
