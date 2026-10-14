@@ -12,7 +12,7 @@ from backend.app.emergency_navigation import ROOT, RULE_PATH, REVIEW_PATH, load_
 from backend.app.main import create_app
 from backend.app.speech_runtime import SpeechRuntime
 
-TODAY = date(2026, 10, 10)
+TODAY = date(2026, 10, 14)
 
 
 @pytest.mark.parametrize('text', ['Emergency number?', '  PLEASE CALL AN AMBULANCE! ', 'ambulance bulaiye', '112 par call kaise karein'])
@@ -36,7 +36,7 @@ def test_all_registered_aliases_are_normalized_and_match():
 
 @pytest.fixture
 def rule_root(tmp_path):
-    for path in [RULE_PATH, REVIEW_PATH, Path('data/official-links.json'), Path('data/locales/en.json'), Path('data/locales/hi-en.json')]:
+    for path in [RULE_PATH, REVIEW_PATH, Path('data/official-links.json'), Path('data/locales/en.json'), Path('data/locales/hi-en.json'), Path('data/locales/kn.json')]:
         target = tmp_path/path
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT/path, target)

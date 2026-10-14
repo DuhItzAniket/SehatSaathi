@@ -1,4 +1,4 @@
-"""Check inactive translation drafts and their baseline bindings, not language quality."""
+"""Check retained translation drafts and baseline bindings, not runtime admission."""
 from collections import Counter
 import hashlib
 import json
@@ -8,7 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from backend.app.languages import PACKS, validate_pack
+from backend.app.languages import validate_pack
 
 
 def digest(value: dict) -> str:
@@ -18,7 +18,7 @@ def digest(value: dict) -> str:
 
 def validate_draft(pack: dict, baseline: dict, record: dict) -> None:
     if (record['authorship'] != 'ai_draft' or record['review'] != 'pending'
-            or record['id'] != pack['id'] or pack['id'] in PACKS or pack['ui_review'] != 'draft'):
+            or record['id'] != pack['id'] or pack['ui_review'] != 'draft'):
         raise ValueError('invalid_inactive_draft_status')
     if record['baseline_digest'] != digest(baseline) or record['draft_digest'] != digest(pack):
         raise ValueError('locale_draft_binding_changed')
@@ -50,7 +50,7 @@ def main() -> None:
     for record in records:
         pack = json.loads((folder / f'{record["id"]}.json').read_text(encoding='utf-8'))
         validate_draft(pack, baseline, record)
-    print(f'Checked {len(records)} inactive locale draft(s), exact baseline bindings and literal tokens. Language meaning and speech remain unverified.')
+    print(f'Checked {len(records)} retained locale draft(s), exact baseline bindings and literal tokens. Separate admission is required for runtime use.')
 
 
 if __name__ == '__main__':

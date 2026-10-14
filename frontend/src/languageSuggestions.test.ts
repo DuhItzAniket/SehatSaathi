@@ -4,9 +4,9 @@ import { initialLanguage, languageCandidates, languageSuggestions, regionProfile
 import type { CandidateLanguage } from './languageSuggestions'
 
 describe('regional suggestions (future enabled sets are synthetic configurations)', () => {
-  it('does not enable planned Kannada or Hindi through a known region', () => {
-    expect(languageSuggestions({ selected: 'en', regionId: 'IN-KA-BENGALURU' })).toEqual(['en', 'hi-en'])
-    expect(Object.keys(packs)).toEqual(['en', 'hi-en'])
+  it('suggests admitted Kannada but cannot enable planned Hindi through a known region', () => {
+    expect(languageSuggestions({ selected: 'en', regionId: 'IN-KA-BENGALURU' })).toEqual(['en', 'kn', 'hi-en'])
+    expect(Object.keys(packs)).toEqual(['en', 'hi-en', 'kn'])
   })
 
   it('uses the requested five positions when all five languages are available', () => {
@@ -22,7 +22,7 @@ describe('regional suggestions (future enabled sets are synthetic configurations
   })
 
   it.each([undefined, null, 'IN-UP', 'unknown', '__proto__'])('uses enabled choices for unauthored region %s', regionId => {
-    expect(languageSuggestions({ selected: 'hi-en', regionId })).toEqual(['en', 'hi-en'])
+    expect(languageSuggestions({ selected: 'hi-en', regionId })).toEqual(['hi-en', 'en', 'kn'])
   })
 
   it('filters unavailable candidates before arranging the remaining buttons', () => {
@@ -34,7 +34,7 @@ describe('regional suggestions (future enabled sets are synthetic configurations
   it('deduplicates configured choices and rejects empty or stale capability state', () => {
     expect(languageSuggestions({ selected: 'en', enabled: ['en', 'en', 'hi-en'] })).toEqual(['en', 'hi-en'])
     expect(() => languageSuggestions({ selected: 'en', enabled: [] })).toThrow('no_enabled_languages')
-    expect(() => languageSuggestions({ selected: 'kn' })).toThrow('selected_language_not_enabled')
+    expect(() => languageSuggestions({ selected: 'ta' })).toThrow('selected_language_not_enabled')
   })
 
   it('has no duplicates, unavailable choices or missing selection for every candidate and prefix size', () => {
@@ -60,7 +60,7 @@ describe('initial language preference', () => {
   })
 
   it('falls back safely when a saved choice is unsupported or malformed', () => {
-    for (const explicitChoice of ['kn', '__proto__', {}, null, 1]) {
+    for (const explicitChoice of ['ta', '__proto__', {}, null, 1]) {
       expect(initialLanguage({ explicitChoice, browserLanguages: ['hi-IN'] })).toBe('en')
     }
   })

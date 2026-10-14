@@ -35,3 +35,7 @@ These checks catch structural drift; they cannot prove that a sentence has the r
 Bring forward eligible phase 117 text work after this checkpoint. It must explicitly integrate supported capabilities, update language contracts, preserve reset/person/location boundaries, and test the phone journey. The backend currently has an English/Hinglish unavailable response; the prepared Kannada version must be wired explicitly before any Kannada scheme activation. Inactive drafts are not runtime fallback resources.
 
 Phase 116 still needs real Kannada speech/device evidence. Health content, emergency interpretation, speech and unsupported jurisdictions remain disabled. A complete Kannada emergency-contact journey requires its own sourced wording and admission checks. The team data collection continues independently; synthetic validation cases do not count as human language evidence.
+
+### Phase 117 follow-up, 14 October
+
+The prior sections record the phase 115 inactive checkpoint. The scheme consumer was compared again when adding an explicit Kannada overlay. Its unavailable message equals the reviewed Kannada value, the parent rule version stays unchanged, and invalid parent/translation evidence returns unavailable without Hinglish fallback. The consumer and this note were rebound after that comparison. Separate phase 117 admission copies the reviewed text into runtime assets; the historical drafts and AI review records do not themselves grant activation. Health cards remain inactive.

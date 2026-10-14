@@ -1,14 +1,16 @@
 # Current project status
 
-Updated 13 October 2026. Latest checkpoint: **115 — Kannada content translation review**. Phases 001–065, 081–082, 096, 111–115 and 121–125 are complete (78 of 136). See [ROADMAP.md](ROADMAP.md) for the complete 136-phase ledger and Git history for synchronization.
+Updated 14 October 2026. Latest checkpoint: **117 — Kannada text integration and cross-language regression**. Phases 001–065, 081–082, 096, 111–115, 117 and 121–125 are complete (79 of 136). Phase 116 speech evaluation is still pending. See [ROADMAP.md](ROADMAP.md) for the complete 136-phase ledger and Git history for synchronization.
 
-- The English/Hinglish assistant preview runs locally with the sphere, typing, Indian artwork, source details and explicit coverage limits.
-- The latest full local check passed 451 backend tests and 76 frontend tests, plus contract/type checks and build.
+- The English/Hinglish/Kannada text preview runs locally with the sphere, typing, Indian artwork, source details and explicit coverage limits. Kannada speech is disabled.
+- The latest full local check passed 483 backend tests and 78 frontend tests, plus contract/type checks and build.
 - GitHub verified the container build and read-only smoke test in phase 040.
-- Reviewed health content, official benefit decisions, automatic emergency assessment and cloud AI are still disabled. The JSY API now compares explicitly supplied facts with one published Uttar Pradesh government-facility branch; the assistant now offers one guided question at a time in English/Hinglish. No live provider or real-phone study has been completed.
+- Reviewed health content, official benefit decisions, automatic emergency assessment and cloud AI are still disabled. The JSY API compares explicitly supplied facts with one published Uttar Pradesh government-facility branch; the assistant offers one guided question at a time in English, Hinglish or Kannada. No live provider or real-phone study has been completed.
 - Phase **048 is complete as an AI source review**. [Findings](sources/JSY_AI_REVIEW.md) cover all 13 fields and eight payment rows. ASHA component details were corrected; nine fields remain unresolved. No source is admitted.
 - The user confirmed no reviewers are available yet. The language kit and [intent collection pack](evaluation/INTENT_COLLECTION.md) are ready. Human training/evaluation samples remain at zero; synthetic format fixtures are labelled and excluded from dataset splits.
 - The [usability protocol](evaluation/USABILITY_PROTOCOL.md) and empty observation form are prepared. Actual recruitment, consent, sessions and observed outcomes remain pending.
+
+Phase 115 GitHub CI passed. Phase 117 adds a separately admitted [Kannada text preview](evaluation/KANNADA_TEXT_PREVIEW.md), five reviewed help aliases, four explicit emergency-contact aliases and the reviewed JSY overlay. Cross-language checks preserve status, missing facts, rule version, sources, document identities and person resets. Changed or expired evidence gives a Kannada unavailable response. The actual 320px/360px local browser journey and packaged-server smoke checks passed. No team data, native-user result or speech evaluation was invented. Next independent checkpoint: phase 126 optional remembering of an explicit language choice.
 
 Read [FIRST_BUILD_REPORT.md](FIRST_BUILD_REPORT.md) for evidence and limitations, [OPERATIONS.md](OPERATIONS.md) to run/resume the app, and [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) for design decisions.
 

@@ -52,7 +52,7 @@ def load_rule(root=ROOT, today: date | None = None):
             return None
         source = json.loads((root/'data/official-links.json').read_text(encoding='utf-8'))['emergency_india']
         packs = {tag: json.loads((root/f'data/locales/{tag}.json').read_text(encoding='utf-8'))
-                 for tag in ('en', 'hi-en')}
+                 for tag in ('en', 'hi-en', 'kn')}
         answers = {tag: pack['answers'][rule.answer_key] for tag, pack in packs.items()}
         if packs['en']['speech']['playback']['answers'][rule.answer_key] != answers['en']:
             return None

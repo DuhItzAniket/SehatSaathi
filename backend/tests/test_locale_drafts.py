@@ -11,9 +11,9 @@ def candidate():
     return pack, record
 
 
-def test_committed_drafts_match_their_baseline_without_enabling_kannada():
+def test_retained_drafts_match_their_baseline_after_separate_preview_admission():
     main()
-    assert {entry.id for entry in capabilities()} == {'en', 'hi-en'}
+    assert {entry.id for entry in capabilities()} == {'en', 'hi-en', 'kn'}
 
 
 @pytest.mark.parametrize('target', ['baseline', 'draft'])

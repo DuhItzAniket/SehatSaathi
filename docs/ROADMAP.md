@@ -120,7 +120,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 114 | Review Kannada language resources | AI self-review records UI and preview-answer meaning, inactive aliases and canonical mappings; native review and activation remain pending | 113 | complete |
 | 115 | Review Kannada health and scheme translations | AI meaning review binds inactive health and scheme translations to exact evidence and critical fields; qualified approval and activation remain pending | 114 | complete |
 | 116 | Evaluate Kannada speech options | Measure ASR and TTS on actual phones before declaring support | 115 | pending |
-| 117 | Run cross-language regression | Same canonical facts and beneficiary boundaries hold across packs | 116 | pending |
+| 117 | Run cross-language regression | English, Hinglish and Kannada text flows preserve canonical facts, person boundaries and unavailable capabilities; speech remains pending | 116 | complete |
 | 118 | Plan content maintenance ownership | Named owners, refresh cadence and withdrawal process are assigned | 117 | pending |
 | 119 | Rehearse contributor handover | A second contributor reproduces setup and resumes a checkpoint | 118 | pending |
 | 120 | Archive final release evidence | Commit final measured report, handover and next-release backlog | 119 | pending |

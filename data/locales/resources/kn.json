@@ -1,0 +1,27 @@
+[
+  {
+    "text": "ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?",
+    "answer_key": "help",
+    "meaning": "How does this work?"
+  },
+  {
+    "text": "ಈ ಆ್ಯಪ್ ಹೇಗೆ ಬಳಸುವುದು?",
+    "answer_key": "help",
+    "meaning": "How do I use this app?"
+  },
+  {
+    "text": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಲು ಸಹಾಯ ಮಾಡಿ",
+    "answer_key": "schemes",
+    "meaning": "Help me find government schemes; requests navigation, not a benefit decision."
+  },
+  {
+    "text": "ಆರೋಗ್ಯದ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸಹಾಯ ಮಾಡಬಹುದೇ?",
+    "answer_key": "health",
+    "meaning": "Can you help with health questions? The answer states missing reviewed coverage."
+  },
+  {
+    "text": "ನಮಸ್ತೆ",
+    "answer_key": "greeting",
+    "meaning": "Greeting only."
+  }
+]

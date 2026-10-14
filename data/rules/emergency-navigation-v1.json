@@ -27,6 +27,12 @@
       "emergency number kya hai",
       "112 par call karo",
       "112 par call kaise karein"
+    ],
+    "kn": [
+      "ತುರ್ತು ಸಹಾಯ ಬೇಕು",
+      "ತುರ್ತು ಸಹಾಯ ಸಂಖ್ಯೆ ಯಾವುದು",
+      "ಆಂಬುಲೆನ್ಸ್ ಬೇಕು",
+      "112ಕ್ಕೆ ಕರೆ ಮಾಡಿ"
     ]
   },
   "answer_key": "emergencyNavigation",

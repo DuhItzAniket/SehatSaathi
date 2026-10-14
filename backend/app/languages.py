@@ -3,6 +3,7 @@ import re
 from pathlib import Path
 from typing import get_args
 from backend.app.contracts import Language, LanguageCapability
+from backend.app.locale_preview import validate_preview
 
 LOCALE_ROOT = Path(__file__).resolve().parents[2] / 'data' / 'locales'
 # A file alone cannot enable a language. Registry and public contract must agree.
@@ -45,6 +46,9 @@ for tag, pack in PACKS.items():
     if pack['id'] != tag:
         raise ValueError('language_pack_id_mismatch')
     validate_pack(pack, PACKS['en'])
+
+# Admission is separate from historical AI reviews and never enables speech.
+PREVIEW_ALIASES = {'kn': validate_preview(PACKS['kn'])} if 'kn' in PACKS else {}
 
 
 def capabilities() -> list[LanguageCapability]:

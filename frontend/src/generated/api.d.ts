@@ -169,7 +169,7 @@ export interface components {
              * Response Language
              * @enum {string}
              */
-            response_language: "en" | "hi-en";
+            response_language: "en" | "hi-en" | "kn";
             /** Session Id */
             session_id: string;
             /** Speech Language */
@@ -241,7 +241,7 @@ export interface components {
             /** Transcription Enabled */
             transcription_enabled: boolean;
             /** Transcription Languages */
-            transcription_languages: ("en" | "hi-en")[];
+            transcription_languages: ("en" | "hi-en" | "kn")[];
             /** Transcription Mode */
             transcription_mode: ("local" | "cloud") | null;
             /** Transcription Provider */
@@ -321,7 +321,7 @@ export interface components {
              * Id
              * @enum {string}
              */
-            id: "en" | "hi-en";
+            id: "en" | "hi-en" | "kn";
             /** Label */
             label: string;
             /**
@@ -350,7 +350,7 @@ export interface components {
              * @default en
              * @enum {string}
              */
-            response_language: "en" | "hi-en";
+            response_language: "en" | "hi-en" | "kn";
             /** Session Id */
             session_id: string;
         };
@@ -372,7 +372,7 @@ export interface components {
              * Response Language
              * @enum {string}
              */
-            response_language: "en" | "hi-en";
+            response_language: "en" | "hi-en" | "kn";
             /** Rule Version */
             rule_version: string | null;
             /** Scheme Id */
@@ -390,7 +390,7 @@ export interface components {
              * @default en
              * @enum {string}
              */
-            response_language: "en" | "hi-en";
+            response_language: "en" | "hi-en" | "kn";
         };
         /** SessionResponse */
         SessionResponse: {
@@ -434,7 +434,7 @@ export interface components {
              * @default en
              * @enum {string}
              */
-            response_language: "en" | "hi-en";
+            response_language: "en" | "hi-en" | "kn";
             /** Session Id */
             session_id: string;
             /** Text */
@@ -1082,7 +1082,7 @@ export interface operations {
             header: {
                 "x-session-id": string;
                 "x-attempt-id": string;
-                "x-language": "en" | "hi-en";
+                "x-language": "en" | "hi-en" | "kn";
                 "x-voice-consent": "yes";
                 "x-disclosure-version": string;
                 authorization?: string | null;

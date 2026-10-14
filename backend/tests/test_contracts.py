@@ -9,7 +9,7 @@ def request(**changes):
                 text='How does this work?', **changes)
 
 
-@pytest.mark.parametrize('field,value', [('response_language', 'kn'), ('text', ' '), ('text', 'a'*2001), ('extra', 1), ('request_id', 'wrong')])
+@pytest.mark.parametrize('field,value', [('response_language', 'ta'), ('text', ' '), ('text', 'a'*2001), ('extra', 1), ('request_id', 'wrong')])
 def test_rejects_invalid_boundary(field, value):
     payload = request()
     payload[field] = value

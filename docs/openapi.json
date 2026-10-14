@@ -58,7 +58,8 @@
           "response_language": {
             "enum": [
               "en",
-              "hi-en"
+              "hi-en",
+              "kn"
             ],
             "title": "Response Language",
             "type": "string"
@@ -277,7 +278,8 @@
             "items": {
               "enum": [
                 "en",
-                "hi-en"
+                "hi-en",
+                "kn"
               ],
               "type": "string"
             },
@@ -525,7 +527,8 @@
           "id": {
             "enum": [
               "en",
-              "hi-en"
+              "hi-en",
+              "kn"
             ],
             "title": "Id",
             "type": "string"
@@ -623,7 +626,8 @@
             "default": "en",
             "enum": [
               "en",
-              "hi-en"
+              "hi-en",
+              "kn"
             ],
             "title": "Response Language",
             "type": "string"
@@ -698,7 +702,8 @@
           "response_language": {
             "enum": [
               "en",
-              "hi-en"
+              "hi-en",
+              "kn"
             ],
             "title": "Response Language",
             "type": "string"
@@ -752,7 +757,8 @@
             "default": "en",
             "enum": [
               "en",
-              "hi-en"
+              "hi-en",
+              "kn"
             ],
             "title": "Response Language",
             "type": "string"
@@ -859,7 +865,8 @@
             "default": "en",
             "enum": [
               "en",
-              "hi-en"
+              "hi-en",
+              "kn"
             ],
             "title": "Response Language",
             "type": "string"
@@ -1642,7 +1649,8 @@
             "schema": {
               "enum": [
                 "en",
-                "hi-en"
+                "hi-en",
+                "kn"
               ],
               "title": "X-Language",
               "type": "string"

@@ -56,6 +56,20 @@ if expected=='potential_match':
 else:
     assert screen['document_checklist'] is None
     assert screen['application_guidance'] is None
+assert {item['id'] for item in capabilities['languages']} == {'en','hi-en','kn'}
+assert 'kn' not in capabilities['transcription_languages']
+kannada=post('/api/turns',{
+    'request_id':str(uuid4()),'turn_id':str(uuid4()),'session_id':session['session_id'],
+    'response_language':'kn','text':'ನಮಸ್ಕಾರ',
+},session['ownership_token'])
+assert kannada['response_language']=='kn' and kannada['speech_text'] is None
+assert any('\u0c80'<=ch<='\u0cff' for ch in kannada['display_text'])
+kn_screen=post('/api/schemes/jsy-up-public/screen',{
+    'request_id':str(uuid4()),'session_id':session['session_id'],'response_language':'kn',
+    'facts':{'delivery_state':'IN-UP','pregnancy_delivery':True,'delivery_facility':'government_phc'},
+},session['ownership_token'])
+assert kn_screen['status']==expected and kn_screen['rule_version']==screen['rule_version']
+assert any('\u0c80'<=ch<='\u0cff' for ch in kn_screen['display_text'])
 request=urllib.request.Request(args.url+'/api/sessions/'+session['session_id'],method='DELETE',headers={'Authorization':'Bearer '+session['ownership_token']})
 with urllib.request.urlopen(request,timeout=3) as response:assert response.status==204
 for path in ('/api/missing','/.env'):

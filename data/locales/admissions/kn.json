@@ -1,0 +1,20 @@
+{
+  "locale": "kn",
+  "stage": "development_text_preview",
+  "reviewed_by": "Codex (AI)",
+  "activated_on": "2026-10-14",
+  "native_speaker_approval": false,
+  "clinical_approval": false,
+  "speech_enabled": false,
+  "health_content_enabled": false,
+  "bindings": {
+    "data/locales/kn.json": "f6d5d2374350a790b86e94ac44e9fc847d2c2fa72ab0bc46afff5b86d1977780",
+    "data/locales/resources/kn.json": "3e353122237c6c0de1923079bc4df866b9a861ce8c1fa3e3a2806c59715927a0",
+    "data/schemes/translations/kn.json": "6335bc1a206e14c33d19131cae10ebad434e5edefe1df6d9f92f1dcd01753ef0",
+    "data/locale-drafts/kn.json": "f6d5d2374350a790b86e94ac44e9fc847d2c2fa72ab0bc46afff5b86d1977780",
+    "data/locale-reviews/kn.json": "56de9fd05ebd5fdf270d19aac816f174fa36004b55726cf0eac7b7bfba09004d",
+    "data/locale-drafts/resources/kn.json": "23aa1f6b44696b038997839b1976daf9621f909ddf5d4d5a49e8de983d66de74",
+    "data/locale-drafts/content/kn-jsy-up-public.json": "95141b08d11c87770f5267b434d180f41e7de28f0aa998f60a2d476927756ff6",
+    "data/locale-reviews/kn-content.json": "439ea7878185b0bfe63d274ef70b93d5af287ab908adee56db7e82b45d950a99"
+  }
+}

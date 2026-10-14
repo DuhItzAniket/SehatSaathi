@@ -29,14 +29,14 @@ def rebind_resources(value):
     value['review_raw']['resources_digest'] = digest(value['resources_raw'])
 
 
-def test_committed_review_is_complete_without_enabling_a_locale_or_live_aliases():
+def test_historical_review_stays_complete_after_separate_preview_admission():
     main()
     value = packet()
-    assert {language.id for language in capabilities()} == {'en', 'hi-en'}
+    assert {language.id for language in capabilities()} == {'en', 'hi-en', 'kn'}
     with pytest.raises(ValueError):
-        SessionRequest.model_validate({'response_language': 'kn'})
-    for key in ('exampleHelp', 'exampleHealth', 'exampleSchemes'):
-        assert route_preview(value['draft']['ui'][key]) == 'unknown'
+        SessionRequest.model_validate({'response_language': 'ta'})
+    for key, answer in [('exampleHelp', 'help'), ('exampleHealth', 'health'), ('exampleSchemes', 'schemes')]:
+        assert route_preview(value['draft']['ui'][key]) == answer
 
 
 @pytest.mark.parametrize('target', ['baseline', 'draft', 'resources_raw', 'document', 'scheme_component'])

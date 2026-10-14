@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "locale": "kn",
+  "status": "development_text_preview",
+  "authorship": "Codex (AI)",
+  "runtime_activation": true,
+  "packet_digest": "bb3c8c6e8fcd8e526506ad80d2218c8e1ed07b81b1b586fab780877d45e64773",
+  "parent_review_digest": "24ab834ae64e0c2bd2f1540b65b59c939eb97d30009574cd282369a3c3ca891e",
+  "canonical": {
+    "id": "jsy-up-public-v1",
+    "purpose": "published_criteria_screen",
+    "rule": {
+      "op": "all",
+      "children": [
+        {
+          "op": "eq",
+          "field": "delivery_state",
+          "value": "IN-UP"
+        },
+        {
+          "op": "eq",
+          "field": "pregnancy_delivery",
+          "value": true
+        },
+        {
+          "op": "in",
+          "field": "delivery_facility",
+          "value": [
+            "government_subcentre",
+            "government_phc",
+            "government_chc",
+            "government_fru",
+            "government_district_general_ward",
+            "government_state_general_ward"
+          ]
+        }
+      ]
+    },
+    "fields": {
+      "delivery_state": {
+        "meaning": "State where delivery care is sought. IN-UP means Uttar Pradesh; other places are outside this first rule.",
+        "source_id": "nhm-jsy-landing-2026-10-04",
+        "section": "Important Features of JSY: Uttar Pradesh in the LPS list"
+      },
+      "pregnancy_delivery": {
+        "meaning": "The question concerns a pregnant woman's delivery. This is supplied explicitly, never inferred from a name, voice or medical narrative.",
+        "source_id": "nhm-jsy-landing-2026-10-04",
+        "section": "Eligibility for Cash Assistance: LPS row"
+      },
+      "delivery_facility": {
+        "meaning": "Facility for delivery care, using only government types explicitly listed in the source. District and state hospitals are restricted to general wards.",
+        "source_id": "nhm-jsy-landing-2026-10-04",
+        "section": "Eligibility for Cash Assistance: LPS row and listed government facility types"
+      }
+    },
+    "sources": [
+      {
+        "id": "nhm-jsy-landing-2026-10-04",
+        "title": "Janani Suraksha Yojana — published national criteria",
+        "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+        "url": "https://nhm.gov.in/nhm/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+        "sha256": "0dd4e0ceb246a12bdbd220e4098bbe5ce70e1fb565153a6567e1efc348ce7e6a",
+        "retrieved_on": "2026-10-04",
+        "section": "Important Features of JSY; Eligibility for Cash Assistance, LPS government-facility branch"
+      },
+      {
+        "id": "nhm-jsy-guideline-legacy",
+        "title": "JSY national guideline — saved legacy copy",
+        "publisher": "Government of India, Ministry of Health and Family Welfare, Maternal Health Division",
+        "url": "https://nhm.gov.in/WriteReadData/l892s/97827133331523438951.pdf",
+        "sha256": "9d6722ef79848695ebde7f7f77cc483eb7335395e39e211477e23ed058fa6953",
+        "retrieved_on": "2026-10-04",
+        "section": "PDF page 3, section 4.2: Tracking Each Pregnancy"
+      }
+    ],
+    "permission": "permitted_with_attribution",
+    "permission_url": "https://nhm.gov.in/nhm/index4.php?lang=1&level=0&lid=13&linkid=8",
+    "permission_snapshot_sha256": "b7b55d53db9bee9cdf99e57554f895d527993bbdfd21cecff27e35b6f3f6b369",
+    "effective_from": null,
+    "effective_until": null,
+    "documents": {
+      "scope": "partial_source_notes",
+      "items": [
+        {
+          "id": "jsy-card",
+          "choices": [
+            {
+              "id": "jsy-card",
+              "source_id": "nhm-jsy-guideline-legacy",
+              "section": "PDF page 3, section 4.2: Tracking Each Pregnancy"
+            }
+          ]
+        },
+        {
+          "id": "mch-card",
+          "choices": [
+            {
+              "id": "mch-card",
+              "source_id": "nhm-jsy-guideline-legacy",
+              "section": "PDF page 3, section 4.2: Tracking Each Pregnancy"
+            }
+          ]
+        }
+      ]
+    },
+    "application": {
+      "scope": "local_registration_help",
+      "channel": "asha_in_person",
+      "steps": [
+        {
+          "id": "ask-asha-registration",
+          "source_id": "nhm-jsy-guideline-legacy",
+          "section": "PDF page 2, section 3.1: registration support"
+        },
+        {
+          "id": "ask-asha-facility",
+          "source_id": "nhm-jsy-guideline-legacy",
+          "section": "PDF page 2, section 3.1: identifying a functional government health centre"
+        }
+      ]
+    }
+  },
+  "english": {
+    "title": "JSY: childbirth in government facilities in Uttar Pradesh",
+    "unavailable": "This scheme check is unavailable. Ask the government health facility about JSY.",
+    "messages.potential_match": "These answers match the published JSY criteria for childbirth in the listed government facilities in Uttar Pradesh. Ask the health facility to confirm eligibility and payment. This check does not approve a benefit.",
+    "messages.needs_information": "More information is needed to compare this situation with the published JSY criteria for government facilities in Uttar Pradesh. An unanswered question does not mean someone is ineligible.",
+    "messages.outside_supported_scope": "This situation is outside the JSY branch this app can check. That does not mean the person is ineligible. Ask the health facility about the applicable rules.",
+    "limitations.0": "Based on the national source saved on 4 October 2026; current local implementation is not confirmed.",
+    "limitations.1": "This check covers only the stated Uttar Pradesh government-facility branch. Private or home delivery, other states and payment amounts are outside its scope. Any document notes and registration guidance are partial.",
+    "documents.introduction": "The saved national guideline names these cards for registered JSY beneficiaries. Ask your ASHA or government health centre about them and the current local document list.",
+    "documents.limitations.0": "This is a partial list from an older guideline saved on 4 October 2026, not a confirmed current Uttar Pradesh checklist.",
+    "documents.limitations.1": "Accepted replacements for these cards are not verified here. If you do not have one or do not recognise its name, ask the health worker; this app cannot decide eligibility from missing documents.",
+    "documents.limitations.2": "Keep cards and personal numbers with you. This app does not collect document photos or numbers.",
+    "documents.jsy-card.jsy-card.label": "JSY card",
+    "documents.mch-card.mch-card.label": "MCH card",
+    "application.limitations.0": "These are starting points from an older national guideline saved on 4 October 2026. Current local steps, contacts and an online application channel have not been verified.",
+    "application.limitations.1": "Nothing is submitted by this app. Registration help does not confirm eligibility or guarantee payment.",
+    "application.ask-asha-registration.title": "Ask your ASHA about registration",
+    "application.ask-asha-registration.text": "Speak with your ASHA, the village health worker, about JSY and help with registration for pregnancy care. The saved national guideline assigns this support role to ASHA workers.",
+    "application.ask-asha-facility.title": "Ask which government health centre to approach",
+    "application.ask-asha-facility.text": "Ask the ASHA to help identify a government health centre for delivery. Confirm the current JSY registration process there."
+  },
+  "strings": {
+    "title": "JSY: ಉತ್ತರ ಪ್ರದೇಶದ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರಗಳಲ್ಲಿ ಹೆರಿಗೆ",
+    "unavailable": "ಈ ಯೋಜನೆಯ ಪರಿಶೀಲನೆ ಈಗ ಲಭ್ಯವಿಲ್ಲ. JSY ಬಗ್ಗೆ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರದಲ್ಲಿ ಕೇಳಿ.",
+    "messages.potential_match": "ನೀವು ನೀಡಿದ ಉತ್ತರಗಳು ಉತ್ತರ ಪ್ರದೇಶದ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರಗಳಲ್ಲಿ ಹೆರಿಗೆಗಾಗಿ ಪ್ರಕಟಿಸಿರುವ JSY ನಿಯಮಗಳಿಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತವೆ. ಅರ್ಹತೆ ಮತ್ತು ಹಣ ಪಾವತಿಯ ಬಗ್ಗೆ ಆರೋಗ್ಯ ಕೇಂದ್ರದಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಈ ಪರಿಶೀಲನೆಯು ಯೋಜನೆಯ ಸೌಲಭ್ಯಕ್ಕೆ ಮಂಜೂರಾತಿ ನೀಡುವುದಿಲ್ಲ.",
+    "messages.needs_information": "ಉತ್ತರ ಪ್ರದೇಶದ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರಗಳಿಗಾಗಿ ಪ್ರಕಟಿಸಿರುವ JSY ನಿಯಮಗಳೊಂದಿಗೆ ಈ ಪರಿಸ್ಥಿತಿಯನ್ನು ಹೋಲಿಸಲು ಇನ್ನಷ್ಟು ಮಾಹಿತಿ ಬೇಕು. ಒಂದು ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ನೀಡದಿದ್ದರೆ ಆ ವ್ಯಕ್ತಿಗೆ ಅರ್ಹತೆ ಇಲ್ಲ ಎಂದರ್ಥವಲ್ಲ.",
+    "messages.outside_supported_scope": "ಈ ಪರಿಸ್ಥಿತಿಯು ಈ ಆ್ಯಪ್ ಪರಿಶೀಲಿಸಬಹುದಾದ JSY ಭಾಗದ ವ್ಯಾಪ್ತಿಗೆ ಬರುವುದಿಲ್ಲ. ಹಾಗೆಂದರೆ ಆ ವ್ಯಕ್ತಿಗೆ ಅರ್ಹತೆ ಇಲ್ಲ ಎಂದರ್ಥವಲ್ಲ. ಅನ್ವಯವಾಗುವ ನಿಯಮಗಳ ಬಗ್ಗೆ ಆರೋಗ್ಯ ಕೇಂದ್ರದಲ್ಲಿ ಕೇಳಿ.",
+    "limitations.0": "ಈ ಮಾಹಿತಿ 4 ಅಕ್ಟೋಬರ್ 2026 ರಂದು ಉಳಿಸಿಕೊಂಡ ರಾಷ್ಟ್ರೀಯ ಮೂಲವನ್ನು ಆಧರಿಸಿದೆ; ಈಗಿನ ಸ್ಥಳೀಯ ಅನುಷ್ಠಾನ ಖಚಿತವಾಗಿಲ್ಲ.",
+    "limitations.1": "ಈ ಪರಿಶೀಲನೆಯು ಉತ್ತರ ಪ್ರದೇಶದ ಇಲ್ಲಿ ತಿಳಿಸಿರುವ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರಗಳ ಭಾಗಕ್ಕೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿದೆ. ಖಾಸಗಿ ಕೇಂದ್ರದಲ್ಲಿ ಅಥವಾ ಮನೆಯಲ್ಲಿ ಹೆರಿಗೆ, ಇತರ ರಾಜ್ಯಗಳು ಮತ್ತು ಪಾವತಿ ಮೊತ್ತಗಳು ಇದರ ವ್ಯಾಪ್ತಿಗೆ ಬರುವುದಿಲ್ಲ. ದಾಖಲೆಗಳ ಮಾಹಿತಿ ಮತ್ತು ನೋಂದಣಿ ಮಾರ್ಗದರ್ಶನವೂ ಭಾಗಶಃ ಮಾತ್ರ.",
+    "documents.introduction": "ಉಳಿಸಿಕೊಂಡ ರಾಷ್ಟ್ರೀಯ ಮಾರ್ಗಸೂಚಿಯಲ್ಲಿ JSY ಯಲ್ಲಿ ನೋಂದಾಯಿಸಿಕೊಂಡ ಫಲಾನುಭವಿಗಳಿಗೆ ಈ ಕಾರ್ಡ್‌ಗಳ ಹೆಸರಿದೆ. ಇವುಗಳ ಬಗ್ಗೆ ಮತ್ತು ಈಗಿನ ಸ್ಥಳೀಯ ದಾಖಲೆಗಳ ಪಟ್ಟಿಯ ಬಗ್ಗೆ ನಿಮ್ಮ ASHA ಅಥವಾ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರದಲ್ಲಿ ಕೇಳಿ.",
+    "documents.jsy-card.jsy-card.label": "JSY ಕಾರ್ಡ್",
+    "documents.mch-card.mch-card.label": "MCH ಕಾರ್ಡ್",
+    "documents.limitations.0": "ಇದು 4 ಅಕ್ಟೋಬರ್ 2026 ರಂದು ಉಳಿಸಿಕೊಂಡ ಹಳೆಯ ಮಾರ್ಗಸೂಚಿಯಲ್ಲಿನ ಭಾಗಶಃ ಪಟ್ಟಿ. ಇದು ಉತ್ತರ ಪ್ರದೇಶದ ಈಗಿನ ಖಚಿತಪಡಿಸಿದ ದಾಖಲೆಗಳ ಪಟ್ಟಿಯಲ್ಲ.",
+    "documents.limitations.1": "ಈ ಕಾರ್ಡ್‌ಗಳ ಬದಲಿಗೆ ಯಾವ ದಾಖಲೆಗಳನ್ನು ಸ್ವೀಕರಿಸುತ್ತಾರೆ ಎಂಬುದು ಇಲ್ಲಿ ಖಚಿತವಾಗಿಲ್ಲ. ನಿಮ್ಮ ಬಳಿ ಕಾರ್ಡ್ ಇಲ್ಲದಿದ್ದರೆ ಅಥವಾ ಅದರ ಹೆಸರು ತಿಳಿಯದಿದ್ದರೆ ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರನ್ನು ಕೇಳಿ; ದಾಖಲೆಗಳು ಇಲ್ಲ ಎಂಬ ಕಾರಣಕ್ಕೆ ಈ ಆ್ಯಪ್ ಅರ್ಹತೆಯನ್ನು ನಿರ್ಧರಿಸುವುದಿಲ್ಲ.",
+    "documents.limitations.2": "ಕಾರ್ಡ್‌ಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಸಂಖ್ಯೆಗಳನ್ನು ನಿಮ್ಮ ಬಳಿಯೇ ಇಟ್ಟುಕೊಳ್ಳಿ. ಈ ಆ್ಯಪ್ ದಾಖಲೆಗಳ ಫೋಟೋಗಳನ್ನಾಗಲಿ ಸಂಖ್ಯೆಗಳನ್ನು ಆಗಲಿ ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ.",
+    "application.ask-asha-registration.title": "ನೋಂದಣಿಯ ಬಗ್ಗೆ ನಿಮ್ಮ ASHA ಅವರನ್ನು ಕೇಳಿ",
+    "application.ask-asha-registration.text": "ನಿಮ್ಮ ಗ್ರಾಮದ ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರಾದ ASHA ಅವರೊಂದಿಗೆ JSY ಬಗ್ಗೆ ಮತ್ತು ಗರ್ಭಾವಸ್ಥೆಯ ಆರೈಕೆಗಾಗಿ ನೋಂದಾಯಿಸಲು ಬೇಕಾದ ಸಹಾಯದ ಬಗ್ಗೆ ಮಾತನಾಡಿ. ಉಳಿಸಿಕೊಂಡ ರಾಷ್ಟ್ರೀಯ ಮಾರ್ಗಸೂಚಿಯು ಈ ಸಹಾಯದ ಜವಾಬ್ದಾರಿಯನ್ನು ASHA ಕಾರ್ಯಕರ್ತರಿಗೆ ನೀಡಿದೆ.",
+    "application.ask-asha-facility.title": "ಯಾವ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರಕ್ಕೆ ಹೋಗಬೇಕು ಎಂದು ಕೇಳಿ",
+    "application.ask-asha-facility.text": "ಹೆರಿಗೆಗಾಗಿ ಸರ್ಕಾರಿ ಆರೋಗ್ಯ ಕೇಂದ್ರವನ್ನು ಗುರುತಿಸಲು ASHA ಅವರ ಸಹಾಯ ಕೇಳಿ. ಅಲ್ಲಿ ಈಗಿನ JSY ನೋಂದಣಿ ವಿಧಾನವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+    "application.limitations.0": "ಇವು 4 ಅಕ್ಟೋಬರ್ 2026 ರಂದು ಉಳಿಸಿಕೊಂಡ ಹಳೆಯ ರಾಷ್ಟ್ರೀಯ ಮಾರ್ಗಸೂಚಿಯಿಂದ ಪಡೆದ ಆರಂಭಿಕ ಮಾರ್ಗದರ್ಶನ ಮಾತ್ರ. ಈಗಿನ ಸ್ಥಳೀಯ ಕ್ರಮಗಳು, ಸಂಪರ್ಕ ವಿವರಗಳು ಮತ್ತು ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮಾರ್ಗವನ್ನು ಪರಿಶೀಲಿಸಿಲ್ಲ.",
+    "application.limitations.1": "ಈ ಆ್ಯಪ್ ಮೂಲಕ ಏನನ್ನೂ ಸಲ್ಲಿಸಲಾಗುವುದಿಲ್ಲ. ನೋಂದಣಿಗೆ ಸಹಾಯ ಸಿಕ್ಕರೆ ಅರ್ಹತೆ ಖಚಿತವಾದಂತೆ ಅಲ್ಲ; ಹಣ ಪಾವತಿಯಾಗುತ್ತದೆ ಎಂಬ ಭರವಸೆಯೂ ಅಲ್ಲ."
+  }
+}

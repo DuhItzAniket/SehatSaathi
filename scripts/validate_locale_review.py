@@ -12,7 +12,6 @@ from pydantic import Field
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from backend.app.contracts import StrictModel
-from backend.app.languages import PACKS
 from backend.app.scheme_screening import ScreeningFacts
 from scripts.validate_locale_drafts import digest, validate_draft
 
@@ -108,7 +107,7 @@ def validate_review(baseline: dict, draft: dict, resources_raw: dict, review_raw
     review = Review.model_validate(review_raw)
     date.fromisoformat(review.recorded_on)
     resources = Resources.model_validate(resources_raw)
-    if draft['id'] != review.id or review.id in PACKS or draft['ui_review'] != 'draft':
+    if draft['id'] != review.id or draft['ui_review'] != 'draft':
         raise ValueError('review_must_remain_inactive')
     bindings = {
         'baseline_digest': digest(baseline), 'draft_digest': digest(draft),
@@ -148,9 +147,9 @@ def main() -> None:
         read('data/locale-reviews/kn.json'),
         (ROOT / 'docs/evaluation/KANNADA_LANGUAGE_REVIEW.md').read_text(encoding='utf-8'),
         (ROOT / 'frontend/src/components/SchemeCheck.tsx').read_text(encoding='utf-8'))
-    print(f'Kannada AI review bindings, {len(resources.aliases)} inactive aliases, '
+    print(f'Historical Kannada AI review bindings, {len(resources.aliases)} draft aliases, '
           f'{len(resources.scheme_choices)} button mappings and {len(resources.synthetic_cases)} synthetic cases passed. '
-          'No native-speaker, clinical, runtime or speech approval is established.')
+          'These records do not establish native, clinical or speech approval; runtime admission is separate.')
 
 
 if __name__ == '__main__':

@@ -1098,11 +1098,13 @@
   {
     "id": 117,
     "title": "Run cross-language regression",
-    "acceptance": "Same canonical facts and beneficiary boundaries hold across packs",
+    "acceptance": "English, Hinglish and Kannada text flows preserve canonical facts, person boundaries and unavailable capabilities; speech remains pending",
     "dependencies": [
       116
     ],
-    "status": "pending"
+    "status": "complete",
+    "original_acceptance": "Same canonical facts and beneficiary boundaries hold across packs",
+    "dependency_exception": "Text integration and regression brought forward while phase 116 awaits actual Kannada speech and phone evidence, as authorized by the user and documented in BUILD_PRIORITY.md"
   },
   {
     "id": 118,

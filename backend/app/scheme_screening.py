@@ -9,6 +9,7 @@ from uuid import UUID
 from pydantic import Field, field_validator
 from backend.app.contracts import StrictModel, Language, EvidenceItem
 from backend.app.rules import Fact, Truth, evaluate, parse_rule
+from backend.app.locale_preview import KN_UNAVAILABLE, translate_scheme
 
 ROOT = Path(__file__).resolve().parents[2]
 PACKET_PATH = Path('data/schemes/jsy-up-public-v1.json')
@@ -247,8 +248,16 @@ def load_scheme(root: Path = ROOT, today: date | None = None) -> SchemePacket | 
 
 def screen(request: ScreeningRequest) -> ScreeningResponse:
     packet = load_scheme()
+    rule_version = packet_digest(packet.model_dump()) if packet else None
+    if packet and request.response_language == 'kn':
+        translated = translate_scheme(packet.model_dump())
+        try:
+            packet = SchemePacket.model_validate(translated) if translated else None
+        except ValueError:
+            packet = None
     if packet is None:
-        text = ('This scheme check is unavailable. Ask the government health facility about JSY.'
+        text = (KN_UNAVAILABLE if request.response_language == 'kn' else
+                'This scheme check is unavailable. Ask the government health facility about JSY.'
                 if request.response_language == 'en' else
                 'Yeh yojana check abhi uplabdh nahi hai. Sarkari health centre se JSY ke baare mein poochhein.')
         return ScreeningResponse(request_id=request.request_id, scheme_id=SCHEME_ID, rule_version=None,
@@ -276,7 +285,7 @@ def screen(request: ScreeningRequest) -> ScreeningResponse:
                 text=step.texts[request.response_language], evidence=evidence(sources[step.source_id],step.section))
                 for step in application.steps], limitations=application.limitations[request.response_language])
     rule_source_ids = {field.source_id for field in packet.fields.values()}
-    return ScreeningResponse(request_id=request.request_id, scheme_id=SCHEME_ID, rule_version=packet_digest(packet.model_dump()),
+    return ScreeningResponse(request_id=request.request_id, scheme_id=SCHEME_ID, rule_version=rule_version,
         status=status, response_language=request.response_language,
         display_text=packet.messages[request.response_language][status], missing_fields=list(decision.missing),
         evidence_items=[evidence(s) for s in packet.sources if s.id in rule_source_ids],

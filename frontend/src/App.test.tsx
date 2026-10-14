@@ -2,6 +2,7 @@ import { act,cleanup,render,screen,within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach,beforeEach,expect,it,vi } from 'vitest'
 import App from './App'
+import { text } from './i18n'
 import type { Answer,SpeechCapabilities } from './api'
 import type { RecordingCallbacks } from './audio/recorder'
 const recording=vi.hoisted(()=>({callbacks:null as RecordingCallbacks|null}))
@@ -11,6 +12,40 @@ beforeEach(()=>{
  Object.defineProperty(HTMLDialogElement.prototype,'close',{configurable:true,value:vi.fn(function(this:HTMLDialogElement){this.open=false})})
 })
 afterEach(()=>{cleanup();vi.restoreAllMocks();vi.unstubAllGlobals()})
+it('uses Kannada text while preserving the draft and declining unavailable speech', async()=>{
+ const {turns}=network('local'); const user=userEvent.setup(); render(<App/>); const t=text('kn')
+ await user.type(screen.getByRole('textbox'),'Synthetic unsent question')
+ await user.click(screen.getByRole('button',{name:'ಕನ್ನಡ'}))
+ expect(document.documentElement.lang).toBe('kn-IN')
+ expect(screen.getByRole('textbox')).toHaveValue('Synthetic unsent question')
+ await user.click(screen.getByRole('button',{name:t.tap}))
+ expect(await screen.findByText(t.voiceLanguageUnavailable)).toBeInTheDocument()
+ expect(screen.queryByRole('button',{name:t.agreeRecord})).toBeNull()
+ await user.click(screen.getByRole('button',{name:t.typeInstead}))
+ expect(screen.getByRole('textbox')).toHaveFocus()
+ await user.click(screen.getByRole('button',{name:t.send}))
+ await screen.findByText('Synthetic app response')
+ expect(turns[0].response_language).toBe('kn')
+ expect(screen.getByRole('button',{name:t.listen})).toBeDisabled()
+})
+it('switches a started scheme to Kannada with empty facts and keeps region separate',async()=>{
+ const {turns}=network(false,false,false,true); const user=userEvent.setup();render(<App/>);const t=text('kn')
+ await user.click(await screen.findByRole('button',{name:'Check JSY childbirth support'}))
+ await user.click(await screen.findByRole('button',{name:'Uttar Pradesh'}))
+ await screen.findByRole('button',{name:'Yes'})
+ await user.click(screen.getByRole('button',{name:'ಕನ್ನಡ'}))
+ await screen.findByRole('heading',{name:t.schemeState})
+ expect(turns.at(-1).facts).toEqual({});expect(turns.at(-1).response_language).toBe('kn')
+ await user.click(screen.getByText(t.regionChoose))
+ await user.click(screen.getByRole('radio',{name:t.regionBengaluru}))
+ const count=turns.length
+ await user.click(screen.getByRole('button',{name:t.schemeUnsure}))
+ expect(screen.getByText(t.schemeUnknownBody)).toBeInTheDocument()
+ expect(turns).toHaveLength(count)
+ await user.click(screen.getByRole('button',{name:t.schemeRestart}))
+ await screen.findByRole('heading',{name:t.schemeState})
+ expect(turns.at(-1).facts).toEqual({})
+})
 it('quick language choices preserve a typed draft and send using the chosen locale', async()=>{
  const {turns}=network(); const user=userEvent.setup(); render(<App/>)
  await user.type(screen.getByRole('textbox',{name:'Or type your question'}),'Synthetic unsent question')
