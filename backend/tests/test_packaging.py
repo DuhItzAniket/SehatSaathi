@@ -13,6 +13,7 @@ def test_packaged_app_separates_static_content_and_api(tmp_path):
         assert home.status_code==200 and 'text/html' in home.headers['content-type']
         assert "connect-src 'self'" in home.headers['content-security-policy']
         assert home.headers['cache-control']=='no-store'
+        assert home.headers['permissions-policy']=='camera=(), geolocation=(self), microphone=(self)'
         asset=client.get('/assets/test-123.js')
         assert asset.status_code==200 and 'immutable' in asset.headers['cache-control']
         assert client.get('/api/health').json()=={'status':'ok'}

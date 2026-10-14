@@ -73,7 +73,7 @@ class RequestBoundary:
                 cache = b'public, max-age=31536000, immutable' if self.production and scope['path'].startswith('/assets/') and event['status'] in (200,304) else b'no-store'
                 event['headers'] = [(key,value) for key,value in event.get('headers',[]) if key.lower()!=b'cache-control']+[
                     (b'cache-control', cache), (b'x-content-type-options', b'nosniff'),
-                    (b'referrer-policy', b'no-referrer'), (b'permissions-policy', b'camera=(), geolocation=(), microphone=(self)'),
+                    (b'referrer-policy', b'no-referrer'), (b'permissions-policy', b'camera=(), geolocation=(self), microphone=(self)'),
                 ]
                 if self.production:
                     event['headers'] += [(b'content-security-policy',b"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"),(b'x-frame-options',b'DENY')]

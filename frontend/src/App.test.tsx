@@ -1,4 +1,4 @@
-import { act,cleanup,render,screen,within } from '@testing-library/react'
+import { act,cleanup,render,screen,within,waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach,beforeEach,expect,it,vi } from 'vitest'
 import App from './App'
@@ -14,6 +14,45 @@ beforeEach(()=>{
  Object.defineProperty(HTMLDialogElement.prototype,'close',{configurable:true,value:vi.fn(function(this:HTMLDialogElement){this.open=false})})
 })
 afterEach(()=>{cleanup();vi.restoreAllMocks();vi.unstubAllGlobals()})
+it.each(['en','hi-en','kn'] as const)('confirms a device area in %s without changing the language, draft, saved choice or scheme facts',async language=>{
+ const {turns,fetch}=network(false,false,false,true);const user=userEvent.setup();const t=text(language)
+ let locateSuccess!:PositionCallback
+ const locate=vi.fn((success:PositionCallback)=>{locateSuccess=success})
+ vi.stubGlobal('isSecureContext',true);vi.stubGlobal('navigator',{onLine:true,geolocation:{getCurrentPosition:locate}})
+ render(<App/>);await user.selectOptions(screen.getByRole('combobox'),language)
+ await user.type(screen.getByRole('textbox'),'Synthetic unsent question')
+ await user.click(await screen.findByRole('button',{name:t.schemeStart}))
+ await user.click(await screen.findByRole('button',{name:t.schemeUP}))
+ await user.click(await screen.findByRole('button',{name:t.schemeYes}))
+ await screen.findByRole('heading',{name:t.schemeFacility})
+ await user.click(screen.getByText(t.regionChoose))
+ const before=fetch.mock.calls.length
+ expect(locate).not.toHaveBeenCalled()
+ await user.click(screen.getByRole('button',{name:t.locationUse}))
+ await waitFor(()=>expect(locate).toHaveBeenCalledOnce())
+ act(()=>locateSuccess({timestamp:Date.now(),coords:{latitude:12.9716,longitude:77.5946,accuracy:100}} as GeolocationPosition))
+ expect(screen.getByRole('radio',{name:t.regionNone})).toBeChecked()
+ await user.click(screen.getByRole('button',{name:t.locationAccept}))
+ expect(screen.getByText(`${t.regionChange}: ${t.regionKarnataka}`)).toHaveFocus()
+ expect(screen.getByRole('combobox')).toHaveValue(language)
+ expect(screen.getByRole('textbox')).toHaveValue('Synthetic unsent question')
+ expect(screen.getByRole('heading',{name:t.schemeFacility})).toBeInTheDocument()
+ expect(turns.at(-1).facts).toEqual({delivery_state:'IN-UP',pregnancy_delivery:true})
+ expect(fetch).toHaveBeenCalledTimes(before)
+ expect(Object.entries(localStorage)).toEqual([])
+})
+it('clearing a conversation cancels a pending area request and ignores its late result',async()=>{
+ network();const user=userEvent.setup();let success!:PositionCallback
+ const locate=vi.fn((callback:PositionCallback)=>{success=callback})
+ vi.stubGlobal('isSecureContext',true);vi.stubGlobal('navigator',{onLine:true,geolocation:{getCurrentPosition:locate}})
+ render(<App/>);await user.click(screen.getByText(text('en').regionChoose))
+ await user.click(screen.getByRole('button',{name:text('en').locationUse}))
+ await waitFor(()=>expect(locate).toHaveBeenCalledOnce())
+ await user.click(within(screen.getByRole('contentinfo')).getByRole('button',{name:text('en').clear}))
+ act(()=>success({timestamp:Date.now(),coords:{latitude:12.9716,longitude:77.5946,accuracy:100}} as GeolocationPosition))
+ expect(screen.queryByRole('button',{name:text('en').locationAccept})).toBeNull()
+ expect(screen.getByRole('radio',{name:text('en').regionNone})).toBeChecked()
+})
 it.each(['en','hi-en','kn'] as const)('restores %s only after explicit Remember and starts without previous personal context',async language=>{
  const {turns}=network(false,false,false,true);const user=userEvent.setup();const t=text(language)
  const first=render(<App/>)

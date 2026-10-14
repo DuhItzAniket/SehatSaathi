@@ -23,6 +23,7 @@ for attempt in range(20):
 with get('/') as response:
     assert response.status==200 and 'text/html' in response.headers['content-type']
     assert "script-src 'self'" in response.headers['content-security-policy']
+    assert response.headers['permissions-policy']=='camera=(), geolocation=(self), microphone=(self)'
     html=response.read().decode()
     assets=re.findall(r'(?:src|href)="(/assets/[^"<>]+)"',html)
 assert assets,'Built entry assets were not found.'

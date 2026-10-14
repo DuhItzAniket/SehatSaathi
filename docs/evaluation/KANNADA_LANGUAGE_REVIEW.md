@@ -1,5 +1,21 @@
 # Kannada language review — phase 114
 
+## Phase 127 addendum — optional device location
+
+14 October 2026, Codex AI self-review. Compared all 17 added location strings in English, Hinglish and Kannada with the actual area panel. The catalogue now has 166 UI strings; the eight answer templates are unchanged. This is an interface meaning comparison, not native-reader approval or a geolocation accuracy study.
+
+| Keys | English reading of Kannada and decision |
+| --- | --- |
+| `locationTitle`, `locationHelp`, `locationUse` | Device location is optional; only Karnataka can currently be suggested; the person can choose an area above; use my location. No automatic permission request or city coverage is implied. |
+| `locationDisclosure` | The browser may use its own location service. The app checks the area on this device and does not send or save the exact location. This distinguishes app processing from the browser's location service. |
+| `locationFinding`, `locationCancel` | Finding the area; the person can stop and choose manually; stop the location check. Cancellation stops app use of later results, not the browser's underlying location service. |
+| `locationConfirm`, `locationAccept`, `locationManual` | Does this area seem right; use this area; I will choose it myself. A suggestion is not a confirmed area or scheme fact. |
+| `locationDenied`, `locationOffline`, `locationTimeout`, `locationUnavailable` | Permission was not given, there is no internet, the check took too long, or location is unavailable. Each offers manual selection; denial additionally explains allowing browser permission and retrying. |
+| `locationUncertain`, `locationUnsupported` | The location was not precise enough or is near an area boundary; no supported area could be matched. Neither claims that the person is outside Karnataka or ineligible for a scheme. |
+| `locationSource`, `locationMapNote` | Map source; approximate Karnataka outline extracted from the credited source. It does not claim an official or current city boundary. |
+
+Existing region wording continues to separate browsing area, selected language and scheme location. Source, licence and publisher names remain linked in their original form. No medical statement, numerical claim, rule value, emergency alias or speech capability changed. Complete pack/draft/review/admission digests were rebound after comparison. Native comprehension and physical-device measurements remain pending.
+
 ## Phase 126 addendum — optional language memory
 
 14 October 2026, Codex AI self-review. The phase 114 findings below describe the original inactive draft; phase 117 separately admitted the Kannada development text preview. This addendum reviews ten new interface strings against English and the actual preference controls. The current inventory contains 149 UI strings and eight unchanged answers. Native-reader comprehension and Kannada speech remain unmeasured.

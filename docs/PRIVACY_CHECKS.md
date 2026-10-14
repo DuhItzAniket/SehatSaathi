@@ -8,4 +8,6 @@ Hidden-page handling now explicitly pauses local recording playback as well as m
 
 Phase 126 adds an explicit, optional language preference. Only an enabled locale code is stored, and only after Remember is pressed. A separate Forget removes it; clearing a conversation keeps it. [The reviewed storage scope](privacy/LANGUAGE_PREFERENCE.md) explains failure behavior and the exact source-bound exception to the persistence checker. Questions, recordings, tokens, area choices and scheme facts remain excluded.
 
+Phase 127 adds [optional location](privacy/DEVICE_LOCATION.md) only behind an explicit action. The static boundary module loads before requesting a fresh fix. Coordinates and browser error details never enter state, storage, URLs, app requests or logs; a possible Karnataka area requires confirmation. Cancellation, hidden/departed pages, clear, offline and late callbacks are covered by synthetic tests. Packaged responses permit same-origin geolocation while retaining browser permission, denied camera, self-only microphone and the existing CSP. The browser may independently use its location service; no actual device location was requested for these checks.
+
 Provider retention/account settings remain unverified, so cloud capabilities stay disabled in the running preview. Clinical data and real user recordings were not used in these checks.

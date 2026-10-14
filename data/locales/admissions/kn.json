@@ -8,11 +8,11 @@
   "speech_enabled": false,
   "health_content_enabled": false,
   "bindings": {
-    "data/locales/kn.json": "3910f6ad6bdc35dd38202debe967b2e7ab69eeb19b36e6176f05e73055f2458c",
+    "data/locales/kn.json": "5a4e85ad0caae7748cd2051bc67d0e988f26e74208b465ac540f9e71ede9c922",
     "data/locales/resources/kn.json": "3e353122237c6c0de1923079bc4df866b9a861ce8c1fa3e3a2806c59715927a0",
     "data/schemes/translations/kn.json": "6335bc1a206e14c33d19131cae10ebad434e5edefe1df6d9f92f1dcd01753ef0",
-    "data/locale-drafts/kn.json": "3910f6ad6bdc35dd38202debe967b2e7ab69eeb19b36e6176f05e73055f2458c",
-    "data/locale-reviews/kn.json": "3238334905af1f25003b458b8896d116a196436f56378b6fcb544e1c9d6b0e07",
+    "data/locale-drafts/kn.json": "5a4e85ad0caae7748cd2051bc67d0e988f26e74208b465ac540f9e71ede9c922",
+    "data/locale-reviews/kn.json": "458b3c9143cad47249aa984c97d5f85636a4363ba54586093504c13851b0a20e",
     "data/locale-drafts/resources/kn.json": "23aa1f6b44696b038997839b1976daf9621f909ddf5d4d5a49e8de983d66de74",
     "data/locale-drafts/content/kn-jsy-up-public.json": "95141b08d11c87770f5267b434d180f41e7de28f0aa998f60a2d476927756ff6",
     "data/locale-reviews/kn-content.json": "439ea7878185b0bfe63d274ef70b93d5af287ab908adee56db7e82b45d950a99"

@@ -43,7 +43,7 @@ Filter unavailable languages before filling from enabled choices, remove duplica
 
 ## Initial language and persistence
 
-During the first load, choose a supported browser language if there is no explicit saved choice; otherwise use English. Region alone never changes the active language. Match only deliberate browser-tag aliases; in particular, `hi-IN` cannot activate Roman Hinglish. Once a person picks a language, do not re-run initial selection after asynchronous region discovery.
+Phase 126 implementation decision: restore a valid, explicitly saved enabled language; otherwise start in English. This replaces the earlier proposal to use browser-language hints at startup. The pure hint policy remains available for later separately verified work, but the current App does not apply it. Region alone never changes the active language. In particular, `hi-IN` must not activate Roman Hinglish. Once a person picks a language, do not re-run initial selection after asynchronous region discovery.
 
 Persistence is a separate phase: remember only the chosen locale when the user opts in, with a visible forget action for shared devices. Keep browsing region in memory initially. Never persist conversations, scheme facts, transcripts or precise coordinates. Revalidate saved locale IDs against enabled packs; storage unavailable/malformed must not break startup.
 
@@ -51,7 +51,7 @@ Persistence is a separate phase: remember only the chosen locale when the user o
 
 Build manual state selection first, with “Skip” and “Change region”. Initially offer only authored region profiles; do not invent a nationwide ranking table. Unknown/unlisted places get general enabled-language suggestions.
 
-Later, “Use my location” may request browser permission after a clear user action. Choose and document a geocoding method before implementation: coordinates must not be silently sent to an external service. Reduce the result to a state/city suggestion, ask the user to confirm it, then discard coordinates. Permission denied, timeout, offline, inaccurate/border results and unsupported places all retain manual selection. Do not use IP-based location by default. No background tracking.
+Phase 127 implements “Use my location” after a clear user action, with [the documented local lookup](privacy/DEVICE_LOCATION.md). A pinned Karnataka state polygon loads before a single fresh browser fix. The app reduces the fix to a state suggestion and asks for confirmation; it neither sends coordinates to a geocoding service nor saves them. The browser may use its own location service, as the disclosure explains. Bengaluru stays manual because a state outline cannot establish city membership. Permission denied, timeout, offline, poor/stale fixes, near-border results and unsupported places retain manual selection. Cancelling discards later callbacks; the browser API cannot abort the underlying permission prompt. No IP lookup or background watch is used.
 
 ## Regional scheme coverage
 
@@ -85,7 +85,7 @@ Phase 082 critical-value generation validation is complete as an offline module.
 
 ## Evidence and limits
 
-Existing English/Hinglish UI packs and API registry were inspected; they are separately wired and reject unregistered languages. As of 13 October, phases 124–125 supply quick language choices and an optional manual region; geolocation and saved preferences remain pending. The authored Karnataka/Bengaluru profiles currently resolve to the same two enabled languages, so no five-language or regional demographic ranking is shown. Unknown/unlisted places use general suggestions. Human training samples and target-device measurements remain unavailable while the team collects material. Kannada remains an inactive AI draft. This plan introduces no new medical or eligibility facts.
+As of 14 October, English, Hinglish and the separately admitted Kannada development text preview are enabled. Phases 124–127 supply quick language choices, optional manual area selection, explicit locale-only memory and optional confirmed device-location suggestions. Three enabled packs do not produce a five-language or demographic ranking. Unknown/unlisted places use general suggestions. The local geometry is approximate, versioned source data; automated and synthetic browser checks establish implementation behavior, not official boundary or physical-device accuracy. Human training samples, native-user observations and actual target-device measurements remain unavailable while the team collects material. Kannada speech and health answers remain disabled. This plan introduces no new medical or eligibility facts.
 
 ## Priority update after user review
 
