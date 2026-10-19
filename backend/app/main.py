@@ -15,6 +15,7 @@ from backend.app.answers import compose_local
 from backend.app.speech_runtime import SpeechRuntime
 from backend.app.speech_route import install_speech_route
 from backend.app.scheme_screening import ScreeningRequest, ScreeningResponse, screen
+from backend.app.scheme_discovery import DiscoveryRequest, DiscoveryResponse, discover
 
 
 def create_app(speech_runtime=None, frontend_dir: Path | None = None) -> FastAPI:
@@ -91,6 +92,14 @@ def create_app(speech_runtime=None, frontend_dir: Path | None = None) -> FastAPI
             store.rate_limit(session)
             # Stateless checks cannot retain or carry facts to another beneficiary.
             return screen(request)
+
+    @app.post('/api/schemes/childbirth/discover', response_model=DiscoveryResponse)
+    def discover_schemes(request: DiscoveryRequest, authorization: str | None = Header(default=None)):
+        with store.lock:
+            session = store.get(request.session_id, token_from(authorization))
+            store.rate_limit(session)
+            # Discovery stores neither the selected place nor person facts.
+            return discover(request)
 
     install_speech_route(app,store,speech,token_from)
     if production:

@@ -3,6 +3,7 @@ import { isLanguage } from './i18n'
 type Answer=components['schemas']['AnswerEnvelope']
 type Transcript=components['schemas']['TranscriptEnvelope']
 type Screening=components['schemas']['ScreeningResponse']
+type Discovery=components['schemas']['DiscoveryResponse']
 const object=(value:unknown):value is Record<string,unknown>=>Boolean(value)&&typeof value==='object'&&!Array.isArray(value)
 const shortString=(value:unknown,max=2000):value is string=>typeof value==='string'&&value.length<=max
 const list=(value:unknown):value is string[]=>Array.isArray(value)&&value.length<=20&&value.every(v=>shortString(v))
@@ -30,6 +31,18 @@ export function isScreening(value:unknown):value is Screening {
  return (value.status==='needs_information'?value.missing_fields.length>0:value.missing_fields.length===0)
   &&(value.status==='unavailable'?value.rule_version===null&&Array.isArray(value.evidence_items)&&value.evidence_items.length===0:
     typeof value.rule_version==='string'&&/^[a-f0-9]{64}$/.test(value.rule_version)&&Array.isArray(value.evidence_items)&&value.evidence_items.length>0&&value.limitations.length>0)
+}
+export function isDiscovery(value:unknown):value is Discovery {
+ if(!object(value)||!shortString(value.request_id,100)||!value.request_id||!isLanguage(value.response_language))return false
+ if(!['IN-UP','other'].includes(value.location as string)||!Array.isArray(value.items))return false
+ if(value.status==='no_coverage')return value.location==='other'&&value.items.length===0
+ if(value.status==='unavailable')return value.location==='IN-UP'&&value.items.length===0
+ if(value.status!=='available'||value.location!=='IN-UP'||value.items.length!==1)return false
+ const item=value.items[0]
+ return object(item)&&item.scheme_id==='jsy-up-public-v1'&&item.location===value.location
+  &&typeof item.rule_version==='string'&&/^[a-f0-9]{64}$/.test(item.rule_version)
+  &&Array.isArray(item.evidence_items)&&item.evidence_items.length>0&&item.evidence_items.length<=5&&item.evidence_items.every(isSchemeSource)
+  &&list(item.limitations)&&item.limitations.length>0&&item.limitations.length<=8&&item.limitations.every(v=>Boolean(v.trim()))
 }
 function isSchemeSource(source:unknown):boolean {
  if(!object(source)||!evidence([source])||source.relationship!=='supports_answer')return false

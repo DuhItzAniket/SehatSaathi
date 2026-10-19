@@ -170,7 +170,14 @@
     "locationAccept": "Use this area",
     "locationManual": "Choose myself",
     "locationSource": "Map source",
-    "locationMapNote": "Approximate Karnataka state outline, extracted from:"
+    "locationMapNote": "Approximate Karnataka state outline, extracted from:",
+    "schemeFind": "Find childbirth support",
+    "schemeDiscoveryHelp": "Choose where the delivery care will happen, even if you are somewhere else now.",
+    "schemeFinding": "Checking which support information is available…",
+    "schemeFound": "Choose the check below to answer its questions.",
+    "schemeNoCoverage": "We have not added a check for this place yet. This does not mean the person cannot get support. Ask the local government health facility about childbirth support.",
+    "schemeDiscoveryUnavailable": "This check is unavailable right now. Try again later or ask the government health facility about JSY.",
+    "schemeChangePlace": "Choose another place"
   },
   "answers": {
     "greeting": "Namaste! You can ask how this app works or explore official government scheme websites. Reviewed health answers are still being prepared.",

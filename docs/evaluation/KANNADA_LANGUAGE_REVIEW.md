@@ -1,5 +1,19 @@
 # Kannada language review — phase 114
 
+## Phase 128 addendum — scheme discovery by relevant place
+
+15 October 2026, Codex AI self-review. Compared seven new interface strings in English, Hinglish and Kannada against the discovery and screening controls. There are now 173 UI strings and eight unchanged answer templates. The comparison covers meaning and implementation only; native-user comprehension remains unmeasured.
+
+| Keys | English reading of Kannada and review decision |
+| --- | --- |
+| `schemeFind`, `schemeDiscoveryHelp` | Find childbirth support; select the place where delivery care will happen, even if you are elsewhere now. This asks for the relevant place without using the browsing area or GPS. |
+| `schemeFinding`, `schemeFound` | Checking which support information is available; select the check below to answer its questions. Availability is not a benefit decision. |
+| `schemeNoCoverage` | A check for this place has not been added. This does not mean the person cannot receive support; ask the local government health centre about childbirth support. It states a gap in the app, not exclusion from JSY. |
+| `schemeDiscoveryUnavailable` | This check is unavailable now; try later or ask the government health centre about JSY. No stale or unreviewed substitute is offered. |
+| `schemeChangePlace` | Select another place. Changing the place or person clears the existing screening facts. |
+
+The existing `schemeUP`/`schemeElsewhere`/`schemeUnsure` choices retain their meanings. An explicit Uttar Pradesh choice followed by opening its listed check supplies only `delivery_state: IN-UP`; pregnancy and facility remain separate questions. The new wrapper resets on language change; the existing screening component's thirteen canonical button mappings are unchanged. Reviewed its optional initial-place and restart props before rebinding its source digest. No rule, translated source passage, emergency alias or speech capability changed. Complete locale, draft, review and preview bindings were updated after comparison.
+
 ## Phase 127 addendum — optional device location
 
 14 October 2026, Codex AI self-review. Compared all 17 added location strings in English, Hinglish and Kannada with the actual area panel. The catalogue now has 166 UI strings; the eight answer templates are unchanged. This is an interface meaning comparison, not native-reader approval or a geolocation accuracy study.

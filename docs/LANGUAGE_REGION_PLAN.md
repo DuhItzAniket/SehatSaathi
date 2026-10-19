@@ -55,7 +55,7 @@ Phase 127 implements “Use my location” after a clear user action, with [the 
 
 ## Regional scheme coverage
 
-The existing `jsy-up-public` packet concerns one Uttar Pradesh government-facility branch. Keep its ID, evidence and rule scope intact. A future scheme catalogue may list records by confirmed relevant location plus admitted language/content availability. Translation or region selection cannot expand a rule's jurisdiction. Another state's rule needs actual source acquisition and field-level review. Unsupported region means coverage missing, not ineligibility. No new state rule is claimed by this plan.
+The existing `jsy-up-public` packet concerns one Uttar Pradesh government-facility branch. Phase 128 adds [scheme discovery](SCHEME_DISCOVERY.md): ask where delivery care will happen, then list that branch only when its parent and requested language content are admitted. Keep its ID, evidence and rule scope intact. Only the explicit delivery-place choice is passed to screening after the user starts the listed check; browsing area and GPS do not supply it. Other places receive a coverage-gap message with no personal screening questions. Changing place or person starts discovery afresh. Translation or region selection cannot expand a rule's jurisdiction. Another state's rule needs actual source acquisition and field-level review. No new state rule is claimed.
 
 ## Implementation checkpoints
 
@@ -85,7 +85,7 @@ Phase 082 critical-value generation validation is complete as an offline module.
 
 ## Evidence and limits
 
-As of 14 October, English, Hinglish and the separately admitted Kannada development text preview are enabled. Phases 124–127 supply quick language choices, optional manual area selection, explicit locale-only memory and optional confirmed device-location suggestions. Three enabled packs do not produce a five-language or demographic ranking. Unknown/unlisted places use general suggestions. The local geometry is approximate, versioned source data; automated and synthetic browser checks establish implementation behavior, not official boundary or physical-device accuracy. Human training samples, native-user observations and actual target-device measurements remain unavailable while the team collects material. Kannada speech and health answers remain disabled. This plan introduces no new medical or eligibility facts.
+As of 19 October, English, Hinglish and the separately admitted Kannada development text preview are enabled. Phases 124–127 supply quick language choices, optional manual area selection, explicit locale-only memory and optional confirmed device-location suggestions. Phase 128 adds discovery using an explicit scheme location, separate from browsing area. Three enabled packs do not produce a five-language or demographic ranking. Unknown/unlisted places use general suggestions. The local geometry is approximate, versioned source data; automated and synthetic browser checks establish implementation behavior, not official boundary or physical-device accuracy. Human training samples, native-user observations and actual target-device measurements remain unavailable while the team collects material. Kannada speech and health answers remain disabled. This plan introduces no new medical or eligibility facts.
 
 ## Priority update after user review
 

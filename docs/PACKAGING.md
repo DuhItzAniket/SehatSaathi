@@ -36,7 +36,7 @@ Base images use official Node 24 and Python 3.12 Debian tags. Their OS patches a
 - Keep one worker while sessions and request limits are in process memory. Multiple workers would lose session affinity and need shared session/rate-limit storage first.
 - `SEHAT_ALLOWED_HOSTS` is a comma-separated allowlist, defaulting to localhost, 127.0.0.1 and the test client host. Use explicit hostnames for a reviewed deployment; no wildcard is implemented.
 - Production requests accept the same origin only. Development separately permits the local Vite origin. Configure trusted proxy handling deliberately when introducing HTTPS; do not trust arbitrary forwarded headers.
-- CSP limits scripts and connections to the same origin, denies framing and objects, and allows blob media for local playback. Inline styles support the sphere's measured visual state. Microphone permission is limited to this origin; camera and geolocation are denied.
+- CSP limits scripts and connections to the same origin, denies framing and objects, and allows blob media for local playback. Inline styles support the sphere's measured visual state. Microphone and optional geolocation are limited to this origin and still require browser permission; camera is denied. See [the phase 127 location boundary](privacy/DEVICE_LOCATION.md).
 - Access logs are off. Do not enable request-body, authorization-header, transcript or session-replay logging in a reverse proxy or hosting service.
 - HTTPS, external access, persistent budget volumes, provider approvals and a public health pilot remain separate release work.
 

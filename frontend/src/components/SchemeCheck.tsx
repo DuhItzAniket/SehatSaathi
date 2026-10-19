@@ -6,7 +6,7 @@ import { SchemeDocuments } from './SchemeDocuments'
 import { SchemeApplication } from './SchemeApplication'
 
 type Field = keyof ScreeningFacts
-export function SchemeCheck({language,online,onClose}:{language:Language;online:boolean;onClose:()=>void}) {
+export function SchemeCheck({language,online,onClose,initialLocation,onRestart}:{language:Language;online:boolean;onClose:()=>void;initialLocation?:'IN-UP';onRestart?:()=>void}) {
   const [api] = useState(()=>new ConversationApi())
   const active=useRef<AbortController|null>(null)
   const epoch=useRef(0)
@@ -46,8 +46,8 @@ export function SchemeCheck({language,online,onClose}:{language:Language;online:
       if(current===epoch.current){active.current=null;setBusy(false)}
     }
   }
-  function restart(){cancel();void api.clear();void check({})}
-  useEffect(()=>{void check({});return()=>{cancel();void api.clear()}},[])
+  function restart(){cancel();void api.clear();if(onRestart)onRestart();else void check({})}
+  useEffect(()=>{void check(initialLocation?{delivery_state:initialLocation}:{});return()=>{cancel();void api.clear()}},[])
   useEffect(()=>{if(!online){cancel();setBusy(false);setError('offline');setResult(null)}},[online])
   useEffect(()=>{if(!busy)heading.current?.focus()},[busy,field,paused,result?.status,error])
 
@@ -69,6 +69,7 @@ export function SchemeCheck({language,online,onClose}:{language:Language;online:
       {!error&&!paused&&result?.status==='potential_match'&&result.document_checklist&&<SchemeDocuments checklist={result.document_checklist} t={t}/>}
     </>}
     <div className="scheme-controls">
+      {onRestart&&<button className="text-button" onClick={restart}>{t.schemeChangePlace}</button>}
       <button className="text-button" onClick={restart}>{t.schemeRestart}</button>
       <button className="text-button" onClick={onClose}>{t.schemeClose}</button>
     </div>

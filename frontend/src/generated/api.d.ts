@@ -55,6 +55,23 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/schemes/childbirth/discover": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Discover Schemes */
+        post: operations["discover_schemes_api_schemes_childbirth_discover_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/schemes/jsy-up-public/screen": {
         parameters: {
             query?: never;
@@ -247,6 +264,46 @@ export interface components {
             /** Transcription Provider */
             transcription_provider: string | null;
         };
+        /** DiscoveryRequest */
+        DiscoveryRequest: {
+            /**
+             * Location
+             * @enum {string}
+             */
+            location: "IN-UP" | "other";
+            /** Request Id */
+            request_id: string;
+            /**
+             * Response Language
+             * @default en
+             * @enum {string}
+             */
+            response_language: "en" | "hi-en" | "kn";
+            /** Session Id */
+            session_id: string;
+        };
+        /** DiscoveryResponse */
+        DiscoveryResponse: {
+            /** Items */
+            items: components["schemas"]["SchemeListing"][];
+            /**
+             * Location
+             * @enum {string}
+             */
+            location: "IN-UP" | "other";
+            /** Request Id */
+            request_id: string;
+            /**
+             * Response Language
+             * @enum {string}
+             */
+            response_language: "en" | "hi-en" | "kn";
+            /**
+             * Status
+             * @enum {string}
+             */
+            status: "available" | "no_coverage" | "unavailable";
+        };
         /** DocumentChecklist */
         DocumentChecklist: {
             /** Introduction */
@@ -330,6 +387,25 @@ export interface components {
              * @enum {string}
              */
             ui_review: "draft" | "reviewed";
+        };
+        /** SchemeListing */
+        SchemeListing: {
+            /** Evidence Items */
+            evidence_items: components["schemas"]["EvidenceItem"][];
+            /** Limitations */
+            limitations: string[];
+            /**
+             * Location
+             * @constant
+             */
+            location: "IN-UP";
+            /** Rule Version */
+            rule_version: string;
+            /**
+             * Scheme Id
+             * @constant
+             */
+            scheme_id: "jsy-up-public-v1";
         };
         /** ScreeningFacts */
         ScreeningFacts: {
@@ -676,6 +752,113 @@ export interface operations {
                 };
                 content: {
                     "application/json": unknown;
+                };
+            };
+            /** @description Unauthorized */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Forbidden */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Request Entity Too Large */
+            413: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Unprocessable Entity */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Too Many Requests */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Internal Server Error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Service Unavailable */
+            503: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+        };
+    };
+    discover_schemes_api_schemes_childbirth_discover_post: {
+        parameters: {
+            query?: never;
+            header?: {
+                authorization?: string | null;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DiscoveryRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscoveryResponse"];
                 };
             };
             /** @description Unauthorized */

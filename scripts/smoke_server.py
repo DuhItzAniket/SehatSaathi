@@ -71,6 +71,20 @@ kn_screen=post('/api/schemes/jsy-up-public/screen',{
 },session['ownership_token'])
 assert kn_screen['status']==expected and kn_screen['rule_version']==screen['rule_version']
 assert any('\u0c80'<=ch<='\u0cff' for ch in kn_screen['display_text'])
+for language in ('en','hi-en','kn'):
+    # Use a separate synthetic session so discovery smoke checks do not exhaust the per-session limit.
+    discovery_session=post('/api/sessions',{'response_language':language})
+    body={'request_id':str(uuid4()),'session_id':discovery_session['session_id'],
+        'response_language':language,'location':'IN-UP'}
+    coverage=post('/api/schemes/childbirth/discover',body,discovery_session['ownership_token'])
+    assert coverage['status']==('available' if expected=='potential_match' else 'unavailable')
+    if coverage['status']=='available':
+        assert len(coverage['items'])==1 and coverage['items'][0]['scheme_id']=='jsy-up-public-v1'
+        assert coverage['items'][0]['rule_version']==screen['rule_version']
+    elsewhere=post('/api/schemes/childbirth/discover',{**body,'request_id':str(uuid4()),'location':'other'},discovery_session['ownership_token'])
+    assert elsewhere['status']=='no_coverage' and elsewhere['items']==[]
+    delete=urllib.request.Request(args.url+'/api/sessions/'+discovery_session['session_id'],method='DELETE',headers={'Authorization':'Bearer '+discovery_session['ownership_token']})
+    with urllib.request.urlopen(delete,timeout=3) as response:assert response.status==204
 request=urllib.request.Request(args.url+'/api/sessions/'+session['session_id'],method='DELETE',headers={'Authorization':'Bearer '+session['ownership_token']})
 with urllib.request.urlopen(request,timeout=3) as response:assert response.status==204
 for path in ('/api/missing','/.env'):

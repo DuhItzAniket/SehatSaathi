@@ -10,9 +10,11 @@ Every item has an ID and one or more `choices`; choices within an item are alter
 
 Phase 064 adds nullable `application_guidance` for matching results only. It contains `scope: local_registration_help`, `channel: asha_in_person`, ordered steps with individual source evidence, and limitations. The UI offers **Where to get JSY registration help** as a disclosure. It directs the user to a local worker; it has no form or submission endpoint. See [the source and wording review](sources/JSY_APPLICATION_REVIEW.md). Source links are evidence links, not application destinations.
 
-Choose **Check JSY childbirth support**, or open it from a scheme-related reply. The assistant asks one necessary question at a time using explicit choices. **Not sure** stops without guessing; an unsupported state or situation ends the check without rejecting someone from the wider scheme. Source limits stay visible. The check uses buttons; typed or spoken answers are not converted into attributes.
+Choose **Find childbirth support**, or open it from a scheme-related reply. Phase 128 first asks where delivery care will happen and lists only admitted coverage for the explicit place. Choosing Uttar Pradesh shows the supported branch with its source limits; **Check JSY childbirth support** then starts screening with only that confirmed delivery state. An unsupported place gets a coverage-gap message before any personal screening questions. See [scheme discovery](SCHEME_DISCOVERY.md) for the catalogue API and its separate temporary session.
 
-Start again for another person. Closing, global clear, expiry or changing language clears this separate check and its temporary session. Changing language deliberately starts with no facts, as explained in the UI. See [the interface review and browser evidence](evaluation/SCHEME_FLOW_REVIEW.md).
+The assistant asks one necessary question at a time using explicit choices. **Not sure** stops without guessing; an unsupported situation ends the check without rejecting someone from the wider scheme. Source limits stay visible. The check uses buttons; typed or spoken answers, browsing area and device location are not converted into attributes.
+
+Start again for another person or choose another place to clear all facts and return to discovery with no place selected. Closing, global clear, expiry or changing language clears this separate check and its temporary session. Changing language deliberately starts with no facts, as explained in the UI. The standalone screening API still accepts a complete explicit fact set and never inherits discovery state. See [the original interface review and browser evidence](evaluation/SCHEME_FLOW_REVIEW.md) and [phase 128 verification](SCHEME_DISCOVERY.md#verification-and-scope).
 
 ## Request
 

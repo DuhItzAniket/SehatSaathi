@@ -1,6 +1,6 @@
 import type { Language } from './i18n'
 import type { components } from './generated/api'
-import { isAnswer, isTranscript, isScreening } from './validateApi'
+import { isAnswer, isTranscript, isScreening, isDiscovery } from './validateApi'
 export type Evidence = components['schemas']['EvidenceItem']
 export type Answer = components['schemas']['AnswerEnvelope']
 export type SpeechCapabilities = components['schemas']['Capabilities']
@@ -8,6 +8,8 @@ export type Transcript = components['schemas']['TranscriptEnvelope']
 export type Session = components['schemas']['SessionResponse']
 export type Screening = components['schemas']['ScreeningResponse']
 export type ScreeningFacts = components['schemas']['ScreeningFacts']
+export type Discovery = components['schemas']['DiscoveryResponse']
+export type SchemeLocation = components['schemas']['DiscoveryRequest']['location']
 export class ApiError extends Error { constructor(public code:string) { super(code) } }
 
 async function json<T>(path:string, options:RequestInit = {}):Promise<T> {
@@ -48,6 +50,15 @@ export class ConversationApi {
       headers:{'Content-Type':'application/json',Authorization:`Bearer ${session.ownership_token}`},
       body:JSON.stringify({request_id:requestId,session_id:session.session_id,response_language:language,facts})})
     if(!isScreening(result)||result.request_id!==requestId||result.response_language!==language)throw new ApiError('invalid_response')
+    return result
+  }
+  async discover(location:SchemeLocation, language:Language, signal:AbortSignal):Promise<Discovery> {
+    const session=await this.ensureSession(language,signal)
+    const requestId=crypto.randomUUID()
+    const result=await json<unknown>('/api/schemes/childbirth/discover',{method:'POST',signal,
+      headers:{'Content-Type':'application/json',Authorization:`Bearer ${session.ownership_token}`},
+      body:JSON.stringify({request_id:requestId,session_id:session.session_id,response_language:language,location})})
+    if(!isDiscovery(result)||result.request_id!==requestId||result.response_language!==language||result.location!==location)throw new ApiError('invalid_response')
     return result
   }
   async transcribe(blob:Blob, language:Language, disclosureVersion:string, signal:AbortSignal):Promise<Transcript> {

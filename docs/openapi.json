@@ -336,6 +336,98 @@
         "title": "Capabilities",
         "type": "object"
       },
+      "DiscoveryRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "location": {
+            "enum": [
+              "IN-UP",
+              "other"
+            ],
+            "title": "Location",
+            "type": "string"
+          },
+          "request_id": {
+            "title": "Request Id",
+            "type": "string"
+          },
+          "response_language": {
+            "default": "en",
+            "enum": [
+              "en",
+              "hi-en",
+              "kn"
+            ],
+            "title": "Response Language",
+            "type": "string"
+          },
+          "session_id": {
+            "maxLength": 100,
+            "minLength": 20,
+            "title": "Session Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "request_id",
+          "session_id",
+          "location"
+        ],
+        "title": "DiscoveryRequest",
+        "type": "object"
+      },
+      "DiscoveryResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/SchemeListing"
+            },
+            "maxItems": 12,
+            "title": "Items",
+            "type": "array"
+          },
+          "location": {
+            "enum": [
+              "IN-UP",
+              "other"
+            ],
+            "title": "Location",
+            "type": "string"
+          },
+          "request_id": {
+            "title": "Request Id",
+            "type": "string"
+          },
+          "response_language": {
+            "enum": [
+              "en",
+              "hi-en",
+              "kn"
+            ],
+            "title": "Response Language",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "available",
+              "no_coverage",
+              "unavailable"
+            ],
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "request_id",
+          "response_language",
+          "location",
+          "status",
+          "items"
+        ],
+        "title": "DiscoveryResponse",
+        "type": "object"
+      },
       "DocumentChecklist": {
         "additionalProperties": false,
         "properties": {
@@ -555,6 +647,53 @@
           "ui_review"
         ],
         "title": "LanguageCapability",
+        "type": "object"
+      },
+      "SchemeListing": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence_items": {
+            "items": {
+              "$ref": "#/components/schemas/EvidenceItem"
+            },
+            "maxItems": 5,
+            "minItems": 1,
+            "title": "Evidence Items",
+            "type": "array"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 8,
+            "minItems": 1,
+            "title": "Limitations",
+            "type": "array"
+          },
+          "location": {
+            "const": "IN-UP",
+            "title": "Location",
+            "type": "string"
+          },
+          "rule_version": {
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Rule Version",
+            "type": "string"
+          },
+          "scheme_id": {
+            "const": "jsy-up-public-v1",
+            "title": "Scheme Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "scheme_id",
+          "location",
+          "rule_version",
+          "evidence_items",
+          "limitations"
+        ],
+        "title": "SchemeListing",
         "type": "object"
       },
       "ScreeningFacts": {
@@ -1232,6 +1371,142 @@
           }
         },
         "summary": "Ready"
+      }
+    },
+    "/api/schemes/childbirth/discover": {
+      "post": {
+        "operationId": "discover_schemes_api_schemes_childbirth_discover_post",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "authorization",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DiscoveryRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DiscoveryResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            },
+            "description": "Unauthorized"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            },
+            "description": "Forbidden"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            },
+            "description": "Request Entity Too Large"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            },
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            },
+            "description": "Internal Server Error"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        },
+        "summary": "Discover Schemes"
       }
     },
     "/api/schemes/jsy-up-public/screen": {

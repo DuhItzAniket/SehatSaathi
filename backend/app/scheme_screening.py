@@ -246,15 +246,21 @@ def load_scheme(root: Path = ROOT, today: date | None = None) -> SchemePacket | 
         return None
 
 
-def screen(request: ScreeningRequest) -> ScreeningResponse:
+def load_localized_scheme(language: Language) -> tuple[SchemePacket | None, str | None]:
+    """Discovery and screening use the same current packet and language admission."""
     packet = load_scheme()
     rule_version = packet_digest(packet.model_dump()) if packet else None
-    if packet and request.response_language == 'kn':
+    if packet and language == 'kn':
         translated = translate_scheme(packet.model_dump())
         try:
             packet = SchemePacket.model_validate(translated) if translated else None
         except ValueError:
             packet = None
+    return packet, rule_version if packet else None
+
+
+def screen(request: ScreeningRequest) -> ScreeningResponse:
+    packet, rule_version = load_localized_scheme(request.response_language)
     if packet is None:
         text = (KN_UNAVAILABLE if request.response_language == 'kn' else
                 'This scheme check is unavailable. Ask the government health facility about JSY.'

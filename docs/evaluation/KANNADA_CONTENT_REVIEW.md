@@ -1,5 +1,9 @@
 # Kannada content translation review
 
+## Phase 128 consumer review, 15 October 2026
+
+Codex AI comparison: the parent packet and all nineteen translated values are unchanged. Moved the existing packet-load, version calculation and optional Kannada overlay into `load_localized_scheme`, shared by discovery and screening. Both callers still require current parent admission and the exact Kannada overlay; absent, altered or stale evidence returns unavailable. Screening still computes the version from the original packet before translation, and retains the same outcome, evidence, document and application construction. Discovery exposes only this admitted branch's version, evidence and limits after an explicit place choice. It adds no eligibility decision, source refresh or translated advice. Synthetic cross-language comparisons and missing-overlay/parent cases cover the shared path. Rebound the consumer and document digests after inspecting that refactor; source refresh deadlines and lack of native/official approval remain unchanged.
+
 13 October 2026 · Phase 115 · Codex AI self-review, authorized by the user.
 
 ## Result and scope
