@@ -132,7 +132,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 126 | Remember an explicit language choice | Opt-in locale storage, forget action and invalid/unavailable storage cases work without persisting conversation data | 125 | complete |
 | 127 | Offer optional device location | User-triggered location with documented geocoding, confirmation, coordinate disposal and denial/offline fallback is verified | 125 | complete |
 | 128 | Select scheme coverage by relevant location | Confirmed scheme location selects only admitted packets; browsing region cannot alter eligibility facts | 125, 061 | complete |
-| 129 | Draft Hindi in Devanagari | Complete inactive Hindi UI/help pack has baseline bindings and disabled unmeasured speech | 112 | pending |
+| 129 | Draft Hindi in Devanagari | Complete inactive Hindi UI/help pack has baseline bindings and disabled unmeasured speech | 112 | complete |
 | 130 | Integrate a bounded Hindi text preview | Hindi has honest review records, supported-flow contracts and browser regression separate from Hinglish | 129, 124 | pending |
 | 131 | Draft Tamil and Telugu text packs | Both complete inactive packs have per-language baseline bindings and explicit authorship | 113 | pending |
 | 132 | Draft Marathi and Bengali text packs | Both complete inactive packs have per-language baseline bindings and explicit authorship | 131 | pending |

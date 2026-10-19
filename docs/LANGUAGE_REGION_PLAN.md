@@ -89,4 +89,6 @@ As of 19 October, English, Hinglish and the separately admitted Kannada developm
 
 ## Priority update after user review
 
+19 October update: phase 129 completes the inactive [Hindi Devanagari draft](evaluation/HINDI_DRAFT.md), with all current interface/help keys and exact baseline bindings. English, Hinglish and Kannada remain the runtime choices. Phase 130 is the next review/integration checkpoint; Hindi speech, new state coverage and team-collected data are not supplied by the draft.
+
 On 12 October the user asked to prioritize earlier unfinished work where better for the project. Finish 082 before 124, then follow [BUILD_PRIORITY.md](BUILD_PRIORITY.md). The language rollout and capability boundaries above remain unchanged; the new order avoids leaving the reference/critical-text foundation half finished.

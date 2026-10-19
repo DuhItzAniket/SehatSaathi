@@ -15,6 +15,7 @@ A phone-first health-information and government-scheme companion for rural India
 - [Optional language memory and privacy](docs/privacy/LANGUAGE_PREFERENCE.md)
 - [Optional device location, confirmation and map scope](docs/privacy/DEVICE_LOCATION.md)
 - [Scheme discovery by the confirmed delivery location](docs/SCHEME_DISCOVERY.md)
+- [Inactive Hindi draft and integration checklist](docs/evaluation/HINDI_DRAFT.md)
 - [First build evidence](docs/FIRST_BUILD_REPORT.md)
 
 Each completed phase includes its documentation, a plain-language commit and a verified GitHub push. The runbook includes Windows and Linux setup, verification, content review, provider configuration and rollback steps.

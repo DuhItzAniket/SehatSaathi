@@ -7,5 +7,14 @@
     "review": "pending",
     "baseline_digest": "2c016ea7228f449abb9ac3cd6fe3089fd91ef041f3647fc076813597ec221e71",
     "draft_digest": "55d315a9081cecaa77899333c12e38f8b7c9ab86e2c0d2930dec47887dcbba0e"
+  },
+  {
+    "id": "hi",
+    "authorship": "ai_draft",
+    "author": "Codex",
+    "recorded_on": "2026-10-19",
+    "review": "pending",
+    "baseline_digest": "2c016ea7228f449abb9ac3cd6fe3089fd91ef041f3647fc076813597ec221e71",
+    "draft_digest": "efeb45089fcf247e27de4aa98ee3bf95503312249f90448a3c5e6ed3c00761f5"
   }
 ]
