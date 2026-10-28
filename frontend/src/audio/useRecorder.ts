@@ -10,11 +10,13 @@ export function useRecorder() {
   const [level,setLevel]=useState(0)
   const [seconds,setSeconds]=useState(0)
   const [url,setUrl]=useState('')
-  const reset=()=>{epoch.current++;upload.current?.abort();recorder.current?.cancel();dispatch({type:'RESET'});setLevel(0);setSeconds(0)}
+  const reset=()=>{epoch.current++;upload.current?.abort();recorder.current?.cancel();dispatch({type:'RESET',epoch:epoch.current});setLevel(0);setSeconds(0)}
   const start=(transcribe?:(blob:Blob,signal:AbortSignal)=>Promise<Transcript>)=>{
     upload.current?.abort()
     const current=++epoch.current
-    dispatch({type:'START'});setLevel(0);setSeconds(0)
+    // Cleanup can invalidate callbacks without rendering (including StrictMode).
+    // Use the same generation for the reducer and recorder callbacks.
+    dispatch({type:'START',epoch:current});setLevel(0);setSeconds(0)
     recorder.current?.cancel()
     recorder.current=new BoundedRecorder({
       onStarted:()=>dispatch({type:'RECORDING',epoch:current}),

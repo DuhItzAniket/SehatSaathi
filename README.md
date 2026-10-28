@@ -9,6 +9,7 @@ A phone-first health-information and government-scheme companion for rural India
 - [Source review](docs/SOURCE_REVIEW.md)
 - [Phase evidence](docs/phases/)
 - [Setup and operator runbook](docs/OPERATIONS.md)
+- [Laptop demo: start, speak, rehearse and restart](docs/LAPTOP_DEMO.md)
 - [Packaged preview](docs/PACKAGING.md)
 - [Current status](docs/STATUS.md)
 - [Kannada text preview and verification](docs/evaluation/KANNADA_TEXT_PREVIEW.md)

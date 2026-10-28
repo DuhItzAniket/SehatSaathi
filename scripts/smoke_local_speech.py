@@ -90,7 +90,8 @@ try {
                 assert client.post('/api/turns', headers=auth, json=payload).status_code == 422
                 payload['transcript_confirmed'] = True
                 answer = client.post('/api/turns', headers=auth, json=payload)
-                assert answer.status_code == 200 and 'Tap the sphere' in answer.json()['display_text']
+                help_text = json.loads((ROOT / 'data/locales/en.json').read_text(encoding='utf-8'))['answers']['help']
+                assert answer.status_code == 200 and answer.json()['display_text'] == help_text
                 report['http_owned_review_and_confirmation'] = True
             finally:
                 assert client.delete('/api/sessions/' + session['session_id'], headers=auth).status_code == 204

@@ -1,10 +1,27 @@
-import { act,cleanup,renderHook,waitFor } from '@testing-library/react'
+import { act,cleanup,renderHook } from '@testing-library/react'
+import { createElement,StrictMode,type PropsWithChildren } from 'react'
 import { afterEach,expect,it,vi } from 'vitest'
 import type { RecordingCallbacks } from './recorder'
 import { useRecorder } from './useRecorder'
 const fake=vi.hoisted(()=>({callbacks:null as RecordingCallbacks|null,cancel:vi.fn()}))
 vi.mock('./recorder',()=>({BoundedRecorder:class {constructor(callbacks:RecordingCallbacks){fake.callbacks=callbacks}start(){fake.callbacks!.onStarted()}stop(){}cancel(){fake.cancel()}}}))
 afterEach(cleanup)
+it('records and reviews words after StrictMode rehearses effect cleanup',async()=>{
+ const wrapper=({children}:PropsWithChildren)=>createElement(StrictMode,null,children)
+ const transcribe=vi.fn(async()=>({request_id:'test',session_id:'test',text:'Synthetic heard words',language:null,confidence:null,requires_confirmation:true}))
+ const {result}=renderHook(()=>useRecorder(),{wrapper})
+ act(()=>result.current.start(transcribe))
+ expect(result.current.state.status).toBe('recording')
+ await act(async()=>fake.callbacks!.onComplete(new Blob(['synthetic'])))
+ expect(result.current.state.status).toBe('review')
+ expect(result.current.state.transcript).toBe('Synthetic heard words')
+ act(()=>result.current.reset())
+ expect(result.current.state.status).toBe('idle')
+ act(()=>result.current.start())
+ expect(result.current.state.status).toBe('recording')
+ act(()=>fake.callbacks!.onComplete(new Blob(['synthetic practice'])))
+ expect(result.current.state.status).toBe('practice')
+})
 it('keeps the returned transcript editable without sending it automatically',async()=>{
  const transcribe=vi.fn(async()=>({request_id:'test',session_id:'test',text:'Synthetic heard words',language:null,confidence:null,requires_confirmation:true}))
  const {result}=renderHook(()=>useRecorder())

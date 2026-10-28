@@ -2,6 +2,8 @@
 
 This runbook covers the local preview. No cloud account, paid budget or public deployment is needed to run it. Commands start from the repository root. Use synthetic product questions during verification.
 
+For the prepared laptop demo, use **Start Demo.cmd** after setup. It starts the built interface/API with local English speech on port 8787. See [LAPTOP_DEMO.md](LAPTOP_DEMO.md) for rehearsal, restart and troubleshooting instructions. The ordinary startup below keeps transcription disabled unless configured.
+
 ## 1. Install and start
 
 Prerequisites: Git, Python 3.12, Node 24 with npm, FFmpeg and ffprobe on PATH. CI uses Ubuntu 24.04; development has also passed on Windows with Node 25. Do not install dependencies with `--force` or ignore hash failures.

@@ -40,6 +40,8 @@ Eleven automated worker tests cover fragmented output, malformed/oversized outpu
 
 ## Start the app with local speech
 
+For the prepared Windows laptop, double-click `Start Demo.cmd` or run `.venv/Scripts/python.exe -X utf8 scripts/demo.py`. This builds the interface and serves it with the API and explicitly enabled local speech on port 8787. See [LAPTOP_DEMO.md](LAPTOP_DEMO.md). The lower-level development setup below is still available.
+
 Stop the existing owned API process before starting its replacement. In that terminal, set these process-scoped variables and start one localhost API worker:
 
 ```powershell
