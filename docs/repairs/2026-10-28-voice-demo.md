@@ -20,7 +20,9 @@ The optional synthetic HTTP smoke still expected the old phrase “Tap the spher
 - The launcher passed its real prerequisite check, built and started the app, refused an already occupied port without stopping the existing demo, and restarted successfully after an interrupt released port 8787. No API key was needed. A local shortcut was placed in the user's delivery folder; its machine-specific target is outside Git.
 - `scripts/verify.py` passed: 540 backend tests, 173 frontend tests, source/privacy and review/admission checks, contract/type parity and production build. The existing non-failing Starlette/httpx deprecation warning remains. The actual local speech smoke passed both development and packaged API ports. Final whitespace/source-boundary checks passed.
 
-No actual microphone permission/hardware test or human speech-accuracy assessment is claimed. The participant collection remains outside Git and was not used in these automated tests. GitHub CI is checked after pushing; commit history and the remote hash are the synchronization authority.
+The user subsequently rehearsed the normal-browser microphone flow on this laptop and reported **“Yes, my words appear”** on 28 October. This is a user-reported capture-to-transcript check; no recording or transcript was collected, and it is not an independently measured accuracy result. Real-microphone Send/playback was not reported. The participant collection remains outside Git and was not used in the automated tests.
+
+GitHub CI passed for repair commit `ef58705908d3b2c05090499dda1ac7b15ab5a41e`, including the workflow's container verification: [run 40648015374](https://github.com/DuhItzAniket/SehatSaathi/actions/runs/40648015374). Its pushed hash matched local HEAD. This later documentation update records the user's rehearsal and CI result without changing application code.
 
 ## Rollback and continuation
 

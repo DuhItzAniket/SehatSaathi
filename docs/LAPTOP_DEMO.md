@@ -54,4 +54,4 @@ The repository has a container for the bounded web/API preview. Its default does
 
 ## Verification and remaining human check
 
-See [the dated repair record](repairs/2026-10-28-voice-demo.md) for actual tests. Automated recording tests use generated speech and a synthetic browser microphone. They do not prove this laptop's physical microphone, room noise or a speaker's accent works. Rehearse steps 1–5 with your actual microphone before presenting.
+See [the dated repair record](repairs/2026-10-28-voice-demo.md) for actual tests. Automated recording tests use generated speech and a synthetic browser microphone. On 28 October the user also confirmed that words appear after recording with the laptop's actual microphone. This is a successful user-reported rehearsal, not a measured speech-accuracy result. Rehearse the complete steps 1–5, including Send and Listen, before presenting.
