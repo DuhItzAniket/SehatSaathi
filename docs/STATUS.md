@@ -1,6 +1,8 @@
 # Current project status
 
-Updated 29 October 2026. Latest numbered checkpoint: **130 — Hindi text preview**. Phases 001–065, 081–082, 096, 111–115, 117 and 121–130 are complete (84 of 136). See [ROADMAP.md](ROADMAP.md) and Git history for synchronization. The [laptop voice repair](repairs/2026-10-28-voice-demo.md) and [care responses](repairs/2026-10-29-care-responses.md) remain included.
+Updated 29 October 2026. Latest checkpoint: **094 — network recovery**, completed independently after Hindi phase 130 (85 of 136 complete). See [ROADMAP.md](ROADMAP.md) and Git history for synchronization. The [laptop voice repair](repairs/2026-10-28-voice-demo.md) and [care responses](repairs/2026-10-29-care-responses.md) remain included.
+
+The [network rehearsal](evaluation/NETWORK_RECOVERY.md) passed in the actual packaged browser: offline draft preservation, connection-reset recovery, a 1,200 ms delayed retry with the same turn identity and a single reply, and discarding a reply delivered after Clear. These are injected laptop-browser faults, not rural network measurements. The repeatable CLI harness uses only synthetic input.
 
 Hindi now supports typing, help, hospital search, explicit emergency contacts and the existing source-bound JSY flow, separately from Roman Hinglish. Its 173 UI strings, eight help answers and new navigation/scheme resources have an exact AI meaning-review admission; Hindi speech is not enabled. Cross-language statuses, facts, source identities, document IDs and resets are preserved. Full verification passed **571 backend tests and 184 frontend tests**, contracts/types and production build. Headless Edge completed the Hindi hospital and JSY journeys at 320 px; 360 px enlarged 32 px text had no horizontal overflow. Actual phones and native comprehension remain unmeasured. See [Hindi review](evaluation/HINDI_TEXT_PREVIEW.md).
 
