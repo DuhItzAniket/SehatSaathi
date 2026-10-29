@@ -120,7 +120,7 @@ def test_real_api_preserves_language_ownership_and_empty_new_person_facts():
         session = client.post('/api/sessions', json={'response_language': 'kn'}).json()
         headers = {'Authorization': 'Bearer '+session['ownership_token']}
         cap = client.get('/api/capabilities').json()
-        assert {p['id'] for p in cap['languages']} == {'en', 'hi-en', 'kn'}
+        assert {p['id'] for p in cap['languages']} == {'en', 'hi-en', 'kn', 'hi'}
         assert 'kn' not in cap['transcription_languages'] and not cap['clinical_rules_enabled']
         for key in ('exampleHelp', 'exampleHealth', 'exampleSchemes'):
             result = client.post('/api/turns', headers=headers, json={

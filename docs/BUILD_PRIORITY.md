@@ -1,5 +1,7 @@
 # Current implementation priority
 
+29 October demo update: phase 130 integrates bounded Hindi text. Next prioritize local failure recovery, shared-device privacy, dependency audit, capability inventory and the presentation/release evidence. These engineering tasks can proceed around missing participant studies and provider accounts. The demo remains a laptop release with English voice; broader speech and real-device evidence must not be inferred from synthetic checks.
+
 12 October 2026. The user asked whether to complete earlier phases or the new language work first, and authorized proceeding in the order best for the project.
 
 ## Decision

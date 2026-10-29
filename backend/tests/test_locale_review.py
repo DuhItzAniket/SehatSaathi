@@ -32,7 +32,7 @@ def rebind_resources(value):
 def test_historical_review_stays_complete_after_separate_preview_admission():
     main()
     value = packet()
-    assert {language.id for language in capabilities()} == {'en', 'hi-en', 'kn'}
+    assert {language.id for language in capabilities()} == {'en', 'hi-en', 'kn', 'hi'}
     with pytest.raises(ValueError):
         SessionRequest.model_validate({'response_language': 'ta'})
     for key, answer in [('exampleHelp', 'help'), ('exampleHealth', 'health'), ('exampleSchemes', 'schemes')]:

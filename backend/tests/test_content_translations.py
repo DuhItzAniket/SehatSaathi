@@ -45,7 +45,7 @@ def test_content_is_complete_but_cannot_enable_runtime_capabilities(content):
         'government_subcentre', 'government_phc', 'government_chc', 'government_fru',
         'government_district_general_ward', 'government_state_general_ward',
     }
-    assert [lang.id for lang in capabilities()] == ['en', 'hi-en', 'kn']
+    assert [lang.id for lang in capabilities()] == ['en', 'hi-en', 'kn', 'hi']
     with pytest.raises(ValueError):
         SessionRequest.model_validate({'response_language': 'ta'})
     assert read(ROOT/'data/knowledge/manifest.json')['records'] == []

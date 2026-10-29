@@ -1,6 +1,11 @@
 {
   "version": 1,
   "default": "en",
-  "enabled": ["en", "hi-en", "kn"],
+  "enabled": [
+    "en",
+    "hi-en",
+    "kn",
+    "hi"
+  ],
   "release_stage": "development_preview"
 }

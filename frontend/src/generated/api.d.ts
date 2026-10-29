@@ -186,7 +186,7 @@ export interface components {
              * Response Language
              * @enum {string}
              */
-            response_language: "en" | "hi-en" | "kn";
+            response_language: "en" | "hi-en" | "kn" | "hi";
             /** Session Id */
             session_id: string;
             /** Speech Language */
@@ -258,7 +258,7 @@ export interface components {
             /** Transcription Enabled */
             transcription_enabled: boolean;
             /** Transcription Languages */
-            transcription_languages: ("en" | "hi-en" | "kn")[];
+            transcription_languages: ("en" | "hi-en" | "kn" | "hi")[];
             /** Transcription Mode */
             transcription_mode: ("local" | "cloud") | null;
             /** Transcription Provider */
@@ -278,7 +278,7 @@ export interface components {
              * @default en
              * @enum {string}
              */
-            response_language: "en" | "hi-en" | "kn";
+            response_language: "en" | "hi-en" | "kn" | "hi";
             /** Session Id */
             session_id: string;
         };
@@ -297,7 +297,7 @@ export interface components {
              * Response Language
              * @enum {string}
              */
-            response_language: "en" | "hi-en" | "kn";
+            response_language: "en" | "hi-en" | "kn" | "hi";
             /**
              * Status
              * @enum {string}
@@ -378,7 +378,7 @@ export interface components {
              * Id
              * @enum {string}
              */
-            id: "en" | "hi-en" | "kn";
+            id: "en" | "hi-en" | "kn" | "hi";
             /** Label */
             label: string;
             /**
@@ -426,7 +426,7 @@ export interface components {
              * @default en
              * @enum {string}
              */
-            response_language: "en" | "hi-en" | "kn";
+            response_language: "en" | "hi-en" | "kn" | "hi";
             /** Session Id */
             session_id: string;
         };
@@ -448,7 +448,7 @@ export interface components {
              * Response Language
              * @enum {string}
              */
-            response_language: "en" | "hi-en" | "kn";
+            response_language: "en" | "hi-en" | "kn" | "hi";
             /** Rule Version */
             rule_version: string | null;
             /** Scheme Id */
@@ -466,7 +466,7 @@ export interface components {
              * @default en
              * @enum {string}
              */
-            response_language: "en" | "hi-en" | "kn";
+            response_language: "en" | "hi-en" | "kn" | "hi";
         };
         /** SessionResponse */
         SessionResponse: {
@@ -510,7 +510,7 @@ export interface components {
              * @default en
              * @enum {string}
              */
-            response_language: "en" | "hi-en" | "kn";
+            response_language: "en" | "hi-en" | "kn" | "hi";
             /** Session Id */
             session_id: string;
             /** Text */
@@ -1265,7 +1265,7 @@ export interface operations {
             header: {
                 "x-session-id": string;
                 "x-attempt-id": string;
-                "x-language": "en" | "hi-en" | "kn";
+                "x-language": "en" | "hi-en" | "kn" | "hi";
                 "x-voice-consent": "yes";
                 "x-disclosure-version": string;
                 authorization?: string | null;

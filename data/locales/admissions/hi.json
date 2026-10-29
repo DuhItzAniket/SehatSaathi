@@ -1,0 +1,19 @@
+{
+  "locale": "hi",
+  "stage": "development_text_preview",
+  "reviewer": "Codex (AI)",
+  "method": "ai_meaning_review",
+  "reviewed_on": "2026-10-29",
+  "native_speaker_approval": false,
+  "clinical_approval": false,
+  "speech_enabled": false,
+  "bindings": {
+    "data/locales/hi.json": "efeb45089fcf247e27de4aa98ee3bf95503312249f90448a3c5e6ed3c00761f5",
+    "data/locales/en.json": "2c016ea7228f449abb9ac3cd6fe3089fd91ef041f3647fc076813597ec221e71",
+    "data/locale-drafts/hi.json": "efeb45089fcf247e27de4aa98ee3bf95503312249f90448a3c5e6ed3c00761f5",
+    "data/locales/resources/hi.json": "b1ca0aab368ce98fd0a49f18660d749a239ccb714af20e5c22e4b1d50f04eeee"
+  },
+  "scheme_packet_digest": "bb3c8c6e8fcd8e526506ad80d2218c8e1ed07b81b1b586fab780877d45e64773",
+  "scheme_review_digest": "24ab834ae64e0c2bd2f1540b65b59c939eb97d30009574cd282369a3c3ca891e",
+  "care_parent_digest": "a7ab60dedc2c44db97711ee50a10803deb6e8415404b130dd2ef14284ecec54c"
+}

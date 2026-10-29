@@ -2,6 +2,8 @@
 
 Version 2.0 · 3 October 2026 · English/Hinglish first
 
+29 October demo amendment: the user requested completion for a laptop presentation. Prioritize the working local assistant, Hindi text integration, recovery/privacy checks and release rehearsal. Retain the 136 durable checkpoints; missing real-device, participant and account evidence remains pending. No cloud deployment is needed to demonstrate this laptop build. Phase 130 admits Hindi text with explicit AI meaning review and the same canonical source/rule boundaries; Hindi speech remains disabled.
+
 ## 1. Product decision
 
 Open directly into a calm, useful assistant. The user should understand three actions without exploring a menu: choose a language, tap the sphere to speak, or type. The first screen must not require an account, location, or medical vocabulary. Keep a clearly labelled help action available even when the assistant is unavailable.

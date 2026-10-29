@@ -7,11 +7,11 @@ import { text } from '../i18n'
 afterEach(cleanup)
 it('offers only enabled languages even when a region suggests inactive packs', () => {
   render(<LanguagePicker language="en" onChange={vi.fn()} disabled={false} t={text('en')} regionId="IN-KA-BENGALURU"/>)
-  expect(screen.getAllByRole('button').map(button => button.textContent)).toEqual(['English', 'ಕನ್ನಡ', 'Hinglish'])
+  expect(screen.getAllByRole('button').map(button => button.textContent)).toEqual(['Hinglish', 'English', 'ಕನ್ನಡ', 'हिन्दी'])
   expect(screen.getByRole('button', { name: 'English' })).toHaveAttribute('aria-pressed', 'true')
   expect(screen.getByRole('button', { name: 'Hinglish' })).toHaveAttribute('lang', 'hi-Latn-IN')
   expect(screen.getByRole('combobox', { name: 'All languages' })).toHaveValue('en')
-  expect(screen.getAllByRole('option')).toHaveLength(3)
+  expect(screen.getAllByRole('option')).toHaveLength(4)
 })
 it('supports keyboard selection and the all-languages control', async () => {
   const onChange = vi.fn(); const user = userEvent.setup()

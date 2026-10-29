@@ -5,13 +5,13 @@ import { forgetLanguage, LANGUAGE_PREFERENCE_KEY as key, readLanguagePreference,
 beforeEach(()=>localStorage.clear())
 afterEach(()=>vi.restoreAllMocks())
 
-it.each(['en','hi-en','kn'] as const)('stores only the explicit enabled language %s', language=>{
+it.each(['en','hi-en','kn','hi'] as const)('stores only the explicit enabled language %s', language=>{
   expect(readLanguagePreference()).toEqual({kind:'empty'})
   expect(rememberLanguage(language)).toEqual({kind:'saved',language})
   expect(Object.entries(localStorage)).toEqual([[key,language]])
   expect(readLanguagePreference()).toEqual({kind:'saved',language})
 })
-it.each(['', 'ta', 'hi', 'KN', 'kn-IN', ' kn ', '__proto__', '{"language":"kn","question":"synthetic"}', 'x'.repeat(2000)])('ignores unavailable or malformed preferences: %s', value=>{
+it.each(['', 'ta', 'bn', 'KN', 'kn-IN', ' kn ', '__proto__', '{"language":"kn","question":"synthetic"}', 'x'.repeat(2000)])('ignores unavailable or malformed preferences: %s', value=>{
   localStorage.setItem(key,value)
   const write=vi.spyOn(Storage.prototype,'setItem')
   const remove=vi.spyOn(Storage.prototype,'removeItem')

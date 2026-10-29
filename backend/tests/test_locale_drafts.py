@@ -15,7 +15,7 @@ def candidate(request):
 
 def test_retained_drafts_match_their_baseline_after_separate_preview_admission():
     main()
-    assert {entry.id for entry in capabilities()} == {'en', 'hi-en', 'kn'}
+    assert {entry.id for entry in capabilities()} == {'en', 'hi-en', 'kn', 'hi'}
 
 
 @pytest.mark.parametrize('target', ['baseline', 'draft'])

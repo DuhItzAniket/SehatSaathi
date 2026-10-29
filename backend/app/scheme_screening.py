@@ -10,6 +10,7 @@ from pydantic import Field, field_validator
 from backend.app.contracts import StrictModel, Language, EvidenceItem
 from backend.app.rules import Fact, Truth, evaluate, parse_rule
 from backend.app.locale_preview import KN_UNAVAILABLE, translate_scheme
+from backend.app.hindi_preview import HI_UNAVAILABLE, translate_hindi_scheme
 
 ROOT = Path(__file__).resolve().parents[2]
 PACKET_PATH = Path('data/schemes/jsy-up-public-v1.json')
@@ -250,8 +251,8 @@ def load_localized_scheme(language: Language) -> tuple[SchemePacket | None, str 
     """Discovery and screening use the same current packet and language admission."""
     packet = load_scheme()
     rule_version = packet_digest(packet.model_dump()) if packet else None
-    if packet and language == 'kn':
-        translated = translate_scheme(packet.model_dump())
+    if packet and language in ('kn', 'hi'):
+        translated = (translate_scheme if language == 'kn' else translate_hindi_scheme)(packet.model_dump())
         try:
             packet = SchemePacket.model_validate(translated) if translated else None
         except ValueError:
@@ -262,7 +263,7 @@ def load_localized_scheme(language: Language) -> tuple[SchemePacket | None, str 
 def screen(request: ScreeningRequest) -> ScreeningResponse:
     packet, rule_version = load_localized_scheme(request.response_language)
     if packet is None:
-        text = (KN_UNAVAILABLE if request.response_language == 'kn' else
+        text = (HI_UNAVAILABLE if request.response_language == 'hi' else KN_UNAVAILABLE if request.response_language == 'kn' else
                 'This scheme check is unavailable. Ask the government health facility about JSY.'
                 if request.response_language == 'en' else
                 'Yeh yojana check abhi uplabdh nahi hai. Sarkari health centre se JSY ke baare mein poochhein.')

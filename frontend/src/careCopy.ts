@@ -1,6 +1,8 @@
 import type { Language } from './i18n'
+import hindi from '../../data/locales/resources/hi.json'
 
 export const careCopy = {
+  hi: hindi.care_ui,
   en: {
     send: 'Send and get answer', hospitals: 'Open hospital search', place: 'Town or village (optional)',
     mapNote: 'Opens Google Maps in a new tab. Only this search place is included, never your question or recording. Check the area and call the facility before travelling.',

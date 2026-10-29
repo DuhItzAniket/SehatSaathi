@@ -5,7 +5,7 @@ import { CareActions } from './CareActions'
 import { careCopy, hospitalSearchUrl } from '../careCopy'
 
 afterEach(cleanup)
-it.each(['en','hi-en','kn'] as const)('opens only a fixed search origin with an explicitly entered place in %s',async language=>{
+it.each(['en','hi-en','kn','hi'] as const)('opens only a fixed search origin with an explicitly entered place in %s',async language=>{
  const onAsk=vi.fn(); const user=userEvent.setup();const copy=careCopy[language]
  render(<CareActions answer={{response_language:language,next_actions:['open_hospital_search','javascript:alert(1)']}} busy={false} onAsk={onAsk}/>)
  const link=screen.getByRole('link',{name:copy.hospitals})

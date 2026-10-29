@@ -4,9 +4,9 @@ import { initialLanguage, languageCandidates, languageSuggestions, regionProfile
 import type { CandidateLanguage } from './languageSuggestions'
 
 describe('regional suggestions (future enabled sets are synthetic configurations)', () => {
-  it('suggests admitted Kannada but cannot enable planned Hindi through a known region', () => {
-    expect(languageSuggestions({ selected: 'en', regionId: 'IN-KA-BENGALURU' })).toEqual(['en', 'kn', 'hi-en'])
-    expect(Object.keys(packs)).toEqual(['en', 'hi-en', 'kn'])
+  it('suggests only admitted languages without enabling planned Tamil or Telugu', () => {
+    expect(languageSuggestions({ selected: 'en', regionId: 'IN-KA-BENGALURU' })).toEqual(['hi-en', 'en', 'kn', 'hi'])
+    expect(Object.keys(packs)).toEqual(['en', 'hi-en', 'kn', 'hi'])
   })
 
   it('uses the requested five positions when all five languages are available', () => {
@@ -22,7 +22,7 @@ describe('regional suggestions (future enabled sets are synthetic configurations
   })
 
   it.each([undefined, null, 'IN-UP', 'unknown', '__proto__'])('uses enabled choices for unauthored region %s', regionId => {
-    expect(languageSuggestions({ selected: 'hi-en', regionId })).toEqual(['hi-en', 'en', 'kn'])
+    expect(languageSuggestions({ selected: 'hi-en', regionId })).toEqual(['hi', 'hi-en', 'en', 'kn'])
   })
 
   it('filters unavailable candidates before arranging the remaining buttons', () => {
@@ -61,12 +61,12 @@ describe('initial language preference', () => {
 
   it('falls back safely when a saved choice is unsupported or malformed', () => {
     for (const explicitChoice of ['ta', '__proto__', {}, null, 1]) {
-      expect(initialLanguage({ explicitChoice, browserLanguages: ['hi-IN'] })).toBe('en')
+      expect(initialLanguage({ explicitChoice, browserLanguages: ['hi-IN'] })).toBe('hi')
     }
   })
 
   it('does not treat Hindi as Roman Hinglish', () => {
-    expect(initialLanguage({ browserLanguages: ['hi-IN'] })).toBe('en')
+    expect(initialLanguage({ browserLanguages: ['hi-IN'] })).toBe('hi')
     expect(initialLanguage({ browserLanguages: ['hi-IN'], enabled: ['en', 'hi-en', 'hi'] })).toBe('hi')
     expect(initialLanguage({ browserLanguages: ['hi-Latn-IN'] })).toBe('hi-en')
   })

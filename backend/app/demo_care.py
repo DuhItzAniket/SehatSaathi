@@ -8,6 +8,7 @@ from uuid import uuid4
 
 from backend.app.contracts import AnswerEnvelope, EvidenceItem, TurnRequest
 from backend.app.emergency_navigation import normalize
+from backend.app.hindi_preview import load_hindi
 
 ROOT = Path(__file__).resolve().parents[2]
 PACKET = Path('data/demo-care/answers.json')
@@ -58,9 +59,9 @@ def care_route(text: str, preview_route: str):
         return TOPICS[value]
     if preview_route == 'out_of_scope':
         return 'medical' if re.search(r'\b(medic\w*|diagnos\w*|prescri\w*|dose|dosage|dawa)\b', value) else None
-    if re.search(r'\b(hospitals?|clinics?|aspatal|aspat[a]?al)\b', value) or 'ಆಸ್ಪತ್ರೆ' in value:
+    if re.search(r'\b(hospitals?|clinics?|aspatal|aspat[a]?al)\b', value) or 'ಆಸ್ಪತ್ರೆ' in value or 'अस्पताल' in value:
         return 'hospital'
-    if preview_route == 'health' or re.search(r'\b(medical|doctor|cough|khansi|fever|bukhar|headache|diabet\w*|pregnan\w*|baby|child|vomit\w*|diarrh\w*|injur\w*|bleed\w*|breath\w*|rash|dizzy|nausea|seizure|unconscious)\b', value):
+    if preview_route == 'health' or any(word in value for word in ('बुखार', 'खाँसी', 'खांसी', 'दर्द', 'दवा', 'डॉक्टर', 'बीमारी')) or re.search(r'\b(medical|doctor|cough|khansi|fever|bukhar|headache|diabet\w*|pregnan\w*|baby|child|vomit\w*|diarrh\w*|injur\w*|bleed\w*|breath\w*|rash|dizzy|nausea|seizure|unconscious)\b', value):
         return 'medical'
     return None
 
@@ -73,6 +74,12 @@ def compose_care(request: TurnRequest, preview_route: str, kb_version: str) -> A
     if packet is None:
         return None
     language = request.response_language
+    if language == 'hi':
+        hindi = load_hindi()
+        if not hindi or hindi[1]['care_parent_digest'] != digest(packet):
+            return None
+        # Hindi currently supports navigation, not translated adult self-care.
+        packet = {**packet, **{key: {**packet[key], 'hi': value} for key, value in hindi[0]['care'].items()}}
     if language not in packet[route]:
         route = 'medical'
     text = packet[route][language]

@@ -10,6 +10,7 @@ from backend.app.languages import answer_text, speech_answer, PREVIEW_ALIASES
 from backend.app.emergency_navigation import load_rule, matches_request, normalize
 from backend.app.scheme_screening import load_scheme
 from backend.app.demo_care import compose_care
+from backend.app.hindi_preview import load_hindi
 
 _scheme = json.loads((Path(__file__).resolve().parents[2]/'data/official-links.json').read_text(encoding='utf-8'))['schemes']
 SCHEME_SOURCE = EvidenceItem(
@@ -27,7 +28,9 @@ EMERGENCY_SOURCE = EvidenceItem(
 
 def route_preview(text: str) -> str:
     navigation = load_rule()
-    if navigation and matches_request(text, navigation):
+    hindi = load_hindi()
+    hindi_contact = hindi and normalize(text) in [normalize(alias) for alias in hindi[0]['emergency_aliases']]
+    if navigation and (matches_request(text, navigation) or hindi_contact):
         return navigation.answer_key
     for aliases in PREVIEW_ALIASES.values():
         for alias in aliases:

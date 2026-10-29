@@ -14,7 +14,7 @@ beforeEach(()=>{
  Object.defineProperty(HTMLDialogElement.prototype,'close',{configurable:true,value:vi.fn(function(this:HTMLDialogElement){this.open=false})})
 })
 afterEach(()=>{cleanup();vi.restoreAllMocks();vi.unstubAllGlobals()})
-it.each(['en','hi-en','kn'] as const)('confirms a device area in %s without changing the language, draft, saved choice or scheme facts',async language=>{
+it.each(['en','hi-en','kn','hi'] as const)('confirms a device area in %s without changing the language, draft, saved choice or scheme facts',async language=>{
  const {turns,fetch}=network(false,false,false,true);const user=userEvent.setup();const t=text(language)
  let locateSuccess!:PositionCallback
  const locate=vi.fn((success:PositionCallback)=>{locateSuccess=success})
@@ -54,7 +54,7 @@ it('clearing a conversation cancels a pending area request and ignores its late 
  expect(screen.queryByRole('button',{name:text('en').locationAccept})).toBeNull()
  expect(screen.getByRole('radio',{name:text('en').regionNone})).toBeChecked()
 })
-it.each(['en','hi-en','kn'] as const)('restores %s only after explicit Remember and starts without previous personal context',async language=>{
+it.each(['en','hi-en','kn','hi'] as const)('restores %s only after explicit Remember and starts without previous personal context',async language=>{
  const {turns}=network(false,false,false,true);const user=userEvent.setup();const t=text(language)
  const first=render(<App/>)
  await user.selectOptions(screen.getByRole('combobox'),'hi-en')

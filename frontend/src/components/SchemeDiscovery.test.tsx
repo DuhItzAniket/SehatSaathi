@@ -28,7 +28,7 @@ function network({delayed=false,fail=false,unavailable=false}={}) {
  return {fetch,discoveries,screens,release:()=>release()}
 }
 
-it.each(['en','hi-en','kn'] as const)('requires a place and explicit check selection in %s, then resets all facts for another person',async language=>{
+it.each(['en','hi-en','kn','hi'] as const)('requires a place and explicit check selection in %s, then resets all facts for another person',async language=>{
  const calls=network();const user=userEvent.setup();const t=text(language)
  render(<SchemeDiscovery language={language} online onClose={()=>{}}/>)
  expect(screen.getByRole('heading',{name:t.schemeState})).toHaveFocus()
@@ -51,7 +51,7 @@ it.each(['en','hi-en','kn'] as const)('requires a place and explicit check selec
  expect(calls.screens.at(-1).session_id).not.toBe(calls.screens[0].session_id)
 })
 
-it.each(['en','hi-en','kn'] as const)('reports missing coverage in %s without screening or asking personal facts',async language=>{
+it.each(['en','hi-en','kn','hi'] as const)('reports missing coverage in %s without screening or asking personal facts',async language=>{
  const calls=network();const user=userEvent.setup();const t=text(language)
  render(<SchemeDiscovery language={language} online onClose={()=>{}}/>)
  await user.click(screen.getByRole('button',{name:t.schemeElsewhere}))

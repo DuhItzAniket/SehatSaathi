@@ -23,7 +23,7 @@ def request(location='IN-UP', language='en'):
         response_language=language, location=location)
 
 
-@pytest.mark.parametrize('language', ['en', 'hi-en', 'kn'])
+@pytest.mark.parametrize('language', ['en', 'hi-en', 'kn', 'hi'])
 def test_only_current_admitted_branch_is_listed_with_matching_evidence(language):
     response = discovery.discover(request(language=language))
     assert response.status == 'available' and len(response.items) == 1
@@ -36,7 +36,7 @@ def test_only_current_admitted_branch_is_listed_with_matching_evidence(language)
     assert result.missing_fields == ['pregnancy_delivery', 'delivery_facility']
 
 
-@pytest.mark.parametrize('language', ['en', 'hi-en', 'kn'])
+@pytest.mark.parametrize('language', ['en', 'hi-en', 'kn', 'hi'])
 def test_unlisted_place_is_empty_coverage_not_ineligibility(language):
     result = discovery.discover(request('other', language))
     assert result.status == 'no_coverage' and result.items == []

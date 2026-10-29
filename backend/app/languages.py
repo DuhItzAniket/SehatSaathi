@@ -3,7 +3,8 @@ import re
 from pathlib import Path
 from typing import get_args
 from backend.app.contracts import Language, LanguageCapability
-from backend.app.locale_preview import validate_preview
+from backend.app.locale_preview import validate_preview, Alias
+from backend.app.hindi_preview import load_hindi
 
 LOCALE_ROOT = Path(__file__).resolve().parents[2] / 'data' / 'locales'
 # A file alone cannot enable a language. Registry and public contract must agree.
@@ -49,6 +50,11 @@ for tag, pack in PACKS.items():
 
 # Admission is separate from historical AI reviews and never enables speech.
 PREVIEW_ALIASES = {'kn': validate_preview(PACKS['kn'])} if 'kn' in PACKS else {}
+if 'hi' in PACKS:
+    hindi = load_hindi()
+    if hindi is None:
+        raise ValueError('hindi_preview_review_changed')
+    PREVIEW_ALIASES['hi'] = [Alias.model_validate(alias) for alias in hindi[0]['aliases']]
 
 
 def capabilities() -> list[LanguageCapability]:
