@@ -98,7 +98,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 092 | Run frozen retrieval evaluation | Report wrong-source, stale-source and language failures honestly | 091 | pending |
 | 093 | Measure accessibility on target devices | Keyboard, screen reader, 200% zoom and contrast are checked | 092 | pending |
 | 094 | Measure poor-network behavior | Slow/offline interruptions retain safe input and expose limits | 093 | complete |
-| 095 | Measure shared-device privacy | Reset, idle expiry and browser back/reopen reveal no prior conversation | 094 | pending |
+| 095 | Measure shared-device privacy | Reset, idle expiry and browser back/reopen reveal no prior conversation | 094 | complete |
 | 096 | Prepare usability protocol | Consent, synthetic tasks, stopping rules and sample plan are documented | 095 | complete |
 | 097 | Recruit pilot reviewers | Real consent and language coverage exist without storing health narratives | 096 | pending |
 | 098 | Run supervised usability sessions | Record observed task completion and misunderstandings with sample size | 097 | pending |

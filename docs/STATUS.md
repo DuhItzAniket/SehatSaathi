@@ -1,6 +1,8 @@
 # Current project status
 
-Updated 29 October 2026. Latest checkpoint: **094 — network recovery**, completed independently after Hindi phase 130 (85 of 136 complete). See [ROADMAP.md](ROADMAP.md) and Git history for synchronization. The [laptop voice repair](repairs/2026-10-28-voice-demo.md) and [care responses](repairs/2026-10-29-care-responses.md) remain included.
+Updated 29 October 2026. Latest checkpoint: **095 — shared-device privacy**, completed after network recovery and Hindi integration (86 of 136 complete). See [ROADMAP.md](ROADMAP.md) and Git history for synchronization. The [laptop voice repair](repairs/2026-10-28-voice-demo.md) and [care responses](repairs/2026-10-29-care-responses.md) remain included.
+
+The [shared-device rehearsal](evaluation/SHARED_DEVICE_REHEARSAL.md) passed: acknowledged server clear, rejected old-session requests, empty conversation on reload/Back and browser idle expiry under an accelerated clock. Only the explicitly remembered locale persisted. No actual-phone, participant or forensic-storage claim follows from these tests.
 
 The [network rehearsal](evaluation/NETWORK_RECOVERY.md) passed in the actual packaged browser: offline draft preservation, connection-reset recovery, a 1,200 ms delayed retry with the same turn identity and a single reply, and discarding a reply delivered after Clear. These are injected laptop-browser faults, not rural network measurements. The repeatable CLI harness uses only synthetic input.
 
