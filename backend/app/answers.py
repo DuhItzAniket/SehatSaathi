@@ -9,6 +9,7 @@ from backend.app.contracts import AnswerEnvelope, EvidenceItem, TurnRequest
 from backend.app.languages import answer_text, speech_answer, PREVIEW_ALIASES
 from backend.app.emergency_navigation import load_rule, matches_request, normalize
 from backend.app.scheme_screening import load_scheme
+from backend.app.demo_care import compose_care
 
 _scheme = json.loads((Path(__file__).resolve().parents[2]/'data/official-links.json').read_text(encoding='utf-8'))['schemes']
 SCHEME_SOURCE = EvidenceItem(
@@ -48,6 +49,9 @@ def route_preview(text: str) -> str:
 
 def compose_local(request: TurnRequest) -> AnswerEnvelope:
     route = route_preview(request.text)
+    care = compose_care(request, route, KB_VERSION)
+    if care is not None:
+        return care
     text = answer_text(request.response_language, route)
     spoken_text, spoken_language = speech_answer(request.response_language, route)
     kind = 'insufficient_evidence' if route in ('unknown', 'health') else 'out_of_scope' if route == 'out_of_scope' else 'answer'

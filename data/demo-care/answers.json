@@ -1,0 +1,38 @@
+{
+  "id": "demo-care-navigation-v1",
+  "checked_on": "2026-10-28",
+  "refresh_by": "2026-11-27",
+  "sources": {
+    "fever": {"title": "High temperature (fever) in adults", "publisher": "NHS (United Kingdom)", "url": "https://www.nhs.uk/symptoms/fever-in-adults/", "section": "Treating a high temperature; when and where to get medical help"},
+    "cough": {"title": "Cough", "publisher": "NHS (United Kingdom)", "url": "https://www.nhs.uk/symptoms/cough/", "section": "Self-care; when to seek medical help"},
+    "medical": {"title": "Conditions A to Z", "publisher": "NHS (United Kingdom)", "url": "https://www.nhs.uk/conditions/", "section": "General health information directory"}
+  },
+  "hospital": {
+    "en": "I can help you search for a hospital. Choose Open hospital search below. Google Maps will show its listings; set or check the area there, or enter a town or village below first. Call the facility to confirm its services and opening hours before travelling. I have not checked your location, bed availability or which hospital is suitable for you.",
+    "hi-en": "Main hospital dhoondhne mein madad kar sakta hoon. Neeche Hospital search kholein chunein. Google Maps apni listings dikhayega; wahan jagah check karein ya pehle neeche shehar ya gaon likhein. Jaane se pehle hospital ko phone karke seva aur khulne ka samay poochhein. Maine aapki location, khaali bed ya aapke liye sahi hospital ki jaanch nahi ki hai.",
+    "kn": "ಆಸ್ಪತ್ರೆಯನ್ನು ಹುಡುಕಲು ಸಹಾಯ ಮಾಡಬಹುದು. ಕೆಳಗಿನ ಆಸ್ಪತ್ರೆ ಹುಡುಕಾಟ ತೆರೆಯಿರಿ ಆಯ್ಕೆ ಬಳಸಿ. Google Maps ತನ್ನ ಪಟ್ಟಿಯನ್ನು ತೋರಿಸುತ್ತದೆ; ಅಲ್ಲಿ ಸ್ಥಳವನ್ನು ಪರಿಶೀಲಿಸಿ ಅಥವಾ ಮೊದಲು ಕೆಳಗೆ ಊರಿನ ಹೆಸರು ಬರೆಯಿರಿ. ಹೋಗುವ ಮೊದಲು ಆಸ್ಪತ್ರೆಗೆ ಕರೆ ಮಾಡಿ ಸೇವೆಗಳು ಮತ್ತು ತೆರೆಯುವ ಸಮಯವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ನಿಮ್ಮ ಸ್ಥಳ, ಖಾಲಿ ಹಾಸಿಗೆ ಅಥವಾ ನಿಮಗೆ ಸೂಕ್ತ ಆಸ್ಪತ್ರೆಯನ್ನು ಈ ಆ್ಯಪ್ ಪರಿಶೀಲಿಸಿಲ್ಲ."
+  },
+  "medical": {
+    "en": "I can help you find care or read general health information. Tell a doctor or health worker what is troubling you, how long it has lasted and the person's age. Use the hospital search below to find contact options. For general adult information, choose Fever or Cough below. I cannot determine the cause, prescribe medicine or assess how urgent your situation is. If you need urgent help, use Need urgent help?",
+    "hi-en": "Main ilaaj ke liye madad dhoondhne ya aam sehat ki jaankari padhne mein madad kar sakta hoon. Doctor ya health worker ko batayein ki kya takleef hai, kab se hai aur vyakti ki umar kya hai. Sampark ke liye neeche hospital search use karein. Badon ki aam jaankari ke liye Bukhar ya Khansi chunein. Main wajah, dawa ya haalat kitni urgent hai, tay nahi kar sakta. Turant madad ke liye Turant madad chahiye? chunein.",
+    "kn": "ಚಿಕಿತ್ಸೆಗೆ ನೆರವು ಹುಡುಕಲು ಅಥವಾ ಸಾಮಾನ್ಯ ಆರೋಗ್ಯ ಮಾಹಿತಿ ಓದಲು ಸಹಾಯ ಮಾಡಬಹುದು. ಯಾವ ತೊಂದರೆ ಇದೆ, ಎಷ್ಟು ಸಮಯದಿಂದ ಇದೆ ಮತ್ತು ವ್ಯಕ್ತಿಯ ವಯಸ್ಸು ಎಷ್ಟು ಎಂದು ವೈದ್ಯರು ಅಥವಾ ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರಿಗೆ ತಿಳಿಸಿ. ಸಂಪರ್ಕ ವಿವರಗಳಿಗಾಗಿ ಕೆಳಗಿನ ಆಸ್ಪತ್ರೆ ಹುಡುಕಾಟ ಬಳಸಿ. ಈ ಆ್ಯಪ್ ಕಾರಣವನ್ನು ನಿರ್ಧರಿಸಲು, ಔಷಧಿ ಸೂಚಿಸಲು ಅಥವಾ ಪರಿಸ್ಥಿತಿಯ ತುರ್ತನ್ನು ಅಳೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ತುರ್ತು ನೆರವು ಬೇಕಾದರೆ ತುರ್ತು ಸಹಾಯದ ಆಯ್ಕೆ ಬಳಸಿ. ಜ್ವರ ಮತ್ತು ಕೆಮ್ಮಿನ ಸಾಮಾನ್ಯ ಮಾಹಿತಿ ಈಗ English ಮತ್ತು Hinglish ನಲ್ಲಿ ಮಾತ್ರ ಇದೆ."
+  },
+  "fever": {
+    "en": "General fever information for adults: rest and drink water to avoid dehydration. Avoid close contact with others while you have a high temperature. Seek urgent medical advice if the fever is worsening or is not improving despite care at home. This is not advice for babies or children.",
+    "hi-en": "Badon ke bukhar ki aam jaankari: aaram karein aur paani ki kami se bachne ke liye paani piyein. Tez bukhar rehne tak doosron ke kareeb jaane se bachein. Ghar par dekhbhal ke bawajood bukhar badh raha ho ya behtar na ho, to jaldi doctor ki salah lein. Yeh bachchon ya shishuon ke liye salah nahi hai."
+  },
+  "cough": {
+    "en": "General cough information for adults: rest and drink fluids. Get urgent medical help for breathing difficulty, chest pain, coughing up blood, feeling very unwell or a rapidly worsening cough. Arrange a medical check if the cough lasts more than three weeks. This information does not establish the cause of a cough.",
+    "hi-en": "Badon ki khansi ki aam jaankari: aaram karein aur paani jaise taral padarth piyein. Saans lene mein dikkat, seene mein dard, khansi mein khoon, bahut zyada tabiyat kharab ya tezi se badhti khansi ho to turant medical madad lein. Khansi teen hafton se zyada rahe to doctor se jaanch karayein. Is jaankari se khansi ki wajah tay nahi hoti."
+  },
+  "limits": {
+    "en": "General information only; no diagnosis or urgency assessment. Health links are English-language UK sources. Use local medical services in India; NHS service numbers on those pages are for the UK.",
+    "hi-en": "Sirf aam jaankari; bimari ya urgency ka faisla nahi. Sehat ke links UK ke English sources hain. Bharat mein sthaniya medical seva use karein; un pages ke NHS seva number UK ke liye hain.",
+    "kn": "ಇದು ಸಾಮಾನ್ಯ ಮಾಹಿತಿ ಮಾತ್ರ; ರೋಗ ಅಥವಾ ತುರ್ತಿನ ನಿರ್ಧಾರವಲ್ಲ. ಆರೋಗ್ಯ ಲಿಂಕ್‌ಗಳು UK ಯ English ಮೂಲಗಳು. ಭಾರತದಲ್ಲಿ ಸ್ಥಳೀಯ ವೈದ್ಯಕೀಯ ಸೇವೆಗಳನ್ನು ಬಳಸಿ; ಆ ಪುಟಗಳ NHS ಸೇವಾ ಸಂಖ್ಯೆಗಳು UK ಗಾಗಿ ಇವೆ."
+  },
+  "map_limits": {
+    "en": "External search, not a verified hospital directory. Google Maps handles its own location permissions. Your conversation and recording are not included in the search link.",
+    "hi-en": "Yeh bahari search hai, jaanchi hui hospital directory nahi. Google Maps location ki apni permission leta hai. Search link mein aapki baatcheet ya recording nahi bheji jaati.",
+    "kn": "ಇದು ಹೊರಗಿನ ಹುಡುಕಾಟ; ಪರಿಶೀಲಿಸಿದ ಆಸ್ಪತ್ರೆ ಪಟ್ಟಿಯಲ್ಲ. Google Maps ತನ್ನ ಸ್ಥಳದ ಅನುಮತಿಯನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ. ಹುಡುಕಾಟದ ಲಿಂಕ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸಂಭಾಷಣೆ ಅಥವಾ ದಾಖಲಿಸಿದ ಧ್ವನಿ ಇರುವುದಿಲ್ಲ."
+  }
+}

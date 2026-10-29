@@ -19,6 +19,8 @@ import type { RegionId } from './languageSuggestions'
 import { useLanguagePreference } from './useLanguagePreference'
 import { LanguageMemory } from './components/LanguageMemory'
 import { useDeviceRegion } from './location/useDeviceRegion'
+import { CareActions } from './components/CareActions'
+import { careCopy } from './careCopy'
 
 export default function App() {
   const languageMemory = useLanguagePreference()
@@ -39,7 +41,10 @@ export default function App() {
   const input = useRef<HTMLTextAreaElement>(null)
   const focusTypingAfterClose = useRef(false)
   const playback = useRef<HTMLAudioElement>(null)
+  const conversation = useRef<HTMLElement>(null)
   const t = text(language)
+  const careReady = voice.capabilities?.coverage?.includes('demo_care_navigation') === true
+  const care = careCopy[language]
   const voiceReady=online&&voice.capabilities?.transcription_enabled===true&&voice.capabilities.transcription_languages.includes(language)&&Boolean(voice.capabilities.disclosure_version&&voice.capabilities.transcription_disclosures?.[language])
   const openVoice=()=>{setPanel('voice');void voice.refresh()}
   const capturing = ['permission','recording','uploading'].includes(audio.state.status)
@@ -50,6 +55,8 @@ export default function App() {
   }
   const clear = () => { stopMedia(); chat.clear(); deviceRegion.cancel(); setRegionId(null); setSchemeOpen(false); setPanel(null); setNotice(t.clearDone) }
   const openScheme=()=>{stopMedia();setSchemeOpen(true)}
+  const lastAnswerId = chat.messages.at(-1)?.id
+  useEffect(()=>{conversation.current?.lastElementChild?.scrollIntoView?.({block:'start',behavior:'auto'})},[lastAnswerId])
   usePrivacyExpiry(clear)
   useEffect(()=>{const hide=()=>{if(document.hidden)stopMedia()};document.addEventListener('visibilitychange',hide);return()=>document.removeEventListener('visibilitychange',hide)},[])
   useEffect(()=>{if(!online){audio.reset();chat.cancel()}},[online])
@@ -90,8 +97,8 @@ export default function App() {
       {['permission','uploading'].includes(audio.state.status)&&<button className="text-button" onClick={audio.reset}>{t.cancel}</button>}
       {audio.state.status==='error'&&<p className="error-notice" role="alert">{t[audio.state.error as keyof typeof t]}</p>}
       {audio.state.status==='practice'&&<section className="practice-card"><p>{t.practiceDone}</p><audio ref={playback} aria-label={t.listenRecording} controls src={audio.url} onPlay={speech.stop}/><button className="text-button" onClick={audio.reset}>{t.discardRecording}</button></section>}
-      {audio.state.status==='review'&&<TranscriptReview text={audio.state.transcript} onEdit={audio.edit} busy={chat.busy} onRecordAgain={openVoice} onConfirm={()=>{speech.stop();void chat.send('voice',audio.state.transcript).then(sent=>{if(sent)audio.reset()})}} t={t}/>}
-      <section className="conversation" aria-label={t.conversation} aria-live="polite" aria-relevant="additions text">{notice && <p className="notice">{notice}</p>}{chat.messages.map(message=><article className="exchange" key={message.id}><p className="question-bubble"><span>{t.you}</span>{message.question}</p><div className="answer-bubble"><span className="answer-author"><AudioLines size={17}/>{t.assistant}</span><p>{message.answer.display_text}</p><AnswerEvidence answer={message.answer} t={t}/>{message.answer.next_actions.includes('open_emergency_help')&&<button className="primary-button" onClick={()=>setPanel('emergency')}>{t.emergency}</button>}{message.answer.next_actions.includes('open_jsy_check')&&!schemeOpen&&<button className="primary-button" disabled={chat.busy||capturing||!online} onClick={openScheme}>{t.schemeFind}</button>}<div className="answer-actions">{speech.speakingId===message.answer.answer_id?<button className="text-button" onClick={speech.stop}>{t.stop}</button>:<button className="text-button" disabled={!speech.available(message.answer)||capturing} title={!speech.available(message.answer)?t.audioUnavailable:undefined} onClick={()=>{playback.current?.pause();speech.play(message.answer)}}>{t.listen}</button>}{!speech.available(message.answer)&&<small>{t.audioUnavailable}</small>}</div></div></article>)}{chat.error&&<p className="error-notice" role="alert">{t[chat.error as keyof typeof t]}</p>}{speech.error&&<p role="status">{t.audioUnavailable}</p>}</section>
+      {audio.state.status==='review'&&<TranscriptReview sendLabel={care.send} text={audio.state.transcript} onEdit={audio.edit} busy={chat.busy} onRecordAgain={openVoice} onConfirm={()=>{speech.stop();void chat.send('voice',audio.state.transcript).then(sent=>{if(sent)audio.reset()})}} t={t}/>}
+      <section ref={conversation} className="conversation" aria-label={t.conversation} aria-live="polite" aria-relevant="additions text">{notice && <p className="notice">{notice}</p>}{chat.messages.map(message=><article className="exchange" key={message.id}><p className="question-bubble"><span>{t.you}</span>{message.question}</p><div className="answer-bubble"><span className="answer-author"><AudioLines size={17}/>{t.assistant}</span><p>{message.answer.display_text}</p><AnswerEvidence answer={message.answer} t={t}/><CareActions answer={message.answer} busy={chat.busy||capturing||!online} onAsk={question=>{speech.stop();void chat.send('text',question)}}/>{message.answer.next_actions.includes('open_emergency_help')&&<button className="primary-button" onClick={()=>setPanel('emergency')}>{t.emergency}</button>}{message.answer.next_actions.includes('open_jsy_check')&&!schemeOpen&&<button className="primary-button" disabled={chat.busy||capturing||!online} onClick={openScheme}>{t.schemeFind}</button>}<div className="answer-actions">{speech.speakingId===message.answer.answer_id?<button className="text-button" onClick={speech.stop}>{t.stop}</button>:<button className="text-button" disabled={!speech.available(message.answer)||capturing} title={!speech.available(message.answer)?t.audioUnavailable:undefined} onClick={()=>{playback.current?.pause();speech.play(message.answer)}}>{t.listen}</button>}{!speech.available(message.answer)&&<small>{t.audioUnavailable}</small>}</div></div></article>)}{chat.error&&<p className="error-notice" role="alert">{t[chat.error as keyof typeof t]}</p>}{speech.error&&<p role="status">{t.audioUnavailable}</p>}</section>
       {schemeOpen&&<SchemeDiscovery key={language} language={language} online={online} onClose={()=>{setSchemeOpen(false);input.current?.focus()}}/>}
       <form className="composer" onSubmit={e => {e.preventDefault();if(capturing)return;playback.current?.pause();speech.stop();setNotice('');void chat.send()}}>
         <label htmlFor="question"><MessageCircle size={17}/>{t.typeLabel}</label>
@@ -104,12 +111,12 @@ export default function App() {
         <button disabled={chat.busy||capturing} onClick={() => {setDraft(t.exampleHelp); input.current?.focus()}}><Sparkles size={18}/>{t.help}</button>
       </div>
       {!schemeOpen&&voice.capabilities?.coverage?.includes('jsy_up_public_screen_api')&&<button className="primary-button scheme-launch" disabled={chat.busy||capturing||!online} onClick={openScheme}>{t.schemeFind}</button>}
-      <aside className="preview-note"><span className="preview-tag">{t.preview}</span><p>{voiceReady?t.previewVoiceReady:t.previewNote}</p></aside>
+      <aside className="preview-note"><span className="preview-tag">{t.preview}</span><p>{careReady?care.preview:voiceReady?t.previewVoiceReady:t.previewNote}</p></aside>
     </main>
     <footer><span className="footer-note"><ShieldCheck size={15}/>{t.soundHint}</span><nav><button onClick={clear}>{t.clear}</button><button onClick={() => setPanel('coverage')}>{t.coverage}</button><button onClick={() => setPanel('privacy')}>{t.privacy}</button></nav></footer>
     <dialog ref={dialog} onCancel={() => setPanel(null)} onClose={() => setPanel(null)} aria-labelledby="dialog-title">
       <div className="dialog-header"><h2 id="dialog-title">{panel==='voice'?t.voiceTitle:panel==='coverage'?t.coverage:panel==='emergency'?t.emergencyTitle:t.privacy}</h2><button className="icon-button" onClick={() => setPanel(null)} aria-label={t.close}><X size={22}/></button></div>
-      <p>{panel==='voice'?(voiceReady?t.voiceConnected:voice.capabilities?.transcription_enabled&&!voice.capabilities.transcription_languages.includes(language)?t.voiceLanguageUnavailable:t.voiceUnavailable):panel==='coverage'?t.coverageBody:panel==='emergency'?t.emergencyBody:t.privacyBody}</p>
+      <p>{panel==='voice'?(voiceReady?t.voiceConnected:voice.capabilities?.transcription_enabled&&!voice.capabilities.transcription_languages.includes(language)?t.voiceLanguageUnavailable:t.voiceUnavailable):panel==='coverage'?(careReady?care.preview:t.coverageBody):panel==='emergency'?t.emergencyBody:t.privacyBody}</p>
       {panel==='emergency'&&<EmergencyHelp t={t}/>}
       {panel==='privacy'&&<><p>{t.privacyLanguage}</p><p>{t.privacyExpiry}</p><p>{t.privacySpeech}</p></>}
       {panel==='voice'&&<><p className="disclosure">{voiceReady?voice.capabilities?.transcription_disclosures[language]:t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{playback.current?.pause();speech.stop();setPanel(null);setRecordingMode(voiceReady?voice.capabilities!.transcription_mode:null);audio.start(voiceReady?(blob,signal)=>chat.transcribe(blob,voice.capabilities!.disclosure_version!,signal):undefined)}}>{voiceReady?t.agreeRecord:t.practice}</button></>}

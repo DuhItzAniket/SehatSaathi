@@ -196,10 +196,11 @@ it('does not interrupt media for the same language but stops it on a language ch
  expect(screen.queryByText('Microphone practice · on this device only')).toBeNull()
  expect(screen.getByRole('button',{name:'Bolne ke liye tap karein'})).toBeInTheDocument()
 })
-function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=false,scheme=false){
+function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=false,scheme=false,care=false){
  const turns:any[]=[]
  const capabilities:SpeechCapabilities={profile:'LOCAL_PREVIEW',languages:[],text_enabled:true,recording_practice_enabled:true,transcription_enabled:Boolean(cloud),transcription_mode:cloud==='local'?'local':cloud?'cloud':null,transcription_languages:cloud?['en']:[],transcription_provider:cloud==='local'?'Local Whisper':cloud?'Groq':null,cloud_disclosure:cloud?'Synthetic disclosure':null,disclosure_version:cloud?'synthetic-v1':null,transcription_disclosures:cloud?{en:cloud==='local'?'Synthetic local computer disclosure':'Synthetic Groq disclosure'}:{},generation_enabled:false,clinical_rules_enabled:false,coverage:['app_help'],kb_version:'test',max_audio_seconds:30,max_audio_bytes:4194304,max_text_characters:2000}
  if(scheme)capabilities.coverage.push('jsy_up_public_screen_api')
+ if(care)capabilities.coverage.push('demo_care_navigation')
  const fetch=vi.fn(async(path:string,options:RequestInit={})=>{
   if(path==='/api/capabilities')return new Response(JSON.stringify(capabilities))
   if(path==='/api/sessions')return new Response(JSON.stringify({session_id:'synthetic-session',ownership_token:'synthetic-token',expires_in_seconds:1800}))
@@ -215,11 +216,29 @@ function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=fal
   if(path==='/api/schemes/jsy-up-public/screen')return new Response(JSON.stringify({application_guidance:null,document_checklist:null,request_id:body.request_id,scheme_id:'jsy-up-public-v1',rule_version:'a'.repeat(64),status:'needs_information',response_language:body.response_language,display_text:'Synthetic missing facts',missing_fields:[!body.facts.delivery_state?'delivery_state':body.facts.pregnancy_delivery===undefined?'pregnancy_delivery':'delivery_facility'],limitations:['Synthetic limit'],evidence_items:[{source_id:'s',title:'Synthetic source',publisher:'Test',url:'https://example.org',verified_at:'2026-10-10',section:'test',relationship:'supports_answer'}]}))
   if(failFirst&&turns.length===1)return new Response('{}',{status:503})
   const answer:Answer={request_id:body.request_id,turn_id:body.turn_id,session_id:body.session_id,answer_id:crypto.randomUUID(),kb_version:'test',kind:'answer',response_language:body.response_language,display_text:'Synthetic app response',speech_text:null,speech_language:null,evidence_items:[],limitations:['Synthetic test only'],next_actions:emergencyAction?['open_emergency_help']:[]}
+  if(care)answer.next_actions=['open_hospital_search','ask_adult_fever']
   return new Response(JSON.stringify(answer))
  })
  vi.stubGlobal('fetch',fetch)
  return {turns,fetch}
 }
+it('asks a fixed care topic without sending the place or erasing a typed draft, then clears place input',async()=>{
+ const {turns}=network(false,false,false,false,true)
+ const user=userEvent.setup();render(<App/>)
+ await user.type(screen.getByRole('textbox',{name:'Or type your question'}),'I have fever')
+ await user.click(screen.getByRole('button',{name:'Send'}))
+ await screen.findByText('Synthetic app response')
+ await user.type(screen.getByRole('textbox',{name:'Town or village (optional)'}),'Synthetic town')
+ await user.type(screen.getByRole('textbox',{name:'Or type your question'}),'Keep this unsent question')
+ await user.click(screen.getByRole('button',{name:'Fever: general adult information'}))
+ await waitFor(()=>expect(turns).toHaveLength(2))
+ expect(turns[1].text).toBe('General information about fever in adults')
+ expect(JSON.stringify(turns[1])).not.toContain('Synthetic town')
+ await waitFor(()=>expect(screen.getByRole('textbox',{name:'Or type your question'})).toHaveValue('Keep this unsent question'))
+ await user.click(within(screen.getByRole('contentinfo')).getByRole('button',{name:'Clear and start again'}))
+ expect(screen.queryByRole('textbox',{name:'Town or village (optional)'})).toBeNull()
+ expect(Object.entries(localStorage)).toEqual([])
+})
 it('keeps browsing area separate from explicit scheme facts and the typed draft',async()=>{
  const {turns,fetch}=network(false,false,false,true)
  const user=userEvent.setup();render(<App/>)
@@ -346,7 +365,8 @@ it('requires consent, then edited transcript confirmation before sending a voice
  expect(transcript).toHaveValue('Heard synthetic words')
  await user.clear(transcript);await user.type(transcript,'Corrected synthetic words')
  expect(turns).toHaveLength(0)
- await user.click(within(screen.getByRole('region',{name:'Check your words'})).getByRole('button',{name:'Send'}))
+ expect(transcript).toHaveFocus()
+ await user.click(within(screen.getByRole('region',{name:'Check your words'})).getByRole('button',{name:'Send and get answer'}))
  await screen.findByText('Synthetic app response')
  expect(turns[0].text).toBe('Corrected synthetic words')
  expect(turns[0].input_mode).toBe('voice')

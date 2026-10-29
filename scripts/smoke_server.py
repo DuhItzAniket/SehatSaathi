@@ -87,6 +87,20 @@ for language in ('en','hi-en','kn'):
     with urllib.request.urlopen(delete,timeout=3) as response:assert response.status==204
 request=urllib.request.Request(args.url+'/api/sessions/'+session['session_id'],method='DELETE',headers={'Authorization':'Bearer '+session['ownership_token']})
 with urllib.request.urlopen(request,timeout=3) as response:assert response.status==204
+if 'demo_care_navigation' in capabilities['coverage']:
+    care_session=post('/api/sessions',{})
+    def ask_care(text):
+        return post('/api/turns',{'request_id':str(uuid4()),'turn_id':str(uuid4()),
+            'session_id':care_session['session_id'],'text':text,'response_language':'en'},care_session['ownership_token'])
+    hospital=ask_care('Hospitals near me')
+    assert 'open_hospital_search' in hospital['next_actions'] and hospital['evidence_items']==[]
+    medical=ask_care('I have fever')
+    assert 'ask_adult_fever' in medical['next_actions']
+    fever=ask_care('General information about fever in adults')
+    assert fever['evidence_items'][0]['source_id']=='nhs-demo-fever'
+    assert fever['limitations'][0] in fever['speech_text']
+    delete=urllib.request.Request(args.url+'/api/sessions/'+care_session['session_id'],method='DELETE',headers={'Authorization':'Bearer '+care_session['ownership_token']})
+    with urllib.request.urlopen(delete,timeout=3) as response:assert response.status==204
 for path in ('/api/missing','/.env'):
     try:get(path);raise AssertionError('Unexpected public route')
     except urllib.error.HTTPError as error:assert error.code==404

@@ -1,0 +1,16 @@
+{
+  "method": "ai_source_and_meaning_review",
+  "reviewer": "Codex",
+  "reviewed_on": "2026-10-28",
+  "scope": "local_demo_navigation_and_requested_adult_information",
+  "clinical_approval": false,
+  "native_speaker_approval": false,
+  "packet_digest": "a7ab60dedc2c44db97711ee50a10803deb6e8415404b130dd2ef14284ecec54c",
+  "notes": "docs/evaluation/DEMO_CARE_REVIEW.md",
+  "limits": [
+    "No personal diagnosis, prescription or urgency assessment",
+    "No verified live hospital directory",
+    "No native-speaker or clinical sign-off",
+    "No cloud generation or speech expansion"
+  ]
+}

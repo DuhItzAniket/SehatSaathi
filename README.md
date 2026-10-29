@@ -2,7 +2,7 @@
 
 A phone-first health-information and government-scheme companion for rural India. The local text preview supports English, Hinglish and Kannada. The main screen is the assistant: tap the sphere for voice options or type a question. Kannada speech remains unavailable.
 
-**In development.** This repository does not yet provide reviewed medical guidance, validated triage, official eligibility decisions or live cloud AI. Capabilities are enabled only with actual source, review and test evidence.
+**In development.** The local demo adds hospital-search navigation and two source-linked adult-information topics (fever/cough), with an explicitly labelled AI review. It does not provide diagnosis, prescriptions, validated triage, official eligibility decisions or live cloud AI. See the [care-response scope and sources](docs/evaluation/DEMO_CARE_REVIEW.md).
 
 - [Revised implementation plan](docs/IMPLEMENTATION_PLAN.md)
 - [136-phase roadmap](docs/ROADMAP.md)

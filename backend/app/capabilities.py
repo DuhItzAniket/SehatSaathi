@@ -2,8 +2,9 @@ from backend.app.contracts import Capabilities
 from backend.app.languages import capabilities as language_capabilities
 from backend.app.emergency_navigation import load_rule
 from backend.app.scheme_screening import load_scheme
+from backend.app.demo_care import load_care
 
-KB_VERSION = 'development-jsy-public-screen-v3'
+KB_VERSION = 'development-care-navigation-v4'
 
 
 def get_capabilities(speech=None) -> Capabilities:
@@ -19,7 +20,8 @@ def get_capabilities(speech=None) -> Capabilities:
         transcription_disclosures=speech.disclosures if enabled else {}, generation_enabled=False,
         clinical_rules_enabled=False, coverage=['app_help', 'official_scheme_navigation']
             + (['explicit_emergency_navigation'] if load_rule() else [])
-            + (['jsy_up_public_screen_api'] if load_scheme() else []),
+            + (['jsy_up_public_screen_api'] if load_scheme() else [])
+            + (['demo_care_navigation', 'requested_adult_information_en_hinglish'] if load_care() else []),
         kb_version=KB_VERSION, max_audio_seconds=30, max_audio_bytes=4194304,
         max_text_characters=2000,
     )

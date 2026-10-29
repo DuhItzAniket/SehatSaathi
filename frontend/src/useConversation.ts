@@ -33,7 +33,9 @@ export function useConversation(language:Language) {
       const answer=await api.current.send(question,language,turnId,controller.signal,inputMode)
       if(current!==epoch.current) return
       setMessages(previous=>[...previous,{id:turnId,question,answer}].slice(-6))
-      setDraft('');retry.current=null
+      // A fixed topic button or reviewed voice turn must not erase an unrelated typed draft.
+      if(confirmedText===undefined)setDraft('')
+      retry.current=null
       return true
     } catch(e) {
       if(current!==epoch.current) return
