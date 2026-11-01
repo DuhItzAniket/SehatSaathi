@@ -109,7 +109,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 103 | Verify host restart and cold start | Local fallbacks and budgets remain correct after restart | 102 | pending |
 | 104 | Exercise rollback | Restore a compatible prior code and knowledge version | 103 | pending |
 | 105 | Audit shipped dependencies and secrets | Reproducible locks and a clean client/source secret scan are recorded | 104 | complete |
-| 106 | Review release coverage | Only individually admitted topics, schemes and languages are advertised | 105 | pending |
+| 106 | Review release coverage | Only individually admitted topics, schemes and languages are advertised | 105 | complete |
 | 107 | Run independent final evaluation | Frozen suites run once and failures stay visible in the report | 106 | pending |
 | 108 | Prepare college demonstration script | Demonstrate real successes, uncertainty and provider-unavailable behavior | 107 | pending |
 | 109 | Write release notes | Separate measured behavior, mocked tests, disabled capabilities and unresolved risks | 108 | pending |
