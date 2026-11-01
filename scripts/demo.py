@@ -1,4 +1,4 @@
-"""Build and run the laptop demo with local English speech; no cloud account needed."""
+"""Build and run the laptop demo with an explicitly chosen speech mode."""
 import argparse
 import json
 import os
@@ -20,6 +20,7 @@ from backend.app.media import decoder_available
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--speech', choices=['local','groq'], default='local', help='Groq sends consented audio to the configured provider; local supports English')
     parser.add_argument('--port', type=int, default=8787)
     parser.add_argument('--no-browser', action='store_true')
     parser.add_argument('--check', action='store_true', help='Check installed speech prerequisites, then exit')
@@ -32,16 +33,30 @@ def main() -> int:
     if not npm or not (ROOT / 'frontend/node_modules').is_dir():
         print('Frontend dependencies are missing. Follow docs/OPERATIONS.md first.', flush=True)
         return 1
-    print('Checking the installed local speech model and audio decoder...', flush=True)
-    try:
-        ready = decoder_available() and LocalTranscriber(worker, model).preflight()
-    except (OSError, ValueError, KeyError):
-        ready = False
+    if args.speech == 'groq':
+        from scripts.demo_cloud import environment as cloud_environment
+        try:
+            speech_environment = cloud_environment(ROOT)
+            ready = decoder_available()
+        except (OSError, ValueError):
+            print('Groq demo configuration is unavailable. Check docs/evaluation/GROQ_DEMO_SPEECH.md; no provider details or key are printed.', flush=True)
+            return 1
+        expected_mode, expected_languages = 'cloud', ['en','hi','kn','hi-en']
+        print('Selected Groq cloud speech. Internet and recording consent are required; the dated demo budget applies.', flush=True)
+    else:
+        print('Checking the installed local speech model and audio decoder...', flush=True)
+        try:
+            ready = decoder_available() and LocalTranscriber(worker, model).preflight()
+        except (OSError, ValueError, KeyError):
+            ready = False
+        speech_environment = {'SEHAT_ENABLE_TRANSCRIPTION':'1', 'SEHAT_SPEECH_ENGINE':'local-whisper',
+            'SEHAT_LOCAL_SPEECH_PYTHON':str(worker), 'SEHAT_LOCAL_SPEECH_MODEL':str(model)}
+        expected_mode, expected_languages = 'local', ['en']
     if not ready:
-        print('Local speech is not ready. Follow docs/LOCAL_SPEECH.md; no server was started.', flush=True)
+        print('Speech prerequisites are not ready. Check the speech setup documentation; no server was started.', flush=True)
         return 1
     if args.check:
-        print('Local English speech prerequisites passed. No server or recording was started.', flush=True)
+        print('Selected speech prerequisites passed. No server or recording was started.', flush=True)
         return 0
     # Refuse occupied ports. Never terminate or silently reuse somebody else's server.
     try:
@@ -54,10 +69,8 @@ def main() -> int:
     if subprocess.run([npm, '--prefix', 'frontend', 'run', 'build'], cwd=ROOT).returncode:
         print('Build failed; no demo server was started.', flush=True)
         return 1
-    environment = {**os.environ, 'SEHAT_ENABLE_TRANSCRIPTION': '1',
-                   'SEHAT_SPEECH_ENGINE': 'local-whisper', 'SEHAT_SERVE_FRONTEND': '1',
-                   'SEHAT_LOCAL_SPEECH_PYTHON': str(worker), 'SEHAT_LOCAL_SPEECH_MODEL': str(model),
-                   'SEHAT_ALLOWED_HOSTS': 'localhost,127.0.0.1'}
+    environment = {**os.environ, **speech_environment, 'SEHAT_SERVE_FRONTEND':'1',
+                   'SEHAT_ALLOWED_HOSTS':'localhost,127.0.0.1'}
     address = f'http://127.0.0.1:{args.port}'
     process = subprocess.Popen([sys.executable, '-m', 'uvicorn', 'backend.app.main:app',
                                 '--host', '127.0.0.1', '--port', str(args.port), '--no-access-log'],
@@ -74,20 +87,20 @@ def main() -> int:
                 with opener.open(address + '/api/capabilities', timeout=2) as response:
                     capabilities = json.load(response)
                 if (capabilities.get('transcription_enabled') is True
-                        and capabilities.get('transcription_mode') == 'local'
-                        and capabilities.get('transcription_languages') == ['en']):
+                        and capabilities.get('transcription_mode') == expected_mode
+                        and capabilities.get('transcription_languages') == expected_languages):
                     break
-                print('The server did not enable local English speech. Check docs/LOCAL_SPEECH.md.', flush=True)
+                print('The server did not enable the selected speech mode. Check the demo setup.', flush=True)
                 return 1
             except (OSError, ValueError, urllib.error.URLError):
                 time.sleep(0.25)
         else:
             print('Demo startup timed out. No background server will be left running.', flush=True)
             return 1
-        print(f'\nDemo ready: {address}\nChoose English, tap the sphere, agree, then allow the microphone.\n'
+        print(f'\nDemo ready: {address}\nChoose a supported speech language, tap the sphere, agree, then allow the microphone.\n'
               'Speak, then pause for about 3.5 seconds or tap Stop. Your question is sent automatically.\n'
               'Keep this terminal open. Press Ctrl+C to stop the demo.\n'
-              'Local speech is experimental; this preview does not diagnose or prescribe.\n', flush=True)
+              'Speech recognition is experimental; this preview does not diagnose or prescribe.\n', flush=True)
         if not args.no_browser:
             webbrowser.open(address)
         process.wait()

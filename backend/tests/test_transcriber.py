@@ -40,3 +40,13 @@ def test_timeout_and_missing_key_do_not_retry():
     assert len(calls)==1
     with pytest.raises(SpeechFailure):run(GroqTranscriber('',transport=transport))
     assert len(calls)==1
+
+@pytest.mark.parametrize('language', ['en','hi','kn'])
+def test_explicit_multilingual_hint_and_fixed_provider(language):
+    requests=[]
+    def handle(request):
+        requests.append(request)
+        return httpx.Response(200,json={'text':'Synthetic text'})
+    run(GroqTranscriber('synthetic-key',transport=httpx.MockTransport(handle)),language)
+    assert len(requests)==1 and str(requests[0].url)==ENDPOINT
+    assert ('name="language"\r\n\r\n'+language+'\r\n').encode() in requests[0].content

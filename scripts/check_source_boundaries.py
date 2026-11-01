@@ -15,7 +15,7 @@ REVIEWED_STORAGE = {
     'frontend/src/languagePreference.ts': '3ea70dea436e77469120147a489ddffceb3d8db8f9dc34505918ab34d289acde',
 }
 REVIEWED_DOCUMENTS = {
-    'docs/demo/SehatSaathi_Team_Demo_Guide_2026-11-02.docx': '4e35a034f02ba711a38cf6f22eeca10ac17eeeccbb31f3c56b2a09772d0be679',
+    'docs/demo/SehatSaathi_Team_Demo_Guide_2026-11-02.docx': 'b197d0c95ced942b105241d23646a03c2bf20b78002f5205d0d42f99433cb4f4',
 }
 
 

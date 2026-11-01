@@ -196,9 +196,10 @@ it('does not interrupt media for the same language but stops it on a language ch
  expect(screen.queryByText('Microphone practice · on this device only')).toBeNull()
  expect(screen.getByRole('button',{name:'Bolne ke liye tap karein'})).toBeInTheDocument()
 })
-function network(cloud:boolean|'local'=false,failFirst=false,emergencyAction=false,scheme=false,care=false){
+function network(cloud:boolean|'local'|'multi'=false,failFirst=false,emergencyAction=false,scheme=false,care=false){
  const turns:any[]=[]
  const capabilities:SpeechCapabilities={profile:'LOCAL_PREVIEW',languages:[],text_enabled:true,recording_practice_enabled:true,transcription_enabled:Boolean(cloud),transcription_mode:cloud==='local'?'local':cloud?'cloud':null,transcription_languages:cloud?['en']:[],transcription_provider:cloud==='local'?'Local Whisper':cloud?'Groq':null,cloud_disclosure:cloud?'Synthetic disclosure':null,disclosure_version:cloud?'synthetic-v1':null,transcription_disclosures:cloud?{en:cloud==='local'?'Synthetic local computer disclosure':'Synthetic Groq disclosure'}:{},generation_enabled:false,clinical_rules_enabled:false,coverage:['app_help'],kb_version:'test',max_audio_seconds:30,max_audio_bytes:4194304,max_text_characters:2000}
+ if(cloud==='multi'){capabilities.transcription_languages=['en','hi','kn','hi-en'];capabilities.transcription_disclosures={en:'Synthetic disclosure',hi:'Synthetic Hindi disclosure',kn:'Synthetic Kannada disclosure','hi-en':'Synthetic Hinglish disclosure'}}
  if(scheme)capabilities.coverage.push('jsy_up_public_screen_api')
  if(care)capabilities.coverage.push('demo_care_navigation')
  const fetch=vi.fn(async(path:string,options:RequestInit={})=>{
@@ -402,4 +403,32 @@ it('keeps the Hinglish sample editable, sends in Hinglish and clears it',async()
  expect(screen.queryByText('Synthetic app response')).toBeNull()
  expect(input).toHaveValue('')
  expect(screen.getByText('Aapke sawal aur jawab hat gaye hain. Ab phir se shuru kar sakte hain.')).toBeInTheDocument()
+})
+
+it.each(['en','hi','kn','hi-en'] as const)('routes consented cloud speech and its automatic answer using %s',async language=>{
+ const {turns,fetch}=network('multi');const user=userEvent.setup();const t=text(language)
+ render(<App/>);await user.selectOptions(screen.getByRole('combobox'),language)
+ await user.click(screen.getByRole('button',{name:t.readyLabel}))
+ await user.click(await screen.findByRole('button',{name:t.agreeRecord}))
+ await act(async()=>recording.callbacks!.onComplete(new Blob(['synthetic'])))
+ await screen.findByText('Synthetic app response')
+ const upload=fetch.mock.calls.find(([path])=>path==='/api/transcriptions')!
+ expect((upload[1]!.headers as Record<string,string>)['X-Language']).toBe(language)
+ expect(turns).toHaveLength(1)
+ expect(turns[0].response_language).toBe(language)
+ expect(turns[0].auto_send_consented).toBe(true)
+ expect(screen.queryByRole('button',{name:'Hinglish'})).toBeNull()
+})
+it('allows an edited retry after failed automatic submission without duplicating the same turn',async()=>{
+ const {turns}=network('multi',true);const user=userEvent.setup();render(<App/>)
+ await user.click(screen.getByRole('button',{name:text('en').readyLabel}))
+ await user.click(await screen.findByRole('button',{name:text('en').agreeRecord}))
+ await act(async()=>recording.callbacks!.onComplete(new Blob(['synthetic'])))
+ const review=await screen.findByRole('region',{name:'Check your words'})
+ await user.click(within(review).getByRole('button',{name:'Send and get answer'}))
+ await screen.findByText('Synthetic app response')
+ expect(turns).toHaveLength(2)
+ expect(turns[0].turn_id).toBe(turns[1].turn_id)
+ expect(turns[1].transcript_confirmed).toBe(true)
+ expect(turns[1].auto_send_consented).toBe(false)
 })

@@ -7,3 +7,5 @@ Source: `tools/presentation/build_handout.py`, run with the Codex bundled Python
 The OOXML content and paragraph-border checks passed, and the Downloads copy matches the committed document's SHA-256. No participant data, key, personal names or invented reviewer approval is included. The document describes the actual local demo; cloud AI and additional languages remain in progress. Current JSY and care refresh deadlines are included.
 
 CI repair, 2 November: the source-boundary checker now inspects the exact reviewed DOCX as OOXML, including text split across runs and relationship targets. Unknown or changed binaries remain rejected. Four regression tests cover the document boundary. Full verification passed with 575 backend and 190 frontend tests.
+
+Phase 140 revision updates automatic submission, Hindi quick choices, experimental Groq speech and its dated usage cap. The bundled python-docx builder and Word renderer preserve the four-page layout. The Downloads copy is the forwarding artifact; only the reviewed DOCX is committed, not intermediate PDF/PNG files.

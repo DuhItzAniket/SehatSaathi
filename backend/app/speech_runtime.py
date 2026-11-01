@@ -11,15 +11,18 @@ from backend.app.transcriber import GroqTranscriber
 
 CHARGES = {'groq_requests':1,'groq_audio_seconds':30}
 DISCLOSURES = {
-    'en':'Your recording will be sent to Groq to turn speech into text. Groq may retain audio and text for reliability or abuse checks for up to 30 days. Your recognized question is sent automatically after you finish speaking. Avoid names, identity numbers and private details in this preview.',
-    'hi-en':'Aapki recording ko text banane ke liye Groq ko bheja jaayega. Reliability ya abuse ki jaanch ke liye Groq audio aur text ko 30 din tak rakh sakta hai. Bolne ke baad pehchana gaya sawal apne aap bheja jaayega. Is preview mein naam, ID number aur private details na bolein.',
+    'en':'Your recording will be sent to Groq to turn speech into text. Groq may retain audio and text for reliability or abuse checks for up to 30 days, or longer if legally required. Speech recognition is experimental and may make mistakes. Your recognized question is sent automatically after you finish speaking. Avoid names, identity numbers and private details in this preview.',
+    'hi-en':'Aapki recording ko text banane ke liye Groq ko bheja jaayega. Reliability ya abuse ki jaanch ke liye Groq audio aur text ko 30 din tak, ya kanooni zaroorat par zyada samay tak rakh sakta hai. Yeh prayogik suvidha shabd galat pehchan sakti hai. Bolne ke baad pehchana gaya sawal apne aap bheja jaayega. Is preview mein naam, ID number aur private details na bolein.',
+    'hi':'आपकी रिकॉर्डिंग को लिखित शब्दों में बदलने के लिए Groq को भेजा जाएगा। सेवा की विश्वसनीयता या दुरुपयोग की जाँच के लिए Groq आवाज़ और लिखित शब्दों को 30 दिन तक, या कानूनी ज़रूरत होने पर अधिक समय तक रख सकता है। यह प्रयोगात्मक सुविधा है और शब्द गलत पहचान सकती है। बोलने के बाद पहचाना गया सवाल अपने आप भेजा जाएगा। इस डेमो में नाम, पहचान संख्या या निजी जानकारी न बोलें।',
+    'kn':'ನಿಮ್ಮ ಧ್ವನಿಯನ್ನು ಪಠ್ಯಕ್ಕೆ ಬದಲಿಸಲು ದಾಖಲೆಯನ್ನು Groq ಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಸೇವೆಯ ವಿಶ್ವಾಸಾರ್ಹತೆ ಅಥವಾ ದುರುಪಯೋಗದ ಪರಿಶೀಲನೆಗಾಗಿ Groq ಧ್ವನಿ ಮತ್ತು ಪಠ್ಯವನ್ನು 30 ದಿನಗಳವರೆಗೆ, ಅಥವಾ ಕಾನೂನಿನ ಅಗತ್ಯವಿದ್ದರೆ ಹೆಚ್ಚು ಕಾಲ ಉಳಿಸಬಹುದು. ಇದು ಪ್ರಾಯೋಗಿಕ ಸೌಲಭ್ಯ; ಪದಗಳನ್ನು ತಪ್ಪಾಗಿ ಗುರುತಿಸಬಹುದು. ನೀವು ಮಾತನಾಡಿದ ನಂತರ ಗುರುತಿಸಿದ ಪ್ರಶ್ನೆಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಈ ಡೆಮೊದಲ್ಲಿ ಹೆಸರು, ಗುರುತಿನ ಸಂಖ್ಯೆ ಅಥವಾ ಖಾಸಗಿ ವಿವರಗಳನ್ನು ಹೇಳಬೇಡಿ.',
+
 }
 
 
 class SpeechRuntime:
     mode = 'cloud'
     provider = 'Groq'
-    languages = ('en', 'hi-en')
+    languages = ('en', 'hi', 'kn', 'hi-en')
     disclosures = DISCLOSURES
 
     def __init__(self, policy=None, adapter=None, budget=None, clock=None):

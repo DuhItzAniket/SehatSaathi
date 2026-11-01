@@ -1,5 +1,17 @@
 # SehatSaathi: five-minute laptop demonstration
 
+## Current presentation update — 2 November
+
+Use **Start Multilingual Demo.cmd** and the [updated four-page Word guide](demo/SehatSaathi_Team_Demo_Guide_2026-11-02.docx). English, Hindi and Kannada have experimental Groq input; Hinglish is only in the dropdown. Speak, pause about 3.5 seconds and wait for the answer automatically. Manual Stop also submits. Check the recognized question shown with the answer. Tamil remains unavailable.
+
+Rehearse “Hospitals near me”, Hindi “मेरे पास अस्पताल” and, with a Kannada speaker, “ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆ”. These fictional examples are not accuracy measurements. Each answer should offer hospital search; opening Maps still requires a click. Groq transcribes while the app supplies bounded responses and rules.
+
+Internet and per-recording consent are required. Typing remains available; Start Demo.cmd is a separately selected local English fallback. See [startup and limits](LAPTOP_DEMO.md).
+
+## Historical rehearsal script
+
+The updated Word guide supersedes the manual-Send and English-only instructions below.
+
 Prepared and rehearsed 1 November 2026. Use fictional questions only. This is the local development demonstration, not a clinical or multilingual-speech release.
 
 ## Before the audience arrives

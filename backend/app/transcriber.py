@@ -4,7 +4,10 @@ from dataclasses import dataclass
 import json
 import httpx
 from backend.app.contracts import Language
-from backend.app.languages import PACKS, asr_hint
+from backend.app.languages import PACKS
+
+# Experimental provider capability, independent of native-user evaluation status.
+GROQ_ASR_HINTS = {"en":"en", "hi-en":None, "hi":"hi", "kn":"kn"}
 
 ENDPOINT = 'https://api.groq.com/openai/v1/audio/transcriptions'
 MIME_EXTENSIONS = {'audio/webm':'webm','audio/ogg':'ogg','audio/mp4':'mp4','audio/wav':'wav'}
@@ -33,10 +36,9 @@ class GroqTranscriber:
             raise SpeechFailure('speech_unavailable')
         if mime not in MIME_EXTENSIONS or not audio or len(audio) > 4194304 or language not in PACKS:
             raise SpeechFailure('invalid_audio')
-        try:
-            hint = asr_hint(language)
-        except ValueError:
-            raise SpeechFailure('speech_unavailable') from None
+        if language not in GROQ_ASR_HINTS:
+            raise SpeechFailure('speech_unavailable')
+        hint = GROQ_ASR_HINTS[language]
         data = {'model':'whisper-large-v3','response_format':'json','temperature':'0'}
         if hint is not None:
             data['language'] = hint

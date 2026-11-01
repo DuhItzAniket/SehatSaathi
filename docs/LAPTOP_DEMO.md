@@ -1,4 +1,22 @@
-# Laptop demonstration — 1 November 2026
+# Current multilingual demo — 2 November 2026
+
+Use **Start Multilingual Demo.cmd** in the repository, or `.venv/Scripts/python.exe -X utf8 scripts/demo.py --speech groq`. Open **http://127.0.0.1:8787/** in normal Edge or Chrome and refresh an older tab. Keep the launcher running. This explicitly selected mode needs internet, the ignored local Groq key and per-recording consent.
+
+English, Hindi and Kannada are quick choices. Hinglish is in All languages only. Speech is experimental; native-speaker accuracy is unmeasured. Tamil is not enabled. Playback remains optional English with an installed local voice.
+
+After agreeing and allowing the microphone, speak and pause about 3.5 seconds. The recognized question submits automatically; manual Stop also submits. No Send click is needed. Check the question shown with its answer. Type a correction or record again if wrong; failed sends retain editable words for retry. Clear cancels the temporary conversation. Background noise can require manual Stop. Capture is capped at 30 seconds.
+
+Hospital questions directly receive navigation and a search action. Opening external Maps remains an explicit click. Groq transcribes; unrestricted medical generation is not enabled.
+
+The cloud setup permits at most 50 attempts/1500 reserved seconds before 4 November 2026 at 00:00 UTC and never resets its budget on restart. Provider Free-plan quota may stop requests earlier. See [provider decision](evaluation/GROQ_DEMO_SPEECH.md). Collected participant recordings are not uploaded.
+
+For separately selected local English speech, use **Start Demo.cmd** or `scripts/demo.py --speech local`. No automatic provider fallback occurs. Stop the current launcher before switching on the same port; `--port 8788` chooses another localhost port. `--check` validates prerequisites without uploading audio and may initialize, but never overwrite, the Groq budget.
+
+Use the [updated team Word guide](demo/SehatSaathi_Team_Demo_Guide_2026-11-02.docx) for the presentation.
+
+## Historical local English instructions
+
+The current flow above supersedes the manual-Send and English-only statements below for the Groq launcher.
 
 Double-click **Start Demo.cmd** in the repository. Keep its terminal open. It checks the installed speech model and decoder, builds the frontend, starts one local server and opens **http://127.0.0.1:8787/** in your default browser. Prefer the installed Edge or Chrome for this rehearsal. The separate Vite development server is not required.
 

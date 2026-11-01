@@ -95,14 +95,14 @@ def table(headers, rows, widths):
 
 doc.add_heading('SehatSaathi demonstration guide', 0)
 p('Team handout for 2 November 2026', 'Subtitle')
-p('Use this guide to rehearse and present the working laptop build. It explains the problem, the exact screen actions, the architecture and the answers to likely questions. The main demonstration is English voice input followed by useful health navigation and limited source-backed information.')
+p('Use this guide to rehearse and present the working laptop build. It explains the problem, the exact screen actions, the architecture and the answers to likely questions. The main demonstration is voice input that automatically receives a response after a quiet pause. English, Hindi and Kannada speech use Groq in the multilingual demo; useful navigation and limited source-backed information come from the app.')
 h('What we are presenting')
 p('SehatSaathi is a phone-first web application intended to make health information and government-scheme navigation easier for rural users. It opens with a speaking sphere and a typing option so the user does not need to navigate a complicated menu. Indian-inspired artwork and native language labels support a familiar interface.')
 table(['Language', 'Typing', 'Voice in this build'], [
-    ('English','Available','Local input; optional installed English playback'),
-    ('Hinglish','Available in Roman script','Not enabled'),
-    ('Hindi','Available in Devanagari','Not enabled'),
-    ('Kannada','Available','Not enabled'),
+    ('English','Available','Groq input; separate local fallback; optional English playback'),
+    ('Hinglish','Dropdown only; Roman script','Experimental Groq input'),
+    ('Hindi','Quick button; Devanagari','Experimental Groq input'),
+    ('Kannada','Quick button','Experimental Groq input'),
 ], [1.0,2.1,3.67])
 p('The supported flows are hospital search, app help, two general adult-information topics in English/Hinglish, explicit emergency navigation and one limited JSY childbirth-support check. Tamil, Telugu and wider language support are planned.')
 h('Suggested team roles')
@@ -111,7 +111,7 @@ boldlead('Demo operator', 'Control the laptop, speak the sample question and sho
 boldlead('Technical speaker', 'Explain the architecture, evidence boundaries and next development steps. One person may cover more than one role.')
 h('Set up before the presentation')
 for text in [
-    'Use the Start SehatSaathi Demo shortcut in Downloads > SehatSaathi, or Start Demo.cmd in the repository. If it is already running, use the existing tab.',
+    'Use Start Multilingual Demo.cmd in the repository. It needs internet and the configured Groq key. If the demo is already running, refresh http://127.0.0.1:8787/.',
     'Open http://127.0.0.1:8787/ in normal Edge or Chrome. Do not use the old port-5173 scheme-layout page. Keep the launcher running and the laptop awake.',
     'Choose English, clear the conversation, check the microphone and speaker volume, and rehearse once. Use fictional questions without personal details.',
 ]: p(text, 'List Number')
@@ -124,8 +124,8 @@ boldlead('Say', '“People may not know medical terms or how to navigate a compl
 boldlead('Show', 'The sphere, typing field, native language choices and Indian-inspired design. Allow about 30 seconds.')
 h('2 Demonstrate speaking and a response', 2)
 boldlead('Do', 'Select English. Tap to speak, agree and allow the microphone. Say “Hospitals near me”, then remain quiet for about 3.5 seconds. Recording should stop automatically after the pause. Manual Stop remains available.')
-boldlead('Then', 'Read or edit Check your words. Press Send and get answer. Show Open hospital search and the optional town/village field. If internet is available, open the Maps search and return to the app. Choose Listen, then Stop audio. Allow about 90 seconds.')
-boldlead('Explain', '“Stopping the recording creates editable words. The question is sent only after confirmation. Maps provides external listings; we have not verified beds or selected the right hospital for a person.”')
+boldlead('Then', 'Wait for the answer automatically; do not press Send. Show the recognized question, Open hospital search and the optional town/village field. If internet is available, open the Maps search and return to the app. Choose Listen, then Stop audio. Allow about 90 seconds.')
+boldlead('Explain', '“The recording becomes text and the question is sent automatically, with consent obtained before recording. Maps provides external listings; we have not verified beds or selected the right hospital for a person.”')
 h('3 Show general information with sources', 2)
 boldlead('Do', 'Type “I have fever” and send. Choose Fever: general adult information. Open Sources and point out the source and limits. The adult cough topic is another option. Allow about 45 seconds.')
 boldlead('Say', '“A personal symptom question leads to care navigation. General adult information is a separate choice. This build does not diagnose or prescribe.”')
@@ -133,50 +133,50 @@ h('4 Show a scheme and a coverage gap', 2)
 boldlead('Do', 'Choose Find childbirth support. Select Uttar Pradesh and start the check. Use fictional answers: pregnancy/childbirth and a government PHC. Show the potential match and partial document notes. Change the delivery place to another location to show the coverage gap. Allow about 45 seconds.')
 boldlead('Say', '“The current JSY check covers one published branch. Location and answers are explicit; the app does not award a benefit.”')
 h('5 Show language choice and finish', 2)
-boldlead('Do', 'Select Hindi and type “मेरे पास अस्पताल”. Show the Hindi navigation response. Return to English, ask “Please diagnose my illness”, and show the limits and care options. Finish with Clear and start again. Allow about 90 seconds.')
-boldlead('Say', '“The user chooses their language. A suggested area does not decide what they speak. Our next work expands verified content, cloud integration and real-device language testing.”')
+boldlead('Do', 'Select Hindi and say “मेरे पास अस्पताल”. Pause and show the Hindi navigation response. If rehearsed successfully, repeat in Kannada with “ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆ”. Return to English, ask “Please diagnose my illness”, and show the limits and care options. Finish with Clear and start again. Allow about 90 seconds.')
+boldlead('Say', '“The user chooses their language. A suggested area does not decide what they speak. Our next work expands verified content, source-bound AI answers and real-device language testing.”')
 
 doc.add_page_break()
 h('Explain how the application works')
-p('The web interface is the application. It runs in a browser and communicates with the backend through API requests. On this laptop, the interface and API share one address; no separate mobile application or cloud hosting account is needed for the demonstration.')
+p('The application runs in a browser and calls the backend through an API. This laptop serves both at one address. Groq provides cloud speech; no public hosting or separate mobile app is needed.')
 table(['Component', 'Responsibility'], [
-    ('React and TypeScript','Render the interface, language choices, microphone controls and editable transcript.'),
+    ('React and TypeScript','Render language choices, recording controls, recognized questions and responses.'),
     ('Browser audio controls','Capture sound with permission. Detect a quiet pause locally. Stop microphone capture on completion or cancellation.'),
-    ('Local Whisper worker','Convert English audio to text on the computer running SehatSaathi.'),
+    ('Groq Whisper API','Convert consented English, Hindi, Kannada or Hinglish audio to text; internet required.'),
     ('FastAPI backend','Handle temporary sessions and choose supported answers, source information and scheme rules.'),
     ('Reviewed content and rules','Supply the current public-information responses and deterministic JSY comparison.'),
     ('Browser playback','Read supported English answers when an appropriate local voice is installed and the user chooses Listen.'),
 ], [1.65,5.12])
 h('The voice journey', 2)
-p('Microphone permission → recording → quiet pause or Stop → local transcription → editable words → Send → supported response → optional Listen.')
+p('Consent and microphone permission → recording → quiet pause or Stop → Groq transcription → automatic question → supported response → optional English Listen.')
 p('The quiet-pause feature uses sound level, not an understanding of sentence meaning. It waits about 3.5 seconds after detected activity. A noisy room or a very quiet voice can require manual Stop. The maximum recording length remains 30 seconds. This is turn-based interaction, not continuous two-way conversation.')
 h('Where Groq fits', 2)
-p('The Groq account authenticates and has passed small synthetic text checks. Its live chat and microphone routes are not enabled in this demo. The current app gives a limited catalogue of local responses. Do not tell the audience that every answer is generated by Groq. Account processing checks, source-bound generation and output validation remain work in progress.')
+p('Groq handles speech recognition in the multilingual launcher. Answers still come from the app’s limited content and rules; unrestricted AI chat is not enabled. A separate Start Demo.cmd runs local English speech. There is no silent provider switch. The current Groq setup allows 50 attempts before 4 November 00:00 UTC; Free-plan limits may stop it earlier.')
 h('How this could reach other phones', 2)
-p('For remote users, host the backend and frontend behind a public HTTPS address and provision speech processing. Phones would open that address in a browser. API keys stay on the server. AWS, Firebase or another host can be considered later; none is currently deployed for this project. Static hosting alone cannot run the present Python API and local speech worker.')
+p('Remote phones would open a public HTTPS address serving the frontend and Python API. Keys stay on the server. AWS, Firebase or another host can be considered later; none is deployed. Static hosting alone cannot run this Python API.')
 h('Privacy and location', 2)
-p('The application does not save recordings or questions as a permanent profile. Conversations are temporary. Remember language saves only the chosen language code. Area selection is optional; a device-location hint needs confirmation. Browsing area is separate from the delivery location used in the scheme check. External Maps and source pages have their own services and privacy behavior.')
+p('The app does not save recordings as a permanent profile; conversations are temporary. Groq receives consented demo audio and may retain inputs/outputs for reliability or abuse checks for up to 30 days, longer if legally required. Avoid personal details. Remember language saves only the chosen language code. Area selection is optional; a device-location hint needs confirmation. Browsing area is separate from the delivery location used in the scheme check. External Maps and source pages have their own services and privacy behavior.')
 
 doc.add_page_break()
 h('Questions and fallback actions')
-boldlead('Why English voice first', 'The working local speech route is English. Other enabled languages currently support typing. More voices need real language and device evaluation before being advertised.')
+boldlead('Which languages can we demonstrate', 'English, Hindi and Kannada have experimental Groq input; Hinglish is available through the dropdown. Local fallback is English only. Tamil is not enabled. Rehearse Hindi and Kannada with a speaker; native accuracy is not established.')
 boldlead('Is this a doctor or a diagnostic system', 'No. It provides navigation and a small set of public-information topics. It does not prescribe, diagnose or assess whether a particular person can safely wait.')
 boldlead('Why does Uttar Pradesh appear', 'It belongs to the currently supported JSY delivery-location branch. It is not an assumed location for every user. Other delivery locations show the current coverage gap.')
 boldlead('Why are the language buttons not census rankings', 'They are authored regional suggestions. The person keeps control of the language; the project has not measured local language rankings.')
-boldlead('Does silence automatically send the question', 'No. A quiet pause stops recording and starts transcription. The user still checks the words and presses Send. This avoids silently sending an incorrect transcript.')
+boldlead('Does silence automatically send the question', 'Yes, after consent. A pause of about 3.5 seconds stops capture, transcribes and submits once. Recognized words appear with the answer. Manual Stop has the same effect.')
 table(['If this happens', 'What the operator should do'], [
     ('Microphone permission denied','Choose typing. Check browser permissions after the presentation rather than spending time troubleshooting on stage.'),
     ('Pause does not stop capture','Press Stop. Explain that background noise or quiet speech can affect level detection.'),
-    ('Transcript has wrong words','Edit it before sending. Do not present recognition as perfectly accurate.'),
+    ('Transcript has wrong words','Check the question shown with the answer. Type a correction or record again; failed sends retain an editable retry.'),
     ('No audio playback','Read the visible reply. A matching installed voice and working speakers are needed.'),
     ('Maps or a source page cannot open','Return to the app. External sites need internet; the local demonstration can continue.'),
     ('Scheme is unavailable','Show the unavailable state honestly. Do not change the date or invent eligibility information.'),
 ], [1.8,4.97])
 h('Evidence the team can quote', 2)
-p('The current verification passed 571 backend tests and 190 frontend tests, plus contracts, types and build checks. A generated-audio browser test stopped automatically and waited for confirmation before sending. Earlier local voice timing used 20 repetitions of one synthetic clip: processing median 1.67 seconds and 95th percentile 3.74 seconds, excluding speaking, user review, transport and playback. These are engineering checks, not rural-user accuracy or clinical validation.')
+p('Automated backend/frontend checks cover consent, language routing, cancellation, retry and budgets. A generated-audio browser test stopped automatically and obtained one answer without Send. These tests do not establish Hindi or Kannada recognition accuracy. Earlier local voice timing used 20 repetitions of one synthetic clip: processing median 1.67 seconds and 95th percentile 3.74 seconds, excluding speaking, user review, transport and playback. These are engineering checks, not rural-user accuracy or clinical validation.')
 h('Final checks and next work', 2)
-p('Rehearse with the actual laptop microphone and speakers before presenting. The JSY evidence refresh deadline is 3 November 2026; the care-information packet deadline is 27 November. Future work includes Groq integration, verified content expansion, Tamil/Telugu, actual-phone testing and user evaluation. The full project is still in development.')
-p('Prepared from the repository demonstration script, release notes and measured checks on 1 November 2026. This handout describes the local build with the new quiet-pause feature; it does not claim clinical, native-language or government approval.')
+p('Rehearse with the actual laptop microphone and speakers before presenting. The JSY evidence refresh deadline is 3 November 2026; the care-information packet deadline is 27 November. Future work includes source-bound AI generation, verified content expansion, Tamil/Telugu, actual-phone testing and user evaluation. The full project is still in development.')
+p('Updated 2 November 2026 for Hindi quick access, automatic submission and explicitly selected Groq speech. This handout describes the laptop demo; it does not claim clinical, native-language or government approval.')
 
 doc.core_properties.title = 'SehatSaathi demonstration guide'
 doc.core_properties.subject = 'Team presentation for 2 November 2026'

@@ -1,5 +1,21 @@
 # Current project status
 
+## Current demo amendment — 2 November
+
+Latest checkpoint: **140 — Multilingual cloud speech demo** (97 of 140 complete). Full local verification passed: **585 backend tests, 197 frontend tests**, source/admission checks, contracts, types and production build. Phase 139 passed GitHub CI; the phase 140 remote run is checked after pushing.
+
+- Quick choices are Kannada, English and Hindi. Hinglish is available only through All languages.
+- Voice submits automatically after about 3.5 seconds of quiet or manual Stop. Recognized words appear with the answer; failed sends retain an editable retry. Clear/cancel suppress late results.
+- The explicit Groq launcher supports experimental English, Hindi, Kannada and Hinglish input. Local English remains a separate launcher. Tamil is not enabled. Real Hindi/Kannada accuracy is unmeasured; the user agreed to rehearse but has not supplied an outcome.
+- Actual generated-English browser runs passed in local and Groq modes, each with one upload and one automatic answer. Synthetic tests cover transport, the four locale paths, consent and failed-send retry.
+- The team Word guide now explains this flow, architecture, language limits and fallback actions. Use [startup instructions](LAPTOP_DEMO.md) and [the guide](demo/SehatSaathi_Team_Demo_Guide_2026-11-02.docx).
+- Groq transcribes; answers still use the bounded app content and rules. Unrestricted AI chat, Tamil, participant/phone studies and public deployment remain pending. Phase 080 is the next bounded-generation integration step.
+- Cloud speech has a persistent 50-attempt cap expiring 4 November at 00:00 UTC. No billing changed or participant recordings were uploaded. See [provider decision](evaluation/GROQ_DEMO_SPEECH.md). JSY refresh remains due 3 November; adult-care content refresh is due 27 November.
+
+## Earlier checkpoint summaries
+
+The current demo amendment above supersedes earlier manual-Send, English-only and cloud-disabled statements below.
+
 Updated 2 November 2026. Latest checkpoint: **139 — Direct voice questions and Hindi quick choices** (96 of 140 complete). English voice now submits automatically after the quiet pause; no Send click is needed. Hindi replaces Hinglish on the quick row; Hinglish remains in All languages. The synthetic browser run produced one upload and one automatic answer, stopping at 9,686 ms for the fixed clip including its leading silence and speech. Full verification: 576 backend tests, 192 frontend tests, contracts/types and production build. See [direct voice](evaluation/DIRECT_VOICE.md). Multilingual cloud speech and the refreshed team guide are next in phase 140.
 
 The [Groq model comparison](evaluation/GROQ_MODEL_SELECTION.md) ran six fixed public-topic requests. Both models passed structural checks, but several answers omitted limits or added unsupported details. GPT-OSS 120B is selected as the next bounded-adapter candidate; cloud answers are not enabled. Phase 080 remains the integration step.

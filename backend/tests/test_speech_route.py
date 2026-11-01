@@ -76,3 +76,12 @@ def test_session_cleared_during_provider_work_cannot_return_transcript(tmp_path,
     adapter.on_call=lambda:app.state.sessions.delete(headers['X-Session-Id'],headers['Authorization'][7:])
     assert client.post('/api/transcriptions',headers=headers,content=b'synthetic upload').status_code==401
     assert adapter.calls==1
+
+@pytest.mark.parametrize('language', ['en','hi','kn','hi-en'])
+def test_multilingual_demo_requires_language_specific_current_consent(tmp_path,monkeypatch,language):
+    _,client,headers,adapter,_=setup(tmp_path,monkeypatch)
+    capabilities=client.get('/api/capabilities').json()
+    assert language in capabilities['transcription_languages']
+    assert capabilities['transcription_disclosures'][language]
+    response=client.post('/api/transcriptions',headers={**headers,'X-Language':language},content=b'synthetic upload')
+    assert response.status_code==200 and adapter.calls==1
