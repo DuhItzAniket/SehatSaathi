@@ -1,6 +1,8 @@
 # Current project status
 
-Updated 1 November 2026. Latest checkpoint: **086 — local voice latency** (89 of 136 complete). The laptop demo is the immediate release scope. See [ROADMAP.md](ROADMAP.md), [release audit](evaluation/RELEASE_AUDIT.md) and Git history for synchronization. Full verification passed again on 1 November: 571 backend tests, 184 frontend tests, contracts/types, production build and credential-pattern/lock checks. The packaged HTTP smoke passed with four text languages. Phase 105 GitHub CI passed its clean install, build and container smoke; later checkpoints are checked after pushing.
+Updated 1 November 2026. Latest checkpoint: **087 — local budget restart rehearsal** (90 of 136 complete). The laptop demo is the immediate release scope. See [ROADMAP.md](ROADMAP.md), [release audit](evaluation/RELEASE_AUDIT.md) and Git history for synchronization. Full verification passed again on 1 November: 571 backend tests, 184 frontend tests, contracts/types, production build and credential-pattern/lock checks. The packaged HTTP smoke passed with four text languages. Phase 105 GitHub CI passed its clean install, build and container smoke; later checkpoints are checked after pushing.
+
+The [budget restart rehearsal](evaluation/BUDGET_RESTART.md) passed with eight real processes: a committed-before-exit reservation survived restart, duplicate retry did not spend again, and 20 competing attempts could not exceed the six-request/180-second caps. Fixed SQLite connection closure on Windows; 14 budget/provider/runtime tests passed. Cloud-host behavior remains pending.
 
 The [local voice measurement](evaluation/LOCAL_VOICE_LATENCY.md) retained all 20 synthetic runs: processing p50 1.6712 s, p95 3.7408 s, maximum 4.6043 s. These exclude recording, human review, HTTP and playback. Each call starts a new worker; machine-cache cold start and real-speaker accuracy are unmeasured.
 

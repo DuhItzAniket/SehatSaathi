@@ -1,5 +1,5 @@
 """Persistent aggregate reservations. No prompts, audio or session IDs are stored."""
-from contextlib import contextmanager
+from contextlib import closing, contextmanager
 from datetime import datetime, timezone
 import json
 import os
@@ -25,7 +25,7 @@ class BudgetLedger:
         # Explicit operator action only. Never replace an existing ledger.
         fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
         os.close(fd)
-        with sqlite3.connect(path) as db:
+        with closing(sqlite3.connect(path)) as db, db:
             db.executescript('CREATE TABLE control (version INTEGER, armed INTEGER, expires_at TEXT); CREATE TABLE limits (unit TEXT PRIMARY KEY, cap INTEGER, used INTEGER); CREATE TABLE reservations (id TEXT PRIMARY KEY, charges TEXT);')
             db.execute('INSERT INTO control VALUES (1,1,?)',(expires_at.astimezone(timezone.utc).isoformat(),))
             db.executemany('INSERT INTO limits VALUES (?, ?, 0)',caps.items())

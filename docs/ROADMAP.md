@@ -90,7 +90,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 084 | Evaluate adversarial prompts | User and document instructions cannot override routing or source scope | 083 | pending |
 | 085 | Test provider timeouts and quota limits | Local continuation works without silent provider switching | 084 | pending |
 | 086 | Measure voice latency | Record stage-wise p50/p95 and cold/warm behavior | 085 | complete |
-| 087 | Verify budget persistence on host | Restart, retry and concurrency cannot bypass global caps | 086 | pending |
+| 087 | Verify budget persistence on host | Restart, retry and concurrency cannot bypass global caps | 086 | complete |
 | 088 | Resolve approved embedding revision | Record real model revision, license and compatible dimensions | 087 | pending |
 | 089 | Build permitted hybrid index | Checksum each admitted artifact and record chunker/retriever versions | 088 | pending |
 | 090 | Compare retrieval baselines | Measure answerable/unanswerable recall and abstention by language | 089 | pending |

@@ -1,0 +1,24 @@
+{
+  "recorded_at_utc": "2026-11-01T07:32:41.098200+00:00",
+  "processes": 8,
+  "concurrent_attempts": 20,
+  "reservations_after_crash": 5,
+  "denied_concurrent_attempts": 15,
+  "committed_reservations": 6,
+  "aggregate_units": {
+    "groq_requests": {
+      "cap": 6,
+      "used": 6
+    },
+    "groq_audio_seconds": {
+      "cap": 180,
+      "used": 180
+    }
+  },
+  "restart_retry_deduplicated": true,
+  "restart_at_cap_denied": true,
+  "missing_ledger_denied": true,
+  "existing_ledger_rearm_denied": true,
+  "provider_calls": 0,
+  "scope": "Local Windows SQLite/process rehearsal; not cloud-host or power-loss evidence"
+}
