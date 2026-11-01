@@ -1327,5 +1327,23 @@
       139
     ],
     "status": "complete"
+  },
+  {
+    "id": 141,
+    "title": "Add cancellable local spoken replies",
+    "acceptance": "English, Hindi and Kannada replies can play locally with completion signals, cancellation and error handling; playback does not contact a cloud TTS provider",
+    "dependencies": [
+      140
+    ],
+    "status": "complete"
+  },
+  {
+    "id": 142,
+    "title": "Make voice conversations work across follow-up steps",
+    "acceptance": "Opted-in voice mode speaks responses then listens; follow-up choices and hospital places have context and confirmation; stop, silence, errors and page departure end the loop",
+    "dependencies": [
+      141
+    ],
+    "status": "pending"
   }
 ]

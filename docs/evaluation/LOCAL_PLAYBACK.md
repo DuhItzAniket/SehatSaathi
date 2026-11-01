@@ -1,0 +1,9 @@
+# Local spoken replies
+
+Phase 141 adds completion-aware playback. Installed same-language local browser voices are preferred. Otherwise a disposable browser worker runs the pinned espeak-ng 1.0.2 package and produces WAV in an in-memory filesystem. Audio and answer text do not go to a cloud TTS provider. No installer is used. English, Hindi and Kannada are supported by this local engine; Roman Hinglish uses its English voice and pronunciation is experimental.
+
+The engine is loaded only when needed, as a separate 18.5 MB WASM asset; this is acceptable for the laptop demo but needs download/performance evaluation before rural deployment. It is a basic synthesized voice, not a Gemini-quality neural voice. Real-speaker listening comprehension is unmeasured. Cancel aborts and terminates the worker, stops playback and invalidates late completions. Playback completion resolves only when sound has finished. Error and timeout resolve failure so a future microphone loop cannot assume the prompt was heard.
+
+The content security policy allows same-origin workers and WebAssembly compilation via wasm-unsafe-eval. It does not enable arbitrary JavaScript eval, third-party scripts or external media. The upstream Node-module externalization build notice is expected: the browser worker takes the web path. Actual packaged Edge playback of the Kannada hospital response reached speaking and completion without console errors. Synthetic unit checks cover completion, cancellation and engine failure.
+
+Sources: https://github.com/ianmarmour/espeak-ng.js and https://github.com/espeak-ng/espeak-ng. Package version and integrity are in the npm lock. The GPL-3.0-or-later license is copied beside this record; source/build instructions are available in the upstream repository. This private demo does not establish distribution-license compliance for a future public release; retain the notices and corresponding-source obligations when packaging one.

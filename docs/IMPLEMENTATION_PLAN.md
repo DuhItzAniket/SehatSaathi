@@ -220,3 +220,7 @@ The user requested assistant-like end-of-speech behavior and a team document for
 ## 2 November direct voice amendment
 
 The user replaces the previous mandatory transcript-review step with automatic submission after speaking. Phase 139 records explicit advance consent (`auto_send_consented`) separately from manual transcript review. The recognized question remains visible with the answer; failed sends retain editable words, with no automatic retries. Hindi takes the quick-button place; Hinglish stays in the dropdown even when selected. Phase 140 prepares explicitly selected Groq speech for English, Hindi and Kannada. This demo engineering scope does not complete native-speaker, clinical, participant or phone evaluations. Tamil remains a separate capability until implemented and checked.
+
+## 2 November spoken conversation amendment
+
+The user requested spoken replies, voice answers to follow-up questions and automatic listening between turns. Phase 141 adds cancellable local playback, preferring installed local voices with a same-origin eSpeak engine when needed. Phase 142 adds explicit continuous-mode consent, an audio/listening state machine, bounded silence and context-dependent local command handling. Retrieval is not used to guess answers to structured questions; unknown commands require clarification. Hospital places require spoken confirmation before leaving for Maps. Unrestricted clinical generation remains outside this navigation demo.

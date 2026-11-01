@@ -76,7 +76,7 @@ class RequestBoundary:
                     (b'referrer-policy', b'no-referrer'), (b'permissions-policy', b'camera=(), geolocation=(self), microphone=(self)'),
                 ]
                 if self.production:
-                    event['headers'] += [(b'content-security-policy',b"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"),(b'x-frame-options',b'DENY')]
+                    event['headers'] += [(b'content-security-policy',b"default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"),(b'x-frame-options',b'DENY')]
             await send(event)
         try:
             await self.app(scope, bounded_receive, safe_send)
