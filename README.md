@@ -12,6 +12,7 @@ A phone-first health-information and government-scheme companion for rural India
 - [Laptop demo: start, speak, rehearse and restart](docs/LAPTOP_DEMO.md)
 - [Five-minute presenter script](docs/DEMO_SCRIPT.md)
 - [Packaged preview](docs/PACKAGING.md)
+- [1 November laptop release notes](docs/RELEASE_NOTES_2026-11-01.md)
 - [Current status](docs/STATUS.md)
 - [Kannada text preview and verification](docs/evaluation/KANNADA_TEXT_PREVIEW.md)
 - [Optional language memory and privacy](docs/privacy/LANGUAGE_PREFERENCE.md)

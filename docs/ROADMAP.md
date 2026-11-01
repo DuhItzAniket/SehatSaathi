@@ -112,7 +112,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 106 | Review release coverage | Only individually admitted topics, schemes and languages are advertised | 105 | complete |
 | 107 | Run independent final evaluation | Frozen suites run once and failures stay visible in the report | 106 | pending |
 | 108 | Prepare college demonstration script | Demonstrate real successes, uncertainty and provider-unavailable behavior | 107 | complete |
-| 109 | Write release notes | Separate measured behavior, mocked tests, disabled capabilities and unresolved risks | 108 | pending |
+| 109 | Write release notes | Separate measured behavior, mocked tests, disabled capabilities and unresolved risks | 108 | complete |
 | 110 | Approve the pilot release | Human content, privacy, language and operations sign-offs exist | 109 | pending |
 | 111 | Document language extension kit | A new pack can be registered without changing core business rules | 110 | complete |
 | 112 | Choose the next language with users | Record the user-directed language order, separate region and language policies, implementation checkpoints and actual evidence gaps | 111 | complete |
