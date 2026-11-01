@@ -1,4 +1,4 @@
-# Laptop demonstration — 29 October 2026
+# Laptop demonstration — 1 November 2026
 
 Double-click **Start Demo.cmd** in the repository. Keep its terminal open. It checks the installed speech model and decoder, builds the frontend, starts one local server and opens **http://127.0.0.1:8787/** in your default browser. Prefer the installed Edge or Chrome for this rehearsal. The separate Vite development server is not required.
 
@@ -9,6 +9,8 @@ From PowerShell in the repository, the equivalent is:
 ```
 
 Press **Ctrl+C in that terminal** to stop the server. Run the same launcher again to restart. An occupied port produces a clear error; the launcher never kills an unrelated process. `--port 8788` selects another local port, `--no-browser` leaves navigation manual, and `--check` checks installed speech prerequisites without starting a server or recording. Setup instructions for another computer remain in [OPERATIONS.md](OPERATIONS.md) and [LOCAL_SPEECH.md](LOCAL_SPEECH.md); the launcher does not install or download missing packages/models.
+
+For the presentation itself, follow the [five-minute presenter script](DEMO_SCRIPT.md), including the fallback paths and exact scope.
 
 ## Rehearsal
 
