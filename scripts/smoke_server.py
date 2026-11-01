@@ -57,7 +57,16 @@ if expected=='potential_match':
 else:
     assert screen['document_checklist'] is None
     assert screen['application_guidance'] is None
-assert {item['id'] for item in capabilities['languages']} == {'en','hi-en','kn'}
+assert {item['id'] for item in capabilities['languages']} == {'en','hi-en','kn','hi'}
+assert 'hi' not in capabilities['transcription_languages']
+hindi=post('/api/turns',{
+    'request_id':str(uuid4()),'turn_id':str(uuid4()),'session_id':session['session_id'],
+    'response_language':'hi','text':'मेरे पास अस्पताल',
+},session['ownership_token'])
+assert hindi['response_language']=='hi' and hindi['speech_text'] is None
+assert any('\u0900'<=ch<='\u097f' for ch in hindi['display_text'])
+if 'demo_care_navigation' in capabilities['coverage']:
+    assert 'open_hospital_search' in hindi['next_actions']
 assert 'kn' not in capabilities['transcription_languages']
 kannada=post('/api/turns',{
     'request_id':str(uuid4()),'turn_id':str(uuid4()),'session_id':session['session_id'],

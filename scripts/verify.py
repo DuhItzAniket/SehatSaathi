@@ -25,6 +25,7 @@ steps=[
  [npm,'--prefix','frontend','run','typecheck'],
  [npm,'--prefix','frontend','run','test'],
  [npm,'--prefix','frontend','run','build'],
+ [sys.executable,'scripts/audit_release.py'],
 ]
 for command in steps:
     result=subprocess.run(command,cwd=ROOT)

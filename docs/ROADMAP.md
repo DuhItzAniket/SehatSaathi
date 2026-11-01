@@ -108,7 +108,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 102 | Check hosted microphone and audio | Actual HTTPS recording and playback work on declared phones | 101 | pending |
 | 103 | Verify host restart and cold start | Local fallbacks and budgets remain correct after restart | 102 | pending |
 | 104 | Exercise rollback | Restore a compatible prior code and knowledge version | 103 | pending |
-| 105 | Audit shipped dependencies and secrets | Reproducible locks and a clean client/source secret scan are recorded | 104 | pending |
+| 105 | Audit shipped dependencies and secrets | Reproducible locks and a clean client/source secret scan are recorded | 104 | complete |
 | 106 | Review release coverage | Only individually admitted topics, schemes and languages are advertised | 105 | pending |
 | 107 | Run independent final evaluation | Frozen suites run once and failures stay visible in the report | 106 | pending |
 | 108 | Prepare college demonstration script | Demonstrate real successes, uncertainty and provider-unavailable behavior | 107 | pending |

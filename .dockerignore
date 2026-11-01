@@ -8,6 +8,11 @@
 !backend/app/**
 !backend/__init__.py
 !data/
+data/**
+!data/locale-drafts/
+!data/locale-drafts/**
+!data/locale-reviews/
+!data/locale-reviews/**
 !data/locales/
 !data/locales/**
 !data/regions/
@@ -17,6 +22,13 @@
 !data/official-links.json
 !data/demo-care/
 !data/demo-care/**
+!data/rules/
+!data/rules/**
+!data/schemes/
+!data/schemes/**
+data/raw/**
+data/recordings/**
+data/models/**
 **/node_modules/**
 **/__pycache__/**
 **/.env*

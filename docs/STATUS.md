@@ -1,6 +1,6 @@
 # Current project status
 
-Updated 29 October 2026. Latest checkpoint: **095 — shared-device privacy**, completed after network recovery and Hindi integration (86 of 136 complete). See [ROADMAP.md](ROADMAP.md) and Git history for synchronization. The [laptop voice repair](repairs/2026-10-28-voice-demo.md) and [care responses](repairs/2026-10-29-care-responses.md) remain included.
+Updated 1 November 2026. Latest checkpoint: **105 — dependency and secret audit** (87 of 136 complete). The laptop demo is the immediate release scope. See [ROADMAP.md](ROADMAP.md), [release audit](evaluation/RELEASE_AUDIT.md) and Git history for synchronization. Full verification passed again on 1 November: 571 backend tests, 184 frontend tests, contracts/types, production build and credential-pattern/lock checks. The packaged HTTP smoke passed with four text languages. Clean-install/container CI follows the checkpoint push.
 
 The [shared-device rehearsal](evaluation/SHARED_DEVICE_REHEARSAL.md) passed: acknowledged server clear, rejected old-session requests, empty conversation on reload/Back and browser idle expiry under an accelerated clock. Only the explicitly remembered locale persisted. No actual-phone, participant or forensic-storage claim follows from these tests.
 

@@ -1,4 +1,4 @@
-import { act,cleanup,render,screen } from '@testing-library/react'
+import { act,cleanup,render,screen,waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach,expect,it,vi } from 'vitest'
 import { SchemeCheck } from './SchemeCheck'
@@ -30,7 +30,8 @@ const setup=()=>{const user=userEvent.setup();render(<SchemeCheck language="en" 
 
 it('asks one relevant question at a time and keeps source limits with the result',async()=>{
  const {requests}=network();const user=setup()
- expect(await screen.findByRole('heading',{name:'In which state is the delivery care?'})).toHaveFocus()
+ const firstQuestion=await screen.findByRole('heading',{name:'In which state is the delivery care?'})
+ await waitFor(()=>expect(firstQuestion).toHaveFocus())
  expect(screen.queryByRole('button',{name:'Yes'})).toBeNull()
  await user.click(screen.getByRole('button',{name:'Uttar Pradesh'}))
  await screen.findByRole('heading',{name:'Is this about a pregnant woman’s delivery?'})

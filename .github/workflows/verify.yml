@@ -44,6 +44,7 @@ jobs:
         run: |
           docker run --detach --name sehatsaathi-ci --read-only --tmpfs /tmp:rw,noexec,nosuid,size=32m --memory 512m --cpus 2 --pids-limit 128 --cap-drop ALL --security-opt no-new-privileges --publish 127.0.0.1:8787:8000 sehatsaathi:ci
           python scripts/smoke_server.py
+          docker exec sehatsaathi-ci python -c "from pathlib import Path; assert all(not Path('/app/data', name).exists() for name in ('raw', 'recordings', 'models')); assert Path('/app/data/locales/admissions/hi.json').is_file()"
       - name: Remove the test container
         if: always()
         run: docker rm --force sehatsaathi-ci || true
