@@ -36,10 +36,10 @@ export class ConversationApi {
     this.session = session
     return session
   }
-  async send(text:string, language:Language, turnId:string, signal:AbortSignal, inputMode:'text'|'voice'='text'):Promise<Answer> {
+  async send(text:string, language:Language, turnId:string, signal:AbortSignal, inputMode:'text'|'voice'='text', autoSendConsented=false):Promise<Answer> {
     const session = await this.ensureSession(language, signal)
     const answer = await json<unknown>('/api/turns', {method:'POST', headers:{'Content-Type':'application/json',Authorization:`Bearer ${session.ownership_token}`}, signal,
-      body:JSON.stringify({request_id:crypto.randomUUID(),turn_id:turnId,session_id:session.session_id,text,response_language:language,input_mode:inputMode,transcript_confirmed:true})})
+      body:JSON.stringify({request_id:crypto.randomUUID(),turn_id:turnId,session_id:session.session_id,text,response_language:language,input_mode:inputMode,transcript_confirmed:!autoSendConsented,auto_send_consented:autoSendConsented})})
     if (!isAnswer(answer) || answer.turn_id !== turnId || answer.session_id !== session.session_id || answer.response_language !== language || typeof answer.display_text !== 'string' || !Array.isArray(answer.evidence_items)) throw new ApiError('invalid_response')
     return answer
   }

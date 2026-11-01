@@ -1,4 +1,4 @@
-# 138-phase implementation roadmap
+# 140-phase implementation roadmap
 
 Every completed phase has an evidence record in `docs/phases/`. Dependencies are the default sequence; document any independent work performed around an external gate. Git history and the remote commit are the synchronization authority.
 
@@ -142,3 +142,5 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 136 | Evaluate speech for additional languages | Actual language and device evidence supports each advertised ASR/TTS mode; unmeasured modes remain disabled | 135, 116 | pending |
 | 137 | Stop voice capture after a quiet pause | After sustained audio activity, 3.5 seconds of quiet stops capture; initial silence, cancellation, manual stop and explicit transcript confirmation remain correct | 086, 109 | complete |
 | 138 | Prepare the team presentation handout | A rendered and checked Word document explains the current demo, roles, exact steps, architecture and fallback answers for 2 November | 108, 137 | complete |
+| 139 | Send spoken questions automatically and promote Hindi | Hindi replaces Hinglish in quick choices; Hinglish stays in the menu; consented speech submits once after the quiet pause with cancellation and editable failure recovery | 130, 137 | complete |
+| 140 | Prepare multilingual cloud speech for the laptop demo | Explicit Groq mode supports English, Hindi and Kannada with localized disclosure, bounded requests, provider tests and an updated team handout; unmeasured accuracy and any deferred language remain explicit | 079, 139 | pending |

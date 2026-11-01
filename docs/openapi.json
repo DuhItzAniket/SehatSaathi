@@ -995,6 +995,11 @@
       "TurnRequest": {
         "additionalProperties": false,
         "properties": {
+          "auto_send_consented": {
+            "default": false,
+            "title": "Auto Send Consented",
+            "type": "boolean"
+          },
           "input_mode": {
             "default": "text",
             "enum": [

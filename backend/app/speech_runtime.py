@@ -11,8 +11,8 @@ from backend.app.transcriber import GroqTranscriber
 
 CHARGES = {'groq_requests':1,'groq_audio_seconds':30}
 DISCLOSURES = {
-    'en':'Your recording will be sent to Groq to turn speech into text. Groq may retain audio and text for reliability or abuse checks for up to 30 days. You can edit the text before sending your question. Avoid names, identity numbers and private details in this preview.',
-    'hi-en':'Aapki recording ko text banane ke liye Groq ko bheja jaayega. Reliability ya abuse ki jaanch ke liye Groq audio aur text ko 30 din tak rakh sakta hai. Sawal bhejne se pehle aap text sudhaar sakte hain. Is preview mein naam, ID number aur private details na bolein.',
+    'en':'Your recording will be sent to Groq to turn speech into text. Groq may retain audio and text for reliability or abuse checks for up to 30 days. Your recognized question is sent automatically after you finish speaking. Avoid names, identity numbers and private details in this preview.',
+    'hi-en':'Aapki recording ko text banane ke liye Groq ko bheja jaayega. Reliability ya abuse ki jaanch ke liye Groq audio aur text ko 30 din tak rakh sakta hai. Bolne ke baad pehchana gaya sawal apne aap bheja jaayega. Is preview mein naam, ID number aur private details na bolein.',
 }
 
 
@@ -86,7 +86,7 @@ class LocalSpeechRuntime(SpeechRuntime):
     provider = 'Local Whisper'
     languages = ('en',)
     disclosures = {
-        'en': 'Your recording will be sent to the computer running SehatSaathi, where speech is turned into text. It is not sent to a cloud speech service. The app does not save the audio. The text stays in this temporary conversation until it is cleared or expires. English speech is experimental and may get words wrong. Check and edit the text before sending. Avoid names, identity numbers and private details in this preview.'
+        'en': 'Your recording will be sent to the computer running SehatSaathi, where speech is turned into text. It is not sent to a cloud speech service. The app does not save the audio. The text stays in this temporary conversation until it is cleared or expires. English speech is experimental and may get words wrong. Your recognized question is sent automatically after you finish speaking. Check the question shown with the answer. Avoid names, identity numbers and private details in this preview.'
     }
 
     def __init__(self, adapter, *, ready=False):
@@ -98,7 +98,7 @@ class LocalSpeechRuntime(SpeechRuntime):
         return bool(self.ready and self.adapter and decoder_available())
 
     def disclosure_version(self):
-        return 'local-whisper-en-v1'
+        return 'local-whisper-en-auto-v2'
 
     def authorize(self, *, consent, disclosure_version, language):
         if not self.available() or not consent or disclosure_version != self.disclosure_version() or language not in self.languages:

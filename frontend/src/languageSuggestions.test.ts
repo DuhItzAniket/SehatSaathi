@@ -5,7 +5,7 @@ import type { CandidateLanguage } from './languageSuggestions'
 
 describe('regional suggestions (future enabled sets are synthetic configurations)', () => {
   it('suggests only admitted languages without enabling planned Tamil or Telugu', () => {
-    expect(languageSuggestions({ selected: 'en', regionId: 'IN-KA-BENGALURU' })).toEqual(['hi-en', 'en', 'kn', 'hi'])
+    expect(languageSuggestions({ selected: 'en', regionId: 'IN-KA-BENGALURU' })).toEqual(['en', 'kn', 'hi'])
     expect(Object.keys(packs)).toEqual(['en', 'hi-en', 'kn', 'hi'])
   })
 
@@ -22,7 +22,7 @@ describe('regional suggestions (future enabled sets are synthetic configurations
   })
 
   it.each([undefined, null, 'IN-UP', 'unknown', '__proto__'])('uses enabled choices for unauthored region %s', regionId => {
-    expect(languageSuggestions({ selected: 'hi-en', regionId })).toEqual(['hi', 'hi-en', 'en', 'kn'])
+    expect(languageSuggestions({ selected: 'hi-en', regionId })).toEqual(['kn', 'en', 'hi'])
   })
 
   it('filters unavailable candidates before arranging the remaining buttons', () => {
@@ -32,7 +32,7 @@ describe('regional suggestions (future enabled sets are synthetic configurations
   })
 
   it('deduplicates configured choices and rejects empty or stale capability state', () => {
-    expect(languageSuggestions({ selected: 'en', enabled: ['en', 'en', 'hi-en'] })).toEqual(['en', 'hi-en'])
+    expect(languageSuggestions({ selected: 'en', enabled: ['en', 'en', 'hi-en'] })).toEqual(['en'])
     expect(() => languageSuggestions({ selected: 'en', enabled: [] })).toThrow('no_enabled_languages')
     expect(() => languageSuggestions({ selected: 'ta' })).toThrow('selected_language_not_enabled')
   })
@@ -44,9 +44,10 @@ describe('regional suggestions (future enabled sets are synthetic configurations
       for (const selected of enabled) {
         for (const regionId of [undefined, ...regionProfiles.map(profile => profile.id)]) {
           const result = languageSuggestions({ selected, regionId, enabled })
-          expect(result).toHaveLength(Math.min(5, count))
+          expect(result).toHaveLength(Math.min(5, enabled.filter(id=>id!=='hi-en').length))
           expect(new Set(result).size).toBe(result.length)
-          expect(result).toContain(selected)
+          if(selected!=='hi-en') expect(result).toContain(selected)
+          expect(result).not.toContain('hi-en')
           expect(result.every(id => enabled.includes(id))).toBe(true)
         }
       }

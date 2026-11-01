@@ -1307,5 +1307,25 @@
       137
     ],
     "status": "complete"
+  },
+  {
+    "id": 139,
+    "title": "Send spoken questions automatically and promote Hindi",
+    "acceptance": "Hindi replaces Hinglish in quick choices; Hinglish stays in the menu; consented speech submits once after the quiet pause with cancellation and editable failure recovery",
+    "dependencies": [
+      130,
+      137
+    ],
+    "status": "complete"
+  },
+  {
+    "id": 140,
+    "title": "Prepare multilingual cloud speech for the laptop demo",
+    "acceptance": "Explicit Groq mode supports English, Hindi and Kannada with localized disclosure, bounded requests, provider tests and an updated team handout; unmeasured accuracy and any deferred language remain explicit",
+    "dependencies": [
+      79,
+      139
+    ],
+    "status": "pending"
   }
 ]

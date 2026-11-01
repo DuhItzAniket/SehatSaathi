@@ -46,3 +46,24 @@ it('aborts upload and ignores a transcript arriving after reset',async()=>{
  expect(result.current.state.status).toBe('idle')
  expect(result.current.state.transcript).toBe('')
 })
+
+it('auto submits once and retains editable text after a failed send',async()=>{
+ const {result}=renderHook(()=>useRecorder())
+ const submit=vi.fn(async()=>false)
+ const transcribe=vi.fn(async()=>({text:'Synthetic question'} as any))
+ act(()=>result.current.start(transcribe,submit))
+ await act(async()=>{fake.callbacks!.onComplete(new Blob(['s']));fake.callbacks!.onComplete(new Blob(['s']))})
+ expect(submit).toHaveBeenCalledExactlyOnceWith('Synthetic question')
+ expect(transcribe).toHaveBeenCalledTimes(1)
+ expect(result.current.state.status).toBe('review')
+})
+it('does not auto submit a late transcript after cancellation',async()=>{
+ let finish!:(value:any)=>void
+ const {result}=renderHook(()=>useRecorder());const submit=vi.fn(async()=>true)
+ act(()=>result.current.start(()=>new Promise(r=>{finish=r}),submit))
+ act(()=>fake.callbacks!.onComplete(new Blob(['s'])))
+ act(()=>result.current.reset())
+ await act(async()=>finish({text:'Late question'}))
+ expect(submit).not.toHaveBeenCalled()
+ expect(result.current.state.status).toBe('idle')
+})

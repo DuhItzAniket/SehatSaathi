@@ -85,7 +85,7 @@ def main() -> int:
             print('Demo startup timed out. No background server will be left running.', flush=True)
             return 1
         print(f'\nDemo ready: {address}\nChoose English, tap the sphere, agree, then allow the microphone.\n'
-              'Speak, pause for about 3.5 seconds or tap Stop, check the words, then Send.\n'
+              'Speak, then pause for about 3.5 seconds or tap Stop. Your question is sent automatically.\n'
               'Keep this terminal open. Press Ctrl+C to stop the demo.\n'
               'Local speech is experimental; this preview does not diagnose or prescribe.\n', flush=True)
         if not args.no_browser:

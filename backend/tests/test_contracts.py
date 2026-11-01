@@ -26,3 +26,7 @@ def test_keeps_raw_input():
     payload = request()
     payload['text'] = '  mujhe 3.5 din se fever hai  '
     assert TurnRequest.model_validate(payload).text == payload['text']
+
+def test_auto_send_consent_is_distinct_from_reviewing_words():
+    turn = TurnRequest.model_validate(request(input_mode='voice', transcript_confirmed=False, auto_send_consented=True))
+    assert turn.transcript_confirmed is False and turn.auto_send_consented is True

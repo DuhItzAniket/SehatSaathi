@@ -29,6 +29,7 @@ class TurnRequest(StrictModel):
     input_mode: Literal['text', 'voice'] = 'text'
     response_language: Language = 'en'
     transcript_confirmed: bool = True
+    auto_send_consented: bool = False
 
     @field_validator('request_id', 'turn_id')
     @classmethod
@@ -45,7 +46,7 @@ class TurnRequest(StrictModel):
 
     @model_validator(mode='after')
     def confirmed_voice(self):
-        if self.input_mode == 'voice' and not self.transcript_confirmed:
+        if self.input_mode == 'voice' and not (self.transcript_confirmed or self.auto_send_consented):
             raise ValueError('transcript_confirmation_required')
         return self
 

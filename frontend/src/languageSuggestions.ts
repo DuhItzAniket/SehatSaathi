@@ -74,8 +74,8 @@ export function languageSuggestions(options: {
   if (!enabled.includes(options.selected)) throw new Error('selected_language_not_enabled')
   const region = regionProfiles.find(profile => profile.id === options.regionId)
   const priorities: readonly CandidateLanguage[] = region?.priority ?? []
-  const ranked = [...new Set([...priorities, ...enabled])].filter(id => enabled.includes(id)).slice(0, 5)
-  if (!ranked.includes(options.selected)) ranked[ranked.length - 1] = options.selected
+  const ranked = [...new Set([...priorities, ...enabled])].filter(id => enabled.includes(id) && id !== 'hi-en').slice(0, 5)
+  if (options.selected !== 'hi-en' && !ranked.includes(options.selected)) ranked[ranked.length - 1] = options.selected
   const displayOrder = [[], [0], [0, 1], [1, 0, 2], [3, 1, 0, 2], [3, 1, 0, 2, 4]][ranked.length]
   return displayOrder.map(index => ranked[index])
 }

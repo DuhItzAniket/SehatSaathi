@@ -498,6 +498,11 @@ export interface components {
         /** TurnRequest */
         TurnRequest: {
             /**
+             * Auto Send Consented
+             * @default false
+             */
+            auto_send_consented: boolean;
+            /**
              * Input Mode
              * @default text
              * @enum {string}

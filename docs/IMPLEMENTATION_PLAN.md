@@ -216,3 +216,7 @@ Phase 129 prepares the complete [Hindi interface/help draft](evaluation/HINDI_DR
 ## 1 November voice and presentation amendment
 
 The user requested assistant-like end-of-speech behavior and a team document for 2 November. Append checkpoints 137 and 138 without renumbering earlier work. The local voice path uses 3.5 seconds of quiet after sustained audio activity to stop capture and start transcription. This is audio-level detection, not semantic sentence understanding. Confirmation remains explicit; practice mode remains manual. The team handout must describe the actual release, not planned cloud or language capabilities.
+
+## 2 November direct voice amendment
+
+The user replaces the previous mandatory transcript-review step with automatic submission after speaking. Phase 139 records explicit advance consent (`auto_send_consented`) separately from manual transcript review. The recognized question remains visible with the answer; failed sends retain editable words, with no automatic retries. Hindi takes the quick-button place; Hinglish stays in the dropdown even when selected. Phase 140 prepares explicitly selected Groq speech for English, Hindi and Kannada. This demo engineering scope does not complete native-speaker, clinical, participant or phone evaluations. Tamil remains a separate capability until implemented and checked.

@@ -11,15 +11,11 @@ async page => {
   const started=Date.now()
   try {
     await page.getByRole('button',{name:'I agree — start recording',exact:true}).click()
-    const review=page.getByRole('textbox',{name:'Check your words',exact:true})
-    await review.waitFor({timeout:25000})
-    if(uploads!==1 || turns!==0) throw new Error('Auto-stop must upload once and never send the question')
-    if(!(await review.inputValue()).toLowerCase().includes('how does this app work')) throw new Error('Unexpected synthetic transcript')
+    await page.getByRole('article').waitFor({timeout:30000})
+    if(uploads!==1 || turns!==1) throw new Error('Auto-stop must upload and submit exactly once')
+    if(!(await page.getByRole('article').innerText()).toLowerCase().includes('how does this app work')) throw new Error('Unexpected synthetic question')
     const autoStopMs=uploadAt-started
     if(autoStopMs<5000 || autoStopMs>20000) throw new Error('Unexpected stop time for the generated clip')
-    await page.getByRole('button',{name:'Send and get answer',exact:true}).click()
-    await page.getByRole('article').waitFor()
-    if(turns!==1) throw new Error('Manual confirmation did not send exactly once')
-    return {synthetic:true,autoStopMs,uploads,turnsAfterConfirmation:turns,manualStopClicked:false}
+    return {synthetic:true,autoStopMs,uploads,automaticTurns:turns,manualStopClicked:false}
   } finally {page.off('request',listener)}
 }
