@@ -10,6 +10,7 @@ A phone-first health-information and government-scheme companion for rural India
 - [Phase evidence](docs/phases/)
 - [Setup and operator runbook](docs/OPERATIONS.md)
 - [Laptop demo: start, speak, rehearse and restart](docs/LAPTOP_DEMO.md)
+- [Team Word guide for 2 November](docs/demo/SehatSaathi_Team_Demo_Guide_2026-11-02.docx)
 - [Five-minute presenter script](docs/DEMO_SCRIPT.md)
 - [Packaged preview](docs/PACKAGING.md)
 - [1 November laptop release notes](docs/RELEASE_NOTES_2026-11-01.md)

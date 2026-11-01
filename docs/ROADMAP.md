@@ -141,4 +141,4 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 135 | Integrate additional text languages by capability | Each activated locale has reviewed supported flows and per-language regression; inactive capabilities remain excluded | 130, 131, 132, 133, 134, 117 | pending |
 | 136 | Evaluate speech for additional languages | Actual language and device evidence supports each advertised ASR/TTS mode; unmeasured modes remain disabled | 135, 116 | pending |
 | 137 | Stop voice capture after a quiet pause | After sustained audio activity, 3.5 seconds of quiet stops capture; initial silence, cancellation, manual stop and explicit transcript confirmation remain correct | 086, 109 | complete |
-| 138 | Prepare the team presentation handout | A rendered and checked Word document explains the current demo, roles, exact steps, architecture and fallback answers for 2 November | 108, 137 | pending |
+| 138 | Prepare the team presentation handout | A rendered and checked Word document explains the current demo, roles, exact steps, architecture and fallback answers for 2 November | 108, 137 | complete |
