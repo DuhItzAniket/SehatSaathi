@@ -33,7 +33,7 @@ export function useRecorder() {
       },
       onError:error=>dispatch({type:'FAIL',epoch:current,error}),
       onMeter:(v,s)=>{if(epoch.current===current){setLevel(v);setSeconds(s)}},
-    })
+    },30,4194304,Boolean(transcribe))
     void recorder.current.start()
   }
   useEffect(()=>{

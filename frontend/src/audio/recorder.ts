@@ -1,3 +1,4 @@
+import { PauseDetector } from './pauseDetector'
 export type RecordingCallbacks={onStarted:()=>void;onComplete:(blob:Blob)=>void;onError:(key:string)=>void;onMeter:(level:number,seconds:number)=>void}
 export class BoundedRecorder {
   private generation=0
@@ -7,7 +8,7 @@ export class BoundedRecorder {
   private timeout:ReturnType<typeof setTimeout>|null=null
   private interval:ReturnType<typeof setInterval>|null=null
   private frame=0
-  constructor(private callbacks:RecordingCallbacks,private maxSeconds=30,private maxBytes=4194304){}
+  constructor(private callbacks:RecordingCallbacks,private maxSeconds=30,private maxBytes=4194304,private stopAfterPause=false){}
   async start() {
     this.cancel()
     const generation=this.generation
@@ -43,14 +44,20 @@ export class BoundedRecorder {
       this.interval=setInterval(()=>this.callbacks.onMeter(0,(performance.now()-started)/1000),250)
       try {
         this.context=new AudioContext()
-        const analyser=this.context.createAnalyser();analyser.fftSize=256
+        const analyser=this.context.createAnalyser();analyser.fftSize=2048
+        // Some browsers suspend the context until explicitly resumed after permission.
+        void this.context.resume().catch(()=>{})
         this.context.createMediaStreamSource(stream).connect(analyser)
         const samples=new Uint8Array(analyser.fftSize)
+        const pause=new PauseDetector()
         const meter=()=>{
           if(!active()||recorder.state!=='recording') return
           analyser.getByteTimeDomainData(samples)
           let energy=0;for(const value of samples) energy+=((value-128)/128)**2
-          this.callbacks.onMeter(Math.min(1,Math.sqrt(energy/samples.length)*5),(performance.now()-started)/1000)
+          const rms=Math.sqrt(energy/samples.length)
+          const now=performance.now()
+          this.callbacks.onMeter(Math.min(1,rms*5),(now-started)/1000)
+          if(this.stopAfterPause&&this.context?.state==='running'&&pause.update(rms,now)) {this.stop();return}
           this.frame=requestAnimationFrame(meter)
         }
         meter()

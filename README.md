@@ -5,7 +5,7 @@ A phone-first health-information and government-scheme companion for rural India
 **In development.** The local demo adds hospital-search navigation and two source-linked adult-information topics (fever/cough), with an explicitly labelled AI review. It does not provide diagnosis, prescriptions, validated triage, official eligibility decisions or live cloud AI. See the [care-response scope and sources](docs/evaluation/DEMO_CARE_REVIEW.md).
 
 - [Revised implementation plan](docs/IMPLEMENTATION_PLAN.md)
-- [136-phase roadmap](docs/ROADMAP.md)
+- [138-phase roadmap](docs/ROADMAP.md)
 - [Source review](docs/SOURCE_REVIEW.md)
 - [Phase evidence](docs/phases/)
 - [Setup and operator runbook](docs/OPERATIONS.md)

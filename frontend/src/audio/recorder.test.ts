@@ -40,3 +40,34 @@ it('rejects oversized recording data before completion',async()=>{
   await recorder.start();recorder.stop()
   expect(callbacks.onError).toHaveBeenCalledWith('voiceError');expect(callbacks.onComplete).not.toHaveBeenCalled()
 })
+
+function meterFixture() {
+  let now=0, loud=true, frame:FrameRequestCallback|undefined
+  const close=vi.fn(async()=>{})
+  vi.spyOn(performance,'now').mockImplementation(()=>now)
+  vi.stubGlobal('requestAnimationFrame',vi.fn((callback:FrameRequestCallback)=>{frame=callback;return 1}))
+  vi.stubGlobal('cancelAnimationFrame',vi.fn(()=>{frame=undefined}))
+  vi.stubGlobal('AudioContext',class {
+    state='running';close=close;resume=vi.fn(async()=>{})
+    createAnalyser(){return {fftSize:2048,getByteTimeDomainData:(data:Uint8Array)=>data.fill(loud?144:128)}}
+    createMediaStreamSource(){return {connect:vi.fn()}}
+  })
+  return {close, step:(time:number,sound:boolean)=>{now=time;loud=sound;frame?.(now)}}
+}
+it('finishes a metered recording once after a pause and releases the microphone',async()=>{
+  const {callbacks,stop}=fixture();const meter=meterFixture()
+  const recorder=new BoundedRecorder(callbacks,30,4194304,true)
+  await recorder.start();meter.step(250,true);meter.step(3749,false)
+  expect(callbacks.onComplete).not.toHaveBeenCalled()
+  meter.step(3750,false);meter.step(8000,false)
+  expect(callbacks.onComplete).toHaveBeenCalledOnce()
+  expect(stop).toHaveBeenCalled();expect(meter.close).toHaveBeenCalledOnce()
+})
+it('keeps practice manual and discards a cancelled metered recording',async()=>{
+  const {callbacks}=fixture();const meter=meterFixture()
+  const recorder=new BoundedRecorder(callbacks)
+  await recorder.start();meter.step(300,true);meter.step(4000,false)
+  expect(callbacks.onComplete).not.toHaveBeenCalled()
+  recorder.cancel();meter.step(8000,false)
+  expect(callbacks.onComplete).not.toHaveBeenCalled()
+})

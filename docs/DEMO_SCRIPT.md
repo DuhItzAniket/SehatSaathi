@@ -13,7 +13,7 @@ If a demo is already running on 8787, use that tab; do not open a second launche
 | Time | Say | Do / expected result |
 | --- | --- | --- |
 | 0:00-0:30 | People should not need to understand a complicated menu or medical vocabulary to ask for help. SehatSaathi starts with speaking or typing. | Show the sphere, typing field, native language names and Indian-inspired artwork. |
-| 0:30-1:30 | The words are editable before the question is sent. | In English, tap Speak, agree, allow the microphone, say **Hospitals near me**, and stop. Check or edit the transcript. Press **Send and get answer**. Show the hospital-search response and optional place field. |
+| 0:30-1:30 | The words are editable before the question is sent. | In English, tap Speak, agree, allow the microphone, say **Hospitals near me**, then stay quiet for about 3.5 seconds, or tap Stop. Check or edit the transcript. Press **Send and get answer**. Show the hospital-search response and optional place field. |
 | 1:30-2:00 | This opens a search; the app has not verified beds or selected a hospital for this person. | Show **Open hospital search**. If internet is available, open it. Return to the app; choose **Listen**, then **Stop audio**. |
 | 2:00-2:45 | General information is separate from diagnosing a person's symptoms. | Type **I have fever**, Send, then select **Fever: general adult information**. Expand Sources and show the source and limitations. |
 | 2:45-3:30 | Schemes depend on the relevant place and explicit answers. | Choose **Find childbirth support**. Select Uttar Pradesh, start the check and use fictional answers: childbirth/pregnancy, then a government PHC. Show potential match and partial documents. Choose another delivery place to demonstrate the coverage gap. |

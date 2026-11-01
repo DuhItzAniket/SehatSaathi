@@ -21,6 +21,7 @@ import { LanguageMemory } from './components/LanguageMemory'
 import { useDeviceRegion } from './location/useDeviceRegion'
 import { CareActions } from './components/CareActions'
 import { careCopy } from './careCopy'
+import { pauseHints } from './audio/voiceCopy'
 
 export default function App() {
   const languageMemory = useLanguagePreference()
@@ -117,6 +118,7 @@ export default function App() {
     <dialog ref={dialog} onCancel={() => setPanel(null)} onClose={() => setPanel(null)} aria-labelledby="dialog-title">
       <div className="dialog-header"><h2 id="dialog-title">{panel==='voice'?t.voiceTitle:panel==='coverage'?t.coverage:panel==='emergency'?t.emergencyTitle:t.privacy}</h2><button className="icon-button" onClick={() => setPanel(null)} aria-label={t.close}><X size={22}/></button></div>
       <p>{panel==='voice'?(voiceReady?t.voiceConnected:voice.capabilities?.transcription_enabled&&!voice.capabilities.transcription_languages.includes(language)?t.voiceLanguageUnavailable:t.voiceUnavailable):panel==='coverage'?(careReady?care.preview:t.coverageBody):panel==='emergency'?t.emergencyBody:t.privacyBody}</p>
+      {panel==='voice'&&voiceReady&&pauseHints[language]&&<p>{pauseHints[language]}</p>}
       {panel==='emergency'&&<EmergencyHelp t={t}/>}
       {panel==='privacy'&&<><p>{t.privacyLanguage}</p><p>{t.privacyExpiry}</p><p>{t.privacySpeech}</p></>}
       {panel==='voice'&&<><p className="disclosure">{voiceReady?voice.capabilities?.transcription_disclosures[language]:t.micDisclosure}</p><button className="primary-button practice-button" onClick={()=>{playback.current?.pause();speech.stop();setPanel(null);setRecordingMode(voiceReady?voice.capabilities!.transcription_mode:null);audio.start(voiceReady?(blob,signal)=>chat.transcribe(blob,voice.capabilities!.disclosure_version!,signal):undefined)}}>{voiceReady?t.agreeRecord:t.practice}</button></>}

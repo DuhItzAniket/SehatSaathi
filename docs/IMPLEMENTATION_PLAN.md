@@ -212,3 +212,7 @@ Phase 128 implements a separate [discovery step](SCHEME_DISCOVERY.md) before per
 ## Hindi draft boundary, 19 October 2026
 
 Phase 129 prepares the complete [Hindi interface/help draft](evaluation/HINDI_DRAFT.md) under `data/locale-drafts`, with exact English/draft bindings and explicit AI authorship. Hindi uses `hi` with Devanagari; Roman Hinglish keeps its existing identity. The draft includes current location, language-memory and scheme-discovery labels while preserving their scopes and literal values. It enables no runtime locale, input alias, content translation or speech capability. Phase 130 brings together the meaning review, source-bound supported flows, deliberate admission and browser checks. Future languages follow the same draft-to-reviewed-capability sequence without changing canonical scheme rules.
+
+## 1 November voice and presentation amendment
+
+The user requested assistant-like end-of-speech behavior and a team document for 2 November. Append checkpoints 137 and 138 without renumbering earlier work. The local voice path uses 3.5 seconds of quiet after sustained audio activity to stop capture and start transcription. This is audio-level detection, not semantic sentence understanding. Confirmation remains explicit; practice mode remains manual. The team handout must describe the actual release, not planned cloud or language capabilities.

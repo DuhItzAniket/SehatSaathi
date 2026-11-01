@@ -16,7 +16,7 @@ For the presentation itself, follow the [five-minute presenter script](DEMO_SCRI
 
 1. Select **English**. A remembered Hinglish or Kannada preference does not enable speech in that language.
 2. Tap the sphere or **Tap to speak**, then **I agree — start recording**. Allow microphone access when the browser asks. Keep this tab visible while recording.
-3. Say **“Hospitals near me”** and tap **Stop recording**. The timer and sphere should reflect recording. A short pause follows while this laptop turns the audio into words.
+3. Say **“Hospitals near me”** and then pause quietly for about **3.5 seconds**, or tap **Stop recording**. The timer and sphere should reflect recording. A short pause follows while this laptop turns the audio into words.
 4. Read/edit **Check your words**, then press **Send and get answer**. Recognition alone does not ask the question. The reply offers **Open hospital search**, with an optional town/village field. Google Maps handles the external search; this app has not verified nearby facilities or beds. Your original question and recording do not enter that link.
 5. Choose **Listen** to hear the supported answer using an installed local English voice. Use **Stop audio** or **Clear and start again** to stop it.
 6. Demonstrate **Find childbirth support**, choose the relevant delivery place, and show either the supported Uttar Pradesh branch or the explicit coverage limit. Use fictional screening answers. Browsing area and device location do not establish scheme facts.
@@ -34,7 +34,7 @@ The scheme evidence has its own currentness checks (the current JSY window ends 
 - Choose English and use the launcher; normal development startup deliberately leaves transcription disabled unless configured.
 - If the browser shows a permission prompt, select Allow. If previously blocked, use the browser's site permissions to allow the microphone for this localhost site, then reload.
 - Check Windows microphone privacy settings, the selected input device and its mute switch. The app cannot override OS or browser permission.
-- Speak for a few seconds before stopping, keep the tab visible and stay within the 30-second limit. Leaving the tab discards capture for privacy. If transcription fails, retry or type; no fake words are substituted.
+- Speak clearly for a few seconds; after speech, a quiet pause can stop recording automatically. Background noise or very quiet speech may require manual Stop. keep the tab visible and stay within the 30-second limit. Leaving the tab discards capture for privacy. If transcription fails, retry or type; no fake words are substituted.
 - If the launcher reports missing prerequisites, follow LOCAL_SPEECH.md. If the port is occupied, stop your earlier demo with Ctrl+C or choose another port. Keep the laptop awake during the presentation.
 
 ## How the app will be hosted

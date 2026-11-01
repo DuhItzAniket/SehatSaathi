@@ -1287,5 +1287,25 @@
       116
     ],
     "status": "pending"
+  },
+  {
+    "id": 137,
+    "title": "Stop voice capture after a quiet pause",
+    "acceptance": "After sustained audio activity, 3.5 seconds of quiet stops capture; initial silence, cancellation, manual stop and explicit transcript confirmation remain correct",
+    "dependencies": [
+      86,
+      109
+    ],
+    "status": "complete"
+  },
+  {
+    "id": 138,
+    "title": "Prepare the team presentation handout",
+    "acceptance": "A rendered and checked Word document explains the current demo, roles, exact steps, architecture and fallback answers for 2 November",
+    "dependencies": [
+      108,
+      137
+    ],
+    "status": "pending"
   }
 ]
