@@ -82,7 +82,7 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 076 | Test device recording formats | Android and second-browser encodings are accepted or rejected clearly | 075 | pending |
 | 077 | Review English voice output | Native listeners verify selected voice on target phones | 076 | pending |
 | 078 | Review Hinglish voice output | Native Hindi speech strings and pronunciation are approved | 077 | pending |
-| 079 | Choose a general-demo generator | Compare current documented models only after account smoke tests | 078 | pending |
+| 079 | Choose a general-demo generator | Compare current documented models only after account smoke tests | 078 | complete |
 | 080 | Implement public-topic generation | Provider receives permitted canonical topic and admitted public evidence | 079 | pending |
 | 081 | Validate generated references | Invented source IDs or links never reach the UI | 080 | complete |
 | 082 | Validate critical generated fields | Changed numbers, dates, schemes and units are rejected | 081 | complete |

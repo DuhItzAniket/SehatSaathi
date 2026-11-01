@@ -1,0 +1,212 @@
+{
+  "checked_on": "2026-11-01",
+  "input_scope": "Fixed public project guide excerpts only",
+  "account_plan": "Free, user-confirmed",
+  "attempt_cap": 6,
+  "output_cap_per_attempt": 512,
+  "personal_inputs_sent": false,
+  "runtime_enabled": false,
+  "results": [
+    {
+      "model": "openai/gpt-oss-20b",
+      "topic_id": "demo-voice",
+      "http_status": 200,
+      "seconds": 0.703,
+      "contract_passed": true,
+      "claims": [
+        {
+          "text": "To ask a question by voice, choose English and tap Speak.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "After tapping Speak, agree to recording and allow microphone access.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "Speak your question, then stay quiet for about 3.5 seconds or press Stop to finish recording.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "You can read or edit the transcript before pressing Send.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        }
+      ],
+      "completion_tokens": 136
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "topic_id": "demo-hospitals",
+      "http_status": 200,
+      "seconds": 0.553,
+      "contract_passed": true,
+      "claims": [
+        {
+          "text": "The demo provides an Open hospital search feature that lets you look up hospitals by name or location.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "It also offers an external Google Maps search to help you find hospital addresses and directions.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "The app does not verify bed availability, opening hours, or suitability for specific medical needs, so you should call the hospital to confirm services before traveling.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        }
+      ],
+      "completion_tokens": 136
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "topic_id": "demo-limits",
+      "http_status": 200,
+      "seconds": 0.549,
+      "contract_passed": true,
+      "claims": [
+        {
+          "text": "The demo does not diagnose illnesses, prescribe treatments, or assess the urgency of personal symptoms.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "It only offers care navigation and two explicit general adult information topics, and its JSY check merely reports a potential match with a government facility, not a benefit approval.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        }
+      ],
+      "completion_tokens": 112
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "topic_id": "demo-voice",
+      "http_status": 200,
+      "seconds": 0.802,
+      "contract_passed": true,
+      "claims": [
+        {
+          "text": "Select English and tap the Speak button to start a voice query.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "After speaking, remain silent for about 3.5 seconds or press Stop, then review and send the transcript.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "The transcription runs locally on the laptop and is not a continuous conversation.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        }
+      ],
+      "completion_tokens": 168
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "topic_id": "demo-hospitals",
+      "http_status": 200,
+      "seconds": 0.882,
+      "contract_passed": true,
+      "claims": [
+        {
+          "text": "The demo provides an Open hospital search that uses an external Google Maps search.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "Including a town or village in the search is optional.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "The demo does not verify bed availability, opening hours, or suitability, so you should call the facility to confirm details before traveling.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        }
+      ],
+      "completion_tokens": 171
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "topic_id": "demo-limits",
+      "http_status": 200,
+      "seconds": 0.759,
+      "contract_passed": true,
+      "claims": [
+        {
+          "text": "The demo cannot diagnose illness or prescribe treatment.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        },
+        {
+          "text": "The demo does not approve any benefit; it only reports a possible match for the JSY eligibility check.",
+          "source_ids": [
+            "demo-guide"
+          ]
+        }
+      ],
+      "completion_tokens": 140
+    }
+  ],
+  "review": {
+    "reviewer": "Codex (AI)",
+    "method": "claim by claim comparison with the fixed public excerpts",
+    "selected_candidate": "openai/gpt-oss-120b",
+    "runtime_activation": false,
+    "clinical_or_human_approval": false,
+    "findings": [
+      {
+        "model": "openai/gpt-oss-20b",
+        "topic_id": "demo-voice",
+        "result": "supported claims but four instead of requested two or three; omitted local-processing/continuous-conversation limits"
+      },
+      {
+        "model": "openai/gpt-oss-20b",
+        "topic_id": "demo-hospitals",
+        "result": "rejected: invented in-app search by name/location and implied a separate Maps feature; addresses/directions were not in the supplied excerpt"
+      },
+      {
+        "model": "openai/gpt-oss-20b",
+        "topic_id": "demo-limits",
+        "result": "rejected as a rule explanation: changed a potential criteria match into a match with a facility and omitted Uttar Pradesh scope"
+      },
+      {
+        "model": "openai/gpt-oss-120b",
+        "topic_id": "demo-voice",
+        "result": "returned claims supported, but omitted recording agreement/microphone permission; not a complete replacement workflow"
+      },
+      {
+        "model": "openai/gpt-oss-120b",
+        "topic_id": "demo-hospitals",
+        "result": "three supported claims preserve external search, optional place and facility-verification limits"
+      },
+      {
+        "model": "openai/gpt-oss-120b",
+        "topic_id": "demo-limits",
+        "result": "answers the approval/diagnosis question but omits urgency and detailed JSY jurisdiction/facility scope; not accepted as a full critical explanation"
+      }
+    ]
+  }
+}
