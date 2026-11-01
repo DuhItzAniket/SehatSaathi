@@ -1,6 +1,8 @@
 # Current project status
 
-Updated 1 November 2026. Latest checkpoint: **106 — release coverage review** (88 of 136 complete). The laptop demo is the immediate release scope. See [ROADMAP.md](ROADMAP.md), [release audit](evaluation/RELEASE_AUDIT.md) and Git history for synchronization. Full verification passed again on 1 November: 571 backend tests, 184 frontend tests, contracts/types, production build and credential-pattern/lock checks. The packaged HTTP smoke passed with four text languages. Clean-install/container CI follows the checkpoint push.
+Updated 1 November 2026. Latest checkpoint: **086 — local voice latency** (89 of 136 complete). The laptop demo is the immediate release scope. See [ROADMAP.md](ROADMAP.md), [release audit](evaluation/RELEASE_AUDIT.md) and Git history for synchronization. Full verification passed again on 1 November: 571 backend tests, 184 frontend tests, contracts/types, production build and credential-pattern/lock checks. The packaged HTTP smoke passed with four text languages. Phase 105 GitHub CI passed its clean install, build and container smoke; later checkpoints are checked after pushing.
+
+The [local voice measurement](evaluation/LOCAL_VOICE_LATENCY.md) retained all 20 synthetic runs: processing p50 1.6712 s, p95 3.7408 s, maximum 4.6043 s. These exclude recording, human review, HTTP and playback. Each call starts a new worker; machine-cache cold start and real-speaker accuracy are unmeasured.
 
 The [shared-device rehearsal](evaluation/SHARED_DEVICE_REHEARSAL.md) passed: acknowledged server clear, rejected old-session requests, empty conversation on reload/Back and browser idle expiry under an accelerated clock. Only the explicitly remembered locale persisted. No actual-phone, participant or forensic-storage claim follows from these tests.
 

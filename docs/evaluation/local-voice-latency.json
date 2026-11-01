@@ -1,0 +1,56 @@
+{
+  "recorded_at_utc": "2026-11-01T07:31:20.174867+00:00",
+  "samples": 20,
+  "exact_synthetic_matches": 20,
+  "audio_seconds": 4.9084375,
+  "sample_sha256": "3cf79a4dfe94250ee8cfbfe6675a7d709714f9d20eaee58ff08d1284ce7c783e",
+  "preflight_s": 2.5794,
+  "percentile_method": "nearest rank; all successful samples, no discarded warm-up",
+  "stages": {
+    "validation_s": {
+      "p50_s": 0.3013,
+      "p95_s": 1.5521,
+      "max_s": 2.1311
+    },
+    "worker_s": {
+      "p50_s": 1.358,
+      "p95_s": 1.948,
+      "max_s": 4.4372
+    },
+    "composition_s": {
+      "p50_s": 0.0042,
+      "p95_s": 0.0074,
+      "max_s": 0.0112
+    },
+    "processing_total_s": {
+      "p50_s": 1.6712,
+      "p95_s": 3.7408,
+      "max_s": 4.6043
+    }
+  },
+  "first_call_s": {
+    "validation_s": 2.1311,
+    "worker_s": 1.6054,
+    "composition_s": 0.0043,
+    "processing_total_s": 3.7408
+  },
+  "subsequent_worker": {
+    "p50_s": 1.358,
+    "p95_s": 4.4372,
+    "max_s": 4.4372
+  },
+  "process_behavior": "Fresh worker/model load per request; OS disk cache may be warm even for first call",
+  "excluded": [
+    "recording duration",
+    "human transcript review",
+    "HTTP transport",
+    "browser render",
+    "TTS playback"
+  ],
+  "not_measured": [
+    "cold machine/cache",
+    "phone/network latency",
+    "human speech accuracy",
+    "cloud inference"
+  ]
+}
