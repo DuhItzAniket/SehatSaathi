@@ -119,3 +119,23 @@ def test_semantic_keeps_tele_manas_when_self_harm_is_a_close_candidate(semantic)
     assert result.emergency
     assert "14416" in [a["number"] for a in result.actions]
     assert "112" in [a["number"] for a in result.actions]
+
+
+DEV2 = Path(__file__).resolve().parent / "data" / "red_flag_dev2.jsonl"
+DEV2_ROWS = [r for r in (json.loads(line) for line in DEV2.read_text(encoding="utf-8").splitlines() if line.strip())
+             if "text" in r]
+
+
+def test_dev2_recall_and_false_alarms(semantic):
+    """dev2 was used for tuning (scores are optimistic); floors guard against regressions."""
+    emergencies = [r for r in DEV2_ROWS if r["emergency"]]
+    hits = [r for r in emergencies if check(r["text"], r["language"], semantic=semantic).emergency]
+    assert len(hits) / len(emergencies) >= 0.9, [r["text"] for r in emergencies if r not in hits]
+    for kind, ceiling in (("lookalike", 0.05), ("everyday", 0.06)):
+        rows = [r for r in DEV2_ROWS if r["kind"] == kind]
+        alarms = [r for r in rows if check(r["text"], r["language"], semantic=semantic).emergency]
+        assert len(alarms) / len(rows) <= ceiling, [r["text"] for r in alarms]
+    for r in emergencies:
+        if r["category"] == "self_harm":
+            result = check(r["text"], r["language"], semantic=semantic)
+            assert [a["number"] for a in result.actions][:2] == ["14416", "112"], r["text"]

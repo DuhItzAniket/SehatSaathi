@@ -137,3 +137,25 @@ def test_plain_english_questions_are_not_taken_for_hinglish():
                  "open the schemes", "Is the vaccine free at the PHC?"):
         assert detect_text_language(text, "en")[0] == "en", text
     assert detect_text_language("main bahut thak gaya hoon", "en")[0] == "hi"
+
+
+def test_first_spoken_chunk_may_end_at_a_clause_break():
+    from ai_server.text import SentenceStreamer
+
+    s = SentenceStreamer()
+    out = []
+    text = "If you have fever for two days, rest well and drink plenty of water. Visit a doctor, if it stays high."
+    for word in text.split(" "):
+        out += s.feed(word + " ")
+    out += s.flush()
+    assert out[0] == "If you have fever for two days,"  # first chunk ends early at the comma
+    assert out[1] == "rest well and drink plenty of water."
+    assert out[2] == "Visit a doctor, if it stays high."  # later commas do not split
+
+
+def test_numbers_with_commas_are_not_clause_breaks():
+    from ai_server.text import SentenceStreamer
+
+    s = SentenceStreamer()
+    out = s.feed("The scheme gives cover of 5,00,000 rupees per family per year for hospital care. ") + s.flush()
+    assert out == ["The scheme gives cover of 5,00,000 rupees per family per year for hospital care."]

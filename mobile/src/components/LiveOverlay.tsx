@@ -48,6 +48,9 @@ export function LiveOverlay({ state, compact, onExpand, onCompact, levelRef }: P
   const messages = assistant.messages
   const lastReply = [...messages].reverse().find((m) => m.role === 'assistant')
   const lastUser = [...messages].reverse().find((m) => m.role === 'user')
+  // The pill names the language of the current answer (it follows the question),
+  // falling back to what was heard, then to the app language.
+  const pillLang = (lastReply?.text ? lastReply.language : undefined) ?? lastUser?.language ?? lang
   const replyRef = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const el = replyRef.current
@@ -76,7 +79,7 @@ export function LiveOverlay({ state, compact, onExpand, onCompact, levelRef }: P
         <button type="button" className="icon-btn on-dark" onClick={onCompact} aria-label={t('close')}>
           <ChevronDown size={30} aria-hidden="true" />
         </button>
-        <span className="live-lang" lang={lang}>{NATIVE_NAMES[lang]}</span>
+        <span className="live-lang" lang={pillLang}>{NATIVE_NAMES[pillLang]}</span>
       </div>
 
       <div className="live-text" ref={replyRef}>

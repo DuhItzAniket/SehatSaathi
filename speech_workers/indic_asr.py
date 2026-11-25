@@ -221,14 +221,57 @@ class IndicASR:
             pieces.append(np.concatenate(current))
         return [p for p in pieces if p.size >= SAMPLE_RATE // 10]
 
-    def _decode(self, audio: np.ndarray, lang: str) -> tuple[str, float | None]:
+    def transcribe_multi(self, pcm_float32_16k: np.ndarray, languages) -> dict[str, ASRResult]:
+        """Decode the same audio in several languages with ONE encoder pass.
+
+        The encoder and CTC head are shared; a language is only a column span of the logits,
+        so deciding between e.g. Kannada, Tamil and Telugu costs about the same as one decode.
+        """
+        langs = [(lang or '').strip().lower().split('-')[0] for lang in languages]
+        self.load()
+        langs = [lang for lang in dict.fromkeys(langs) if lang in self._spans]
+        audio = np.nan_to_num(np.asarray(pcm_float32_16k, dtype=np.float32).reshape(-1))
+        if audio.size and np.abs(audio).max() > 1.5:
+            audio = audio / 32768.0
+        audio_s = audio.size / SAMPLE_RATE
+        t0 = time.perf_counter()
+        pieces = self._speech_pieces(audio)
+        vad_s = time.perf_counter() - t0
+        speech_s = sum(p.size for p in pieces) / SAMPLE_RATE
+        if speech_s < self.min_speech_s:
+            return {lang: ASRResult('', lang, audio_s, speech_s, time.perf_counter() - t0, None, 'no_speech', 0,
+                                    {'vad_s': round(vad_s, 3)}) for lang in langs}
+        texts: dict[str, list[str]] = {lang: [] for lang in langs}
+        confs: dict[str, list[float]] = {lang: [] for lang in langs}
+        with self._run_lock:
+            for piece in pieces:
+                logits = self._logits(piece)
+                for lang in langs:
+                    text, conf = self._greedy(logits, lang)
+                    if text:
+                        texts[lang].append(text)
+                    if conf is not None:
+                        confs[lang].append(conf)
+        decode_s = time.perf_counter() - t0
+        return {lang: ASRResult(' '.join(texts[lang]).strip(), lang, audio_s, speech_s, decode_s,
+                                float(np.mean(confs[lang])) if confs[lang] else None, None, len(pieces),
+                                {'vad_s': round(vad_s, 3)}) for lang in langs}
+
+    def _logits(self, audio: np.ndarray) -> np.ndarray:
+        """Shared preprocessing + encoder + CTC head: logits [T, vocab] for every language."""
         wav = audio[None, :].astype(np.float32, copy=False)
         feats, feat_lens = self._pre.run(None, {'waveforms': wav, 'waveforms_lens': np.array([wav.shape[1]], dtype=np.int64)})
         encoded, enc_lens = self._enc.run(None, {'features': feats.astype(np.float32, copy=False),
                                                  'features_lens': feat_lens.astype(np.int64, copy=False)})
         logits = self._ctc.run(None, {'encoded': encoded})[0][0]  # [T, 5633]
         n = int(enc_lens[0]) if enc_lens is not None else logits.shape[0]
-        sub = logits[:n][:, self._columns[lang]]  # language span + blank (last column)
+        return logits[:n]
+
+    def _decode(self, audio: np.ndarray, lang: str) -> tuple[str, float | None]:
+        return self._greedy(self._logits(audio), lang)
+
+    def _greedy(self, logits: np.ndarray, lang: str) -> tuple[str, float | None]:
+        sub = logits[:, self._columns[lang]]  # language span + blank (last column)
         sub = sub - sub.max(axis=-1, keepdims=True)
         probs = np.exp(sub)
         probs /= probs.sum(axis=-1, keepdims=True)

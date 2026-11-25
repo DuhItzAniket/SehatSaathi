@@ -71,6 +71,7 @@ function KbList({ kind }: { kind: KbKind }) {
     <section className="kb">
       <h1 className="screen-title">{t(kind === 'scheme' ? 'schemesTitle' : 'healthTitle')}</h1>
       <p className="screen-intro">{t(kind === 'scheme' ? 'schemesIntro' : 'healthIntro')}</p>
+      {items?.some((i) => i.translated) && <AiTranslationNote />}
       {error && !items && <ErrorBox errorKey={error} onRetry={() => setAttempt((a) => a + 1)} />}
       {!error && !items && <p className="loading">{t('loading')}</p>}
       {items && items.length === 0 && <p className="empty">{t('empty')}</p>}
@@ -85,12 +86,28 @@ function KbList({ kind }: { kind: KbKind }) {
   )
 }
 
+/** Small, honest label for the AI display translations of KB titles and summaries. */
+function AiTranslationNote(_props: { note?: string }) {
+  const { t } = useI18n()
+  return (
+    <p className="ai-translation-note">
+      <Info size={16} aria-hidden="true" />
+      <span>{t('kbAiTranslation')}</span>
+    </p>
+  )
+}
+
 function KbCard({ item, kind, onOpen }: { item: KbListItem; kind: KbKind; onOpen: () => void }) {
   const { t, lang } = useI18n()
   const say = useSay()
-  const short = item.summary ? `${item.title}. ${item.summary}` : item.title
-  const language = scriptLanguage(short, lang)
-  const hold = useHoldToSay(item.title, scriptLanguage(item.title, lang))
+  // A translated card may still carry the English summary (no translation yet):
+  // Listen then reads only the translated title, in the app language, never
+  // English text with an Indic voice.
+  const translated = Boolean(item.translated) && lang !== 'en'
+  const summaryLocal = !translated || (item.summary ? scriptLanguage(item.summary, lang) === lang : false)
+  const short = item.summary && summaryLocal ? `${item.title}. ${item.summary}` : item.title
+  const language = translated ? lang : scriptLanguage(short, lang)
+  const hold = useHoldToSay(item.title, translated ? lang : scriptLanguage(item.title, lang))
   return (
     <li className="card-row">
       <button type="button" className="card" onClick={onOpen} {...hold}>
@@ -99,7 +116,12 @@ function KbCard({ item, kind, onOpen }: { item: KbListItem; kind: KbKind; onOpen
         </span>
         <span className="card-body">
           <span className="card-title">{item.title}</span>
-          {item.summary && <span className="card-summary">{item.summary}</span>}
+          {item.translated && item.original_title && (
+            <span className="card-original" lang="en">{item.original_title}</span>
+          )}
+          {item.summary && (
+            <span className="card-summary" lang={summaryLocal ? undefined : 'en'}>{item.summary}</span>
+          )}
           {item.jurisdiction && <span className="pill">{item.jurisdiction}</span>}
         </span>
       </button>
@@ -162,23 +184,38 @@ function KbDetail({ id }: { id: string }) {
 
   const sections = mergeSections(entry.sections)
   const sourcesById = new Map((entry.sources ?? []).map((s) => [s.id, s]))
-  const speakText = kbListenText(entry)
+  // A translated entry has its title and summary in the app language but its
+  // sections in English: Listen reads only the translated part in the app
+  // language (never English text with an Indic voice); "Ask SeSha to explain"
+  // gives the rest in the person's language.
+  const translated = Boolean(entry.translated) && lang !== 'en'
+  const localSummary = entry.summary && scriptLanguage(entry.summary, lang) === lang ? entry.summary : undefined
+  const speakText = translated ? kbListenText({ title: entry.title, summary: localSummary }) : kbListenText(entry)
+  const speakLang = translated ? lang : scriptLanguage(speakText, lang)
   return (
     <article className="kb-detail">
       {back}
       <div className="detail-head">
         <Picto id={topicPicto(entry.id, entry.kind === 'scheme' ? 'scheme' : 'health')} size={64} />
-        <h1 className="detail-title">{entry.title}</h1>
+        <h1 className="detail-title">
+          {entry.title}
+          {translated && entry.original_title && (
+            <span className="detail-original" lang="en">{entry.original_title}</span>
+          )}
+        </h1>
       </div>
+      {translated && <AiTranslationNote note={entry.translation_note} />}
       {entry.audience && (
         <p className="audience">
           <strong>{t('whoFor')}: </strong>
-          {entry.audience}
+          <span lang={translated ? 'en' : undefined}>{entry.audience}</span>
         </p>
       )}
-      {entry.summary && <p className="lead">{entry.summary}</p>}
+      {entry.summary && (
+        <p className="lead" lang={translated && !localSummary ? 'en' : undefined}>{entry.summary}</p>
+      )}
       <div className="detail-actions">
-        <SpeakButton text={speakText} language={scriptLanguage(speakText, lang)} big />
+        <SpeakButton text={speakText} language={speakLang} big />
         <button
           type="button"
           className="btn big primary"
@@ -191,9 +228,10 @@ function KbDetail({ id }: { id: string }) {
           }
         >
           <MessageCircleQuestionMark size={26} aria-hidden="true" />
-          {t('askAboutThis')}
+          {t(translated ? 'askSeshaExplain' : 'askAboutThis')}
         </button>
       </div>
+      {translated && <p className="kb-english-note">{t('kbDetailsEnglish')}</p>}
 
       {entry.red_flags && entry.red_flags.length > 0 && (
         <div className="danger-box">
@@ -203,7 +241,7 @@ function KbDetail({ id }: { id: string }) {
           </h2>
           <ul>
             {entry.red_flags.map((f, i) => (
-              <li key={i}>{f}</li>
+              <li key={i} lang="en">{f}</li>
             ))}
           </ul>
         </div>
@@ -213,7 +251,7 @@ function KbDetail({ id }: { id: string }) {
         <section key={i} className="detail-section">
           {s.heading && <h2>{s.heading}</h2>}
           {s.texts.map((text, j) => (
-            <p key={j}>{text}</p>
+            <p key={j} lang={translated ? 'en' : undefined}>{text}</p>
           ))}
         </section>
       ))}

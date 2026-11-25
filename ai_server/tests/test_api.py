@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+
 import pytest
 from fastapi.testclient import TestClient
 
@@ -122,7 +124,8 @@ def test_kb_list_and_get(client):
     ids = {i["id"] for i in items}
     assert "test-scheme" in ids and "minimal" in ids and "fever" not in ids
     for item in items:
-        assert set(item) == {"id", "kind", "title", "summary", "jurisdiction"}
+        assert set(item) == {"id", "kind", "title", "summary", "jurisdiction", "translated"}
+        assert item["translated"] is False  # the synthetic KB has no Hindi pack
     health = client.get("/api/kb?kind=health").json()["items"]
     assert "fever" in [i["id"] for i in health] and "broken" not in [i["id"] for i in health]
     entry = client.get("/api/kb/fever?language=en").json()
@@ -198,3 +201,83 @@ def test_asr_timeout_is_reported_not_hung(settings):
         events = client.post("/api/voice", data={"language": "hi"},
                              files={"audio": ("a.webm", b"123", "audio/webm")}).text
     assert "asr_failed" in events and "event: transcript" not in events
+
+
+SYNTHETIC_HI_PACK = {
+    "language": "hi",
+    "review": "AI translation, not reviewed by native speakers",
+    "headings": {"Home care": "घर पर देखभाल"},
+    "entries": {"fever": {"title": "बुखार (सिंथेटिक परीक्षण)", "summary": "सिंथेटिक परीक्षण पाठ: बुखार।"}},
+}
+
+
+def _write_pack(kb_dir, name: str, pack: dict) -> None:
+    folder = kb_dir / "i18n"
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / name).write_text(json.dumps(pack, ensure_ascii=False), encoding="utf-8")
+
+
+@pytest.mark.parametrize("filename", ["hi.json", "_hi.json"])
+def test_kb_is_localised_from_the_i18n_pack(client, kb_dir, filename):
+    _write_pack(kb_dir, filename, SYNTHETIC_HI_PACK)
+    health = client.get("/api/kb?kind=health&language=hi").json()["items"]
+    fever = next(i for i in health if i["id"] == "fever")
+    assert fever["title"] == "बुखार (सिंथेटिक परीक्षण)" and fever["summary"] == "सिंथेटिक परीक्षण पाठ: बुखार।"
+    assert fever["translated"] is True and fever["original_title"] == "Fever (synthetic test entry)"
+    # entries without a translation keep their English text and say so
+    filler = next(i for i in health if i["id"] == "filler-0")
+    assert filler["translated"] is False and "original_title" not in filler
+    # the pack itself is never indexed as a knowledge-base entry
+    assert not any(i["id"] in {"hi", "_hi"} for i in client.get("/api/kb").json()["items"])
+
+    entry = client.get("/api/kb/fever?language=hi").json()
+    assert entry["title"] == "बुखार (सिंथेटिक परीक्षण)" and entry["translated"] is True
+    assert entry["original_title"] == "Fever (synthetic test entry)"
+    assert entry["translation_note"] == "AI translation, not reviewed by native speakers"
+    assert entry["sections"][0]["heading"] == "घर पर देखभाल"
+    assert entry["sections"][0]["original_heading"] == "Home care"
+    assert entry["sections"][0]["text"].startswith("Synthetic:")  # section text stays English
+    assert entry["red_flags"] == ["fever with stiff neck"]
+
+    english = client.get("/api/kb/fever?language=en").json()
+    assert english["title"] == "Fever (synthetic test entry)" and english["translated"] is False
+    assert english["sections"][0]["heading"] == "Home care"
+    # a language without a pack falls back to English, marked untranslated
+    kannada = client.get("/api/kb/fever?language=kn").json()
+    assert kannada["translated"] is False and kannada["title"] == "Fever (synthetic test entry)"
+    assert client.get("/api/kb/fever?language=xx").status_code == 400
+
+
+def test_kb_broken_i18n_pack_falls_back_to_english(client, kb_dir):
+    folder = kb_dir / "i18n"
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "ta.json").write_text("{not json", encoding="utf-8")
+    items = client.get("/api/kb?kind=health&language=ta").json()["items"]
+    assert all(i["translated"] is False for i in items)
+    assert client.get("/api/kb/fever?language=ta").json()["title"] == "Fever (synthetic test entry)"
+
+
+def test_real_kb_translation_packs_cover_every_entry_and_keep_numbers():
+    """The shipped AI display translations (data/kb/i18n) are complete for titles and keep every number."""
+    import re
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[2] / "data" / "kb"
+    entries = {}
+    for path in sorted(root.glob("*/*.json")):
+        if path.parent.name == "i18n":
+            continue
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+        entries[data["id"]] = data
+    headings = {s["heading"] for e in entries.values() for s in e.get("sections", [])}
+    numbers = lambda text: sorted(re.findall(r"\d+", text))  # noqa: E731
+    for lang in ("hi", "kn", "ta", "te"):
+        pack = json.loads((root / "i18n" / f"_{lang}.json").read_text(encoding="utf-8"))
+        assert pack["review"] == "AI translation, not reviewed by native speakers"
+        assert set(pack["headings"]) >= headings, lang
+        assert set(pack["entries"]) == set(entries), lang
+        for entry_id, tr in pack["entries"].items():
+            assert tr["title"].strip(), (lang, entry_id)
+            assert numbers(tr["title"]) == numbers(entries[entry_id]["title"]), (lang, entry_id, "title")
+            if "summary" in tr:
+                assert numbers(tr["summary"]) == numbers(entries[entry_id]["summary"]), (lang, entry_id, "summary")

@@ -243,7 +243,7 @@ function AssistantMessage({ message, retry, latest, topic }: { message: Message;
 /** "Say SeSha to talk" chip with a small live indicator (hands-free state). */
 export function WakeChip() {
   const { t } = useI18n()
-  const { settings, wakeState, wakeChipTap } = useApp()
+  const { settings, wakeState, wakeChipTap, playerBusy, assistant } = useApp()
   let text: string
   let tone: string
   if (!settings.handsFree) {
@@ -275,7 +275,8 @@ export function WakeChip() {
         tone = 'warn'
         break
       default:
-        text = t('wakeChip')
+        // Paused (or not started yet): say why instead of inviting "SeSha".
+        text = t(playerBusy ? 'wakePausedSpeaking' : assistant.busy ? 'wakePausedAnswering' : 'wakePaused')
         tone = 'paused'
     }
   }

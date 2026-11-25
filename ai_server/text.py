@@ -212,11 +212,17 @@ def _cap_pieces(sentence: str, cap: int = MAX_SENTENCE_CHARS) -> list[str]:
 class SentenceStreamer:
     """Feed streamed text; yields speakable sentences as soon as they complete."""
 
-    def __init__(self, min_chars: int = MIN_SENTENCE_CHARS, max_chars: int = MAX_SENTENCE_CHARS) -> None:
+    # The first spoken chunk may end at a clause break (", " or "; ") once it is this long, so
+    # the voice can start before a long first sentence finishes generating.
+    FIRST_CLAUSE_MIN = 30
+
+    def __init__(self, min_chars: int = MIN_SENTENCE_CHARS, max_chars: int = MAX_SENTENCE_CHARS,
+                 early_first_clause: bool = True) -> None:
         self.min_chars = min_chars
         self.max_chars = max_chars
         self._buf = ""
         self._pending = ""  # short fragment waiting to be merged
+        self._started = not early_first_clause
 
     def _emit(self, sentence: str) -> Iterator[str]:
         sentence = sentence.strip()
@@ -245,6 +251,14 @@ class SentenceStreamer:
                 continue
             i += 1
         self._buf = self._buf[start:]
+        if not out and not self._started and not self._pending:
+            m = re.search(r"[,;،](?=\s)", self._buf[self.FIRST_CLAUSE_MIN:])
+            if m:
+                cut = self.FIRST_CLAUSE_MIN + m.end()
+                out.extend(self._emit(self._buf[:cut]))
+                self._buf = self._buf[cut:].lstrip()
+        if out:
+            self._started = True
         if len(self._buf) > self.max_chars * 1.5:
             pieces = _cap_pieces(self._buf, self.max_chars)
             for piece in pieces[:-1]:

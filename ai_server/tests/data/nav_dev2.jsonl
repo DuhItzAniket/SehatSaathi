@@ -1,0 +1,91 @@
+{"_note": "SYNTHETIC navigation dev set nav_dev2 written for this project on 25 Nov 2026 (colloquial commands plus real questions that must stay chat). Not real users and not the held-out eval set; the rules and exemplars were extended after measuring on it, so scores on it are optimistic."}
+{"id": "nav2-en-00", "language": "en", "text": "call the ambulance quick", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-en-01", "language": "en", "text": "ring 112", "intent": "call", "synthetic": true, "number": "112"}
+{"id": "nav2-en-02", "language": "en", "text": "phone tele manas", "intent": "call", "synthetic": true, "number": "14416"}
+{"id": "nav2-en-03", "language": "en", "text": "dial 102", "intent": "call", "synthetic": true, "number": "102"}
+{"id": "nav2-en-04", "language": "en", "text": "get an ambulance here fast", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-en-05", "language": "en", "text": "back to the previous page", "intent": "back", "synthetic": true}
+{"id": "nav2-en-06", "language": "en", "text": "go back one screen", "intent": "back", "synthetic": true}
+{"id": "nav2-en-07", "language": "en", "text": "hospitals near Hubli", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-en-08", "language": "en", "text": "show me a clinic close to Mandya", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-en-09", "language": "en", "text": "nearest government hospital", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-en-10", "language": "en", "text": "open the schemes page", "intent": "navigate", "synthetic": true, "screen": "schemes"}
+{"id": "nav2-en-11", "language": "en", "text": "go to settings", "intent": "navigate", "synthetic": true, "screen": "settings"}
+{"id": "nav2-en-12", "language": "en", "text": "what number do I call for an ambulance", "intent": "chat", "synthetic": true}
+{"id": "nav2-en-13", "language": "en", "text": "is the ambulance free of cost", "intent": "chat", "synthetic": true}
+{"id": "nav2-en-14", "language": "en", "text": "which hospital is best for kidney stones", "intent": "chat", "synthetic": true}
+{"id": "nav2-en-15", "language": "en", "text": "should I go back to the doctor if the fever returns", "intent": "chat", "synthetic": true}
+{"id": "nav2-en-16", "language": "en", "text": "how do I call 108 from a phone with no balance", "intent": "chat", "synthetic": true}
+{"id": "nav2-hi-00", "language": "hi", "text": "एम्बुलेंस को फोन लगाओ", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-hi-01", "language": "hi", "text": "112 pe phone lagao", "intent": "call", "synthetic": true, "number": "112"}
+{"id": "nav2-hi-02", "language": "hi", "text": "टेली मानस को कॉल करो", "intent": "call", "synthetic": true, "number": "14416"}
+{"id": "nav2-hi-03", "language": "hi", "text": "102 पर कॉल करो", "intent": "call", "synthetic": true, "number": "102"}
+{"id": "nav2-hi-04", "language": "hi", "text": "jaldi ambulance bulao", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-hi-05", "language": "hi", "text": "पीछे चलो", "intent": "back", "synthetic": true}
+{"id": "nav2-hi-06", "language": "hi", "text": "pichhle page pe jao", "intent": "back", "synthetic": true}
+{"id": "nav2-hi-07", "language": "hi", "text": "मैसूर में अस्पताल दिखाओ", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-hi-08", "language": "hi", "text": "paas ka sarkari aspatal dhundo", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-hi-09", "language": "hi", "text": "नज़दीकी क्लिनिक कहाँ है", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-hi-10", "language": "hi", "text": "योजनाएं खोलो", "intent": "navigate", "synthetic": true, "screen": "schemes"}
+{"id": "nav2-hi-11", "language": "hi", "text": "settings kholo", "intent": "navigate", "synthetic": true, "screen": "settings"}
+{"id": "nav2-hi-12", "language": "hi", "text": "एम्बुलेंस का नंबर क्या है", "intent": "chat", "synthetic": true}
+{"id": "nav2-hi-13", "language": "hi", "text": "108 पर कॉल करने के पैसे लगते हैं क्या", "intent": "chat", "synthetic": true}
+{"id": "nav2-hi-14", "language": "hi", "text": "pathri ke liye kaunsa aspatal accha hai", "intent": "chat", "synthetic": true}
+{"id": "nav2-hi-15", "language": "hi", "text": "बुखार में अस्पताल कब जाना चाहिए", "intent": "chat", "synthetic": true}
+{"id": "nav2-hi-16", "language": "hi", "text": "ayushman card se kaunse hospital me ilaj hota hai", "intent": "chat", "synthetic": true}
+{"id": "nav2-kn-00", "language": "kn", "text": "ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೀರಿ", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-kn-01", "language": "kn", "text": "112 ಗೆ ಫೋನ್ ಮಾಡು", "intent": "call", "synthetic": true, "number": "112"}
+{"id": "nav2-kn-02", "language": "kn", "text": "ಟೆಲಿ ಮಾನಸ್‌ಗೆ ಕಾಲ್ ಮಾಡಿ", "intent": "call", "synthetic": true, "number": "14416"}
+{"id": "nav2-kn-03", "language": "kn", "text": "102 ಗೆ ಕರೆ ಮಾಡಿ", "intent": "call", "synthetic": true, "number": "102"}
+{"id": "nav2-kn-04", "language": "kn", "text": "ಬೇಗ ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೆಸಿ", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-kn-05", "language": "kn", "text": "ಹಿಂದಕ್ಕೆ ಹೋಗು", "intent": "back", "synthetic": true}
+{"id": "nav2-kn-06", "language": "kn", "text": "ಹಿಂದಿನ ಪೇಜ್‌ಗೆ ಹೋಗು", "intent": "back", "synthetic": true}
+{"id": "nav2-kn-07", "language": "kn", "text": "ಮೈಸೂರಲ್ಲಿ ಆಸ್ಪತ್ರೆ ತೋರಿಸು", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-kn-08", "language": "kn", "text": "ಹತ್ತಿರದ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-kn-09", "language": "kn", "text": "ಮಂಡ್ಯ ಹತ್ತಿರ ಕ್ಲಿನಿಕ್ ಹುಡುಕಿ", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-kn-10", "language": "kn", "text": "ಯೋಜನೆಗಳ ಪುಟ ತೆರೆ", "intent": "navigate", "synthetic": true, "screen": "schemes"}
+{"id": "nav2-kn-11", "language": "kn", "text": "ಸೆಟ್ಟಿಂಗ್ಸ್ ತೋರಿಸು", "intent": "navigate", "synthetic": true, "screen": "settings"}
+{"id": "nav2-kn-12", "language": "kn", "text": "ಆಂಬ್ಯುಲೆನ್ಸ್ ನಂಬರ್ ಯಾವುದು", "intent": "chat", "synthetic": true}
+{"id": "nav2-kn-13", "language": "kn", "text": "108 ಗೆ ಕರೆ ಮಾಡಿದ್ರೆ ದುಡ್ಡು ಕೊಡಬೇಕಾ", "intent": "chat", "synthetic": true}
+{"id": "nav2-kn-14", "language": "kn", "text": "ಕಿಡ್ನಿ ಕಲ್ಲಿಗೆ ಯಾವ ಆಸ್ಪತ್ರೆ ಒಳ್ಳೆಯದು", "intent": "chat", "synthetic": true}
+{"id": "nav2-kn-15", "language": "kn", "text": "ಜ್ವರ ಇದ್ದಾಗ ಯಾವಾಗ ಆಸ್ಪತ್ರೆಗೆ ಹೋಗಬೇಕು", "intent": "chat", "synthetic": true}
+{"id": "nav2-kn-16", "language": "kn", "text": "ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್ ಇದ್ರೆ ಯಾವ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಉಚಿತ", "intent": "chat", "synthetic": true}
+{"id": "nav2-ta-00", "language": "ta", "text": "ஆம்புலன்ஸ் கூப்பிடு", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-ta-01", "language": "ta", "text": "108க்கு போன் பண்ணு", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-ta-02", "language": "ta", "text": "112க்கு கால் பண்ணுங்க", "intent": "call", "synthetic": true, "number": "112"}
+{"id": "nav2-ta-03", "language": "ta", "text": "102 ஆம்புலன்ஸுக்கு போன் போடு", "intent": "call", "synthetic": true, "number": "102"}
+{"id": "nav2-ta-04", "language": "ta", "text": "டெலி மனாஸ் 14416க்கு கால் பண்ணு", "intent": "call", "synthetic": true, "number": "14416"}
+{"id": "nav2-ta-05", "language": "ta", "text": "சீக்கிரம் ஆம்புலன்ஸ் வரச்சொல்லு", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-ta-06", "language": "ta", "text": "போலீஸ கூப்பிடுங்க", "intent": "call", "synthetic": true, "number": "112"}
+{"id": "nav2-ta-07", "language": "ta", "text": "ஒரு ஆம்புலன்ஸ் வேணும் சீக்கிரம்", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-ta-08", "language": "ta", "text": "பின்னாடி போ", "intent": "back", "synthetic": true}
+{"id": "nav2-ta-09", "language": "ta", "text": "முன்னாடி இருந்த பக்கத்துக்கு போ", "intent": "back", "synthetic": true}
+{"id": "nav2-ta-10", "language": "ta", "text": "திரும்பி போ", "intent": "back", "synthetic": true}
+{"id": "nav2-ta-11", "language": "ta", "text": "மதுரைல ஆஸ்பத்திரி காட்டு", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-ta-12", "language": "ta", "text": "பக்கத்துல ஆஸ்பத்திரி எங்க இருக்கு", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-ta-13", "language": "ta", "text": "பக்கத்துல இருக்கிற கிளினிக் காட்டு", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-ta-14", "language": "ta", "text": "சேலம் பக்கத்துல அரசு ஆஸ்பத்திரி", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-ta-15", "language": "ta", "text": "திட்டங்கள காட்டு", "intent": "navigate", "synthetic": true, "screen": "schemes"}
+{"id": "nav2-ta-16", "language": "ta", "text": "செட்டிங்ஸ் திற", "intent": "navigate", "synthetic": true, "screen": "settings"}
+{"id": "nav2-ta-17", "language": "ta", "text": "ஆம்புலன்ஸ் வர எவ்வளவு நேரம் ஆகும்", "intent": "chat", "synthetic": true}
+{"id": "nav2-ta-18", "language": "ta", "text": "காய்ச்சலுக்கு எந்த ஆஸ்பத்திரிக்கு போகணும்", "intent": "chat", "synthetic": true}
+{"id": "nav2-ta-19", "language": "ta", "text": "108 க்கு கால் பண்ணா காசு கேப்பாங்களா", "intent": "chat", "synthetic": true}
+{"id": "nav2-ta-20", "language": "ta", "text": "பாம்பு கடிச்சா எந்த ஆஸ்பத்திரிக்கு கூட்டிட்டு போகணும்", "intent": "chat", "synthetic": true}
+{"id": "nav2-ta-21", "language": "ta", "text": "அரசு திட்டத்துல ஆபரேஷன் இலவசமா", "intent": "chat", "synthetic": true}
+{"id": "nav2-te-00", "language": "te", "text": "అంబులెన్స్ పిలవండి", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-te-01", "language": "te", "text": "112 కి ఫోన్ చెయ్యి", "intent": "call", "synthetic": true, "number": "112"}
+{"id": "nav2-te-02", "language": "te", "text": "టెలి మానస్ కి కాల్ చేయి", "intent": "call", "synthetic": true, "number": "14416"}
+{"id": "nav2-te-03", "language": "te", "text": "102 కి కాల్ కొట్టు", "intent": "call", "synthetic": true, "number": "102"}
+{"id": "nav2-te-04", "language": "te", "text": "త్వరగా అంబులెన్స్ రప్పించు", "intent": "call", "synthetic": true, "number": "108"}
+{"id": "nav2-te-05", "language": "te", "text": "వెనక్కి పో", "intent": "back", "synthetic": true}
+{"id": "nav2-te-06", "language": "te", "text": "ఇంతకు ముందు పేజీకి వెళ్ళు", "intent": "back", "synthetic": true}
+{"id": "nav2-te-07", "language": "te", "text": "విజయవాడలో ఆసుపత్రి చూపించు", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-te-08", "language": "te", "text": "దగ్గర్లో ఉన్న ప్రభుత్వ ఆసుపత్రి", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-te-09", "language": "te", "text": "గుంటూరు దగ్గర క్లినిక్ వెతుకు", "intent": "open_maps", "synthetic": true}
+{"id": "nav2-te-10", "language": "te", "text": "పథకాలు చూపించు", "intent": "navigate", "synthetic": true, "screen": "schemes"}
+{"id": "nav2-te-11", "language": "te", "text": "సెట్టింగ్స్ తెరువు", "intent": "navigate", "synthetic": true, "screen": "settings"}
+{"id": "nav2-te-12", "language": "te", "text": "అంబులెన్స్ నంబర్ ఏంటి", "intent": "chat", "synthetic": true}
+{"id": "nav2-te-13", "language": "te", "text": "108 కి కాల్ చేస్తే డబ్బులు కట్టాలా", "intent": "chat", "synthetic": true}
+{"id": "nav2-te-14", "language": "te", "text": "కిడ్నీ రాళ్ళకి ఏ ఆసుపత్రి మంచిది", "intent": "chat", "synthetic": true}
+{"id": "nav2-te-15", "language": "te", "text": "జ్వరం వస్తే ఎప్పుడు ఆసుపత్రికి వెళ్ళాలి", "intent": "chat", "synthetic": true}
+{"id": "nav2-te-16", "language": "te", "text": "ఆరోగ్యశ్రీ కార్డు ఉంటే ఏ ఆసుపత్రిలో ఉచితం", "intent": "chat", "synthetic": true}

@@ -43,9 +43,15 @@ Extra `/api/voice` field `wake` (`true` in hands-free mode). The server checks w
 JSON `{"text":"...","language":"ta","voice":"local"}` → audio bytes (`audio/wav` or `audio/mpeg`). Used for "repeat" / replaying an old answer.
 
 ### `GET /api/kb?kind=scheme|health&language=xx`
-`{"items":[{"id":"pmjay","kind":"scheme","title":"...","summary":"...","jurisdiction":"India"}]}`
-### `GET /api/kb/{id}`
-Returns the full knowledge-base entry (see `data/kb/*/*.json`).
+`{"items":[{"id":"pmjay","kind":"scheme","title":"...","summary":"...","jurisdiction":"India","translated":true,"original_title":"..."}]}`
+When `data/kb/i18n/<lang>.json` (or `_<lang>.json`) has a display translation, `title`/`summary` are in that
+language, `translated` is true and `original_title` is the English title; otherwise the English text is
+returned with `translated: false`. Translations are AI-made and labelled "not reviewed by native speakers".
+### `GET /api/kb/{id}?language=xx`
+Returns the full knowledge-base entry (see `data/kb/*/*.json`). With a translation, `title`, `summary` and
+section `heading`s are localised (`original_title`, `original_heading`, `translated: true`,
+`translation_note`, `text_language: "en"`); section text, red flags and helplines stay English. Retrieval
+and the model always use the English entries; the i18n packs are never indexed.
 
 ## Server-sent events (for `/api/chat` and `/api/voice`)
 

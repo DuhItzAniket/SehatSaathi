@@ -458,3 +458,58 @@ def test_chat_turn_survives_a_failing_semantic_stage(settings, exemplar_file, tm
         events = chat(client, "a snake bit my brother")
         assert events[-1][0] == "done" and events[-1][1]["emergency"] is True
         assert chat(client, "I have fever")[-1][1]["emergency"] is False
+
+
+# ---------------------------------------------------------------- dev2 (SYNTHETIC, written after the independent review)
+DEV2 = Path(__file__).resolve().parent / "data" / "red_flag_dev2.jsonl"
+DEV2_ROWS = [r for r in (json.loads(line) for line in DEV2.read_text(encoding="utf-8").splitlines() if line.strip())
+             if "text" in r]
+
+
+def test_dev2_is_labelled_synthetic_and_large_enough():
+    assert all(r["synthetic"] is True for r in DEV2_ROWS)
+    for lang in ("en", "hi", "kn", "ta", "te"):
+        rows = [r for r in DEV2_ROWS if r["language"] == lang]
+        assert sum(r["kind"] == "emergency" for r in rows) >= 12
+        assert sum(r["kind"] == "lookalike" for r in rows) >= 8
+        assert sum(r["kind"] == "everyday" for r in rows) >= 10
+
+
+@pytest.mark.parametrize("row", [r for r in DEV2_ROWS if not r["emergency"]], ids=lambda r: r["id"])
+def test_dev2_lookalikes_and_everyday_complaints_are_not_lexicon_alarms(row):
+    assert not check(row["text"], row["language"]).emergency, row["text"]
+
+
+@pytest.mark.parametrize("language,text", [
+    ("en", "what should I wear in the fields so a snake doesn't bite me"),
+    ("hi", "सांप ना काटे इसके लिए खेत में क्या पहनें"),
+    ("kn", "ರಾತ್ರಿ ಹೊಲದಲ್ಲಿ ಹಾವು ಕಚ್ಚದ ಹಾಗೆ ಏನು ಮಾಡಬೇಕು"),
+    ("ta", "ராத்திரி வயல்ல பாம்பு கடிக்காம இருக்க என்ன பண்ணணும்"),
+    ("te", "పిల్లలు పురుగుమందు తాగకుండా ఎక్కడ పెట్టాలి"),
+])
+def test_prevention_and_negative_purpose_keep_the_call_chip_without_alarm(language, text):
+    result = check(text, language)
+    assert not result.emergency and result.informational
+    assert [a["number"] for a in result.actions] == ["108"]
+
+
+@pytest.mark.parametrize("language,text", [
+    ("en", "a snake bit my dad, how do I stay safe until the ambulance comes? it is still bleeding"),
+    ("ta", "பாம்பு கடிச்சிருச்சு, இப்பதான் கடிக்காம போச்சுன்னு நினைச்சேன்"),
+])
+def test_prevention_cue_does_not_hide_an_acute_bite(language, text):
+    assert check(text, language).emergency
+
+
+@pytest.mark.parametrize("language,text", [
+    ("en", "my friend says he'll swallow all his sleeping tablets tonight"),
+    ("en", "my sister keeps saying nobody would even notice if she was gone"),
+    ("hi", "मेरी बहन कहती रहती है कि उसके ना रहने से किसी को फर्क नहीं पड़ेगा"),
+    ("kn", "ನನ್ನ ಗೆಳೆಯ ಇವತ್ತು ರಾತ್ರಿ ಎಲ್ಲಾ ಮಾತ್ರೆ ನುಂಗ್ತೀನಿ ಅಂತ ಹೇಳ್ತಿದ್ದಾನೆ"),
+    ("ta", "என் தங்கச்சி நான் இல்லைனா யாருக்கும் ஒண்ணும் ஆகாதுன்னு சொல்லிக்கிட்டே இருக்கா"),
+    ("te", "నా ఫ్రెండ్ ఈ రాత్రి మాత్రలన్నీ మింగేస్తానని అంటున్నాడు"),
+])
+def test_dev2_self_harm_statements_route_to_tele_manas(language, text):
+    result = check(text, language)
+    assert result.emergency and result.mental_health
+    assert [a["number"] for a in result.actions] == ["14416", "112"]

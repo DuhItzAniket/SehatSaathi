@@ -220,3 +220,35 @@ def test_asking_for_a_number_is_not_a_call(detector, language, text):
 ])
 def test_conditional_sentences_are_not_calls(detector, language, text):
     assert detector.detect(text, language).intent == "chat", text
+
+
+# SYNTHETIC colloquial navigation set written after Tamil call/back/maps confusions (tests/data/nav_dev2.jsonl)
+NAV2 = [r for r in (json.loads(line) for line in (ROOT / "ai_server" / "tests" / "data" / "nav_dev2.jsonl")
+                    .read_text(encoding="utf-8").splitlines() if line.strip()) if "text" in r]
+
+
+def test_nav_dev2_is_labelled_synthetic_and_large_enough():
+    assert all(r["synthetic"] is True for r in NAV2)
+    for lang in ("en", "hi", "kn", "ta", "te"):
+        rows = [r for r in NAV2 if r["language"] == lang]
+        assert len(rows) >= 15 and sum(r["intent"] == "chat" for r in rows) >= 5
+
+
+@pytest.mark.parametrize("row", NAV2, ids=lambda r: r["id"])
+def test_nav_dev2_rules(detector, row):
+    result = detector.detect(row["text"], row["language"])
+    assert result.intent == row["intent"], (row["text"], result)
+    if row["intent"] == "call":
+        assert result.action["number"] == row["number"]
+    if row["intent"] == "navigate":
+        assert result.action["screen"] == row["screen"]
+
+
+@pytest.mark.parametrize("text,place", [("மதுரைல ஆஸ்பத்திரி காட்டு", "மதுரை"), ("சேலம் பக்கத்துல அரசு ஆஸ்பத்திரி", "சேலம்")])
+def test_tamil_maps_keeps_the_place(detector, text, place):
+    result = detector.detect(text, "ta")
+    assert result.intent == "open_maps" and place in result.action["query"]
+
+
+def test_tamil_hospital_screen_is_not_a_place(detector):
+    assert detector.detect("ஹாஸ்பிடல் பக்கம் காட்டு", "ta").intent == "navigate"

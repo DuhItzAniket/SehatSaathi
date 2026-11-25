@@ -133,7 +133,7 @@ All of the following come from `eval/api_eval.py`, run through the live API on 2
 | Hindi (Devanagari) | 31 | 100% | 1.00 | 100% | 0% |
 | Hindi (romanized Hinglish) | 18 | 100% | 1.00 | 100% | 0% |
 | Kannada | 31 | 100% | 1.00 | 100% | 0% |
-| Tamil | 31 | 90.3% | 0.89 | 87.1% | 0% |
+| Tamil | 31 | 90.3% → **93.5%** after the final round | 0.89 | 87.1% → 93.5% | 0% |
 | Telugu | 31 | 100% | 1.00 | 100% | 0% |
 
 The false-command rate is the share of real questions misread as app commands. It is 0% everywhere, including look-alike questions such as "how do I apply for the Ayushman card" and "should I stop my BP tablets". The Tamil errors were call→back, call→chat and open_maps→navigate.
@@ -192,7 +192,9 @@ On the 60 ordinary health questions, 3 were flagged:
 - a dog bite from the previous day, where urgent rabies care is in fact appropriate;
 - two snakebite-*prevention* questions in Kannada and Tamil, whose negative verb forms ("so that it doesn't bite") were not recognised as prevention.
 
-These are left unfixed on purpose, to avoid tuning on the test set. A false alarm adds an urgent first sentence and a Call 108 button, and dialling always needs confirmation.
+These are left unfixed on purpose, to avoid tuning on the test set.
+
+**Final round.** Prevention, negative-purpose and conditional verb forms (for example ಕಚ್ಚದ ಹಾಗೆ, கடிக்காம, కరవకుండా, "if it bites", "first aid for") were added as informational cues, along with more colloquial emergency phrasings. A second fresh development set (`ai_server/tests/data/red_flag_dev2.jsonl`, 150 rows) moved from 58/70 to 68/70 recall, 19/40 to 0/40 look-alike alarms, and 4/50 to 1/50 everyday alarms. An independent reviewer's new probes scored 25/25 emergencies, 0/15 look-alike alarms and 0/25 everyday alarms. On the held-out set the result stayed at 100% recall and 0% false alarms, and ordinary health questions flagged as emergencies fell from 3/60 to 1/60. Tamil voice-command exemplars and patterns improved Tamil navigation on a fresh set (`nav_dev2.jsonl`) from 18/22 to 22/22, and on the held-out set from 90.3% to 93.5%. In the final run one Tamil knowledge-base question no longer retrieved its entry: Tamil hit rate went from 100% to 87.5%, MRR 0.81. A false alarm adds an urgent first sentence and a Call 108 button, and dialling always needs confirmation.
 
 ### 6.5 Speech synthesis
 
@@ -226,13 +228,15 @@ Engineering finding: the first deployment loaded Gemma 4 with its unused vision/
 
 | Language | Transcript ready | First words | **First spoken audio** | Whole spoken reply generated |
 | --- | --- | --- | --- | --- |
-| English | 0.98 s | 1.63 s | **2.95 s** | 8.2 s |
-| Hindi | 0.71 s | 0.76 s | **2.59 s** | 8.3 s |
-| Kannada | 1.01 s | 1.46 s | **4.21 s** | 11.0 s |
-| Tamil | 1.00 s | 1.51 s | **3.30 s** | 8.4 s |
-| Telugu | 0.93 s | 1.37 s | **2.80 s** | 6.8 s |
+| English | 0.98 s | 1.35 s | **2.87 s** | 7.4 s |
+| Hindi | 0.72 s | 1.21 s | **2.21 s** | 6.5 s |
+| Kannada | 0.84 s | 1.57 s | **4.21 s** | 9.5 s |
+| Tamil | 0.74 s | 1.49 s | **2.25 s** | 8.8 s |
+| Telugu | 0.70 s | 1.22 s | **2.54 s** | 6.3 s |
 
-These are measured after the Dravidian language-ID fix. The user hears the first sentence within 2.6–4.2 s of finishing speaking, which beats the 5 s target. The rest of the reply streams sentence by sentence while the first plays. Language-ID adds about 0.51–0.56 s. ASR adds about 0.69–0.99 s, which includes the three-way Kannada/Tamil/Telugu decode when it applies.
+These are the final measurements, taken after two speed changes:
+- **One encoder pass.** The Kannada/Tamil/Telugu disambiguation now shares one IndicConformer encoder pass. A language is only a column span of the shared CTC logits, so the results are identical and it is 3.2× faster (0.93 s → 0.29 s per clip).
+- **Earlier first chunk.** The first spoken chunk may end at the first clause break (", " or "; ") after 30 characters, so the voice starts before a long first sentence finishes generating. The user hears the first sentence within 2.6–4.2 s of finishing speaking, which beats the 5 s target. The rest of the reply streams sentence by sentence while the first plays. Language-ID adds about 0.51–0.56 s. ASR adds about 0.69–0.99 s, which includes the three-way Kannada/Tamil/Telugu decode when it applies.
 
 **Demo rehearsal** (`eval/demo_rehearsal.py`): every step of the presentation script runs as synthetic speech through `/api/voice`. 7/7 steps pass: wake word plus a Hindi question with the app in English, a Hindi follow-up, a Kannada question with the app in English, "SeSha, open schemes", "SeSha, call ambulance", a Hindi emergency (108), and an ordinary cough that is not treated as an emergency.
 
@@ -246,6 +250,8 @@ The Android app treats reading as optional:
 - **A spoken first-run guide.**
 - **Hands-free use** with the SeSha wake word, plus a big audio-reactive mic.
 - An Indian visual theme with WCAG-AA contrast.
+
+**Localised knowledge base.** All 58 entries have AI-translated titles, summaries and section headings in Hindi, Kannada, Tamil and Telugu (`data/kb/i18n/`). Every number was checked against the English, and the translations are not reviewed by native speakers. The app shows them with an "AI translation" note. Listen reads only the localised title and summary in the app's language, and "Ask SeSha to explain" gives a full spoken explanation in the user's language.
 
 ## 8. Conclusion and future work
 

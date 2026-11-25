@@ -266,6 +266,13 @@ def chunk_entry(entry: dict) -> list[Passage]:
     return passages
 
 
+# Display translations of titles, summaries and section headings live in
+# data/kb/i18n/<lang>.json (a leading "_" is also accepted). They are shown in
+# the app only; retrieval and the model always use the English entry.
+I18N_DIR = "i18n"
+_I18N_HEADER_KEYS = {"language", "review", "headings", "entries", "note"}
+
+
 def _infer_kind(path: Path) -> str:
     parent = path.parent.name.lower()
     if parent.startswith("scheme"):
@@ -295,12 +302,18 @@ class KnowledgeBase:
         self.version = 0
         self.skipped_files: list[str] = []
         self._file_passages_cache: list[tuple[str, list[Passage]]] = []
+        self._i18n_cache: dict[str, tuple[tuple, dict]] = {}
 
     # ------------------------------------------------------------ loading
     def _files(self) -> list[Path]:
         if not self.kb_dir.exists():
             return []
-        return sorted(p for p in self.kb_dir.rglob("*.json") if p.is_file() and not p.name.startswith("_"))
+        i18n_root = self.kb_dir / I18N_DIR
+        return sorted(
+            p
+            for p in self.kb_dir.rglob("*.json")
+            if p.is_file() and not p.name.startswith("_") and i18n_root not in p.parents
+        )
 
     def _scan_signature(self) -> tuple:
         sig = []
@@ -422,6 +435,61 @@ class KnowledgeBase:
                     names.append(keyword)
         return names
 
+    def i18n_pack(self, language: str | None) -> dict:
+        """The display-translation pack for a language ({} for English or when missing)."""
+        if not language or language == "en" or not language.isalpha() or len(language) > 5:
+            return {}
+        root = self.kb_dir / I18N_DIR
+        path = next((p for p in (root / f"{language}.json", root / f"_{language}.json") if p.is_file()), None)
+        if path is None:
+            return {}
+        try:
+            st = path.stat()
+        except OSError:
+            return {}
+        key = (str(path), st.st_mtime_ns, st.st_size)
+        cached = self._i18n_cache.get(language)
+        if cached and cached[0] == key:
+            return cached[1]
+        try:
+            data = json.loads(path.read_bytes().decode("utf-8-sig"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+            log.warning("knowledge base translation pack %s could not be read", path.name)
+            data = {}
+        if not isinstance(data, dict):
+            data = {}
+        entries = data.get("entries")
+        if not isinstance(entries, dict):
+            entries = {k: v for k, v in data.items() if k not in _I18N_HEADER_KEYS and isinstance(v, dict)}
+        headings = data.get("headings") if isinstance(data.get("headings"), dict) else {}
+        pack = {
+            "review": _str(data.get("review")),
+            "headings": {_str(k): _str(v) for k, v in headings.items() if _str(k) and _str(v)},
+            "entries": {k: v for k, v in entries.items() if isinstance(v, dict)},
+        }
+        self._i18n_cache[language] = (key, pack)
+        return pack
+
+    def _translated(self, entry: dict, language: str | None) -> tuple[str, str, bool, str]:
+        """(title, summary, translated, review note) for an entry in a language."""
+        title = _str(entry.get("title")) or _str(entry.get("id"))
+        summary = _str(entry.get("summary"))
+        if not language or language == "en":
+            return title, summary, False, ""
+        found: dict = {}
+        review = ""
+        inline = entry.get("translations")
+        if isinstance(inline, dict) and isinstance(inline.get(language), dict):
+            found = inline[language]
+        else:
+            pack = self.i18n_pack(language)
+            found = pack.get("entries", {}).get(_str(entry.get("id"))) or {}
+            review = pack.get("review", "")
+        t_title, t_summary = _str(found.get("title")), _str(found.get("summary"))
+        if not t_title and not t_summary:
+            return title, summary, False, ""
+        return t_title or title, t_summary or summary, True, review
+
     def list(self, kind: str | None = None, language: str | None = None) -> list[dict]:
         self.refresh(embed=False)
         items = []
@@ -429,27 +497,57 @@ class KnowledgeBase:
             entry_kind = _str(entry.get("kind"))
             if kind and entry_kind != kind:
                 continue
-            title = _str(entry.get("title"))
-            summary = _str(entry.get("summary"))
-            translations = entry.get("translations")
-            if language and isinstance(translations, dict) and isinstance(translations.get(language), dict):
-                title = _str(translations[language].get("title")) or title
-                summary = _str(translations[language].get("summary")) or summary
-            items.append(
-                {
-                    "id": entry["id"],
-                    "kind": entry_kind,
-                    "title": title,
-                    "summary": summary,
-                    "jurisdiction": _str(entry.get("jurisdiction")),
-                }
-            )
+            title, summary, translated, _ = self._translated(entry, language)
+            item = {
+                "id": entry["id"],
+                "kind": entry_kind,
+                "title": title,
+                "summary": summary,
+                "jurisdiction": _str(entry.get("jurisdiction")),
+                "translated": translated,
+            }
+            if translated:
+                item["original_title"] = _str(entry.get("title")) or entry["id"]
+            items.append(item)
         items.sort(key=lambda item: item["title"].lower())
         return items
 
     def get(self, entry_id: str) -> dict | None:
         self.refresh(embed=False)
         return self.entries.get(entry_id)
+
+    def localised(self, entry_id: str, language: str | None = None) -> dict | None:
+        """The full entry with its title, summary and section headings in `language`
+        when a translation exists. Section text, red flags and helplines stay English."""
+        entry = self.get(entry_id)
+        if entry is None:
+            return None
+        out = dict(entry)
+        out.pop("translations", None)
+        title, summary, translated, review = self._translated(entry, language)
+        out["translated"] = translated
+        if translated:
+            out["original_title"] = _str(entry.get("title")) or entry_id
+            out["title"] = title
+            if summary:
+                out["summary"] = summary
+            out["display_language"] = language
+            out["text_language"] = "en"
+            if review:
+                out["translation_note"] = review
+        headings = self.i18n_pack(language).get("headings", {}) if language and language != "en" else {}
+        if headings:
+            sections = []
+            for section in _as_list(entry.get("sections")):
+                if isinstance(section, dict):
+                    heading = _str(section.get("heading"))
+                    section = dict(section)
+                    if heading and headings.get(heading):
+                        section["heading"] = headings[heading]
+                        section["original_heading"] = heading
+                sections.append(section)
+            out["sections"] = sections
+        return out
 
     def source_for(self, entry_id: str, source_ids: list[str] | None = None) -> dict:
         entry = self.entries.get(entry_id) or {}

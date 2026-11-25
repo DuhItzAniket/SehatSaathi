@@ -713,10 +713,11 @@ def create_app(settings: Settings | None = None, services: Services | None = Non
 
     @app.get("/api/kb/{entry_id}")
     async def kb_item(entry_id: str, language: str | None = None):
+        lang = parse_language(language) if language else None
         if services.kb is None:
             raise ApiError(404, "not_found", "No such entry.")
         loop = asyncio.get_running_loop()
-        entry = await loop.run_in_executor(services.pipeline.cpu_pool, services.kb.get, entry_id)
+        entry = await loop.run_in_executor(services.pipeline.cpu_pool, services.kb.localised, entry_id, lang)
         if entry is None:
             raise ApiError(404, "not_found", "No such entry.")
         return JSONResponse(entry)

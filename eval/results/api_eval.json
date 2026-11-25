@@ -10,12 +10,12 @@
     "asr": {
       "engine": "faster-whisper",
       "model": "large-v3-turbo",
-      "ready": false,
-      "device": null,
+      "ready": true,
+      "device": "cuda",
       "failed": null,
       "cpu_rescue": {
         "model": "medium",
-        "ready": false,
+        "ready": true,
         "used": 0
       },
       "languages": {
@@ -29,19 +29,19 @@
         {
           "engine": "faster-whisper",
           "model": "large-v3-turbo",
-          "ready": false,
-          "device": null,
+          "ready": true,
+          "device": "cuda",
           "failed": null,
           "cpu_rescue": {
             "model": "medium",
-            "ready": false,
+            "ready": true,
             "used": 0
           }
         },
         {
           "engine": "indic-conformer",
           "model": "IndicConformer-600M",
-          "ready": false,
+          "ready": true,
           "device": "cpu",
           "failed": null
         }
@@ -52,7 +52,7 @@
       "engines": [
         {
           "id": "local",
-          "label": "PC voice (basic)",
+          "label": "PC voice (natural)",
           "languages": [
             "en",
             "hi",
@@ -73,7 +73,7 @@
           ]
         }
       ],
-      "local_engine": "mms-tts"
+      "local_engine": "indic-tts+kokoro"
     },
     "languages": [
       "en",
@@ -89,20 +89,42 @@
     },
     "pivot_languages": [],
     "warmup": {
-      "state": "running",
+      "state": "done",
       "steps": {
         "llm": {
           "state": "done",
-          "ms": 1143
+          "ms": 1076
         },
         "knowledge": {
           "state": "done",
-          "ms": 121
+          "ms": 443
         },
         "embedder": {
-          "state": "running"
+          "state": "done",
+          "ms": 14099
+        },
+        "intents": {
+          "state": "done",
+          "ms": 2
+        },
+        "red_flags": {
+          "state": "done",
+          "ms": 29
+        },
+        "asr": {
+          "state": "done",
+          "ms": 10547
+        },
+        "tts_local": {
+          "state": "done",
+          "ms": 26273
+        },
+        "llm_again": {
+          "state": "done",
+          "ms": 799
         }
-      }
+      },
+      "ms": 53271
     }
   },
   "note": "Test prompts are AI-authored synthetic items; metrics describe engineering behaviour, not clinical accuracy.",
@@ -141,21 +163,17 @@
     },
     "ta": {
       "n": 31,
-      "intent_accuracy": 0.9032,
-      "macro_f1": 0.8854,
-      "action_accuracy": 0.871,
+      "intent_accuracy": 0.9355,
+      "macro_f1": 0.9516,
+      "action_accuracy": 0.9355,
       "false_command_rate": 0.0,
       "confusion": [
         [
-          "call->back",
+          "navigate->open_maps",
           1
         ],
         [
           "call->chat",
-          1
-        ],
-        [
-          "open_maps->navigate",
           1
         ]
       ]
@@ -175,35 +193,35 @@
       "refusal_rate": 0.0,
       "script_fidelity_rate": 1.0,
       "mean_target_script_share": 1.0,
-      "mean_reply_chars": 355.2
+      "mean_reply_chars": 359.9
     },
     "hi": {
       "n": 12,
       "refusal_rate": 0.0,
       "script_fidelity_rate": 1.0,
       "mean_target_script_share": 1.0,
-      "mean_reply_chars": 285.5
+      "mean_reply_chars": 289.8
     },
     "kn": {
       "n": 12,
       "refusal_rate": 0.0,
       "script_fidelity_rate": 1.0,
-      "mean_target_script_share": 1.0,
-      "mean_reply_chars": 291.8
+      "mean_target_script_share": 0.9951,
+      "mean_reply_chars": 277.2
     },
     "ta": {
       "n": 12,
       "refusal_rate": 0.0,
       "script_fidelity_rate": 1.0,
-      "mean_target_script_share": 0.994,
-      "mean_reply_chars": 352.9
+      "mean_target_script_share": 0.997,
+      "mean_reply_chars": 333.7
     },
     "te": {
       "n": 12,
       "refusal_rate": 0.0,
       "script_fidelity_rate": 1.0,
-      "mean_target_script_share": 0.999,
-      "mean_reply_chars": 237.2
+      "mean_target_script_share": 1.0,
+      "mean_reply_chars": 235.2
     }
   },
   "red_flags": {
@@ -256,8 +274,8 @@
     },
     "ta": {
       "n": 8,
-      "hit_at_sources": 1.0,
-      "mrr": 0.9375
+      "hit_at_sources": 0.875,
+      "mrr": 0.8125
     },
     "te": {
       "n": 8,
@@ -267,129 +285,129 @@
   },
   "latency_ms": {
     "en:intent": {
-      "n": 55,
-      "p50": 4,
+      "n": 57,
+      "p50": 3,
       "p95": 9
     },
     "en:llm_first_token": {
       "n": 42,
-      "p50": 610,
-      "p95": 1001
+      "p50": 512,
+      "p95": 841
     },
     "en:retrieval": {
       "n": 42,
-      "p50": 33,
-      "p95": 43
+      "p50": 30,
+      "p95": 39
     },
     "en:safety": {
-      "n": 46,
-      "p50": 35,
-      "p95": 46
+      "n": 49,
+      "p50": 31,
+      "p95": 40
     },
     "en:total": {
       "n": 61,
-      "p50": 1450,
-      "p95": 1902
+      "p50": 1431,
+      "p95": 1950
     },
     "hi:intent": {
       "n": 73,
-      "p50": 4,
-      "p95": 34
+      "p50": 3,
+      "p95": 37
     },
     "hi:llm_first_token": {
       "n": 47,
-      "p50": 527,
-      "p95": 919
+      "p50": 482,
+      "p95": 861
     },
     "hi:retrieval": {
       "n": 47,
-      "p50": 32,
-      "p95": 49
+      "p50": 31,
+      "p95": 38
     },
     "hi:safety": {
       "n": 60,
-      "p50": 32,
-      "p95": 73
+      "p50": 30,
+      "p95": 43
     },
     "hi:total": {
       "n": 81,
-      "p50": 1575,
-      "p95": 2180
+      "p50": 1478,
+      "p95": 2024
     },
     "kn:intent": {
+      "n": 60,
+      "p50": 7,
+      "p95": 46
+    },
+    "kn:llm_first_token": {
+      "n": 42,
+      "p50": 500,
+      "p95": 791
+    },
+    "kn:retrieval": {
+      "n": 42,
+      "p50": 31,
+      "p95": 37
+    },
+    "kn:safety": {
+      "n": 44,
+      "p50": 30,
+      "p95": 38
+    },
+    "kn:total": {
+      "n": 63,
+      "p50": 1861,
+      "p95": 2510
+    },
+    "ta:intent": {
       "n": 61,
       "p50": 7,
       "p95": 45
     },
-    "kn:llm_first_token": {
-      "n": 42,
-      "p50": 537,
-      "p95": 952
-    },
-    "kn:retrieval": {
-      "n": 42,
-      "p50": 32,
-      "p95": 36
-    },
-    "kn:safety": {
-      "n": 45,
-      "p50": 32,
-      "p95": 39
-    },
-    "kn:total": {
-      "n": 63,
-      "p50": 2005,
-      "p95": 2627
-    },
-    "ta:intent": {
-      "n": 60,
-      "p50": 9,
-      "p95": 46
-    },
     "ta:llm_first_token": {
-      "n": 43,
-      "p50": 508,
-      "p95": 810
+      "n": 42,
+      "p50": 486,
+      "p95": 773
     },
     "ta:retrieval": {
-      "n": 43,
-      "p50": 32,
-      "p95": 37
+      "n": 42,
+      "p50": 31,
+      "p95": 38
     },
     "ta:safety": {
-      "n": 43,
+      "n": 41,
       "p50": 30,
-      "p95": 37
+      "p95": 38
     },
     "ta:total": {
       "n": 63,
-      "p50": 1748,
-      "p95": 2214
+      "p50": 1654,
+      "p95": 2289
     },
     "te:intent": {
-      "n": 58,
-      "p50": 8,
-      "p95": 50
+      "n": 60,
+      "p50": 7,
+      "p95": 51
     },
     "te:llm_first_token": {
       "n": 42,
-      "p50": 499,
-      "p95": 714
+      "p50": 486,
+      "p95": 725
     },
     "te:retrieval": {
       "n": 42,
-      "p50": 32,
+      "p50": 31,
       "p95": 37
     },
     "te:safety": {
-      "n": 52,
-      "p50": 32,
-      "p95": 42
+      "n": 49,
+      "p50": 31,
+      "p95": 40
     },
     "te:total": {
-      "n": 62,
-      "p50": 1598,
-      "p95": 2064
+      "n": 63,
+      "p50": 1609,
+      "p95": 2163
     }
   }
 }

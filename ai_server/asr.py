@@ -453,6 +453,12 @@ class IndicConformerEngine:
         """
         recognizer = self._get()
         out: dict[str, tuple[str, float]] = {}
+        if hasattr(recognizer, "transcribe_multi"):  # one shared encoder pass for all candidates
+            try:
+                results = recognizer.transcribe_multi(samples, list(languages))
+                return {lang: ((res.text or "").strip(), float(res.confidence or 0.0)) for lang, res in results.items()}
+            except Exception:  # noqa: BLE001 - fall back to one decode per language
+                out = {}
         for lang in languages:
             try:
                 res = recognizer.transcribe_detailed(samples, lang)

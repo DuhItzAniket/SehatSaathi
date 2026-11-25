@@ -46,6 +46,10 @@ export interface KbListItem {
   title: string
   summary?: string
   jurisdiction?: string
+  /** Title and summary are an AI display translation into the requested language. */
+  translated?: boolean
+  /** The English title, sent when `translated` is true. */
+  original_title?: string
 }
 
 export interface KbSection {
@@ -64,6 +68,8 @@ export interface KbEntry extends KbListItem {
   last_reviewed?: string
   review?: string
   language?: string
+  /** Note about the display translation (e.g. not reviewed by native speakers). */
+  translation_note?: string
 }
 
 export type ServerErrorCode = 'llm_unavailable' | 'asr_failed' | 'tts_failed' | 'bad_request'

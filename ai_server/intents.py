@@ -85,12 +85,22 @@ CLEAR_PHRASES = [
 ]
 BACK_PHRASES = [
     "back", "go back", "previous screen", "previous page", "take me back", "return", "back please",
-    "go to previous", "one step back",
+    "go to previous", "one step back", "back to the previous page", "back to the previous screen", "go back one screen",
+    "go back one page", "go back a page", "go back a screen", "back one page", "back one screen", "previous",
+    "go to the previous page", "go to the previous screen",
     "वापस जाओ", "पीछे जाओ", "वापस", "पीछे", "पिछली स्क्रीन", "वापस चलो", "पिछला पेज", "वापस जाइए",
     "wapas jao", "vapas jao", "wapas", "vapas", "peeche jao", "piche jao", "back jao", "pichli screen",
-    "wapas chalo", "peeche",
-    "ಹಿಂದೆ ಹೋಗು", "ಹಿಂದೆ ಹೋಗಿ", "ಹಿಂದಕ್ಕೆ", "ವಾಪಸ್", "ಹಿಂದಿನ ಪುಟ", "ಹಿಂದೆ", "ಹಿಂದಿನ ಪರದೆ",
+    "wapas chalo", "peeche", "पीछे चलो", "पिछले पेज पर जाओ", "पिछली स्क्रीन पर जाओ", "peeche chalo", "piche chalo",
+    "pichhle page pe jao", "pichle page pe jao", "pichhle page par jao", "pichli screen pe jao", "pichhli screen pe jao",
+    "wapas le chalo", "vapas le chalo",
+    "ಹಿಂದೆ ಹೋಗು", "ಹಿಂದೆ ಹೋಗಿ", "ಹಿಂದಕ್ಕೆ", "ವಾಪಸ್", "ಹಿಂದಿನ ಪುಟ", "ಹಿಂದೆ", "ಹಿಂದಿನ ಪರದೆ", "ಹಿಂದಕ್ಕೆ ಹೋಗು",
+    "ಹಿಂದಕ್ಕೆ ಹೋಗಿ", "ಹಿಂದಿನ ಪೇಜ್", "ಹಿಂದಿನ ಪೇಜ್ಗೆ ಹೋಗು", "ಹಿಂದಿನ ಪುಟಕ್ಕೆ ಹೋಗು", "ವಾಪಸ್ ಹೋಗು", "ಬ್ಯಾಕ್",
+    "பின்னாடி போ", "பின்னாடி போங்க", "பின்னாடி", "திரும்பி போ", "திரும்பி போங்க", "முந்தின பக்கம்",
+    "முந்தின பக்கத்துக்கு போ", "முன்னாடி இருந்த பக்கத்துக்கு போ", "முன்னாடி இருந்த பக்கம்", "முந்தைய பக்கத்துக்கு போ",
+    "பேக் போ", "பேக்", "முன்னாடி பக்கம்", "திரும்பிப் போங்க",
     "பின்னால் செல்", "பின்னே போ", "திரும்பிப் போ", "முந்தைய பக்கம்", "பின்னால்", "பின்னால் போ", "முந்தைய திரை",
+    "వెనక్కి పో", "వెనక్కి పోండి", "వెనక్కు", "ఇంతకు ముందు పేజీకి వెళ్ళు", "ముందు పేజీకి వెళ్ళు",
+    "మునుపటి పేజీకి వెళ్ళు", "వెనక్కి వెళ్ళిపో", "బ్యాక్", "వెనక్కి వెళ్లు",
     "వెనక్కి వెళ్ళు", "వెనక్కి", "వెనుకకు", "మునుపటి పేజీ", "వెనక్కి వెళ్ళండి", "వెనక్కు వెళ్ళు", "మునుపటి స్క్రీన్",
 ]
 
@@ -147,9 +157,9 @@ QUESTION_CUES = [
     "eligibility", "apply", "benefit", "benefits", "documents", "register", "cost", "free", "cover", "covers",
     "kaise", "kyon", "kyun", "kya", "kab", "kaun", "kitna", "kitne", "patra", "aavedan", "avedan", "milega",
     "कैसे", "क्यों", "क्या", "कब", "कौन", "कितना", "कितने", "पात्र", "आवेदन", "मिलेगा", "फायदा", "फ़ायदा",
-    "ಹೇಗೆ", "ಏಕೆ", "ಯಾಕೆ", "ಏನು", "ಯಾವಾಗ", "ಯಾರು", "ಎಷ್ಟು", "ಅರ್ಹ", "ಅರ್ಜಿ", "ಸಿಗುತ್ತ",
+    "ಹೇಗೆ", "ಏಕೆ", "ಯಾಕೆ", "ಏನು", "ಯಾವಾಗ", "ಯಾರು", "ಎಷ್ಟು", "ಅರ್ಹ", "ಅರ್ಜಿ", "ಸಿಗುತ್ತ", "ಯಾವುದು",
     "எப்படி", "ஏன்", "என்ன", "எப்போது", "யார்", "எவ்வளவு", "தகுதி", "விண்ணப்ப", "கிடைக்கும்",
-    "ఎలా", "ఎందుకు", "ఏమిటి", "ఏమి", "ఎప్పుడు", "ఎవరు", "ఎంత", "అర్హ", "దరఖాస్తు", "వస్తుంది",
+    "ఎలా", "ఎందుకు", "ఏమిటి", "ఏమి", "ఎప్పుడు", "ఎవరు", "ఎంత", "అర్హ", "దరఖాస్తు", "వస్తుంది", "ఏంటి", "ఏది",
 ]
 # Scheme names: questions mentioning a scheme by name are chat, never navigation.
 NAMED_SCHEMES = [
@@ -168,12 +178,13 @@ CALL_VERBS = [
     "call", "dial", "phone", "ring", "contact", "get me", "bulao", "bulaiye", "bula do", "call karo",
     "call kar", "phone karo", "phone lagao", "lagao", "milao", "call kijiye",
     "कॉल", "फोन", "फ़ोन", "बुलाओ", "बुलाइए", "बुला दो", "लगाओ", "मिलाओ", "डायल",
-    "ಕರೆ ಮಾಡಿ", "ಕರೆ ಮಾಡು", "ಕಾಲ್", "ಫೋನ್", "ಕರೆಸಿ", "ಕರೆಸು", "ಕರೆ",
-    "அழை", "அழைக்க", "அழையுங்கள்", "கால்", "போன்", "கூப்பிடு", "கூப்பிடுங்க", "வரவழை",
+    "ಕರೆ ಮಾಡಿ", "ಕರೆ ಮಾಡು", "ಕಾಲ್", "ಫೋನ್", "ಕರೆಸಿ", "ಕರೆಸು", "ಕರೆ", "ಕರೀರಿ", "ಕರೆಯಿರಿ", "ಕರ್ಸಿ", "ಕರೀ",
+    "அழை", "அழைக்க", "அழையுங்கள்", "கால்", "போன்", "கூப்பிடு", "கூப்பிடுங்க", "வரவழை", "வரச்சொல்லு",
+    "வர சொல்லு", "வரச் சொல்லு", "வரச்சொல்லுங்க", "கூப்டு", "கூப்டுங்க",
     "కాల్", "ఫోన్", "పిలువు", "పిలవండి", "పిలిపించు", "రప్పించు",
 ]
 # "Need/send" verbs count as a call only together with an ambulance word or an explicit helpline number.
-NEED_VERBS = ["need", "send", "want", "chahiye", "bhejo", "चाहिए", "भेजो", "ಬೇಕು", "ಕಳುಹಿಸಿ", "வேண்டும்",
+NEED_VERBS = ["need", "send", "want", "get", "chahiye", "bhejo", "चाहिए", "भेजो", "ಬೇಕು", "ಕಳುಹಿಸಿ", "வேண்டும்",
               "வேணும்", "அனுப்பு", "కావాలి", "పంపండి", "పంపు"]
 # Words that may appear in a navigation command without changing its meaning.
 NAV_SAFE_TOKENS = {
@@ -208,7 +219,11 @@ SPOKEN_NUMBERS: dict[str, list[str]] = {
 NUMBER_WORDS = ["number", "नंबर", "ಸಂಖ್ಯೆ", "எண்", "నంబర్"]
 # (Indic stems: ದ್ದರೆ covers ಇದ್ದರೆ / ಲಕ್ಷಣಗಳಿದ್ದರೆ, ந்தால் covers இருந்தால் / வந்தால்)
 CONDITIONAL_CUES = ["if", "agar", "अगर", "यदि", "karna chahiye", "करना चाहिए", "ದ್ದರೆ", "ந்தால்", "வேண்டுமா",
-                    "ఉంటే", "చేయాలా"]
+                    "ఉంటే", "చేయాలా", "ಮಾಡಿದ್ರೆ", "ಮಾಡಿದರೆ", "பண்ணா", "செஞ்சா", "చేస్తే"]
+# Cost / payment questions about a helpline are questions, never a call ("does calling 108 cost money?").
+COST_WORDS = ["cost", "costs", "charge", "charges", "money", "fee", "fees", "paisa", "paise", "पैसे", "पैसा", "शुल्क",
+              "मुफ्त", "मुफ़्त", "ದುಡ್ಡು", "ಹಣ", "ಉಚಿತ", "ಶುಲ್ಕ", "காசு", "பணம்", "இலவச", "கட்டணம்", "డబ్బు", "ఉచిత",
+              "ఛార్జ్", "రుసుము"]
 
 FACILITY_WORDS: list[tuple[str, str]] = [
     # (phrase, english facility)
@@ -238,7 +253,8 @@ NEAR_CUES = [
     "paas", "pass", "najdeek", "nazdeek", "najdiki", "nazdiki", "kahan", "kaha hai", "dhundo", "dhoondo", "dhundho",
     "पास", "नज़दीक", "नजदीक", "नज़दीकी", "नजदीकी", "कहाँ", "कहां", "ढूंढो", "ढूँढो", "खोजो", "आसपास",
     "ಹತ್ತಿರ", "ಸಮೀಪ", "ಎಲ್ಲಿದೆ", "ಎಲ್ಲಿ", "ಹುಡುಕು", "ಹುಡುಕಿ",
-    "அருகில்", "அருகிலுள்ள", "அருகே", "பக்கத்தில்", "எங்கே", "எங்க", "கண்டுபிடி", "தேடு", "தேடுங்க",
+    "அருகில்", "அருகிலுள்ள", "அருகே", "பக்கத்தில்", "எங்கே", "எங்க", "கண்டுபிடி", "தேடு", "தேடுங்க", "பக்கத்துல",
+    "கிட்ட", "கிட்டக்க",
     "దగ్గర", "దగ్గరలో", "దగ్గరి", "సమీప", "ఎక్కడ", "వెతుకు", "వెతకండి",
 ]
 MAPS_VETO = [
@@ -496,7 +512,7 @@ class IntentDetector:
         asks_number = _any_in(flat, NUMBER_WORDS) and not self._explicit_number(flat)
         # "if there are danger signs, call 108" describes or asks; it is not a command
         conditional = _any_in(flat, CONDITIONAL_CUES)
-        if n <= 20 and not how_question and not asks_number and not conditional:
+        if n <= 20 and not how_question and not asks_number and not conditional and not _any_in(flat, COST_WORDS):
             if _any_in(flat, CALL_VERBS):
                 number = self._extract_number(flat)
                 if number:
@@ -520,6 +536,16 @@ class IntentDetector:
             query = self._maps_query(flat, facility)
             return IntentResult("open_maps", {"type": "open_maps", "query": query}, 0.9, source="rule",
                                 meta={"query": query})
+
+        # 4b. a named place + facility + show verb is a map search, not the hospitals screen
+        # ("மதுரைல ஆஸ்பத்திரி காட்டு", "मैसूर में अस्पताल दिखाओ", "ಮೈಸೂರಲ್ಲಿ ಆಸ್ಪತ್ರೆ ತೋರಿಸು")
+        if facility and n <= 7 and not question and not named and not _any_in(flat, MAPS_VETO) \
+                and _any_in(flat, OPEN_VERBS):
+            place = self._extract_place(flat)
+            if place and self._real_place(place):
+                query = self._maps_query(flat, facility)
+                return IntentResult("open_maps", {"type": "open_maps", "query": query}, 0.88, source="rule",
+                                    meta={"query": query})
 
         # 5. navigation to screens
         if named:
@@ -561,6 +587,15 @@ class IntentDetector:
                 elif any(stem_phrase(part) in token for part in p.split()):
                     return True
         return False
+
+    @staticmethod
+    def _real_place(place: str) -> bool:
+        """False when the "place" is really a facility/screen word or a filler (ஹாஸ்பிடல் -> ஹாஸ்பிட்)."""
+        core = plain(place).rstrip("்್్्")
+        if len(core) < 2 or IntentDetector._nav_token(plain(place)):
+            return False
+        words = [plain(p) for p, _ in FACILITY_WORDS] + [plain(w) for ws in SCREEN_WORDS.values() for w in ws]
+        return not any(core in w for w in words)
 
     @staticmethod
     def _explicit_number(flat: str) -> str | None:
@@ -624,14 +659,17 @@ class IntentDetector:
             r"(\S+)\s+में\s",
             r"(\S+?)(?:ನಲ್ಲಿ|ದಲ್ಲಿ|ಅಲ್ಲಿ)?\s+(?:ಹತ್ತಿರ|ಸಮೀಪ)",
             r"(\S+?)(?:ನಲ್ಲಿ|ದಲ್ಲಿ)\s",
-            r"(\S+?)(?:க்கு)?\s+(?:அருகில்|அருகே|பக்கத்தில்)",
+            r"(\S+?)(?:க்கு)?\s+(?:அருகில்|அருகே|பக்கத்தில்|பக்கத்துல|கிட்ட)",
             r"(\S+?)(?:ில்|ல்)\s",
+            r"(\S+?)(?:ல|லே)\s",
+            r"(\S+?)ಲ್ಲಿ\s",
             r"(\S+?)\s+(?:దగ్గర|దగ్గరలో|సమీపంలో)",
             r"(\S+?)లో\s",
         ]
         ignore = {"मेरे", "हमारे", "यहाँ", "यहां", "घर", "गाँव", "गांव", "इलाके", "शहर", "ನನ್ನ", "ನಮ್ಮ", "ಇಲ್ಲಿ",
                   "ಮನೆ", "ಊರಿನ", "ಊರ", "ಹತ್ತಿರದ", "என்", "எங்கள்", "இங்கே", "வீட்டு", "ஊர்", "அருகிலுள்ள",
-                  "నా", "మా", "ఇక్కడ", "ఇంటి", "ఊరి", "దగ్గరలోని", "ఊరు"}
+                  "నా", "మా", "ఇక్కడ", "ఇంటి", "ఊరి", "దగ్గరలోని", "ఊరు", "பக்கத்து", "பக்கத்துல", "இங்க", "ஊரு",
+                  "எங்க", "ಇ", "ಎ", "ఇంతకు"}
         facility_words = {plain(p) for p, _ in FACILITY_WORDS}
         for pattern in patterns:
             m = re.search(pattern, flat + " ")
@@ -680,8 +718,10 @@ class IntentDetector:
             screen = label.split("_", 1)[1]
             return IntentResult("navigate", {"type": "navigate", "screen": screen}, confidence, source="embedding")
         if label == "call":
-            if _any_in(flat, CONDITIONAL_CUES):
+            if _any_in(flat, CONDITIONAL_CUES) or _any_in(flat, COST_WORDS) or _any_in(flat, QUESTION_CUES):
                 return None
+            if _any_in(flat, NUMBER_WORDS) and not self._explicit_number(flat):
+                return None  # "ambulance number?" asks for the number
             number = self._extract_number(flat) or "108"
             return IntentResult("call", {"type": "call", "number": number}, confidence, source="embedding")
         if label == "open_maps":

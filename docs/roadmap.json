@@ -1354,5 +1354,14 @@
       142
     ],
     "status": "complete"
+  },
+  {
+    "id": 144,
+    "title": "Polish safety, voice commands, speed and localisation for the demo",
+    "acceptance": "Red-flag detection and Tamil voice commands improve on fresh synthetic dev sets without everyday false alarms; Dravidian language-ID uses one shared encoder pass; the first spoken chunk starts at a clause break; scheme/health titles, summaries and headings are shown in hi/kn/ta/te with an AI-translation note; final evaluation, rehearsal and latency are re-measured",
+    "dependencies": [
+      143
+    ],
+    "status": "complete"
   }
 ]

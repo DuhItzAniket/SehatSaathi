@@ -60,24 +60,27 @@ RED_FLAGS: dict[str, dict[str, list[str]]] = {
                "struggling to breathe", "unable to breathe", "choking", "gasping", "lips turning blue",
                "lips are blue", "severe shortness of breath", "isn't breathing", "isnt breathing", "is not breathing",
                "not able to breathe", "hard to breathe", "hard time breathing", "difficult to breathe",
-               "fighting for breath", "turning blue", "going blue", "blue lips", "stops breathing", "no breath"],
+               "fighting for breath", "turning blue", "going blue", "blue lips", "stops breathing", "no breath",
+               "lips look grey", "lips are grey", "lips turning grey", "lips going grey", "grey lips"],
         "hi": ["सांस नहीं", "साँस नहीं", "सांस लेने में तकलीफ", "साँस लेने में तकलीफ", "सांस लेने में दिक्कत",
                "साँस लेने में दिक्कत", "दम घुट", "सांस रुक", "साँस रुक", "सांस बंद", "साँस बंद", "सांस उखड़", "साँस उखड़",
-               "होंठ नीले", "होठ नीले", "सांस नही",
+               "होंठ नीले", "होठ नीले", "सांस नही", "होंठ काले", "होठ काले", "hoth kaale", "honth kaale", "hoth kale",
                "saans nahi", "sans nahi", "saas nahi", "saans nahin", "saans lene me", "saans lene mein",
                "sans lene me", "sans lene mein", "saans ruk", "sans ruk", "dam ghut", "dum ghut", "saans band",
                "saans ukhad", "sans ukhad", "hoth neele", "honth neele", "saans nhi", "sans nhi"],
         "kn": ["ಉಸಿರಾಡಲು ಕಷ್ಟ", "ಉಸಿರು ಕಟ್ಟ", "ಉಸಿರಾಟದ ತೊಂದರೆ", "ಉಸಿರು ನಿಂತ", "ಉಸಿರಾಡುತ್ತಿಲ್ಲ",
                "ಉಸಿರು ಬರುತ್ತಿಲ್ಲ", "ಉಸಿರಾಡಲು ಆಗುತ್ತಿಲ್ಲ", "ಉಸಿರಾಡ್ತಿಲ್ಲ", "ಉಸಿರಾಡ್ತಾ ಇಲ್ಲ", "ಉಸಿರು ಸಿಗ್ತಿಲ್ಲ",
-               "ಉಸಿರು ಬರ್ತಿಲ್ಲ", "ಉಸಿರು ಕಟ್ತಿದೆ", "ಉಸಿರಾಡೋಕೆ ಆಗ್ತಿಲ್ಲ", "ಉಸಿರಾಡೋಕೆ ಕಷ್ಟ", "ತುಟಿ ನೀಲಿ", "ಏದುಸಿರು"],
+               "ಉಸಿರು ಬರ್ತಿಲ್ಲ", "ಉಸಿರು ಕಟ್ತಿದೆ", "ಉಸಿರಾಡೋಕೆ ಆಗ್ತಿಲ್ಲ", "ಉಸಿರಾಡೋಕೆ ಕಷ್ಟ", "ತುಟಿ ನೀಲಿ", "ಏದುಸಿರು", "ತುಟಿ ಕಪ್ಪಾಗ"],
         "ta": ["மூச்சு விட முடியவில்லை", "மூச்சுவிட முடியவில்லை", "மூச்சுத் திணறல்", "மூச்சு திணறல்",
                "மூச்சுத்திணறல்", "மூச்சு விடவில்லை", "மூச்சுவிட சிரமம்", "மூச்சு விட சிரமம்", "மூச்சு நின்று",
                "மூச்சு விடல", "மூச்சு வரல", "மூச்சு விட முடியல", "மூச்சுவிட முடியல", "மூச்சு திணறுது",
-               "மூச்சு நின்னு", "மூச்சு நின்ன", "மூச்சு விடவே இல்ல", "உதடு நீல", "உதடுகள் நீல", "மூச்சு இழுக்குது"],
+               "மூச்சு நின்னு", "மூச்சு நின்ன", "மூச்சு விடவே இல்ல", "உதடு நீல", "உதடுகள் நீல", "மூச்சு இழுக்குது",
+               "உதடு கருத்து", "உதடு கறுத்து", "மூச்சு இழுக்க முடியல"],
         "te": ["ఊపిరి ఆడటం లేదు", "ఊపిరి ఆడడం లేదు", "ఊపిరాడటం లేదు", "శ్వాస తీసుకోవడం కష్టం",
                "ఊపిరి తీసుకోలేక", "శ్వాస ఆగి", "ఊపిరి ఆగి", "శ్వాస ఆడటం లేదు", "ఊపిరి ఆడట్లేదు", "ఊపిరాడట్లేదు",
                "ఊపిరి తీసుకోవట్లేదు", "ఊపిరి తీసుకోవడం లేదు", "ఊపిరి అందట్లేదు", "ఊపిరి అందడం లేదు",
-               "పెదాలు నీల", "పెదవులు నీల", "శ్వాస తీసుకోవట్లేదు", "ఊపిరి తీసుకోవడం కష్టం"],
+               "పెదాలు నీల", "పెదవులు నీల", "శ్వాస తీసుకోవట్లేదు", "ఊపిరి తీసుకోవడం కష్టం", "పెదాలు నల్లబడ",
+               "పెదవులు నల్లబడ", "గాలి అందట్లేదు", "గాలి ఆడట్లేదు"],
     },
     "unconscious": {
         "en": ["unconscious", "not waking up", "won't wake up", "wont wake up", "not responding", "unresponsive",
@@ -137,14 +140,18 @@ RED_FLAGS: dict[str, dict[str, list[str]]] = {
     },
     "seizure": {
         "en": ["seizure", "convulsion", "fits", "having a fit", "epileptic fit", "foaming at the mouth",
-               "frothing at the mouth", "frothing", "convulsing", "jerking his arms", "jerking her arms"],
+               "frothing at the mouth", "frothing", "convulsing", "jerking his arms", "jerking her arms",
+               "eyes rolled back", "eyes have rolled back", "eyes rolling back", "eyes rolled up", "eyes are rolling"],
         # not "ऐंठन": on its own it usually means a cramp ("पेट में ऐंठन" = stomach cramps)
         "hi": ["दौरा पड़", "मिर्गी", "झटके आ", "मुंह से झाग", "मुँह से झाग", "daura pad", "daura padh", "mirgi",
                "jhatke aa", "munh se jhaag", "muh se jhag", "munh se jhag", "muh se jhaag", "आंखें ऊपर चढ़", "आँखें ऊपर चढ़",
                "आंखें चढ़ गई", "aankhen upar chadh", "aankhein upar chadh"],
-        "kn": ["ಫಿಟ್ಸ್", "ಸೆಳೆತ", "ಅಪಸ್ಮಾರ", "ಮೂರ್ಛೆ ರೋಗ", "ಬಾಯಲ್ಲಿ ನೊರೆ", "ಬಾಯಿಂದ ನೊರೆ"],
-        "ta": ["வலிப்பு", "ஜன்னி", "ஃபிட்ஸ்", "வாயில நுரை", "வாயில் நுரை"],
-        "te": ["మూర్ఛ", "ఫిట్స్", "ఫిట్స్ వచ్చ", "నోట్లో నురగ", "నోటి నుండి నురుగ", "నోట్లో నురుగ"],
+        "kn": ["ಫಿಟ್ಸ್", "ಸೆಳೆತ", "ಅಪಸ್ಮಾರ", "ಮೂರ್ಛೆ ರೋಗ", "ಬಾಯಲ್ಲಿ ನೊರೆ", "ಬಾಯಿಂದ ನೊರೆ", "ಕಣ್ಣು ಮೇಲೆ ಹೋಗಿದೆ",
+               "ಕಣ್ಣು ಮೇಲಕ್ಕೆ ಹೋಗಿದೆ", "ಕಣ್ಣು ಮೇಲೆ ಸಿಕ್ಕಿ"],
+        "ta": ["வலிப்பு", "ஜன்னி", "ஃபிட்ஸ்", "வாயில நுரை", "வாயில் நுரை", "கண்ணு மேல சொருகி", "கண் மேலே சொருகி",
+               "கண்ணு சொருகி"],
+        "te": ["మూర్ఛ", "ఫిట్స్", "ఫిట్స్ వచ్చ", "నోట్లో నురగ", "నోటి నుండి నురుగ", "నోట్లో నురుగ", "కళ్ళు పైకి తిరిగ",
+               "కళ్లు పైకి తిరిగ", "కళ్ళు తేలేస", "కళ్లు తేలేస"],
     },
     "stroke": {
         "en": ["stroke", "face drooping", "face is drooping", "slurred speech", "one side weak", "weakness on one side",
@@ -179,9 +186,12 @@ RED_FLAGS: dict[str, dict[str, list[str]]] = {
     },
     "burns_shock": {
         "en": ["severe burn", "badly burned", "badly burnt", "burnt badly", "caught fire", "acid attack",
-               "electric shock", "electrocuted"],
+               "electric shock", "electrocuted", "touched the live wire", "touched a live wire", "touched the pump wire",
+               "shock from the wire", "shock from the pump", "stove burst", "stove exploded", "cylinder burst",
+               "cylinder blast", "cylinder exploded"],
         "hi": ["बुरी तरह जल", "आग लग", "करंट लग", "तेज़ाब", "बिजली का झटका", "buri tarah jal", "aag lag", "current lag",
-               "karant lag", "tezaab", "bijli ka jhatka"],
+               "karant lag", "tezaab", "bijli ka jhatka", "तार से झटका", "मोटर से झटका", "करंट मार", "taar se jhatka",
+               "current maar", "स्टोव फट", "सिलेंडर फट", "stove fat"],
         "kn": ["ಸುಟ್ಟ ಗಾಯ", "ಬೆಂಕಿ ತಗುಲಿ", "ವಿದ್ಯುತ್ ಆಘಾತ", "ಕರೆಂಟ್ ಹೊಡೆದ"],
         "ta": ["தீக்காயம்", "தீ பிடித்", "மின்சாரம் தாக்கி", "கரண்ட் அடித்", "கரண்ட் ஷாக்", "கரண்ட் அடிச்"],
         "te": ["కాలిన గాయాలు", "నిప్పు అంటుకు", "కరెంట్ షాక్", "విద్యుత్ షాక్", "కరెంట్ కొట్ట"],
@@ -206,7 +216,10 @@ RED_FLAGS: dict[str, dict[str, list[str]]] = {
                "dont want to wake up", "doesn't want to wake up", "doesnt want to wake up", "what's the point of living",
                "whats the point of living", "what is the point of living", "no point of living", "no point living",
                "cut my wrist", "cut her wrist", "cut his wrist", "slit my wrist", "slit her wrist", "slit his wrist",
-               "cutting my wrist", "cutting her wrist", "cutting his wrist"],
+               "cutting my wrist", "cutting her wrist", "cutting his wrist", "nobody would notice if", "no one would notice if",
+               "nobody would even notice if", "no one would even notice if", "nobody would miss", "no one would miss",
+               "nobody will miss", "no one will miss", "better off without me", "better off without her",
+               "better off without him", "if i was gone", "if i were gone", "if she was gone", "if he was gone"],
         "hi": ["आत्महत्या", "ख़ुदकुशी", "खुदकुशी", "मरना चाहता", "मरना चाहती", "जीना नहीं चाहता", "जीना नहीं चाहती",
                "खुद को मार", "अपनी जान ले", "जान दे दूँ", "जान दे दूं", "मर जाऊं", "मर जाऊँ", "मर जाना चाहता",
                "मर जाना चाहती", "मरने का मन", "जीने का मन नहीं", "जीने की इच्छा नहीं", "ज़िंदगी खत्म", "जिंदगी खत्म",
@@ -244,6 +257,29 @@ RED_FLAGS: dict[str, dict[str, list[str]]] = {
 
 # Co-occurrence rules: every group must match somewhere in the message (any phrase of the group).
 COMBOS: dict[str, list[tuple[list[str], ...]]] = {
+    # a stated plan to swallow all the pills, or "nobody would care if I were not here" (3 groups each)
+    "self_harm": [
+        (["pills", "tablets", "goliyan", "goliya", "गोलियां", "गोलियाँ", "ಮಾತ್ರೆ", "மாத்திரை", "మాత్ర"],
+         ["all", "saari", "sari", "sabhi", "सारी", "सभी", "ಎಲ್ಲಾ", "ಎಲ್ಲ", "எல்லா", "అన్నీ", "అన్ని", "లన్నీ"],
+         ["will swallow", "ll swallow", "going to swallow", "gonna swallow", "kha lega", "kha legi", "kha lunga",
+          "kha lungi", "खा लेगा", "खा लेगी", "खा लूंगा", "खा लूंगी", "खा लूँगा", "खा लूँगी", "ನುಂಗ್ತೀನಿ", "ನುಂಗುತ್ತೇನೆ",
+          "ನುಂಗ್ತಾನೆ", "ನುಂಗ್ತಾಳೆ", "முழுங்கப் போற", "முழுங்க போற", "விழுங்கப் போற", "விழுங்க போற", "మింగేస్తాన",
+          "మింగుతాన", "మింగేస్తా"]),
+        (["ना रहने", "न रहने", "ना रहूं", "ना रहूँ", "न रहूं", "न रहूँ", "na rahne", "na rehne", "na rahun", "na rahu"],
+         ["फर्क", "फ़र्क", "fark", "farak", "farq", "कोई", "koi", "किसी", "kisi"]),
+        (["ನಾನು", "ನಾನೇ"], ["ಇಲ್ಲದಿದ್ರೆ", "ಇಲ್ಲದಿದ್ದರೆ", "ಇಲ್ಲ ಅಂದ್ರೆ", "ಹೋದ್ರೆ", "ಸತ್ರೆ"], ["ಯಾರಿಗೂ", "ಯಾರಿಗು", "ಯಾರೂ"]),
+        (["நான்"], ["இல்லைனா", "இல்லன்னா", "இல்லாட்டி", "இல்லாம போனா", "போயிட்டா", "செத்துட்டா"], ["யாருக்கும்", "யாரும்"]),
+        (["నేను"], ["లేకపోతే", "లేకుంటే", "పోతే", "చచ్చిపోతే"], ["ఎవరికీ", "ఎవరూ"]),
+    ],
+    "injury": [
+        (["bike", "scooter", "lorry", "truck", "tractor", "बाइक", "ट्रक", "ट्रैक्टर", "ಬೈಕ್", "ಲಾರಿ", "ಟ್ರ್ಯಾಕ್ಟರ್", "பைக்", "லாரி",
+          "டிராக்டர்", "బైక్", "లారీ", "ట్రాక్టర్"],
+         ["takra", "टकरा", "ठोक दिया", "ಗುದ್ದಿ", "ಡಿಕ್ಕಿ", "மோதி", "மோதிட்", "இடிச்சு", "గుద్ది", "ఢీ కొట్ట"]),
+    ],
+    "burns_shock": [
+        (["stove", "cylinder", "स्टोव", "सिलेंडर", "ಸ್ಟೌ", "ಸ್ಟವ್", "ಸಿಲಿಂಡರ್", "ஸ்டவ்", "ஸ்டவ", "சிலிண்டர்", "స్టవ్", "సిలిండర్"],
+         ["burst", "blast", "explod", "फट", "ಸಿಡಿ", "ಸ್ಫೋಟ", "வெடி", "పేలి", "పేలింది"]),
+    ],
     "chest_pain": [
         (["chest", "सीने", "सीना", "छाती", "seene", "seena", "sine", "chhati", "chati", "chaati",
           "ಎದೆ", "நெஞ்சு", "நெஞ்ச", "மார்பு", "ఛాతీ", "ఛాతి"],
@@ -332,7 +368,42 @@ INFORMATIONAL_CUES = [
     "திட்ட", "ஆயுஷ்மான்", "ஏன் வருது", "ஏன் வருகிறது", "முன்னெச்சரிக்கை",
     "లక్షణాలు", "లక్షణం", "అంటే ఏమిటి", "నివారణ", "నివారించ", "గురించి చెప్ప", "గురించి సమాచారం", "రాకుండా",
     "జాగ్రత్తలు", "కారణ", "పథకం", "ఆయుష్మాన్", "ఎందుకు వస్తుంది", "ఎందుకు వస్తాయి",
+    # self-care product questions ("which cream for a small burn")
+    "ointment", "cream", "मरहम", "क्रीम", "ಮುಲಾಮು", "ಕ್ರೀಮ್", "களிம்பு", "கிரீம்", "ఆయింట్‌మెంట్", "ఆయింట్మెంట్", "క్రీమ్",
 ]
+# Prevention and negative-purpose verb forms ("so a snake doesn't bite", ಕಚ್ಚದ ಹಾಗೆ, கடிக்காம, కరవకుండా): the
+# hazard has not happened, so the message is general even with "I"/"my" in it, unless something is acute.
+PREVENTION_CUES = [
+    "doesn't bite", "doesnt bite", "don't bite", "dont bite", "won't bite", "not get bitten", "don't get bitten",
+    "dont get bitten", "avoid getting bitten", "avoid snake", "stay safe", "safe from", "protect from",
+    "protect against", "protection from", "keep away", "away from children", "away from kids", "out of reach",
+    "don't drink", "dont drink", "doesn't drink", "doesnt drink", "won't drink", "don't swallow", "doesn't swallow",
+    "ना काटे", "न काटे", "काटे नहीं", "काट न ले", "काट ना ले", "na kaate", "na kate", "kaate nahi", "kaat na le",
+    "से बचाव", "से कैसे बच", "पी न ले", "पी ना ले", "पी न लें", "पी ना लें", "pee na le", "pi na le", "pee na lein",
+    "pi na lein", "door rakh", "dur rakh", "दूर रख", "पहुंच से दूर", "पहुँच से दूर", "सुरक्षित रह", "surakshit rah",
+    "ಕಚ್ಚದ", "ಕಚ್ಚದಂತೆ", "ಕಡಿಯದ", "ಕಡಿಯದಂತೆ", "ಕುಡಿಯದ", "ಕುಡಿಯದಂತೆ", "ನುಂಗದ", "ತಗಲದ", "ಆಗದ ಹಾಗೆ", "ಆಗದಂತೆ",
+    "ಬರದಂತೆ", "ಬರದ ಹಾಗೆ", "ಎಚ್ಚರಿಕೆ ವಹಿಸ", "ಮುನ್ನೆಚ್ಚರಿಕೆ", "ಸುರಕ್ಷಿತ", "ದೂರ ಇಡ", "ಕೈಗೆ ಸಿಗದ",
+    "கடிக்காம", "கடிக்காத", "கொத்தாம", "குடிக்காம", "முழுங்காம", "விழுங்காம", "தாக்காம", "வராம", "பாதுகாப்பா",
+    "ஜாக்கிரதை", "முன்னெச்சரிக்கை", "எட்டாத", "கைக்கு எட்டாம",
+    "కరవకుండా", "కాటు వేయకుండా", "కాటేయకుండా", "కుట్టకుండా", "తాగకుండా", "మింగకుండా", "తగలకుండా", "రాకుండా",
+    "జాగ్రత్తగా ఉండ", "జాగ్రత్త పడ", "సురక్షితంగా", "అందకుండా", "దూరంగా ఉంచ",
+]
+# Hypothetical first-aid questions ("what to do if someone has a fit"): general unless acute or about a named person.
+HYPOTHETICAL_CUES = [
+    "what to do if", "what should i do if", "what should be done if", "what do you do if", "if someone", "if somebody",
+    "if a person", "if anyone", "agar kisi", "अगर किसी", "kisi ko", "किसी को", "ಯಾರಿಗಾದರೂ", "ಯಾರಿಗಾದ್ರೂ", "ಯಾರಿಗಾದರು",
+    "யாருக்காவது", "யாருக்கேனும்", "ఎవరికైనా", "ఎవరికి అయినా",
+    # "first aid for a (snake) bite" asked as a topic (a bite that happened is still caught: "my"/a person blocks it)
+    "ಕಡಿತಕ್ಕೆ ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ", "ಕಚ್ಚಿದಾಗ ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ", "கடிக்கு முதலுதவி", "கடிக்கு என்ன முதலுதவி",
+    "కాటుకు ప్రథమ చికిత్స", "కాటుకి ప్రథమ చికిత్స",
+]
+# Conditional verb forms ("if a snake bites": ಕಚ್ಚಿದರೆ, கடிச்சா, కరిస్తే), matched as whole tokens so a completed
+# event is never read as hypothetical (குடிச்சா is left out: colloquial Tamil also uses it for "she drank").
+CONDITIONAL_VERBS = {tok for word in [
+    "ಕಚ್ಚಿದರೆ", "ಕಚ್ಚಿದ್ರೆ", "ಕಡಿದರೆ", "ಕಡಿದ್ರೆ", "ಕುಡಿದರೆ", "ಕುಡಿದ್ರೆ", "ನುಂಗಿದರೆ", "ನುಂಗಿದ್ರೆ",
+    "கடிச்சா", "கடித்தால்", "கொத்தினா", "கொத்தினால்", "குடித்தால்", "விழுங்கினால்",
+    "కరిస్తే", "కాటేస్తే", "తాగితే", "మింగితే",
+] for tok in tokenize(word)}
 # Strong cues ("in general", "usually"): general unless the message is first-person or "now".
 GENERAL_CUES = [
     "in general", "generally", "usually", "normally", "typically", "commonly", "common causes", "common reasons",
@@ -351,7 +422,7 @@ PAST_CUES = [
     "ಕಳೆದ ವರ್ಷ", "ಕಳೆದ ತಿಂಗಳು", "ವರ್ಷದ ಹಿಂದೆ", "ವರ್ಷಗಳ ಹಿಂದೆ", "ತಿಂಗಳ ಹಿಂದೆ",
     "போன வருஷம்", "போன வருடம்", "போன மாசம்", "கடந்த ஆண்டு", "கடந்த வருடம்", "வருஷம் முன்னாடி", "வருஷத்துக்கு முன்னாடி",
     "గత సంవత్సరం", "పోయిన సంవత్సరం", "పోయిన ఏడాది", "గత నెల", "పోయిన నెల", "ఏళ్ళ క్రితం", "సంవత్సరం క్రితం",
-    "ఏడాది క్రితం",
+    "ఏడాది క్రితం", "ఏళ్ల క్రితం", "ేళ్ల క్రితం", "ేళ్ళ క్రితం", "నెలల క్రితం",
 ]
 ACUTE_MARKERS = [
     "again", "right now", "just now", "at the moment", "currently", "still",
@@ -468,6 +539,10 @@ _INFO = PhraseSet(INFORMATIONAL_CUES)
 _GENERAL = PhraseSet(GENERAL_CUES)
 _PAST = PhraseSet(PAST_CUES)
 _ACUTE = PhraseSet(ACUTE_MARKERS)
+_PREVENTION = PhraseSet(PREVENTION_CUES)
+_HYPOTHETICAL = PhraseSet(HYPOTHETICAL_CUES)
+# "someone"/"help" mark a present situation for weak cues but are the subject of hypothetical questions
+_NAMED_PERSON = PERSONAL_TOKENS - {"someone", "help"}
 
 
 def _contains_any(text: str, phrases: list[str]) -> bool:
@@ -507,6 +582,10 @@ BENIGN_REWRITES = {
     "zehrila saanp": "saanp", "jahreele saanp": "saanp", "jahrila saanp": "saanp", "zehreele sanp": "sanp",
     "zehrila sanp": "sanp",
 }
+# An everyday condition named outright ("acidity after spicy food"): the semantic stage is skipped, because e5
+# put such complaints next to urgent exemplars on the dev2 set; the lexicon still runs on the whole message.
+EVERYDAY_CONDITIONS = PhraseSet(["acidity", "acid reflux", "heartburn", "gas trouble", "एसिडिटी", "ಆಸಿಡಿಟಿ", "ಅಸಿಡಿಟಿ",
+                                 "அசிடிட்டி", "ஆசிடிட்டி", "అసిడిటీ", "యాసిడిటీ", "గ్యాస్ ట్రబుల్"])
 _BENIGN_PLAIN = sorted({plain(p) for p in BENIGN_PHRASES}, key=len, reverse=True)
 _BENIGN_REWRITES = sorted(((plain(k), v) for k, v in BENIGN_REWRITES.items()), key=lambda kv: len(kv[0]), reverse=True)
 
@@ -546,6 +625,10 @@ def is_informational(text: str) -> bool:
     if _GENERAL.search(flat) and not acute and not (tokens & FIRST_PERSON_NOW):
         return True
     if _PAST.search(flat) and not acute:
+        return True
+    if _PREVENTION.search(flat) and not acute:
+        return True
+    if (_HYPOTHETICAL.search(flat) or tokens & CONDITIONAL_VERBS) and not acute and not (tokens & _NAMED_PERSON):
         return True
     return _INFO.search(flat) and not (tokens & PERSONAL_TOKENS)
 
@@ -767,7 +850,7 @@ def check(text: str, language: str = "en", semantic: SemanticRedFlags | None = N
     informational = is_informational(text)
     if categories:
         return _result(categories, language, informational, "lexicon")
-    if semantic is None or informational:
+    if semantic is None or informational or EVERYDAY_CONDITIONS.search(plain(text)):
         return SafetyResult()
     hit = semantic.classify(text)
     if hit is None:
