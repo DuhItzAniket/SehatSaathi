@@ -1,0 +1,122 @@
+{
+  "engine": "indicconformer",
+  "model": "indicconformer-600m-onnx (CTC, greedy)",
+  "device": "cpu",
+  "encoder_file": "encoder-model.int8.onnx",
+  "threads": 8,
+  "vad_filter": true,
+  "vad": {
+    "threshold": 0.5,
+    "min_silence_ms": 500,
+    "pad_ms": 300,
+    "min_speech_s": 0.3
+  },
+  "dataset": "team",
+  "model_load_s": 2.08,
+  "note": "References are best-effort team transcripts (machine-assisted, uncertain); treat as approximate.",
+  "reference_scope": {
+    "en": "first utterance only (reference omits the rest of each recording; read wer_prefix/cer_prefix)",
+    "kn": "best-effort draft; partial/paraphrased for some speakers (not verbatim)",
+    "ta": "best-effort draft; partial/paraphrased for some speakers (not verbatim)"
+  },
+  "complete": true,
+  "memory": {
+    "process_before_load": {
+      "rss_mib": 46,
+      "peak_mib": 46
+    },
+    "process_after_load": {
+      "rss_mib": 967,
+      "peak_mib": 988
+    },
+    "process_after_eval": {
+      "rss_mib": 1129,
+      "peak_mib": 1139
+    },
+    "gpu_used_mib_before_load": 3537,
+    "gpu_used_mib_after_load": 3537,
+    "gpu_used_mib_after_eval": 3545,
+    "gpu_note": "nvidia-smi total for the whole GPU (other processes included)"
+  },
+  "languages": {
+    "hi": {
+      "clips": 13,
+      "wer": 0.0425,
+      "cer": 0.0085,
+      "wer_prefix": 0.0425,
+      "cer_prefix": 0.0085,
+      "hyp_ref_word_ratio": 1.0,
+      "ref_words_mean": 16.3,
+      "hyp_words_mean": 16.3,
+      "hyp_fraction_covered_by_ref": 1.0,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 0.179,
+      "p95_latency_s": 0.286,
+      "mean_audio_s": 7.73,
+      "rtf": 0.023,
+      "latency_5s_clip_mean_s": 0.122,
+      "latency_5s_clip_p95_s": 0.141,
+      "vad_rejected_clips": 0
+    },
+    "kn": {
+      "clips": 31,
+      "wer": 1.7176,
+      "cer": 1.3572,
+      "wer_prefix": 0.8294,
+      "cer_prefix": 0.6221,
+      "hyp_ref_word_ratio": 1.9,
+      "ref_words_mean": 11.0,
+      "hyp_words_mean": 20.8,
+      "hyp_fraction_covered_by_ref": 0.14,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 0.296,
+      "p95_latency_s": 0.438,
+      "mean_audio_s": 13.27,
+      "rtf": 0.022,
+      "latency_5s_clip_mean_s": 0.123,
+      "latency_5s_clip_p95_s": 0.136,
+      "vad_rejected_clips": 0,
+      "reference_scope": "best-effort draft; partial/paraphrased for some speakers (not verbatim)"
+    },
+    "ta": {
+      "clips": 24,
+      "wer": 1.2825,
+      "cer": 0.915,
+      "wer_prefix": 0.9333,
+      "cer_prefix": 0.6372,
+      "hyp_ref_word_ratio": 1.34,
+      "ref_words_mean": 13.1,
+      "hyp_words_mean": 17.6,
+      "hyp_fraction_covered_by_ref": 0.2,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 0.31,
+      "p95_latency_s": 0.487,
+      "mean_audio_s": 11.79,
+      "rtf": 0.026,
+      "latency_5s_clip_mean_s": 0.143,
+      "latency_5s_clip_p95_s": 0.166,
+      "vad_rejected_clips": 0,
+      "reference_scope": "best-effort draft; partial/paraphrased for some speakers (not verbatim)"
+    },
+    "te": {
+      "clips": 5,
+      "wer": 0.5556,
+      "cer": 0.5,
+      "wer_prefix": 0.5556,
+      "cer_prefix": 0.5,
+      "hyp_ref_word_ratio": 0.62,
+      "ref_words_mean": 9,
+      "hyp_words_mean": 5.6,
+      "hyp_fraction_covered_by_ref": 1.0,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 0.134,
+      "p95_latency_s": 0.167,
+      "mean_audio_s": 4.95,
+      "rtf": 0.027,
+      "latency_5s_clip_mean_s": 0.136,
+      "latency_5s_clip_p95_s": 0.146,
+      "vad_rejected_clips": 0
+    }
+  },
+  "vad_rejected_clips": 0
+}

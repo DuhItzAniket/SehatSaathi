@@ -1,0 +1,142 @@
+{
+  "id": "pm-national-dialysis-programme",
+  "kind": "scheme",
+  "title": "Pradhan Mantri National Dialysis Programme (PMNDP): free dialysis",
+  "jurisdiction": "India",
+  "audience": "Poor (BPL) patients with kidney failure who need dialysis",
+  "summary": "Under this programme, district hospitals give dialysis for kidney failure free to poor (BPL) patients. Both haemodialysis (blood dialysis) and peritoneal dialysis are supported. The programme runs in all states and union territories.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Free dialysis services for the poor at district hospitals, under the National Health Mission. It has two kinds of dialysis: haemodialysis and peritoneal dialysis; peritoneal dialysis was added from 2020. The PMNDP portal links dialysis centres; the aim ('One Nation-One Dialysis') is that a patient can take dialysis at another centre in the country when a free slot is available. By June 2026 the programme had given free dialysis to 32.44 lakh patients at 1,856 centres.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "It is meant to make kidney care affordable for BPL (below poverty line) patients. It runs in all 36 states and union territories, in 751 districts (December 2025 figure).",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "The PMNDP portal is linked with ABHA, so an ABHA number helps identify you as a dialysis patient at different centres. Ask the dialysis centre which proof of BPL status they need.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Ask the doctor at your district hospital about dialysis under PMNDP. Centres may be run by the government itself or by a private partner (public-private partnership) inside the hospital.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "Dialysis is free for BPL patients under PMNDP. Chronic haemodialysis is also one of the treatments used under Ayushman Bharat PM-JAY / Vay Vandana for people covered there.",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask at your district hospital or PHC whether patients who are not BPL pay anything in your state. Grievances can be filed on the PMNDP portal (pmndp.mohfw.gov.in).",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [],
+  "keywords": {
+    "en": [
+      "free dialysis",
+      "kidney dialysis",
+      "dialysis centre",
+      "kidney failure",
+      "pmndp",
+      "district hospital dialysis",
+      "peritoneal dialysis",
+      "one nation one dialysis"
+    ],
+    "hi": [
+      "मुफ्त डायलिसिस",
+      "किडनी डायलिसिस",
+      "गुर्दा फेल",
+      "डायलिसिस सेंटर",
+      "जिला अस्पताल डायलिसिस",
+      "dialysis free",
+      "kidney kharab",
+      "खून साफ करना"
+    ],
+    "kn": [
+      "ಉಚಿತ ಡಯಾಲಿಸಿಸ್",
+      "ಕಿಡ್ನಿ ಡಯಾಲಿಸಿಸ್",
+      "ಮೂತ್ರಪಿಂಡ ವೈಫಲ್ಯ",
+      "ಡಯಾಲಿಸಿಸ್ ಕೇಂದ್ರ",
+      "ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ ಡಯಾಲಿಸಿಸ್",
+      "ಕಿಡ್ನಿ ಫೇಲ್"
+    ],
+    "ta": [
+      "இலவச டயாலிசிஸ்",
+      "சிறுநீரக டயாலிசிஸ்",
+      "சிறுநீரக செயலிழப்பு",
+      "டயாலிசிஸ் மையம்",
+      "மாவட்ட மருத்துவமனை டயாலிசிஸ்",
+      "கிட்னி பாதிப்பு"
+    ],
+    "te": [
+      "ఉచిత డయాలసిస్",
+      "కిడ్నీ డయాలసిస్",
+      "మూత్రపిండాల వైఫల్యం",
+      "డయాలసిస్ కేంద్రం",
+      "జిల్లా ఆసుపత్రి డయాలసిస్",
+      "కిడ్నీ ఫెయిల్"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Introduction of Pradhan Mantri National Dialysis Program (PMNDP)",
+      "publisher": "Ministry of Health and Family Welfare (PMNDP portal; last updated 12 November 2025)",
+      "url": "https://pmndp.mohfw.gov.in/en/introduction-of-pradhan-mantri-national-dialysis-program-pmndp",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Ministry of Health and Family Welfare: Initiatives and Achievements 2025",
+      "publisher": "Ministry of Health and Family Welfare (via PIB)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Factsheet: Affordable and Accessible Healthcare for All (12 August 2026)",
+      "publisher": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150834",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Ayushman Vay Vandana marks two years (29 October 2026)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330009",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Non-BPL patients get subsidised (not free) dialysis: seen only in secondary sources and state-level news.",
+    "Which documents are accepted as proof of BPL status for PMNDP.",
+    "Whether peritoneal dialysis supplies are available free in every district."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

@@ -1,6 +1,20 @@
 # Current project status
 
-## Current demo amendment — 2 November
+## Local-AI voice assistant (v2) — 25 November 2026
+
+The semester-end demo is the new **local-AI assistant**: `ai_server/` runs on the student's PC (RTX 4050 6 GB, 16 GB RAM), and `mobile/` is the Android app. The plan is in [docs/ai/PLAN.md](ai/PLAN.md), the contract in [docs/ai/API_CONTRACT.md](ai/API_CONTRACT.md), the measured results in [docs/ai/REPORT.md](ai/REPORT.md), the demo steps in [docs/ai/DEMO_GUIDE.md](ai/DEMO_GUIDE.md), and the deck in `docs/ai/SehatSaathi_NLP_Presentation.pptx`.
+
+- **Speech in:** Whisper language-ID chooses the reply language. Whisper large-v3-turbo handles English; IndicConformer-600M int8 handles Hindi, Kannada, Tamil and Telugu. On FLEURS the CER is hi 5.8%, kn 5.2%, ta 12.5%, te 6.3%, en 2.1%.
+- **Understanding:** navigation intents (rules plus multilingual-E5 kNN) and the **"SeSha" wake word** (live synthetic test 7/7). Navigation accuracy is 100% in en/hi/kn/te and 90% in ta, with a 0% false-command rate.
+- **Answers:** Gemma 4 E4B (text-only build) through Ollama, grounded in 58 cited knowledge-base entries (33 health topics, 25 schemes; 61 fact-check corrections). On 60 synthetic health questions: 0% refusals and 100% answers in the correct script.
+- **Safety:** a red-flag detector runs before the LLM. The baseline keyword detector missed colloquial emergencies (recall 37.5–75%), and a semantic second stage is being added and re-measured.
+- **Speech out:** natural local voices (Indic-TTS FastPitch+HiFi-GAN for hi/kn/ta/te, Kokoro for en), streamed sentence by sentence. An optional, labelled online Microsoft voice is available.
+- **App:** Indian theme; picture tiles for common problems; read-aloud everywhere; press-and-hold to hear any button; pictogram answer cards; red emergency banner with Call 108 (confirmed first); a big audio-reactive mic; hands-free SeSha; replies follow the language actually spoken. Tested on a Samsung Galaxy M52 and a Moto G35.
+- **Limits:** the test prompts are AI-authored synthetic items. There is no clinician review, field study or human MOS test. The team recordings' references were unreliable for kn/ta/te/en.
+
+Start it with **Start AI Server.cmd**. The launcher checks Ollama, starts the voice worker and sets up `adb reverse` for a USB phone.
+
+## Demo amendment — 2 November
 
 Latest checkpoint: **140 — Multilingual cloud speech demo** (97 of 140 complete). Full local verification passed: **585 backend tests, 197 frontend tests**, source/admission checks, contracts, types and production build. Phase 139 passed GitHub CI; the phase 140 remote run is checked after pushing.
 

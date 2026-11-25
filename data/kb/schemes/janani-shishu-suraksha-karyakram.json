@@ -1,0 +1,158 @@
+{
+  "id": "janani-shishu-suraksha-karyakram",
+  "kind": "scheme",
+  "title": "Janani Shishu Suraksha Karyakram (JSSK): free delivery and free care for sick babies",
+  "jurisdiction": "India",
+  "audience": "All pregnant women and sick babies up to 1 year using government hospitals",
+  "summary": "Under JSSK, delivery in a government hospital is free, including a caesarean operation. Medicines, tests, blood, food and transport are also free. Sick babies up to 1 year old also get free treatment in government hospitals.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "All pregnant women who deliver in a government health facility get free delivery, including caesarean section. Medicines and supplies, tests, and blood if needed are free. Food is free during the stay: up to 3 days for a normal delivery and 7 days for a caesarean. Transport is free from home to the hospital, between hospitals if you are referred, and back home. Care for problems during pregnancy and up to 42 days after delivery is also covered. Sick newborns and babies up to 1 year old get the same free services in government health facilities.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "All pregnant women who deliver in public (government) health facilities. All sick newborns and infants up to one year of age who come to public health facilities for treatment.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Go to a government health facility for delivery or for your sick baby; the free services are given there. For free transport, call the ambulance number that works in your state: 102 is mainly basic transport for pregnant women and children, including pick-up, transfer on referral and drop back home, and 108 is mainly for emergencies such as serious illness or accidents.",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "Delivery in a government health facility should be free with no expense to you. Free items include medicines, supplies, tests, diet, transport and blood if needed.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "In 35 states and union territories, people can dial 108 or 102 to call an ambulance. More details are on nhm.gov.in.",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask your ASHA, ANM or PHC which hospital to go to and which ambulance number works in your area. Under the SUMAN initiative, government facilities should give care at no cost and should not deny services to women and newborns.",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "Dial 102 patient transport for pregnant women and children (where available in your state)",
+      "number": "102",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "name": "Dial 108 emergency ambulance (where available in your state)",
+      "number": "108",
+      "source_ids": [
+        "s4"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "jssk",
+      "free delivery",
+      "free caesarean",
+      "free delivery government hospital",
+      "free ambulance pregnant",
+      "102 ambulance",
+      "free treatment newborn",
+      "sick baby free treatment",
+      "no charge delivery"
+    ],
+    "hi": [
+      "जननी शिशु सुरक्षा कार्यक्रम",
+      "मुफ्त डिलीवरी",
+      "मुफ्त सिजेरियन",
+      "फ्री प्रसव",
+      "102 एम्बुलेंस",
+      "नवजात का मुफ्त इलाज",
+      "muft delivery",
+      "sarkari aspatal delivery free",
+      "ऑपरेशन से डिलीवरी मुफ्त"
+    ],
+    "kn": [
+      "ಜನನಿ ಶಿಶು ಸುರಕ್ಷಾ ಕಾರ್ಯಕ್ರಮ",
+      "ಉಚಿತ ಹೆರಿಗೆ",
+      "ಉಚಿತ ಸಿಸೇರಿಯನ್",
+      "102 ಆಂಬುಲೆನ್ಸ್",
+      "ನವಜಾತ ಶಿಶು ಉಚಿತ ಚಿಕಿತ್ಸೆ",
+      "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ ಹೆರಿಗೆ"
+    ],
+    "ta": [
+      "ஜனனி சிசு சுரக்ஷா திட்டம்",
+      "இலவச பிரசவம்",
+      "இலவச சிசேரியன்",
+      "102 ஆம்புலன்ஸ்",
+      "பச்சிளம் குழந்தை இலவச சிகிச்சை",
+      "அரசு மருத்துவமனை பிரசவம்"
+    ],
+    "te": [
+      "జననీ శిశు సురక్ష కార్యక్రమం",
+      "ఉచిత ప్రసవం",
+      "ఉచిత సిజేరియన్",
+      "102 అంబులెన్స్",
+      "నవజాత శిశువు ఉచిత చికిత్స",
+      "ప్రభుత్వ ఆసుపత్రి ప్రసవం"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Janani-Shishu Suraksha Karyakram",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=842&lid=308",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Benefit to Women Under PMMVY (Rajya Sabha reply listing JSY, JSSK and PMSMA; 15 December 2021)",
+      "publisher": "Press Information Bureau / Ministry of Women and Child Development",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1781676",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Ministry of Health and Family Welfare: Initiatives and Achievements 2025",
+      "publisher": "Ministry of Health and Family Welfare (via PIB)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "ERS / Patient Transport Service (National Ambulance Service, Dial 108/102)",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "The year JSSK was extended to pregnancy complications and the post-delivery period is given as 2013 in a 2021 PIB reply and 2014 on the NHM page.",
+    "Whether 102 or 108 is the right number in a particular state: the NHM page says 35 States/UTs have one or both, without listing them."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

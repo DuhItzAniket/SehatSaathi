@@ -1,0 +1,193 @@
+{
+  "id": "dehydration",
+  "kind": "health",
+  "title": "Dehydration (losing too much body water)",
+  "jurisdiction": "India",
+  "audience": "Everyone, especially families with babies, young children and older people",
+  "summary": "Dehydration means the body loses more water than it takes in. It happens easily with diarrhoea, vomiting, fever, heavy sweating or hot weather. Babies, children and older people are at higher risk. Drink fluids often, use ORS when you lose fluid, and get help fast if danger signs appear.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Dehydration happens when the body loses more water than it takes in. Without treatment it can become serious. It happens more easily with diarrhoea or vomiting, a high temperature, heavy sweating, or too long in the sun or heat. Babies, children and older adults are more at risk.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Feeling thirsty, a dry mouth, lips and tongue, and dark yellow, strong-smelling urine. Passing urine less often, feeling dizzy or tired, headache, and sunken eyes. In a baby, look for a sunken soft spot on top of the head, few or no tears when crying, fewer wet nappies, and being drowsy or irritable. During diarrhoea, being restless and drinking eagerly can mean some dehydration.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Drink fluids when you notice signs of dehydration; if you feel sick, start with small sips. If you lose fluid through diarrhoea or vomiting, ORS powder mixed with water puts back lost salts and sugar; follow the label or ask a pharmacist which one suits you or your child. Keep breastfeeding a baby, giving small feeds more often. Do not give young children fruit juice or fizzy drinks, and avoid alcohol, tea and coffee. In hot weather, drink water often even if you are not thirsty, and homemade drinks like lemon water or buttermilk with a little salt also help.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Get medical help quickly if a person is unusually tired or a child seems drowsy, or if dizziness on standing does not go away. Passing very little urine, or a baby with fewer wet nappies, few or no tears, or a sunken soft spot, can mean serious dehydration. Fast breathing or a fast heartbeat also needs urgent care. Being very sleepy, unable to drink, sunken eyes and skin that goes back very slowly when pinched are signs of severe dehydration.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Drink fluids regularly through the day so your urine stays a pale colour. Drink more when you are being sick, have diarrhoea, or sweat a lot in hot weather. Children under 5 and older people should get plenty of fluids. In a heatwave, stay in the shade, avoid going out between 12 noon and 3 pm, and carry drinking water when you travel. Never leave children in a parked vehicle.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "A pharmacist can suggest a suitable ORS for you or your child. ASHA, ANM and anganwadi workers give ORS and advice to families with young children who have diarrhoea. If someone has a high body temperature and is unconscious, confused or has stopped sweating, call 112 and cool them while you wait. You can also call 108 for an ambulance in most states.",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Very sleepy, hard to wake, confused or unconscious",
+    "Unable to drink, or a baby refusing to feed",
+    "Blue, grey, pale or blotchy skin, lips or tongue, or skin that feels cold",
+    "Difficulty breathing or taking many quick breaths",
+    "Very little urine, no tears, or a sunken soft spot on a baby's head",
+    "Fits (seizures)",
+    "High body temperature in hot weather with confusion or no sweating (possible heatstroke): call 112"
+  ],
+  "helplines": [
+    {
+      "name": "National emergency number (single number for emergencies, including ambulance)",
+      "number": "112",
+      "source_ids": [
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "name": "Patient transport for pregnant women, newborns and children (in many states)",
+      "number": "102",
+      "source_ids": [
+        "s5"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "dehydration",
+      "loss of body water",
+      "very thirsty",
+      "dry mouth",
+      "less urine",
+      "dark urine",
+      "sunken eyes",
+      "ORS",
+      "weakness in heat",
+      "heat stroke",
+      "no tears baby"
+    ],
+    "hi": [
+      "पानी की कमी",
+      "शरीर में पानी की कमी",
+      "डिहाइड्रेशन",
+      "बहुत प्यास",
+      "मुंह सूखना",
+      "पेशाब कम",
+      "लू लगना",
+      "ओआरएस",
+      "pani ki kami",
+      "loo lagna",
+      "dehydration"
+    ],
+    "kn": [
+      "ನಿರ್ಜಲೀಕರಣ",
+      "ದೇಹದಲ್ಲಿ ನೀರಿನ ಕೊರತೆ",
+      "ಡಿಹೈಡ್ರೇಶನ್",
+      "ಬಾಯಾರಿಕೆ",
+      "ಬಾಯಿ ಒಣಗುವುದು",
+      "ಮೂತ್ರ ಕಡಿಮೆ",
+      "ಬಿಸಿಲಿನ ಹೊಡೆತ",
+      "ಒಆರ್‌ಎಸ್"
+    ],
+    "ta": [
+      "நீர்ச்சத்து குறைபாடு",
+      "உடலில் நீர் குறைவு",
+      "டீஹைட்ரேஷன்",
+      "தாகம்",
+      "வாய் வறட்சி",
+      "சிறுநீர் குறைவு",
+      "வெயில் தாக்கம்",
+      "ஓ.ஆர்.எஸ்"
+    ],
+    "te": [
+      "డీహైడ్రేషన్",
+      "నిర్జలీకరణ",
+      "ఒంట్లో నీరు తగ్గడం",
+      "దాహం",
+      "నోరు ఎండిపోవడం",
+      "మూత్రం తక్కువ",
+      "వడదెబ్బ",
+      "ఓఆర్ఎస్"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Dehydration",
+      "publisher": "NHS (UK National Health Service)",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Diarrhoeal disease (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Public Health Advisory: Extreme Heat/Heatwave-2026",
+      "publisher": "National Centre for Disease Control, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://ncdc.mohfw.gov.in/uploads/pdf/5.%20Public%20Health%20Advisory_Extreme%20HeatHeatwave.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Dr. Bharati Pravin Pawar launches Intensified Diarrhoea Control Fortnight – 2022 (press release, 13 June 2022)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833576",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Operational Guidelines for National Ambulance Service (NAS) 2026",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Source difference: the NCDC heatwave advisory lists fruit juice with some added salt among homemade drinks for hot weather, while the NHS says not to give young children fruit juice when they are dehydrated from diarrhoea or vomiting. The entry keeps only the NHS caution for young children.",
+    "A search snippet said people with heart, kidney or liver disease or epilepsy should ask a doctor before drinking more fluids; this was not found in the fetched NCDC advisory text and is not used."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

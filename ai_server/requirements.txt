@@ -1,0 +1,36 @@
+# SehatSaathi PC AI server (ai_server/). Install into .venv-ai (Python 3.11, created with
+# --system-site-packages). torch 2.5.1+cu121 comes from the system site-packages:
+# NEVER reinstall or upgrade torch with pip.
+#   .venv-ai\Scripts\python.exe -m pip install -r ai_server\requirements.txt
+#
+# Versions are the ones verified on the demo PC on 24 November 2026.
+
+# web server
+fastapi==0.136.0
+starlette==1.0.0
+uvicorn==0.44.0
+python-multipart==0.0.26
+httpx==0.28.1
+
+# numerics / retrieval
+numpy==1.26.4
+scipy==1.17.1
+rank-bm25==0.2.2
+sentence-transformers==6.3.0      # intfloat/multilingual-e5-base (CPU)
+
+# speech
+faster-whisper==1.2.1             # Systran/faster-whisper-large-v3, CUDA int8_float16 or CPU int8
+ctranslate2==4.9.1
+onnxruntime==1.24.4               # IndicConformer worker (speech_workers/indic_asr.py), CPU
+transformers==5.5.4               # facebook/mms-tts-* (local voice), facebook/nllb-200-distilled-600M (pivot)
+uroman==1.3.1.1                   # only used if an MMS tokenizer asks for romanised input
+soundfile==0.14.0
+edge-tts==7.3.1                   # "online" voice: opt-in, clearly labelled; sends reply text to Microsoft
+
+# provided by system site-packages, listed for completeness (do not pip install):
+# torch==2.5.1+cu121
+
+# external tools: ffmpeg on PATH; Ollama (http://127.0.0.1:11434) with gemma4:e4b (fallback qwen3.5:4b)
+
+# tests
+pytest==9.0.3

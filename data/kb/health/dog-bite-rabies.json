@@ -1,0 +1,78 @@
+{
+  "id": "dog-bite-rabies",
+  "kind": "health",
+  "title": "Dog bite and rabies: wash the wound and get the vaccine",
+  "jurisdiction": "India",
+  "audience": "Anyone bitten, scratched or licked on broken skin by a dog, cat, monkey or other animal",
+  "summary": "Rabies is almost always fatal once signs start, but it can be prevented. Wash the bite at once with soap and running water for 15 minutes. Do not put chilli, oil, turmeric or lime on it. Go right away to a health centre for the rabies vaccine and finish every dose.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Rabies is a virus that spreads through the saliva of an infected animal by a bite, a scratch, or a lick on a wound, mouth or nose. In India most human rabies comes from dogs, but cats, monkeys, mongooses and jackals can also spread it. Once signs of rabies start, it is almost always fatal. With quick wound washing and the right injections, it can almost always be prevented. In India every animal bite should be treated as a possible rabies bite.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Signs usually start 2 to 3 months after the bite, but can come after a week or after a year. Early signs are fever, pain, and tingling or burning where the bite was. Later signs include fear of water, restlessness, seeing or hearing things that are not there, or weakness spreading from the bite. Do not wait for signs, because by then treatment does not work.",
+      "source_ids": ["s3", "s4"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Wash the wound at once with soap and plenty of running water for 15 minutes. If there is no soap, wash with water alone. After washing and drying, put an antiseptic such as povidone iodine if you have it. Do not touch the wound with bare hands. Wash the wound even if a lot of time has passed since the bite.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "What NOT to do: do not put chilli, oil, turmeric, lime, salt, soil, ash, herbs or plant juice on the wound. These are not needed and can damage the wound; if any were put on, wash them off gently with soap and plenty of water. Never burn the wound with acid or fire. Avoid getting the wound stitched straight away unless a doctor says it is needed.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Go to the nearest health centre or anti-rabies clinic right away, even for a small bite or scratch. The rabies vaccine is a course of injections over about four weeks, and you must take every dose on the dates given. For deep or bleeding bites, or licks on broken skin, mouth or eyes, the doctor also injects rabies immunoglobulin into and around the wound. Pregnant women, babies and old people can safely get the vaccine. Do not skip treatment because the dog looks healthy or was vaccinated, because a vaccinated animal can still spread rabies; tell the doctor what you know about the animal. The doctor may change the plan if a dog or cat stays healthy for 10 days.",
+      "source_ids": ["s1", "s3", "s5"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Vaccinate your pet dogs and cats against rabies every year. Vaccinating dogs is the most cost-effective way to stop rabies at its source. Teach children about dog behaviour, how to avoid bites, and what to do after a bite or scratch. Do not eat meat from an animal that had rabies.",
+      "source_ids": ["s1", "s3", "s4"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "The free rabies helpline 15400 gives first aid advice and tells you the nearest centre with rabies vaccine and serum. It works 16 hours a day, 7 days a week, not round the clock. Right now this helpline serves Andhra Pradesh, Madhya Pradesh, Assam, Puducherry and Delhi. In other places, go to the nearest PHC doctor for the anti-rabies vaccine.",
+      "source_ids": ["s3", "s5"]
+    }
+  ],
+  "red_flags": [
+    "Any bite or scratch that breaks the skin or draws blood",
+    "An animal licked a wound, or your mouth, nose or eyes",
+    "Bite from a wild animal such as a jackal, mongoose or monkey",
+    "Fever, tingling or burning at an old bite site",
+    "Fear of water, restlessness, seeing or hearing things that are not there, or weakness after an animal bite"
+  ],
+  "helplines": [
+    { "name": "Rabies helpline, toll-free (currently Andhra Pradesh, Madhya Pradesh, Assam, Puducherry and Delhi only)", "number": "15400", "source_ids": ["s3"] }
+  ],
+  "keywords": {
+    "en": ["dog bite", "dog bit me", "rabies", "rabies injection", "anti rabies vaccine", "stray dog bite", "cat scratch", "monkey bite", "animal bite", "mad dog"],
+    "hi": ["कुत्ते का काटना", "कुत्ते ने काटा", "रेबीज़", "रेबीज़ का इंजेक्शन", "पागल कुत्ता", "बंदर ने काटा", "बिल्ली ने नोचा", "kutte ne kaata", "rabies ka injection", "pagal kutta"],
+    "kn": ["ನಾಯಿ ಕಡಿತ", "ನಾಯಿ ಕಚ್ಚಿದೆ", "ರೇಬೀಸ್", "ಹುಚ್ಚು ನಾಯಿ", "ರೇಬೀಸ್ ಲಸಿಕೆ", "ಬೀದಿ ನಾಯಿ", "ಕೋತಿ ಕಚ್ಚಿದೆ", "ಬೆಕ್ಕು ಪರಚಿದೆ"],
+    "ta": ["நாய் கடி", "நாய் கடித்தது", "ரேபிஸ்", "வெறிநாய்க்கடி", "வெறிநோய்", "ரேபிஸ் தடுப்பூசி", "தெரு நாய்", "குரங்கு கடி", "பூனை கீறல்"],
+    "te": ["కుక్క కాటు", "కుక్క కరిచింది", "రేబిస్", "పిచ్చి కుక్క", "రేబిస్ టీకా", "వీధి కుక్క", "కోతి కరిచింది", "పిల్లి గీరింది"]
+  },
+  "sources": [
+    { "id": "s1", "title": "National Guidelines on Rabies Prophylaxis (2015), National Rabies Control Programme", "publisher": "National Centre for Disease Control, MoHFW (hosted on the Clinical Establishments portal)", "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/238.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Rabies Post Exposure Prophylaxis: Wound Management Guidelines", "publisher": "National Rabies Control Program, NCDC, MoHFW", "url": "https://rabiesfreeindia.mohfw.gov.in/resources/uploads/PageContentPdf/169391055721.pdf", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "National Rabies Control Program: Frequently Asked Questions and Rabies Helpline (15400)", "publisher": "National Rabies Control Program, NCDC, MoHFW", "url": "https://rabiesfreeindia.mohfw.gov.in/faq", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Rabies fact sheet (17 September 2026)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/rabies", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Emergency Care for FLW: Bites", "publisher": "National Health Systems Resource Centre (NHSRC), MoHFW", "url": "https://www.nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW-%20Bites.pdf", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Whether the rabies vaccine is free of cost at all government facilities was not confirmed on an official page read today.",
+    "Whether to cover a dog-bite wound with a dressing: the NCDC 2015 guideline cover says do not apply a dressing, while the NHSRC frontline-worker module says to bandage with a sterile dressing. This conflict is not resolved here.",
+    "The NRCP website also shows the number 01206025400 as a rabies helpline; only the toll-free 15400 and its five-state coverage were confirmed in the helpline description.",
+    "Washing time: the NRCP wound-washing guideline and FAQ first-aid answer say 'up to 15 minutes', while the same FAQ's PEP answer and the WHO fact sheet say 'at least 15 minutes'. The text says 'for 15 minutes', which fits both; the wording conflict is not resolved.",
+    "The exact calling hours of 15400 were not stated; the NRCP description says only that it is a 16x7 helpline."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

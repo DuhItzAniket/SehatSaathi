@@ -1,0 +1,82 @@
+{
+  "id": "snakebite-first-aid",
+  "kind": "health",
+  "title": "Snakebite first aid: what to do and what not to do",
+  "jurisdiction": "India",
+  "audience": "Anyone helping a person bitten by a snake, especially in villages and farms",
+  "summary": "A snakebite is an emergency. Keep the person calm and still, keep the bitten arm or leg still, and take them to the nearest PHC or hospital at once. Do not tie a tight band, cut the bite, suck it or use herbs or a black stone. Anti-snake venom is given only at a health facility.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "A snakebite is a life-threatening emergency that is common in rural areas. India has about 300 kinds of snakes and about 52 of them are venomous. Many bites are from snakes that are not venomous, so keep the person calm. Kraits often bite people sleeping on the floor at night. Venom can stop breathing, cause bleeding or kidney failure, and damage the limb, and children can get sick faster than adults.",
+      "source_ids": ["s1", "s5"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "You may see fang marks, bleeding or swelling at the bite. A krait bite may leave almost no mark and may not hurt. Danger signs include swelling that keeps spreading, drooping eyelids, double vision, trouble speaking, swallowing or breathing, and bleeding. Some signs can start many hours after the bite. Fear alone can cause sweating, a fast heartbeat and tingling.",
+      "source_ids": ["s1", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Keep the person calm and still. Keep the bitten arm or leg still with a splint, like a broken bone, using a stick, plank or rolled newspaper, but do not block the blood flow. Take off rings, bangles, watches, shoes and tight clothes near the bite before swelling starts. Lay the person on their left side so they do not choke if they vomit. Give nothing to eat or drink. Take them to the nearest PHC or hospital at once, and do not let them walk, run or drive.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "What NOT to do: do not tie a tight band or tourniquet, because the limb can rot. Do not cut, suck, rub, massage, burn or put ice, herbs or chemicals on the bite. Do not wash or scrub the bite, and do not burst blisters. Do not use a black stone, a traditional healer or herbal medicine, because they do not work and they waste time. Do not try to catch or kill the snake. A crepe bandage should be put on only by trained health staff.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Every snakebite needs a doctor, even if the person feels fine. At the health facility the person is usually kept under watch for 24 hours, because signs can come late. Anti-snake venom (ASV) is the main treatment and works best when given early. On the way, tell the doctor about any new signs, like spreading swelling or drooping eyelids.",
+      "source_ids": ["s1", "s2", "s5"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Most bites are on the feet and legs, so wear footwear outdoors. Use a torch or light when walking at night. Keep grass short and clear rubbish near the house and paths. Avoid sleeping on the floor; a raised bed under a well-tucked mosquito net helps. Avoid open defecation and do not go near a snake.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Call the free ambulance on 108 or 102, or use any safe vehicle such as a motorbike with a third person sitting behind the patient. You can also call 112, the single emergency number. In Andhra Pradesh, Madhya Pradesh, Assam, Puducherry and Delhi, the helpline 15400 also answers snakebite questions.",
+      "source_ids": ["s1", "s4", "s6"]
+    }
+  ],
+  "red_flags": [
+    "Drooping eyelids or double vision",
+    "Trouble speaking, swallowing or breathing",
+    "Swelling that spreads quickly up the arm or leg",
+    "Bleeding from the bite or anywhere else",
+    "Severe stomach pain and vomiting, especially after a night bite while sleeping on the floor",
+    "A child has been bitten"
+  ],
+  "helplines": [
+    { "name": "Ambulance (in most states)", "number": "108", "source_ids": ["s1"] },
+    { "name": "Ambulance / patient transport (in many states)", "number": "102", "source_ids": ["s1"] },
+    { "name": "Emergency Response Support System (all emergencies)", "number": "112", "source_ids": ["s6"] },
+    { "name": "Rabies and snakebite helpline (currently Andhra Pradesh, Madhya Pradesh, Assam, Puducherry and Delhi only)", "number": "15400", "source_ids": ["s4"] }
+  ],
+  "keywords": {
+    "en": ["snake bite", "snakebite", "bitten by a snake", "cobra bite", "krait bite", "viper bite", "snake bit my leg", "poisonous snake", "anti snake venom", "ASV injection"],
+    "hi": ["साँप का काटना", "साँप ने काटा", "सर्पदंश", "नाग ने डसा", "करैत", "साँप का ज़हर", "ज़हरीला साँप", "saanp ne kaata", "sanp kata", "saap ka zeher"],
+    "kn": ["ಹಾವು ಕಡಿತ", "ಹಾವು ಕಚ್ಚಿದೆ", "ಹಾವಿನ ವಿಷ", "ನಾಗರಹಾವು", "ಕಟ್ಟುಹಾವು", "ಕೊಳಕು ಮಂಡಲ", "ವಿಷದ ಹಾವು", "ಸರ್ಪ ಕಡಿತ"],
+    "ta": ["பாம்பு கடி", "பாம்பு கடித்தது", "பாம்பு விஷம்", "நல்ல பாம்பு", "கட்டுவிரியன்", "கண்ணாடி விரியன்", "விஷப் பாம்பு", "விஷ முறிவு ஊசி"],
+    "te": ["పాము కాటు", "పాము కరిచింది", "పాము విషం", "నాగుపాము", "కట్లపాము", "రక్తపింజర", "విషసర్పం", "విష విరుగుడు ఇంజెక్షన్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Standard Treatment Guidelines: Management of Snake Bite (August 2017)", "publisher": "Ministry of Health and Family Welfare, Government of India (hosted by NCDC)", "url": "https://ncdc.mohfw.gov.in/uploads/pdf/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Snakebite envenoming: questions and answers", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Emergency Care for FLW: Bites", "publisher": "National Health Systems Resource Centre (NHSRC), MoHFW", "url": "https://www.nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW-%20Bites.pdf", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "National Rabies Control Program: Frequently Asked Questions and Rabies Helpline (15400)", "publisher": "National Centre for Disease Control, MoHFW", "url": "https://rabiesfreeindia.mohfw.gov.in/faq", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Snakebite envenoming fact sheet (updated 17 September 2026)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Press release on women's safety measures, including the Emergency Response Support System (ERSS-112), 29 March 2025", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "WHO says a pressure pad or compression bandage may help for some bites from snakes with mainly nerve-damaging venom; the Indian guideline says a crepe bandage should be applied only by qualified medical staff and not tried by others. Lay users are told not to tie bandages; this conflict is preserved here, not resolved.",
+    "Whether anti-snake venom is in stock at a particular PHC or hospital was not checked; availability varies.",
+    "Number of venomous snake species: the MoHFW snakebite guideline (2017) says 52 of about 300 Indian species, while the NHSRC frontline-worker module says 60. The guideline figure is used here; the conflict is not resolved.",
+    "Washing the bite: the MoHFW guideline (2017) says not to wash or otherwise interfere with the bite wound, and that is followed here; the WHO questions-and-answers page read today does not mention washing."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

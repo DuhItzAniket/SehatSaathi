@@ -1,0 +1,76 @@
+{
+  "id": "chikungunya",
+  "kind": "health",
+  "title": "Chikungunya",
+  "jurisdiction": "India",
+  "audience": "Anyone with fever and severe joint pain, and families caring for them",
+  "summary": "Chikungunya is a fever caused by a virus that spreads through the bite of the Aedes mosquito, which bites in the daytime. Its main sign is severe joint pain with fever. It is rarely life-threatening, but joint pain can last a long time. It looks like dengue, so get tested and avoid painkillers other than paracetamol until a doctor rules out dengue.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Chikungunya is a fever caused by a virus. It spreads through the bite of an infected Aedes mosquito, which bites during the day. It does not spread by contact with a sick person, but a mother who is ill around the time of delivery can pass it to her newborn baby. Signs start 4 to 7 days after the mosquito bite. It is rarely life-threatening, and a person who recovers is likely to be protected from getting it again.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "It usually starts suddenly with fever, chills, headache, nausea, vomiting, joint pain and rash. Severe joint pain is the main sign, often in many small joints on both sides of the body, and joints may swell. The fever usually lasts 3 to 5 days. In some people the joint pain lasts for weeks, months or longer. The signs look like dengue, so a blood test is needed to tell them apart.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "There is no specific medicine that kills the chikungunya virus. Rest well and drink enough fluids. Paracetamol can be used for fever and pain; follow the label or ask a doctor or pharmacist. Do not take aspirin, ibuprofen or other painkillers, antibiotics or steroids on your own; painkillers like ibuprofen can raise bleeding risk if the illness is actually dengue. Cold packs with ice can ease painful joints, and light exercise helps during recovery. Avoid mosquito bites in the first week of illness so the virus does not pass to mosquitoes and then to other people.",
+      "source_ids": ["s2", "s3", "s7"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "See a doctor to get tested, because dengue and malaria can look similar and must be ruled out. Babies under 1 year, adults over 65, pregnant women, and people with diabetes, high blood pressure, heart or lung disease or other long-term illness are at higher risk and should be watched closely. A pregnant woman near her delivery date should see an obstetrician (women's doctor). Go back to the doctor if you are getting worse instead of better. Joint pain that lasts more than 3 months may need a specialist.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Vaccines are not widely available, so avoiding mosquito bites is the main protection. Use mosquito repellent on skin and clothes, and wear long-sleeved shirts and long pants when outdoors in the daytime. Use bed nets if you sleep in a room without screens, especially for young children, sick people and older people who sleep in the day. Empty and dry water containers once a week, and do not store water for more than a week. If water cannot be emptied, strain it through a clean cloth once a week to remove mosquito larvae, and dry the cloth in the sun.",
+      "source_ids": ["s1", "s3"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Blood tests for chikungunya are done at 869 government Sentinel Surveillance Hospitals and at Apex Referral Laboratories. Ask your ASHA, ANM or the nearest Primary Health Centre (PHC) where to get tested. For an emergency ambulance, dial 108 in most states, or call 112.",
+      "source_ids": ["s1", "s4", "s5", "s6"]
+    }
+  ],
+  "red_flags": [
+    "Fits (seizures), confusion or increasing drowsiness",
+    "Difficulty breathing",
+    "Getting worse instead of better",
+    "A newborn or baby under 1 year with fever, poor feeding or fits",
+    "A pregnant woman with chikungunya who starts labour pains or has any other problem",
+    "Dengue danger signs, since the two look alike: severe stomach pain, vomiting again and again, or bleeding from the gums or nose"
+  ],
+  "helplines": [
+    { "name": "Emergency ambulance (most states)", "number": "108", "source_ids": ["s5"] },
+    { "name": "National emergency number (ERSS)", "number": "112", "source_ids": ["s6"] }
+  ],
+  "keywords": {
+    "en": ["chikungunya", "chikungunya fever", "fever with joint pain", "joint pain", "swollen joints", "cannot walk joint pain", "Aedes mosquito", "chikun gunya"],
+    "hi": ["चिकनगुनिया", "जोड़ों में दर्द वाला बुखार", "जोड़ों का दर्द", "सूजे हुए जोड़", "मच्छर से बुखार", "chikungunya", "jodon me dard", "chikangunia"],
+    "kn": ["ಚಿಕನ್‌ಗುನ್ಯಾ", "ಕೀಲು ನೋವು ಜ್ವರ", "ಗಂಟು ನೋವು", "ಕೀಲು ಊತ", "ಸೊಳ್ಳೆ ಜ್ವರ", "ಚಿಕನ್‌ಗುನ್ಯಾ ಜ್ವರ"],
+    "ta": ["சிக்குன்குனியா", "மூட்டு வலி காய்ச்சல்", "மூட்டு வீக்கம்", "கொசு காய்ச்சல்", "மூட்டு வலி", "சிக்குன்குனியா காய்ச்சல்"],
+    "te": ["చికున్‌గున్యా", "కీళ్ల నొప్పుల జ్వరం", "కీళ్ల వాపు", "దోమ జ్వరం", "కీళ్ల నొప్పులు", "చికున్‌గున్యా జ్వరం"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Facts about the Chikungunya", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=2&sublinkid=5968&lid=3764", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "National Guidelines for Clinical Management of Chikungunya Fever (2023)", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/Doc/National-Guidelines-for-Clinical-Management-of-Chikungunya-Fever-2023.pdf", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Chikungunya (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/chikungunya", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "GoI Initiatives for Dengue and Chikungunya", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=444&lid=3726", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "ERS/Patient Transport Service: National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW, Government of India", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Women safety initiatives: Emergency Response Support System (112) (press release, 29 March 2025)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Dengue and severe dengue (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Vaccines: the NCVBDC facts page says no chikungunya vaccine is available, while WHO says two vaccines are approved in some countries but are not widely available. Availability in India was not confirmed, so the sections only say vaccines are not widely available.",
+    "The NCVBDC clinical guideline lists tepid water sponging for high fever in home care; NHS advises against sponging children, so sponging is left out.",
+    "Prescription treatments for long-lasting joint pain described in the NCVBDC guideline (NSAIDs after dengue is ruled out, steroids, DMARDs) are doctor-only and are not included.",
+    "Exact paracetamol doses in the NCVBDC guideline are not given here; users are told to follow the label or ask a doctor or pharmacist."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

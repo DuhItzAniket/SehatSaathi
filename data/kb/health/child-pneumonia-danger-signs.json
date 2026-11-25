@@ -1,0 +1,192 @@
+{
+  "id": "child-pneumonia-danger-signs",
+  "kind": "health",
+  "title": "Pneumonia danger signs in children",
+  "jurisdiction": "India",
+  "audience": "Parents and caregivers of children under 5",
+  "summary": "Pneumonia is a lung infection and the top infectious killer of children under 5 in India. A child with cough or difficult breathing who breathes fast, or whose lower chest sinks in when breathing, needs a health worker quickly. Some danger signs mean the child must go to hospital at once. Vaccines, breastfeeding and a smoke-free home help prevent it.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Pneumonia is an infection of the lungs. The tiny air sacs in the lungs fill with pus and fluid, so breathing is painful and the body gets less oxygen. It is the top infectious cause of death in children under 5 in India. Children who are malnourished or were not given only breast milk as babies, and children living with smoke from wood or dung cooking fires, crowding or smoking at home, are at higher risk.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Cough or difficult breathing, with or without fever. Fast breathing: 50 or more breaths in one minute for a child aged 2 to 12 months, or 40 or more for a child aged 1 to 5 years. Lower chest indrawing, which means the lower chest sinks in when the child breathes in. For a baby under 2 months, 60 or more breaths in one minute is a danger sign.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "If a health worker says it is only a cough or cold, care for the child at home and go back for the check after 5 days. Keep breastfeeding even when the child is sick, because it helps the child recover faster. Give more fluids and soft, favourite foods during the illness. Keep the child away from smoke from cooking fires, tobacco and burning waste, and keep the home well ventilated. Give antibiotics only if a doctor or trained health worker prescribes them.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "A child with cough or difficult breathing and fast breathing needs to be taken to a health facility quickly. Go to a hospital urgently if the child has any danger sign, such as chest indrawing, not being able to drink or breastfeed, vomiting everything, fits, or being very sleepy or unconscious. A cough that lasts more than 14 days also needs a check-up at a hospital.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Vaccines against Hib, pneumococcus, measles and whooping cough are the best way to prevent pneumonia. Make sure your baby gets PCV at 6 weeks, 14 weeks and a booster at 9 months; it is free under the Universal Immunisation Programme. Give only breast milk for the first 6 months, then good complementary food. Wash hands with soap, and reduce smoke inside the home, for example by using cleaner stoves.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Under the SAANS campaign, ASHAs and other health workers visit homes and check children under 5 for fever, cough and difficult breathing. They give the first treatment and send sick children to a health facility that can treat pneumonia. In an emergency, call 112, or 108 for an ambulance in most states.",
+      "source_ids": [
+        "s2",
+        "s5"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Not able to drink or breastfeed",
+    "Vomits everything",
+    "Fits (convulsions)",
+    "Very sleepy, hard to wake, or unconscious",
+    "Lower chest sinks in with each breath (chest indrawing)",
+    "Grunting or other unusual noisy breathing, or severe difficulty breathing",
+    "Bluish lips or hands",
+    "Baby under 2 months: 60 or more breaths a minute, not feeding, feels hot or cold to touch, or moves only when touched or not at all"
+  ],
+  "helplines": [
+    {
+      "name": "National emergency number (single number for emergencies, including ambulance)",
+      "number": "112",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "name": "Patient transport for pregnant women, newborns and children (in many states)",
+      "number": "102",
+      "source_ids": [
+        "s5"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "pneumonia",
+      "fast breathing",
+      "child breathing problem",
+      "chest sinking in",
+      "cough and fever",
+      "child cough",
+      "chest infection",
+      "difficulty breathing",
+      "wheezing",
+      "SAANS",
+      "pasli chalna"
+    ],
+    "hi": [
+      "निमोनिया",
+      "तेज़ सांस",
+      "सांस लेने में तकलीफ",
+      "पसली चलना",
+      "खांसी बुखार",
+      "छाती धंसना",
+      "सांस फूलना",
+      "बच्चे को खांसी",
+      "nimonia",
+      "pasli chalna",
+      "saans tez chalna"
+    ],
+    "kn": [
+      "ನ್ಯುಮೋನಿಯಾ",
+      "ಉಸಿರಾಟದ ತೊಂದರೆ",
+      "ವೇಗವಾದ ಉಸಿರಾಟ",
+      "ಕೆಮ್ಮು ಜ್ವರ",
+      "ಎದೆ ಒಳಗೆ ಎಳೆಯುವುದು",
+      "ಎದೆ ಸೋಂಕು",
+      "ಉಬ್ಬಸ",
+      "ಮಗುವಿಗೆ ಕೆಮ್ಮು"
+    ],
+    "ta": [
+      "நிமோனியா",
+      "மூச்சுத் திணறல்",
+      "வேகமான மூச்சு",
+      "இருமல் காய்ச்சல்",
+      "நெஞ்சு உள்ளிழுத்தல்",
+      "நுரையீரல் தொற்று",
+      "குழந்தைக்கு இருமல்",
+      "மூச்சு விட சிரமம்"
+    ],
+    "te": [
+      "న్యుమోనియా",
+      "ఊపిరి ఆడకపోవడం",
+      "వేగంగా ఊపిరి",
+      "దగ్గు జ్వరం",
+      "ఛాతీ లోపలికి లాగడం",
+      "ఊపిరితిత్తుల ఇన్ఫెక్షన్",
+      "పిల్లలకు దగ్గు",
+      "శ్వాస తీసుకోవడంలో ఇబ్బంది"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Pneumonia in children (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Guidance Note for Childhood Pneumonia Management (SAANS 2025-26)",
+      "publisher": "Ministry of Health and Family Welfare, Government of India (hosted by the National Centre for Disease Control)",
+      "url": "https://ncdc.mohfw.gov.in/uploads/pdf/SAANS%202025%20Guidance%20Note.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Home Based Newborn Care (HBNC) and Home Based Care for Young Child (HBYC) posters",
+      "publisher": "Ministry of Health and Family Welfare, Government of India (National Health Mission website)",
+      "url": "https://www.nhm.gov.in/New_Updates_2018/NNW/Posters/HBYC_Posters-English.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Infant and young child feeding (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Operational Guidelines for National Ambulance Service (NAS) 2026",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Search results said the SAANS campaign runs every year from November to February; the fetched 2025-26 guidance note only shows a launch on 12 November 2025 (World Pneumonia Day), so the campaign months are not stated."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

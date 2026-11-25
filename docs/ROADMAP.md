@@ -1,4 +1,4 @@
-# 142-phase implementation roadmap
+# 143-phase implementation roadmap
 
 Every completed phase has an evidence record in `docs/phases/`. Dependencies are the default sequence; document any independent work performed around an external gate. Git history and the remote commit are the synchronization authority.
 
@@ -146,3 +146,4 @@ Every completed phase has an evidence record in `docs/phases/`. Dependencies are
 | 140 | Prepare multilingual cloud speech for the laptop demo | Explicit Groq mode supports English, Hindi and Kannada with localized disclosure, bounded requests, provider tests and an updated team handout; unmeasured accuracy and any deferred language remain explicit | 079, 139 | complete |
 | 141 | Add cancellable local spoken replies | English, Hindi and Kannada replies can play locally with completion signals, cancellation and error handling; playback does not contact a cloud TTS provider | 140 | complete |
 | 142 | Make voice conversations work across follow-up steps | Opted-in voice mode speaks responses then listens; follow-up choices and hospital places have context and confirmation; stop, silence, errors and page departure end the loop | 141 | complete |
+| 143 | Build the local-AI voice assistant | PC server runs language-routed ASR, navigation intents, red-flag safety, cited-knowledge retrieval and a local LLM with streamed natural TTS in en/hi/kn/ta/te; the Android app supports live voice, the SeSha wake word and reply-language follow; measured component and end-to-end evaluation is reported | 142 | complete |

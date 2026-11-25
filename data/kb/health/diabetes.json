@@ -1,0 +1,74 @@
+{
+  "id": "diabetes",
+  "kind": "health",
+  "title": "Diabetes (sugar disease)",
+  "jurisdiction": "India",
+  "audience": "Adults, especially people aged 30 and above, and families of people with diabetes",
+  "summary": "Diabetes means the sugar in your blood stays too high. Many people feel nothing for years, so get your sugar checked. Healthy food, regular activity and taking medicines as advised keep it under control. Government health centres check people aged 30 and above, and people found to have diabetes get medicines free.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Diabetes is a long-term disease. The body does not make enough insulin or cannot use it well, so the sugar in the blood stays high. Type 1 diabetes needs insulin every day. Type 2 diabetes affects how the body uses sugar, and it can often be prevented. Over time, high sugar can damage the heart, eyes, kidneys, nerves and feet.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Common signs are feeling very thirsty, passing urine more often than usual, feeling tired, and losing weight without trying. Blurred vision, cuts or wounds that heal slowly, and itching around the private parts can also happen. Many people with type 2 diabetes have mild or no signs for years. So it is important to get your sugar checked.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Eat healthy food, stay active, and keep a healthy body weight. Take your medicines regularly, as your doctor or health worker advises. Look at your feet every day for cuts, redness, swelling, sores or blisters. Wash your feet every day in warm, not hot, water and dry them well. Never walk barefoot, even inside the house; wear footwear that fits well. Do not cut or remove corns yourself.",
+      "source_ids": ["s1", "s5", "s6"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "See a doctor quickly if you have a blister, sore or ulcer on the foot, tingling, burning or pain in the feet, or a change in the colour of the feet. People with diabetes should have a full eye check at least once a year. Signs of low sugar are hunger, sweating, shaking, dizziness and confusion. If the person is awake and can swallow, give a small glass of fruit juice or a sugary drink. Never give food or drink to a person who is unconscious; call an ambulance. Breath that smells fruity, deep breathing, vomiting, tummy pain, or feeling very sleepy or confused can be a sign of a dangerous sugar problem; go to hospital at once.",
+      "source_ids": ["s3", "s4", "s5", "s7"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Healthy habits are the best way to prevent or delay type 2 diabetes. Do at least 150 minutes of moderate exercise each week. Eat a healthy diet and keep a healthy body weight. Do not smoke or use tobacco.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Your ASHA uses a checklist to find people aged 30 and above who may be at risk, and brings them to the Ayushman Arogya Mandir for a check. People found to have diabetes under the government NCD programme get free medicines and regular follow-up at government health facilities. The programme also runs NCD clinics at district level and at community health centres. Health workers advise on diet, physical activity, and stopping tobacco and alcohol. This was stated by the Health Ministry in August 2025; check locally with your ASHA or health centre.",
+      "source_ids": ["s6"]
+    }
+  ],
+  "red_flags": [
+    "Low sugar and the person is not responding normally, has a fit, or will not wake up: call an ambulance, and do not give food or drink to an unconscious person",
+    "Breath that smells fruity, breathing more deeply than usual, vomiting or tummy pain, or feeling very sleepy or confused: go to hospital at once",
+    "A blister, sore or ulcer on the foot, or a change in the colour of the foot: see a doctor right away"
+  ],
+  "helplines": [
+    { "name": "Ambulance for emergencies (in most states)", "number": "108", "source_ids": ["s8"] },
+    { "name": "National emergency number", "number": "112", "source_ids": ["s9"] }
+  ],
+  "keywords": {
+    "en": ["diabetes", "sugar", "sugar disease", "blood sugar", "high sugar", "low sugar", "insulin", "sugar test", "frequent urination", "always thirsty", "diabetic foot", "sugar tablets"],
+    "hi": ["मधुमेह", "शुगर", "डायबिटीज", "शुगर की बीमारी", "खून में शक्कर", "शुगर टेस्ट", "बार बार पेशाब", "ज्यादा प्यास", "इंसुलिन", "शुगर कम होना", "sugar ki bimari", "madhumeh", "sugar badh gaya"],
+    "kn": ["ಮಧುಮೇಹ", "ಸಕ್ಕರೆ ಕಾಯಿಲೆ", "ಶುಗರ್", "ಡಯಾಬಿಟೀಸ್", "ರಕ್ತದಲ್ಲಿ ಸಕ್ಕರೆ", "ಶುಗರ್ ಪರೀಕ್ಷೆ", "ಪದೇ ಪದೇ ಮೂತ್ರ", "ತುಂಬಾ ಬಾಯಾರಿಕೆ", "ಇನ್ಸುಲಿನ್", "ಶುಗರ್ ಕಡಿಮೆ ಆಗಿದೆ", "ಕಾಲಿನ ಗಾಯ"],
+    "ta": ["சர்க்கரை நோய்", "நீரிழிவு", "சுகர்", "டயாபடீஸ்", "இரத்த சர்க்கரை", "சுகர் டெஸ்ட்", "அடிக்கடி சிறுநீர்", "அதிக தாகம்", "இன்சுலின்", "சுகர் குறைவு", "கால் புண்"],
+    "te": ["మధుమేహం", "షుగర్", "చక్కెర వ్యాధి", "డయాబెటిస్", "రక్తంలో చక్కెర", "షుగర్ టెస్ట్", "తరచూ మూత్రం", "ఎక్కువ దాహం", "ఇన్సులిన్", "షుగర్ తగ్గడం", "కాలి పుండు"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Diabetes: fact sheet (page dated 11 November 2026)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Symptoms of type 2 diabetes", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Low blood sugar (hypoglycaemia)", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Diabetic ketoacidosis", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Diabetes and your feet", "publisher": "US Centers for Disease Control and Prevention (CDC)", "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Steps taken to Control Hypertension and Diabetes (12 August 2025)", "publisher": "Press Information Bureau, Ministry of Health and Family Welfare", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155451", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Training Manual on Eye Care for Community Health Officer at Ayushman Bharat Health and Wellness Centres (2021)", "publisher": "Ministry of Health and Family Welfare (hosted by NHSRC)", "url": "https://nhsrcindia.org/sites/default/files/2021-12/Eye%20Care%20Training%20Manual%20for%20CHO.pdf", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "Public-Private Partnerships in Health Care under the National Health Mission in India: A Review (December 2021), section on emergency ambulance services", "publisher": "National Health Systems Resource Centre (NHSRC)", "url": "https://nhsrcindia.org/sites/default/files/2022-09/PPP%20BOOK%2027.05.2022_0.pdf", "accessed": "2026-11-24" },
+    { "id": "s9", "title": "Emergency Response Support System (ERSS 2.0) Guidelines, January 2026", "publisher": "Ministry of Home Affairs, Government of India", "url": "https://www.mha.gov.in/files/inline-documents/GuidelinesERSS20_03112026.pdf", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "The PIB release says diabetes patients under NP-NCD get free medicines 'at different level of health facilities', but the facility-by-facility list shown was for hypertension medicines, so this entry does not claim every Ayushman Arogya Mandir stocks diabetes medicines.",
+    "Blood sugar cut-off values for diagnosing diabetes were not taken from an official page today and are not stated.",
+    "Insulin and tablet names or doses are deliberately not included under the medicine rules for this knowledge base."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

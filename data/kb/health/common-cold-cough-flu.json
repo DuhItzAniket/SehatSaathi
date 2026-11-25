@@ -1,0 +1,85 @@
+{
+  "id": "common-cold-cough-flu",
+  "kind": "health",
+  "title": "Common cold, cough and flu",
+  "jurisdiction": "India",
+  "audience": "Anyone with a cold, cough, sore throat or flu, and parents of young children",
+  "summary": "Colds and flu are infections caused by viruses. They spread easily through coughs, sneezes and dirty hands. Most people get better at home with rest and fluids, and antibiotics do not help. A cough that lasts two weeks or more, trouble breathing, or other warning signs need a doctor.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Colds and flu are infections caused by viruses. A cold comes on slowly and mainly affects the nose and throat. Flu (influenza) comes on quickly and can make you feel too tired and unwell to do normal work. Both spread easily through coughs and sneezes and through hands that carry germs. Most people get better on their own, a cold in 1 to 2 weeks and flu in about a week.",
+      "source_ids": ["s1", "s3", "s4"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "A cold causes a blocked or runny nose, sneezing, sore throat, hoarse voice, cough and tiredness. Flu starts suddenly with fever, body aches, headache, dry cough, sore throat and great tiredness. A cough from flu can be strong and last 2 weeks or more. Young children with a cold may be irritable and have trouble feeding and sleeping.",
+      "source_ids": ["s1", "s3", "s4"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Rest, and drink plenty of water and other fluids. Paracetamol can ease aches and lower a temperature; follow the label or ask a doctor or pharmacist, and do not take it together with cold or flu medicines that also contain paracetamol. Do not give aspirin to children under 16, and do not give honey to babies under 1 year. Antibiotics do not help colds or flu because these are caused by viruses, so take antibiotics only if a doctor prescribes them. Avoid self-medication. Stay at home if you have a fever, and cover your mouth and nose when you cough or sneeze.",
+      "source_ids": ["s1", "s3", "s5", "s7"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "See a doctor if a high temperature lasts more than 3 days, or if cold symptoms get worse or do not improve after 10 days. A cough that lasts two weeks or more should be tested for TB at a health centre. Get medical advice early if you are pregnant, over 65, have a long-term illness like diabetes or heart or lung disease, or if you are worried about a young child. See a doctor quickly if you feel short of breath, have chest pain, or cough up blood. If flu symptoms continue or get worse after 3 days (72 hours), see a doctor without delay, because the Health Ministry treats this as a sign of complicated flu that may need hospital care.",
+      "source_ids": ["s1", "s2", "s3", "s6", "s8"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Wash your hands often with soap and water, and avoid touching your eyes, nose and mouth. Cover your nose and mouth with a tissue or cloth when you cough or sneeze, or cough into your elbow, not your hands. Do not reuse tissues, and throw them away quickly. To prevent flu, avoid crowded places and shaking hands. Do not share towels, cups or other items with someone who has a cold. A flu vaccine every year is the best way to prevent flu, especially for people at higher risk; ask your doctor.",
+      "source_ids": ["s1", "s3", "s4", "s5"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Visit the nearest Primary Health Centre (PHC) or a doctor if you are worried or notice a warning sign. Most serious problems with flu happen when people reach the hospital late, so do not wait if danger signs appear. For an emergency ambulance, dial 108 in most states, or call 112.",
+      "source_ids": ["s7", "s9", "s10"]
+    }
+  ],
+  "red_flags": [
+    "Difficulty breathing or shortness of breath",
+    "Pain or pressure in the chest or stomach",
+    "Sudden dizziness or confusion",
+    "Severe or continuous vomiting",
+    "High fever that does not come down with fever medicine",
+    "Coughing up blood",
+    "In a child: fast or difficult breathing",
+    "In a child: bluish skin, lips or nails",
+    "In a child: not drinking enough or refusing feeds",
+    "In a child: very sleepy, hard to wake, or very irritable and crying all the time",
+    "In a child: high fever with a rash or cold hands and feet",
+    "Fits (seizures)"
+  ],
+  "helplines": [
+    { "name": "Emergency ambulance (most states)", "number": "108", "source_ids": ["s9"] },
+    { "name": "National emergency number (ERSS)", "number": "112", "source_ids": ["s10"] }
+  ],
+  "keywords": {
+    "en": ["cold", "cough", "flu", "runny nose", "sore throat", "sneezing", "blocked nose", "influenza", "body ache with fever", "H1N1", "swine flu", "dry cough"],
+    "hi": ["सर्दी", "जुकाम", "खांसी", "नाक बहना", "गले में खराश", "छींक", "फ्लू", "नज़ला", "sardi", "zukam", "khansi", "gala kharab"],
+    "kn": ["ನೆಗಡಿ", "ಶೀತ", "ಕೆಮ್ಮು", "ಮೂಗು ಸೋರುವುದು", "ಗಂಟಲು ನೋವು", "ಸೀನು", "ಫ್ಲೂ", "ಮೂಗು ಕಟ್ಟುವುದು"],
+    "ta": ["சளி", "ஜலதோஷம்", "இருமல்", "மூக்கு ஒழுகுதல்", "தொண்டை வலி", "தும்மல்", "ஃப்ளூ", "மூக்கடைப்பு"],
+    "te": ["జలుబు", "పడిశం", "దగ్గు", "ముక్కు కారడం", "గొంతు నొప్పి", "తుమ్ములు", "ఫ్లూ", "ముక్కు దిబ్బడ"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Common cold", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/common-cold/", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Cough", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/symptoms/cough/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Flu", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/flu/", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Influenza (seasonal) (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Seasonal Flu (IEC for general public)", "publisher": "National Centre for Disease Control (NCDC), Integrated Disease Surveillance Programme, MoHFW, Government of India", "url": "https://ncdc.mohfw.gov.in/uploads/pdf/96420115851539337754.pdf", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Seasonal Influenza: Guidelines on categorization of cases during screening (25.02.2019)", "publisher": "Ministry of Health & Family Welfare, Government of India (hosted by NCDC)", "url": "https://ncdc.mohfw.gov.in/uploads/pdf/72513234671561442053-1.pdf", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Seasonal Influenza: Guidelines for Providing Home Care (revised 25.02.2019)", "publisher": "Ministry of Health & Family Welfare, Government of India (hosted by NCDC)", "url": "https://ncdc.mohfw.gov.in/uploads/pdf/15703707541561442069.pdf", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "FAQs (tuberculosis)", "publisher": "Central TB Division, National TB Elimination Programme, MoHFW, Government of India", "url": "https://tbcindia.mohfw.gov.in/faqs/", "accessed": "2026-11-24" },
+    { "id": "s9", "title": "ERS/Patient Transport Service: National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW, Government of India", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s10", "title": "Women safety initiatives: Emergency Response Support System (112) (press release, 29 March 2025)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "NHS suggests hot lemon-and-honey drinks and salt-water gargles (adults only) to soothe a sore throat, but also says evidence for these is limited; they are left out of the sections.",
+    "Antiviral medicine (oseltamivir) for higher-risk flu patients is described in the MoHFW categorization guideline, but it is prescription-only and is not included.",
+    "Who can get a free flu vaccine in India, and where, was not confirmed today.",
+    "The NHS cough page uses 3 weeks as the point to see a doctor; the Indian TB programme says a cough of two weeks or more should be tested for TB, which is used here."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

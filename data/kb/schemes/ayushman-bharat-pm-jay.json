@@ -1,0 +1,203 @@
+{
+  "id": "ayushman-bharat-pm-jay",
+  "kind": "scheme",
+  "title": "Ayushman Bharat PM-JAY and the Ayushman Vay Vandana card (70+)",
+  "jurisdiction": "India",
+  "audience": "Poor and vulnerable families, and every person aged 70 or above",
+  "summary": "Ayushman Bharat PM-JAY is the government's health cover for hospital treatment. Each eligible family gets up to ₹5 lakh a year for treatment in empanelled hospitals, without paying at the hospital. Every person aged 70 or above can get the Ayushman Vay Vandana card, whatever their income.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Each eligible family gets health cover of up to ₹5 lakh a year for hospital admission. Treatment is cashless at empanelled government and private hospitals, so you do not pay at the counter for covered care. It also covers up to 3 days of costs before admission and 15 days after discharge, including tests and medicines. Illnesses you already have are covered from the first day. You can use it at empanelled hospitals in any state of India. People aged 70 or above in families already covered get an extra top-up of up to ₹5 lakh a year only for themselves.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s6"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Poor and vulnerable families picked from the Socio-Economic Caste Census 2011 data are covered, now about 12 crore families. Families of ASHA workers, Anganwadi workers and Anganwadi helpers were added in March 2024. Since 29 October 2024, every person aged 70 or above can get the Ayushman Vay Vandana card, whatever their income. If the family was not already covered, the 70+ cover is up to ₹5 lakh a year, shared only among the family members aged 70 or above. There is no limit on family size, age or gender. Seniors aged 70+ with private health insurance or ESI can still join; those in CGHS, ECHS or CAPF schemes must choose either their existing scheme or PM-JAY, and this choice is one-time and final.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "For the 70+ Vay Vandana card, Aadhaar is the only document needed, and Aadhaar eKYC is compulsory. Your age is checked from your Aadhaar. For eKYC, an OTP goes to the mobile number linked with Aadhaar, or fingerprint or iris scan can be used. For other families, ask the Arogya Mitra at the hospital or call 14555 about what to carry.",
+      "source_ids": [
+        "s5",
+        "s3",
+        "s2"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Seniors aged 70 or above can register at the nearest empanelled hospital, or register themselves on the Ayushman app or on beneficiary.nha.gov.in. While registering, a senior can add other family members who are also 70 or above. After approval you get an SMS, and the card can be downloaded. At empanelled hospitals, the Pradhan Mantri Arogya Mitra helps check your name and arrange a cashless admission.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "Covered treatment is cashless, so there is no payment at the hospital for it. The scheme is paid for by the government.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Call the toll-free number 14555 to know more. For the Vay Vandana card you can also give a missed call on 1800110770. Self-registration website: beneficiary.nha.gov.in.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Many states have joined their own state health schemes with PM-JAY and cover more families, so details can differ by state. Ask your ASHA, PHC or the Arogya Mitra at an empanelled hospital whether your family is in the list. Rules can change, so confirm on 14555 before planning treatment.",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "Ayushman Bharat PM-JAY toll-free helpline",
+      "number": "14555",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "name": "Missed call for Ayushman Vay Vandana card information",
+      "number": "1800110770",
+      "source_ids": [
+        "s3"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "ayushman card",
+      "ayushman bharat",
+      "pmjay",
+      "5 lakh health cover",
+      "free hospital treatment",
+      "golden card",
+      "vay vandana card",
+      "senior citizen health card",
+      "70 plus health card",
+      "cashless hospital",
+      "arogya mitra",
+      "ayushman app"
+    ],
+    "hi": [
+      "आयुष्मान कार्ड",
+      "आयुष्मान भारत",
+      "प्रधानमंत्री जन आरोग्य योजना",
+      "5 लाख का इलाज",
+      "मुफ्त इलाज",
+      "गोल्डन कार्ड",
+      "वय वंदना कार्ड",
+      "बुजुर्गों का कार्ड",
+      "ayushman card",
+      "muft ilaj",
+      "5 lakh wala card",
+      "aspatal ka kharcha"
+    ],
+    "kn": [
+      "ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್",
+      "ಆಯುಷ್ಮಾನ್ ಭಾರತ್",
+      "ಜನ ಆರೋಗ್ಯ ಯೋಜನೆ",
+      "ಉಚಿತ ಚಿಕಿತ್ಸೆ",
+      "5 ಲಕ್ಷ ಆರೋಗ್ಯ ವಿಮೆ",
+      "ವಯ ವಂದನಾ ಕಾರ್ಡ್",
+      "ಹಿರಿಯ ನಾಗರಿಕರ ಆರೋಗ್ಯ ಕಾರ್ಡ್",
+      "ಆಸ್ಪತ್ರೆ ಉಚಿತ",
+      "ಆರೋಗ್ಯ ಕರ್ನಾಟಕ"
+    ],
+    "ta": [
+      "ஆயுஷ்மான் அட்டை",
+      "ஆயுஷ்மான் பாரத்",
+      "பிரதமர் மருத்துவக் காப்பீடு",
+      "இலவச சிகிச்சை",
+      "5 லட்சம் காப்பீடு",
+      "வய வந்தனா அட்டை",
+      "முதியோர் மருத்துவ அட்டை",
+      "மருத்துவமனை இலவசம்",
+      "முதலமைச்சர் காப்பீடு"
+    ],
+    "te": [
+      "ఆయుష్మాన్ కార్డు",
+      "ఆయుష్మాన్ భారత్",
+      "ఉచిత వైద్యం",
+      "5 లక్షల ఆరోగ్య బీమా",
+      "వయ వందన కార్డు",
+      "వృద్ధుల ఆరోగ్య కార్డు",
+      "ఆరోగ్యశ్రీ",
+      "ఆసుపత్రి ఉచిత చికిత్స"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Transforming Healthcare: Six Years of Ayushman Bharat PM-JAY (23 September 2024)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc2024923400001.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Update on AB PM-JAY: now operational across all 36 States/UTs (28 July 2026)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2290627",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Enrollment for Ayushman Vay Vandana Cards reaches 25 lakhs (9 December 2024)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2082288",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Ayushman Vay Vandana marks two years (29 October 2026)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2330009",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Guidelines for expansion of AB PM-JAY to senior citizens aged 70 years and above (document dated November 2024, hosted on a district administration gov.in site)",
+      "publisher": "National Health Authority (copy on S3WaaS gov.in host)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3169779d3852b32ce8b1a1724dbf5217d/uploads/2024/11/20241104222942183.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "Factsheet: Affordable and Accessible Healthcare for All (12 August 2026)",
+      "publisher": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150834",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "How families other than 70+ get an Ayushman card (for example on the Ayushman app or at Common Service Centres): the official pages read describe app and portal self-registration only for people aged 70 or above, and CSC enrolment was seen only on non-official sites.",
+    "Documents for families other than 70+ (for example Aadhaar plus ration card): not confirmed on an official page I could read; the official pmjay.gov.in site could not be reached.",
+    "State-specific names and extra benefits of converged schemes (for example Aarogyasri, CMCHIS, Arogya Karnataka) were not checked in this file.",
+    "The number of treatment packages is given as 1,949 procedures (September 2024), about 2,000 procedures (December 2024) and over 1,900 packages (August 2026) in different official releases."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

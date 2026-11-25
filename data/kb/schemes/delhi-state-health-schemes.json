@@ -1,0 +1,220 @@
+{
+  "id": "delhi-state-health-schemes",
+  "kind": "scheme",
+  "title": "Delhi: Ayushman Bharat with Delhi top-up, Delhi Arogya Kosh and ambulance 102",
+  "jurisdiction": "Delhi",
+  "audience": "Residents of Delhi who need hospital treatment or help paying for it",
+  "summary": "Since April 2025, eligible Delhi families get Ayushman Bharat cover of ₹5 lakh a year plus ₹5 lakh extra from the Delhi government, up to ₹10 lakh. Everyone in Delhi aged 70 and above can get the Ayushman Vay Vandana card. Delhi Arogya Kosh gives up to ₹5 lakh to needy patients with family income up to ₹3 lakh who have lived in Delhi for 3 years and are treated in a government hospital in Delhi. For an ambulance in Delhi, call 102.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Ayushman Bharat PM-JAY started in Delhi after an agreement on 5 April 2025. Eligible families get ₹5 lakh health cover a year from the central scheme, and the Delhi government adds another ₹5 lakh, making up to ₹10 lakh per family a year. Treatment is at empanelled hospitals, and the benefit also works in the scheme's 30,000+ empanelled hospitals across India. It includes 1,961 treatment packages in 27 specialties.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "What it gives",
+      "text": "Delhi Arogya Kosh (DAK) gives up to ₹5 lakh to needy patients for treatment of any illness in a government hospital in Delhi. DAK also pays for some scans and tests at listed private imaging centres, and for certain surgeries in listed private hospitals when a Delhi Government hospital gives a surgery date more than one month away. Victims of road accidents, acid attacks and burns that happen in Delhi can get cashless treatment in registered private hospitals and nursing homes in Delhi, paid through DAK.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Families listed as Ayushman Bharat beneficiaries in Delhi can make their Ayushman card; card making began in April 2025. All senior citizens aged 70 and above in Delhi are covered under Ayushman Vay Vandana, whatever their income. A person aged 70 or above in a family that is already covered gets an extra cover of up to ₹5 lakh a year for themselves.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "For DAK help with treatment costs, the patient's yearly family income must be up to ₹3 lakh. The patient must have lived in Delhi for the last 3 years before applying. The patient must be treated in a government hospital in Delhi (run by the Delhi Government, the Central Government, AIIMS, autonomous institutes or local bodies). For the listed free scans and surgeries, income does not matter, but the patient must be a Delhi resident under treatment at a Delhi government health facility.",
+      "source_ids": [
+        "s3",
+        "s6"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "For DAK income proof: a National Food Security card (for income below ₹1 lakh) or an income certificate from the area SDM (for income up to ₹3 lakh). Proof of living in Delhi for 3 years, any one of: domicile certificate, ration card, voter ID, driving licence, passport, electoral roll extract or Aadhaar card. The original cost estimate from the treating doctor certified by the hospital's Medical Superintendent, two photos attested by the doctor, and copies of the treatment record. For a child, the birth certificate and one parent's domicile proof. For the free scans and surgeries, a 2018 order asked for the patient's Delhi voter ID (issued on or before 1 December 2017) and Aadhaar card; ask whether this still applies.",
+      "source_ids": [
+        "s3",
+        "s6"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "For DAK, the patient or a representative fills the application form in person, with all the papers. Apply at the office of the Medical Superintendent or Medical Director of the government hospital, or at the Delhi Government Dispensary Building, S-1, 3rd Floor, School Block, Shakarpur, Delhi-110092. After approval, the money is sent to the hospital, and the patient is told by letter, and by phone if a number is given. For the Ayushman Vay Vandana card, register at an empanelled hospital, in the Ayushman app, or on beneficiary.nha.gov.in.",
+      "source_ids": [
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "Ayushman Bharat treatment is cashless at empanelled hospitals up to the yearly cover. DAK pays the approved amount directly to the hospital. Treatment in Delhi government dispensaries is free. The CATS ambulance is free in emergencies; if it is not an emergency you may have to pay, and the ambulance staff decide this.",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Ambulance in Delhi: 102. Ayushman Bharat toll-free number: 14555. Directorate General of Health Services (DGHS), Delhi: F-17, Karkardooma, Delhi-110032, phone 22307738. DAK details are on dgehs.delhi.gov.in.",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Rules and lists change. Before you apply, ask the DAK nodal officer or the Medical Superintendent's office at your government hospital, your nearest Delhi Government dispensary, or your ASHA. For Ayushman Bharat, call 14555 to check.",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "Ambulance (Delhi)",
+      "number": "102",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "name": "Ayushman Bharat national toll-free",
+      "number": "14555",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "name": "Ayushman Vay Vandana card missed call",
+      "number": "1800110770",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "name": "Directorate General of Health Services, Delhi (office phone)",
+      "number": "22307738",
+      "source_ids": [
+        "s4"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "Delhi Arogya Kosh",
+      "DAK",
+      "Ayushman Bharat Delhi",
+      "10 lakh health cover Delhi",
+      "Vay Vandana card Delhi",
+      "free surgery Delhi",
+      "free scan Delhi government hospital",
+      "road accident free treatment Delhi",
+      "Delhi ambulance 102",
+      "CATS ambulance"
+    ],
+    "hi": [
+      "दिल्ली आरोग्य कोष",
+      "आयुष्मान भारत दिल्ली",
+      "दस लाख का इलाज",
+      "वय वंदना कार्ड",
+      "दिल्ली मुफ्त इलाज",
+      "मुफ्त ऑपरेशन दिल्ली",
+      "सड़क दुर्घटना मुफ्त इलाज",
+      "कैट्स एम्बुलेंस",
+      "102 एम्बुलेंस",
+      "delhi arogya kosh",
+      "ayushman card delhi"
+    ],
+    "kn": [
+      "ದೆಹಲಿ ಆರೋಗ್ಯ ಕೋಶ",
+      "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ದೆಹಲಿ",
+      "ಹತ್ತು ಲಕ್ಷ ಆರೋಗ್ಯ ವಿಮೆ",
+      "ವಯ ವಂದನಾ ಕಾರ್ಡ್",
+      "ರಸ್ತೆ ಅಪಘಾತ ಉಚಿತ ಚಿಕಿತ್ಸೆ",
+      "102 ಆಂಬುಲೆನ್ಸ್"
+    ],
+    "ta": [
+      "டெல்லி ஆரோக்ய கோஷ்",
+      "ஆயுஷ்மான் பாரத் டெல்லி",
+      "பத்து லட்சம் மருத்துவக் காப்பீடு",
+      "வய வந்தனா அட்டை",
+      "சாலை விபத்து இலவச சிகிச்சை",
+      "102 ஆம்புலன்ஸ்"
+    ],
+    "te": [
+      "ఢిల్లీ ఆరోగ్య కోష్",
+      "ఆయుష్మాన్ భారత్ ఢిల్లీ",
+      "పది లక్షల ఆరోగ్య బీమా",
+      "వయ వందన కార్డు",
+      "రోడ్డు ప్రమాద ఉచిత చికిత్స",
+      "102 అంబులెన్స్"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Delhi becomes 35th State/UT to implement Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (5 April 2025)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119281",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Ayushman cards of AB PM-JAY distributed to beneficiaries of NCT of Delhi (10 April 2025)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2120720",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Delhi Arogya Kosh (site last updated 23/11/2026)",
+      "publisher": "Directorate General of Health Services, Government of NCT of Delhi",
+      "url": "https://dgehs.delhi.gov.in/hi/node/7913",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Emergency medical care (charges and emergency telephone numbers)",
+      "publisher": "Directorate General of Health Services, Government of NCT of Delhi",
+      "url": "https://dgehs.delhi.gov.in/hi/node/8105",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Enrollment for Ayushman Vay Vandana Cards reaches 25 lakhs (9 December 2024)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082288",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "Office Memorandum: amendment in DAK guidelines for radiology/imaging tests and specified surgeries (2018)",
+      "publisher": "Office of Delhi Arogya Kosh, Directorate General of Health Services, Government of NCT of Delhi",
+      "url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/om_for_guidelines_ompressed.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "The exact eligibility rules for Ayushman Bharat families in Delhi (for example an income limit or ration-card category) were not stated in the official releases read today; news sites give differing criteria.",
+    "News summaries say the DAK referral process for free tests and surgeries was tightened in May 2026, and the DAK page links a later Office Memorandum amending its guidelines; that memo is a scanned image and could not be read today.",
+    "The DGHS emergency page also lists CATS 1099 and Police Control Room 100; these older numbers may be outdated, so they were not used.",
+    "Delhi Arogya Nidhi (DAN) is listed on the DGHS website, but no current details were found today.",
+    "Whether the Delhi ₹5 lakh top-up also applies to the separate Vay Vandana senior-citizen cover was not stated in the sources read."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

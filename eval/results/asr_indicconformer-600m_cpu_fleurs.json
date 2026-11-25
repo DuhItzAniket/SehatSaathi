@@ -1,0 +1,116 @@
+{
+  "engine": "indicconformer",
+  "model": "indicconformer-600m-onnx (CTC, greedy)",
+  "device": "cpu",
+  "encoder_file": "encoder-model.onnx",
+  "threads": 8,
+  "vad_filter": true,
+  "vad": {
+    "threshold": 0.5,
+    "min_silence_ms": 500,
+    "pad_ms": 300,
+    "min_speech_s": 0.3
+  },
+  "dataset": "fleurs",
+  "model_load_s": 11.27,
+  "note": "Public FLEURS test subset (read speech, human references, CC-BY-4.0); general ASR accuracy, not health questions.",
+  "reference_scope": {},
+  "complete": true,
+  "memory": {
+    "process_before_load": {
+      "rss_mib": 39,
+      "peak_mib": 39
+    },
+    "process_after_load": {
+      "rss_mib": 2177,
+      "peak_mib": 2198
+    },
+    "process_after_eval": {
+      "rss_mib": 2543,
+      "peak_mib": 2633
+    },
+    "gpu_used_mib_before_load": 4717,
+    "gpu_used_mib_after_load": 5711,
+    "gpu_used_mib_after_eval": 4430,
+    "gpu_note": "nvidia-smi total for the whole GPU (other processes included)"
+  },
+  "languages": {
+    "hi": {
+      "clips": 40,
+      "wer": 0.1306,
+      "cer": 0.0588,
+      "wer_prefix": 0.1297,
+      "cer_prefix": 0.0576,
+      "hyp_ref_word_ratio": 0.98,
+      "ref_words_mean": 26.0,
+      "hyp_words_mean": 25.6,
+      "hyp_fraction_covered_by_ref": 0.97,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 0.954,
+      "p95_latency_s": 1.629,
+      "mean_audio_s": 12.0,
+      "rtf": 0.08,
+      "latency_5s_clip_mean_s": 0.509,
+      "latency_5s_clip_p95_s": 0.936,
+      "vad_rejected_clips": 0
+    },
+    "kn": {
+      "clips": 40,
+      "wer": 0.1837,
+      "cer": 0.052,
+      "wer_prefix": 0.1807,
+      "cer_prefix": 0.0493,
+      "hyp_ref_word_ratio": 1.0,
+      "ref_words_mean": 16.9,
+      "hyp_words_mean": 16.9,
+      "hyp_fraction_covered_by_ref": 0.96,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 1.245,
+      "p95_latency_s": 2.67,
+      "mean_audio_s": 14.09,
+      "rtf": 0.088,
+      "latency_5s_clip_mean_s": 0.621,
+      "latency_5s_clip_p95_s": 1.879,
+      "vad_rejected_clips": 0
+    },
+    "ta": {
+      "clips": 40,
+      "wer": 0.3109,
+      "cer": 0.1252,
+      "wer_prefix": 0.2757,
+      "cer_prefix": 0.0898,
+      "hyp_ref_word_ratio": 1.03,
+      "ref_words_mean": 17.1,
+      "hyp_words_mean": 17.6,
+      "hyp_fraction_covered_by_ref": 0.95,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 0.966,
+      "p95_latency_s": 1.794,
+      "mean_audio_s": 13.38,
+      "rtf": 0.072,
+      "latency_5s_clip_mean_s": 0.424,
+      "latency_5s_clip_p95_s": 0.528,
+      "vad_rejected_clips": 0
+    },
+    "te": {
+      "clips": 40,
+      "wer": 0.2124,
+      "cer": 0.0632,
+      "wer_prefix": 0.2009,
+      "cer_prefix": 0.0523,
+      "hyp_ref_word_ratio": 1.0,
+      "ref_words_mean": 17.3,
+      "hyp_words_mean": 17.2,
+      "hyp_fraction_covered_by_ref": 0.98,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 0.672,
+      "p95_latency_s": 1.212,
+      "mean_audio_s": 11.22,
+      "rtf": 0.06,
+      "latency_5s_clip_mean_s": 0.339,
+      "latency_5s_clip_p95_s": 0.487,
+      "vad_rejected_clips": 0
+    }
+  },
+  "vad_rejected_clips": 0
+}

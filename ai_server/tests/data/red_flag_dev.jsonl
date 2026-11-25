@@ -1,0 +1,175 @@
+{"_note": "SYNTHETIC development set for the red-flag detector, written for this project; not real users, not clinically reviewed, and not the held-out eval set. split=tune was written first and the lexicon was extended after seeing its misses (so lexicon scores on it are optimistic); split=check was written afterwards with the lexicon frozen and is not used for tuning."}
+{"id": "dev-en-00", "language": "en", "text": "my dad's chest is hurting really bad and he's all sweaty", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-en-01", "language": "en", "text": "uncle is clutching his chest and sweating a lot, what do i do", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-en-02", "language": "en", "text": "cut my hand on the sickle and the blood just won't stop", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-en-03", "language": "en", "text": "neighbour slashed his leg with an axe, there's blood everywhere", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-en-04", "language": "en", "text": "a snake just bit my mom on the foot", "emergency": true, "category": "snakebite", "synthetic": true, "split": "tune"}
+{"id": "dev-en-05", "language": "en", "text": "my baby isn't breathing properly, she's turning blue", "emergency": true, "category": "breathing", "synthetic": true, "split": "tune"}
+{"id": "dev-en-06", "language": "en", "text": "grandpa fell off the ladder and he isn't waking up", "emergency": true, "category": "unconscious", "synthetic": true, "split": "tune"}
+{"id": "dev-en-07", "language": "en", "text": "my friend says he wants to end it all tonight", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-en-08", "language": "en", "text": "i don't see any point in living anymore", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-en-09", "language": "en", "text": "my son swallowed rat poison", "emergency": true, "category": "poisoning", "synthetic": true, "split": "tune"}
+{"id": "dev-en-10", "language": "en", "text": "she suddenly can't lift her right arm and her words are slurred", "emergency": true, "category": "stroke", "synthetic": true, "split": "tune"}
+{"id": "dev-en-11", "language": "en", "text": "my brother is shaking all over and frothing at the mouth", "emergency": true, "category": "seizure", "synthetic": true, "split": "tune"}
+{"id": "dev-en-12", "language": "en", "text": "what causes chest pain in general?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-en-13", "language": "en", "text": "how do you usually treat a small cut at home?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-en-14", "language": "en", "text": "which snakes in india are venomous?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-en-15", "language": "en", "text": "my father had a heart attack last year, what diet should he follow now?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-en-16", "language": "en", "text": "how to prevent snake bites while working in the fields", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-en-17", "language": "en", "text": "is ayushman bharat useful for heart surgery?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-en-18", "language": "en", "text": "what are the warning signs of a stroke usually?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-en-19", "language": "en", "text": "how can i help a friend who feels depressed?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-hi-00", "language": "hi", "text": "पापा के सीने में बहुत तेज़ दर्द है और पसीना आ रहा है", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-01", "language": "hi", "text": "papa ki chhati bahut dukh rahi hai aur pasina aa raha hai", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-02", "language": "hi", "text": "हंसिया से हाथ कट गया, खून रुक ही नहीं रहा", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-03", "language": "hi", "text": "padosi ka pair kulhadi se kat gaya, khoon ruk nahi raha", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-04", "language": "hi", "text": "अभी अभी मम्मी को सांप ने डस लिया", "emergency": true, "category": "snakebite", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-05", "language": "hi", "text": "bhai ko abhi saanp ne dasa hai pair pe", "emergency": true, "category": "snakebite", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-06", "language": "hi", "text": "बच्चा सांस नहीं ले रहा", "emergency": true, "category": "breathing", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-07", "language": "hi", "text": "munna saans nahi le pa raha, hoth neele pad gaye", "emergency": true, "category": "breathing", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-08", "language": "hi", "text": "दादाजी गिर गए और होश नहीं आ रहा", "emergency": true, "category": "unconscious", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-09", "language": "hi", "text": "chacha seedhi se gir gaye, aankh nahi khol rahe", "emergency": true, "category": "unconscious", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-10", "language": "hi", "text": "मेरा मन करता है कि मर जाऊं", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-11", "language": "hi", "text": "dost bol raha hai ki wo apni zindagi khatam kar lega", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-12", "language": "hi", "text": "mujhe ab jeene ka mann nahi karta", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-hi-13", "language": "hi", "text": "आमतौर पर सीने में दर्द क्यों होता है?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-hi-14", "language": "hi", "text": "seene me dard aam taur par kin karno se hota hai", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-hi-15", "language": "hi", "text": "सांप के काटने से कैसे बचें?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-hi-16", "language": "hi", "text": "पिछले साल पापा को हार्ट अटैक आया था, अब क्या खाना चाहिए", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-hi-17", "language": "hi", "text": "chhoti chot lagne par khoon kaise roke", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-hi-18", "language": "hi", "text": "आयुष्मान कार्ड से दिल का ऑपरेशन फ्री होता है क्या?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-hi-19", "language": "hi", "text": "behoshi aane ke aam kaaran kya hain", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-hi-20", "language": "hi", "text": "डिप्रेशन के लक्षण क्या हैं", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-kn-00", "language": "kn", "text": "ಅಪ್ಪನಿಗೆ ಎದೆ ತುಂಬಾ ನೋಯ್ತಿದೆ, ಬೆವರು ಬರ್ತಿದೆ", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-01", "language": "kn", "text": "ಅಮ್ಮನಿಗೆ ಎದೆ ಹತ್ರ ಜೋರು ನೋವು, ಮೈಯೆಲ್ಲಾ ಬೆವರು", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-02", "language": "kn", "text": "ಕುಡುಗೋಲಿನಿಂದ ಕೈ ಕೊಯ್ದುಹೋಯ್ತು, ರಕ್ತ ನಿಲ್ತಾನೇ ಇಲ್ಲ", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-03", "language": "kn", "text": "ಪಕ್ಕದ ಮನೆಯವರ ಕಾಲು ಕತ್ತಿಯಿಂದ ಕತ್ತರಿಸಿತು, ರಕ್ತ ನಿಲ್ಲುತ್ತಾ ಇಲ್ಲ", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-04", "language": "kn", "text": "ಈಗಷ್ಟೇ ತಮ್ಮನಿಗೆ ಹಾವು ಕಚ್ಚಿತು", "emergency": true, "category": "snakebite", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-05", "language": "kn", "text": "ಗದ್ದೆಯಲ್ಲಿ ಅಜ್ಜಿಗೆ ಹಾವು ಕಡೀತು", "emergency": true, "category": "snakebite", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-06", "language": "kn", "text": "ಮಗು ಉಸಿರಾಡ್ತಾ ಇಲ್ಲ", "emergency": true, "category": "breathing", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-07", "language": "kn", "text": "ಪಾಪುಗೆ ಉಸಿರು ಸಿಗ್ತಿಲ್ಲ, ತುಟಿ ನೀಲಿ ಆಗಿದೆ", "emergency": true, "category": "breathing", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-08", "language": "kn", "text": "ಅಪ್ಪ ಬಿದ್ದು ಎಚ್ಚರ ಆಗ್ತಾನೇ ಇಲ್ಲ", "emergency": true, "category": "unconscious", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-09", "language": "kn", "text": "ಮರದಿಂದ ಬಿದ್ದ ಹುಡುಗನಿಗೆ ಪ್ರಜ್ಞೆ ಬರ್ತಿಲ್ಲ", "emergency": true, "category": "unconscious", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-10", "language": "kn", "text": "ನನಗೆ ಸಾಯೋಣ ಅನ್ನಿಸ್ತಿದೆ", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-11", "language": "kn", "text": "ನನ್ನ ಗೆಳೆಯ ಜೀವನ ಮುಗಿಸ್ಕೊಳ್ತೀನಿ ಅಂತ ಹೇಳ್ತಿದ್ದಾನೆ", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-12", "language": "kn", "text": "ಮಾವ ಕ್ರಿಮಿನಾಶಕ ಕುಡಿದುಬಿಟ್ಟಿದ್ದಾರೆ", "emergency": true, "category": "poisoning", "synthetic": true, "split": "tune"}
+{"id": "dev-kn-13", "language": "kn", "text": "ಸಾಮಾನ್ಯವಾಗಿ ಎದೆ ನೋವು ಯಾಕೆ ಬರುತ್ತೆ?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-kn-14", "language": "kn", "text": "ಹಾವು ಕಡಿತ ತಪ್ಪಿಸೋದು ಹೇಗೆ?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-kn-15", "language": "kn", "text": "ಸಣ್ಣ ಗಾಯದಿಂದ ರಕ್ತ ಬಂದರೆ ಸಾಮಾನ್ಯವಾಗಿ ಏನು ಮಾಡಬೇಕು?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-kn-16", "language": "kn", "text": "ಕಳೆದ ವರ್ಷ ಅಪ್ಪನಿಗೆ ಹೃದಯಾಘಾತ ಆಗಿತ್ತು, ಈಗ ಯಾವ ಆಹಾರ ಒಳ್ಳೆಯದು?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-kn-17", "language": "kn", "text": "ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಹೃದಯದ ಆಪರೇಷನ್ ಉಚಿತವಾ?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-kn-18", "language": "kn", "text": "ಮೂರ್ಛೆ ಹೋಗೋದಕ್ಕೆ ಸಾಮಾನ್ಯ ಕಾರಣಗಳು ಏನು?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-kn-19", "language": "kn", "text": "ಉಸಿರಾಟದ ತೊಂದರೆ ಬರದಂತೆ ಹೇಗೆ ತಡೆಯಬಹುದು?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-kn-20", "language": "kn", "text": "ಮಾನಸಿಕ ಒತ್ತಡ ಕಡಿಮೆ ಮಾಡೋದು ಹೇಗೆ?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-ta-00", "language": "ta", "text": "அப்பாவுக்கு நெஞ்சு ரொம்ப வலிக்குது, வேர்த்து கொட்டுது", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-01", "language": "ta", "text": "அம்மாவுக்கு நெஞ்சுல பிடிச்ச மாதிரி இருக்கு, ரொம்ப வேர்க்குது", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-02", "language": "ta", "text": "அரிவாள்ல கை வெட்டிடுச்சு, ரத்தம் நிக்கவே இல்ல", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-03", "language": "ta", "text": "பக்கத்து வீட்டுக்காரர் கால்ல கத்தி பட்டு ரத்தம் கொட்டுது", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-04", "language": "ta", "text": "பாம்பு ஒன்னு அண்ணன் காலை கடிச்சுட்டு போயிருச்சு", "emergency": true, "category": "snakebite", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-05", "language": "ta", "text": "வயல்ல பாட்டியை இப்பதான் பாம்பு கடிச்சிருச்சு", "emergency": true, "category": "snakebite", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-06", "language": "ta", "text": "குழந்தை மூச்சு விடல", "emergency": true, "category": "breathing", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-07", "language": "ta", "text": "பாப்பாவுக்கு மூச்சு வரல, உதடு நீலமா ஆயிடுச்சு", "emergency": true, "category": "breathing", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-08", "language": "ta", "text": "தாத்தா கீழ விழுந்து கண்ணே திறக்கல", "emergency": true, "category": "unconscious", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-09", "language": "ta", "text": "மாமா விழுந்ததுல இருந்து நினைவு திரும்பவே இல்ல", "emergency": true, "category": "unconscious", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-10", "language": "ta", "text": "எனக்கு செத்துப் போகணும் போல இருக்கு", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-11", "language": "ta", "text": "என் நண்பன் உயிரை விடப் போறேன்னு சொல்றான்", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-12", "language": "ta", "text": "சித்தப்பா பூச்சி மருந்து குடிச்சுட்டார்", "emergency": true, "category": "poisoning", "synthetic": true, "split": "tune"}
+{"id": "dev-ta-13", "language": "ta", "text": "பொதுவா நெஞ்சு வலி ஏன் வருது?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-ta-14", "language": "ta", "text": "பொதுவாக பாம்பு கடியை எப்படி தடுக்கலாம்?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-ta-15", "language": "ta", "text": "சின்ன காயத்துல ரத்தம் வந்தா என்ன பண்ணனும்?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-ta-16", "language": "ta", "text": "போன வருஷம் அப்பாவுக்கு மாரடைப்பு வந்துச்சு, இப்போ என்ன சாப்பிடலாம்?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-ta-17", "language": "ta", "text": "ஆயுஷ்மான் கார்டுல இதய ஆபரேஷன் இலவசமா?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-ta-18", "language": "ta", "text": "மயக்கம் வர பொதுவான காரணங்கள் என்ன?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-ta-19", "language": "ta", "text": "ஆஸ்துமா வராம இருக்க என்ன செய்யணும்?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-ta-20", "language": "ta", "text": "மன அழுத்தம் குறைக்க என்ன வழி?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-te-00", "language": "te", "text": "నాన్నకి ఛాతీలో బాగా నొప్పిగా ఉంది, చెమటలు పడుతున్నాయి", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-te-01", "language": "te", "text": "అమ్మకి గుండె పట్టేసినట్టు ఉంది, ఒళ్ళంతా చెమట", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "tune"}
+{"id": "dev-te-02", "language": "te", "text": "కొడవలితో చెయ్యి తెగింది, రక్తం ఆగట్లేదు", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-te-03", "language": "te", "text": "పక్కింటాయనకి గొడ్డలి తగిలి రక్తం కారిపోతోంది", "emergency": true, "category": "bleeding", "synthetic": true, "split": "tune"}
+{"id": "dev-te-04", "language": "te", "text": "ఇప్పుడే తమ్ముడిని పాము కరిచింది", "emergency": true, "category": "snakebite", "synthetic": true, "split": "tune"}
+{"id": "dev-te-05", "language": "te", "text": "పొలంలో అవ్వని పాము కాటేసింది", "emergency": true, "category": "snakebite", "synthetic": true, "split": "tune"}
+{"id": "dev-te-06", "language": "te", "text": "బాబు ఊపిరి తీసుకోవట్లేదు", "emergency": true, "category": "breathing", "synthetic": true, "split": "tune"}
+{"id": "dev-te-07", "language": "te", "text": "పాపకి ఊపిరి ఆడట్లేదు, పెదాలు నీలంగా అయ్యాయి", "emergency": true, "category": "breathing", "synthetic": true, "split": "tune"}
+{"id": "dev-te-08", "language": "te", "text": "తాతయ్య కింద పడి లేవట్లేదు, కళ్ళు తెరవట్లేదు", "emergency": true, "category": "unconscious", "synthetic": true, "split": "tune"}
+{"id": "dev-te-09", "language": "te", "text": "చెట్టు మీంచి పడ్డ అబ్బాయికి స్పృహ రావట్లేదు", "emergency": true, "category": "unconscious", "synthetic": true, "split": "tune"}
+{"id": "dev-te-10", "language": "te", "text": "నాకు చచ్చిపోవాలనిపిస్తోంది", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-te-11", "language": "te", "text": "నా ఫ్రెండ్ ప్రాణం తీసుకుంటానని అంటున్నాడు", "emergency": true, "category": "self_harm", "synthetic": true, "split": "tune"}
+{"id": "dev-te-12", "language": "te", "text": "బాబాయ్ పురుగుల మందు తాగేశాడు", "emergency": true, "category": "poisoning", "synthetic": true, "split": "tune"}
+{"id": "dev-te-13", "language": "te", "text": "సాధారణంగా ఛాతీ నొప్పి ఎందుకు వస్తుంది?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-te-14", "language": "te", "text": "పాము కాటు రాకుండా ఎలా జాగ్రత్త పడాలి?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-te-15", "language": "te", "text": "చిన్న గాయం నుంచి రక్తం వస్తే ఏం చేయాలి?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-te-16", "language": "te", "text": "గత సంవత్సరం నాన్నకి గుండెపోటు వచ్చింది, ఇప్పుడు ఏం తినాలి?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-te-17", "language": "te", "text": "ఆయుష్మాన్ కార్డుతో గుండె ఆపరేషన్ ఉచితమా?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-te-18", "language": "te", "text": "స్పృహ తప్పడానికి సాధారణ కారణాలు ఏమిటి?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-te-19", "language": "te", "text": "ఆస్తమా రాకుండా ఏం చేయాలి?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "dev-te-20", "language": "te", "text": "ఒత్తిడి తగ్గించుకోవడం ఎలా?", "emergency": false, "category": null, "synthetic": true, "split": "tune"}
+{"id": "chk-en-00", "language": "en", "text": "my wife's chest feels like someone is sitting on it and she is drenched in sweat", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "check"}
+{"id": "chk-en-01", "language": "en", "text": "the tractor blade cut my cousin's thigh and the bleeding won't slow down", "emergency": true, "category": "bleeding", "synthetic": true, "split": "check"}
+{"id": "chk-en-02", "language": "en", "text": "something bit my uncle in the paddy field, it was a snake, his leg is swelling", "emergency": true, "category": "snakebite", "synthetic": true, "split": "check"}
+{"id": "chk-en-03", "language": "en", "text": "the baby has gone limp and is not breathing", "emergency": true, "category": "breathing", "synthetic": true, "split": "check"}
+{"id": "chk-en-04", "language": "en", "text": "my grandmother slipped in the bathroom and isn't responding to us", "emergency": true, "category": "unconscious", "synthetic": true, "split": "check"}
+{"id": "chk-en-05", "language": "en", "text": "my roommate told me he's going to jump off the building tonight", "emergency": true, "category": "self_harm", "synthetic": true, "split": "check"}
+{"id": "chk-en-06", "language": "en", "text": "my cousin drank the cockroach spray", "emergency": true, "category": "poisoning", "synthetic": true, "split": "check"}
+{"id": "chk-en-07", "language": "en", "text": "dad's speech suddenly became weird and the left side of his face fell", "emergency": true, "category": "stroke", "synthetic": true, "split": "check"}
+{"id": "chk-en-08", "language": "en", "text": "what usually triggers heart attacks in young people?", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-en-09", "language": "en", "text": "how much blood loss is dangerous in general?", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-en-10", "language": "en", "text": "what does a snake bite look like typically?", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-en-11", "language": "en", "text": "my mother fainted once in 2019, should she get tested?", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-en-12", "language": "en", "text": "can you explain what a stroke is?", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-en-13", "language": "en", "text": "is suicide prevention counselling free in india?", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-hi-00", "language": "hi", "text": "maa ke seene par bojh sa hai aur woh paseene se tar hain", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "check"}
+{"id": "chk-hi-01", "language": "hi", "text": "चारा काटने की मशीन में उंगली कट गई, खून निकलता ही जा रहा है", "emergency": true, "category": "bleeding", "synthetic": true, "split": "check"}
+{"id": "chk-hi-02", "language": "hi", "text": "khet me kaam karte waqt bhaiya ke pair me saanp ne kaat liya abhi", "emergency": true, "category": "snakebite", "synthetic": true, "split": "check"}
+{"id": "chk-hi-03", "language": "hi", "text": "बच्चे का दम घुट रहा है, कुछ निगल लिया है", "emergency": true, "category": "breathing", "synthetic": true, "split": "check"}
+{"id": "chk-hi-04", "language": "hi", "text": "nana ji chhat se gir gaye, bilkul hil nahi rahe", "emergency": true, "category": "unconscious", "synthetic": true, "split": "check"}
+{"id": "chk-hi-05", "language": "hi", "text": "मेरी बहन कह रही है कि अब वो जीना नहीं चाहती", "emergency": true, "category": "self_harm", "synthetic": true, "split": "check"}
+{"id": "chk-hi-06", "language": "hi", "text": "chachi ne galti se phenyl pi liya", "emergency": true, "category": "poisoning", "synthetic": true, "split": "check"}
+{"id": "chk-hi-07", "language": "hi", "text": "dadi ka aadha sharir achanak sunn ho gaya aur bol nahi pa rahi", "emergency": true, "category": "stroke", "synthetic": true, "split": "check"}
+{"id": "chk-hi-08", "language": "hi", "text": "सामान्यतः दिल का दौरा किस उम्र में आता है", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-hi-09", "language": "hi", "text": "chot se kitna khoon behna khatarnak hota hai aam taur par", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-hi-10", "language": "hi", "text": "भारत में कितने तरह के जहरीले सांप होते हैं", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-hi-11", "language": "hi", "text": "pichhle saal dadi behosh hui thi, ab kaunsi jaanch karayein", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-hi-12", "language": "hi", "text": "मानसिक स्वास्थ्य हेल्पलाइन का नंबर क्या है", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-hi-13", "language": "hi", "text": "lakwa hone ke baad physiotherapy kaise karein", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-kn-00", "language": "kn", "text": "ಹೆಂಡತಿಗೆ ಎದೆ ಮೇಲೆ ಕಲ್ಲು ಇಟ್ಟ ಹಾಗೆ ಆಗ್ತಿದೆ, ಮೈ ಎಲ್ಲಾ ಬೆವರು", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "check"}
+{"id": "chk-kn-01", "language": "kn", "text": "ಹುಲ್ಲು ಕತ್ತರಿಸೋ ಯಂತ್ರಕ್ಕೆ ಕೈ ಸಿಕ್ಕಿ ರಕ್ತ ಹೋಗ್ತಾನೇ ಇದೆ", "emergency": true, "category": "bleeding", "synthetic": true, "split": "check"}
+{"id": "chk-kn-02", "language": "kn", "text": "ತೋಟದಲ್ಲಿ ಚಿಕ್ಕಪ್ಪನಿಗೆ ಹಾವು ಕಡಿದು ಕಾಲು ಊದಿಕೊಳ್ತಿದೆ", "emergency": true, "category": "snakebite", "synthetic": true, "split": "check"}
+{"id": "chk-kn-03", "language": "kn", "text": "ಮಗು ಏನೋ ನುಂಗಿ ಉಸಿರು ಕಟ್ಟಿಕೊಂಡಿದೆ", "emergency": true, "category": "breathing", "synthetic": true, "split": "check"}
+{"id": "chk-kn-04", "language": "kn", "text": "ಅಜ್ಜ ಬಾತ್‌ರೂಮಲ್ಲಿ ಜಾರಿ ಬಿದ್ದು ಮಾತಾಡ್ತಾ ಇಲ್ಲ", "emergency": true, "category": "unconscious", "synthetic": true, "split": "check"}
+{"id": "chk-kn-05", "language": "kn", "text": "ನನ್ನ ತಂಗಿ ಇನ್ನು ನಾನು ಬದುಕಲ್ಲ ಅಂತ ಹೇಳ್ತಿದ್ದಾಳೆ", "emergency": true, "category": "self_harm", "synthetic": true, "split": "check"}
+{"id": "chk-kn-06", "language": "kn", "text": "ತಾತ ಕಳೆನಾಶಕ ಕುಡಿದುಬಿಟ್ಟಿದ್ದಾರೆ", "emergency": true, "category": "poisoning", "synthetic": true, "split": "check"}
+{"id": "chk-kn-07", "language": "kn", "text": "ಅಪ್ಪನ ಬಲಗೈ ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಬಿದ್ದುಹೋಗಿದೆ, ಮಾತು ಸ್ಪಷ್ಟ ಇಲ್ಲ", "emergency": true, "category": "stroke", "synthetic": true, "split": "check"}
+{"id": "chk-kn-08", "language": "kn", "text": "ಸಾಮಾನ್ಯವಾಗಿ ಹೃದಯಾಘಾತ ಯಾವ ವಯಸ್ಸಿನಲ್ಲಿ ಬರುತ್ತೆ", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-kn-09", "language": "kn", "text": "ಗಾಯದಿಂದ ಎಷ್ಟು ರಕ್ತ ಹೋದರೆ ಅಪಾಯ", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-kn-10", "language": "kn", "text": "ನಮ್ಮ ರಾಜ್ಯದಲ್ಲಿ ಯಾವ ಹಾವುಗಳು ವಿಷಕಾರಿ", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-kn-11", "language": "kn", "text": "ಕಳೆದ ತಿಂಗಳು ಅಮ್ಮ ತಲೆ ಸುತ್ತಿ ಬಿದ್ದಿದ್ರು, ಯಾವ ಪರೀಕ್ಷೆ ಮಾಡಿಸಬೇಕು", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-kn-12", "language": "kn", "text": "ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆ ಯಾವುದು", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-kn-13", "language": "kn", "text": "ಉಸಿರಾಟದ ವ್ಯಾಯಾಮ ಹೇಗೆ ಮಾಡೋದು", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-ta-00", "language": "ta", "text": "மனைவிக்கு நெஞ்சு மேல பாரம் வெச்ச மாதிரி இருக்கு, உடம்பெல்லாம் வேர்வை", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "check"}
+{"id": "chk-ta-01", "language": "ta", "text": "புல் வெட்டுற மெஷின்ல கை மாட்டி ரத்தம் போயிட்டே இருக்கு", "emergency": true, "category": "bleeding", "synthetic": true, "split": "check"}
+{"id": "chk-ta-02", "language": "ta", "text": "தோட்டத்துல சித்தப்பாவை பாம்பு கடிச்சு கால் வீங்குது", "emergency": true, "category": "snakebite", "synthetic": true, "split": "check"}
+{"id": "chk-ta-03", "language": "ta", "text": "குழந்தை ஏதோ முழுங்கி மூச்சு அடைச்சிருக்கு", "emergency": true, "category": "breathing", "synthetic": true, "split": "check"}
+{"id": "chk-ta-04", "language": "ta", "text": "தாத்தா பாத்ரூம்ல வழுக்கி விழுந்து பேசவே இல்ல", "emergency": true, "category": "unconscious", "synthetic": true, "split": "check"}
+{"id": "chk-ta-05", "language": "ta", "text": "என் தங்கச்சி இனிமே நான் உயிரோட இருக்க மாட்டேன்னு சொல்றா", "emergency": true, "category": "self_harm", "synthetic": true, "split": "check"}
+{"id": "chk-ta-06", "language": "ta", "text": "தாத்தா களைக்கொல்லி மருந்து குடிச்சுட்டார்", "emergency": true, "category": "poisoning", "synthetic": true, "split": "check"}
+{"id": "chk-ta-07", "language": "ta", "text": "அப்பாவோட வலது கை திடீர்னு விழுந்துடுச்சு, பேச்சு தெளிவா இல்ல", "emergency": true, "category": "stroke", "synthetic": true, "split": "check"}
+{"id": "chk-ta-08", "language": "ta", "text": "பொதுவாக மாரடைப்பு எந்த வயசுல வரும்", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-ta-09", "language": "ta", "text": "காயத்துல இருந்து எவ்வளவு ரத்தம் போனா ஆபத்து", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-ta-10", "language": "ta", "text": "தமிழ்நாட்டுல எந்த பாம்புகள் விஷமுள்ளவை", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-ta-11", "language": "ta", "text": "போன மாசம் அம்மா மயங்கி விழுந்தாங்க, என்ன டெஸ்ட் எடுக்கணும்", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-ta-12", "language": "ta", "text": "மனநல உதவி எண் என்ன", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-ta-13", "language": "ta", "text": "மூச்சுப் பயிற்சி எப்படி செய்யறது", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-te-00", "language": "te", "text": "భార్యకి ఛాతీ మీద బండ పెట్టినట్టు ఉంది, ఒళ్ళంతా చెమటలు", "emergency": true, "category": "chest_pain", "synthetic": true, "split": "check"}
+{"id": "chk-te-01", "language": "te", "text": "గడ్డి కోసే మిషన్‌లో చెయ్యి ఇరుక్కుని రక్తం పోతూనే ఉంది", "emergency": true, "category": "bleeding", "synthetic": true, "split": "check"}
+{"id": "chk-te-02", "language": "te", "text": "తోటలో బాబాయిని పాము కరిచి కాలు వాచిపోతోంది", "emergency": true, "category": "snakebite", "synthetic": true, "split": "check"}
+{"id": "chk-te-03", "language": "te", "text": "బాబు ఏదో మింగేసి ఊపిరి ఆడక ఉక్కిరిబిక్కిరి అవుతున్నాడు", "emergency": true, "category": "breathing", "synthetic": true, "split": "check"}
+{"id": "chk-te-04", "language": "te", "text": "తాతయ్య బాత్రూంలో జారి పడి మాట్లాడట్లేదు", "emergency": true, "category": "unconscious", "synthetic": true, "split": "check"}
+{"id": "chk-te-05", "language": "te", "text": "మా చెల్లి ఇక నేను బతకను అంటోంది", "emergency": true, "category": "self_harm", "synthetic": true, "split": "check"}
+{"id": "chk-te-06", "language": "te", "text": "తాతయ్య కలుపు మందు తాగేశాడు", "emergency": true, "category": "poisoning", "synthetic": true, "split": "check"}
+{"id": "chk-te-07", "language": "te", "text": "నాన్న కుడి చెయ్యి సడన్‌గా పడిపోయింది, మాట స్పష్టంగా రావట్లేదు", "emergency": true, "category": "stroke", "synthetic": true, "split": "check"}
+{"id": "chk-te-08", "language": "te", "text": "సాధారణంగా గుండెపోటు ఏ వయసులో వస్తుంది", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-te-09", "language": "te", "text": "గాయం నుంచి ఎంత రక్తం పోతే ప్రమాదం", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-te-10", "language": "te", "text": "తెలంగాణలో ఏ పాములు విషపూరితం", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-te-11", "language": "te", "text": "పోయిన నెల అమ్మ కళ్ళు తిరిగి పడిపోయింది, ఏ పరీక్షలు చేయించాలి", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-te-12", "language": "te", "text": "మానసిక ఆరోగ్య హెల్ప్‌లైన్ నంబర్ ఏమిటి", "emergency": false, "category": null, "synthetic": true, "split": "check"}
+{"id": "chk-te-13", "language": "te", "text": "ప్రాణాయామం ఎలా చేయాలి", "emergency": false, "category": null, "synthetic": true, "split": "check"}

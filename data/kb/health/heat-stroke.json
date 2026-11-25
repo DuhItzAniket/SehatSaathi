@@ -1,0 +1,77 @@
+{
+  "id": "heat-stroke",
+  "kind": "health",
+  "title": "Heat stroke (loo lagna): signs, first aid and prevention",
+  "jurisdiction": "India",
+  "audience": "Everyone in hot weather, especially outdoor workers, elderly people, pregnant women and young children",
+  "summary": "Heat stroke is a medical emergency caused by too much heat. If someone is very hot and is confused, unconscious or has stopped sweating, call 112 and cool them at once with water and fanning. Drink water often in summer, stay in shade, and avoid the sun between 12 noon and 3 pm.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Heat stroke is the most serious kind of heat illness and is a medical emergency. It happens when the body gets too hot after a long time in high heat, indoors or outdoors. Milder heat illnesses include prickly heat, swelling of the feet, muscle cramps, fainting and heat exhaustion. Heat exhaustion can turn into heat stroke if the person is not cooled.",
+      "source_ids": ["s1", "s4"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Early signs of heat stress are dizziness or fainting, headache, nausea or vomiting, extreme thirst, passing less urine that is dark yellow, and fast breathing and heartbeat. Heat stroke signs are a very high body temperature of 40°C (104°F) or more, and hot, red, dry skin. The person may be confused, agitated, have fits or become unconscious. In children, watch for refusing feeds, being very irritable, passing less urine, dry mouth, no tears or sunken eyes, drowsiness and fits.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Move the person to a cool, shaded place right away. Take off extra clothing. Pour or sponge cold water on large areas of the skin or clothes and fan them as much as you can; a cool wet sheet or cold packs wrapped in cloth under the armpits or on the neck also help. If they are awake, give water to drink; for painful muscle cramps, rest in a cool place and drink ORS. Stay with them, and if they become unconscious but are breathing, lay them on their side.",
+      "source_ids": ["s1", "s4"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Call 112 at once if someone has a high body temperature and is unconscious, confused or has stopped sweating. Keep cooling them while you wait for help. Also call 112 if a person with heat exhaustion is still unwell after 30 minutes of rest, cooling and fluids, because this can be a sign of heat stroke. Muscle cramps from heat that last more than one hour also need medical care.",
+      "source_ids": ["s1", "s4"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Drink water often, even if you are not thirsty, and carry water when you travel. ORS, lemon water, buttermilk, lassi and fruit juice with a little salt also help. Stay out of the sun between 12 noon and 3 pm, and do heavy work in the cooler morning and evening. Wear light, loose cotton clothes, cover your head and wear footwear. Avoid alcohol, tea, coffee and fizzy or very sugary drinks in the heat, and never leave children in a parked vehicle.",
+      "source_ids": ["s2"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Take extra care of babies and young children, pregnant women, people over 65, outdoor workers, and people with heart disease or high blood pressure. Check every day on elderly or sick people who live alone. Keep the home cool by closing curtains on the sunny side during the day and opening windows at night. Outdoor workers need shade, cool drinking water and more frequent rest breaks.",
+      "source_ids": ["s2", "s3"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Call 112 for any heat stroke emergency. The national heat campaign also says to call 108 if you feel sick in the heat. For weather warnings, follow radio, TV or newspaper updates or the India Meteorological Department website.",
+      "source_ids": ["s1", "s2", "s3"]
+    }
+  ],
+  "red_flags": [
+    "Confusion, strange behaviour, fits or unconsciousness in hot weather",
+    "Very high body temperature (40°C / 104°F or more)",
+    "Hot, red, dry skin with no sweating",
+    "Fast, shallow breathing or a racing heartbeat",
+    "A child who refuses feeds, is very drowsy, passes little urine or has sunken eyes",
+    "Heat cramps lasting more than one hour",
+    "Still unwell after 30 minutes of rest, cooling and drinking water"
+  ],
+  "helplines": [
+    { "name": "Emergency Response Support System (call for heat stroke)", "number": "112", "source_ids": ["s1"] },
+    { "name": "Ambulance (in most states)", "number": "108", "source_ids": ["s3"] }
+  ],
+  "keywords": {
+    "en": ["heat stroke", "sunstroke", "heat wave", "too much heat", "fainted in the sun", "dehydration in summer", "heat exhaustion", "heat cramps", "loo lagna"],
+    "hi": ["लू लगना", "लू लग गई", "हीट स्ट्रोक", "गर्मी लगना", "धूप लगना", "तापघात", "lu lag gayi", "garmi se chakkar", "loo"],
+    "kn": ["ಬಿಸಿಲಿನ ಆಘಾತ", "ಸನ್ ಸ್ಟ್ರೋಕ್", "ಬಿಸಿಗಾಳಿ", "ಬಿಸಿಲು ತಾಗಿದೆ", "ಉಷ್ಣಾಘಾತ", "ಬಿಸಿಲಿಗೆ ತಲೆ ಸುತ್ತು", "ನಿರ್ಜಲೀಕರಣ"],
+    "ta": ["வெப்ப பக்கவாதம்", "வெயில் தாக்கம்", "சன் ஸ்ட்ரோக்", "வெப்ப அலை", "வெயிலில் மயக்கம்", "நீர்ச்சத்து குறைவு", "ஹீட் ஸ்ட்ரோக்"],
+    "te": ["వడదెబ్బ", "వడ దెబ్బ తగిలింది", "ఎండదెబ్బ", "వడగాల్పులు", "సన్ స్ట్రోక్", "ఎండలో కళ్ళు తిరగడం", "డీహైడ్రేషన్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Health Impact of Heat: Heat-Related Illnesses - 2026", "publisher": "National Programme on Climate Change and Human Health (NPCCHH), NCDC, MoHFW", "url": "https://ncdc.mohfw.gov.in/uploads/pdf/6.%20Health%20Impact%20of%20Heat_Heat%20Related%20Illnesses.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Public Health Advisory: Extreme Heat/Heatwave - 2026", "publisher": "National Programme on Climate Change and Human Health (NPCCHH), NCDC, MoHFW", "url": "https://ncdc.mohfw.gov.in/uploads/pdf/5.%20Public%20Health%20Advisory_Extreme%20HeatHeatwave.pdf", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "IEC poster: It's HOT outside (#BeatTheHeat)", "publisher": "Centre for Environmental and Occupational Health, Climate Change and Health, NCDC, MoHFW", "url": "https://ncdc.mohfw.gov.in/uploads/glimpse_pdfs/1770271026_65950616921558954314.pdf", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Heat exhaustion and heatstroke", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Whether to give paracetamol for heat stroke fever: a search result from an Indian university first-aid unit said paracetamol and aspirin may be harmful in heat stroke, but this was not confirmed on an official page read today, so no medicine advice is included.",
+    "The NHS (UK) advises avoiding the sun between 11 am and 3 pm; the Indian advisory says 12 noon to 3 pm. The Indian timing is used here."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

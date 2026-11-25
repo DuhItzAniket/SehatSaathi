@@ -1,0 +1,204 @@
+{
+  "id": "diarrhoea-ors-zinc",
+  "kind": "health",
+  "title": "Diarrhoea: ORS and zinc",
+  "jurisdiction": "India",
+  "audience": "Families, especially parents of children under 5",
+  "summary": "Diarrhoea means passing 3 or more loose or watery stools in a day. The biggest danger is that the body loses too much water and salt (dehydration). Start ORS as soon as diarrhoea starts, and give zinc to children for 14 days. Keep feeding the child, and get help fast if danger signs appear.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Diarrhoea is passing 3 or more loose or watery stools in a day, or more often than is normal for that person. Soft, pasty stools in a breastfed baby are not diarrhoea. It is usually caused by germs that spread through dirty water, unclean food or poor hygiene. The biggest danger is dehydration, which means the body loses too much water and salts. Diarrhoea is a leading cause of death and poor nutrition in young children, but it can be prevented and treated.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Common signs",
+      "text": "The main sign is loose or watery stools many times a day. Diarrhoea that lasts 14 days or more is called persistent diarrhoea. Diarrhoea with blood is called dysentery. Being restless or irritable, sunken eyes, and drinking eagerly because of thirst are signs of some dehydration. Being very sleepy or unconscious, being unable to drink, or skin that goes back very slowly when pinched are signs of severe dehydration.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Give ORS and extra fluids as soon as diarrhoea starts, and keep giving them until it stops. Mix the ORS packet with clean drinking water as written on the packet, and throw away any ORS solution made more than 24 hours ago. Give children zinc tablets for 14 days, even if the diarrhoea stops earlier; follow the label or ask a doctor or pharmacist for the right amount. Keep breastfeeding and feeding the child, and give extra food during and after the illness. If the child vomits, give the ORS more slowly. Do not give children under 12 medicine to stop diarrhoea, do not give fruit juice or fizzy drinks, and use antibiotics only if a doctor prescribes them.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Go back to the health worker or health centre if the child becomes sicker, cannot drink or breastfeed, drinks poorly, has blood in the stool, or develops a fever. See a health worker or doctor if there are signs of dehydration or if diarrhoea is persistent. Get urgent advice if you are worried about a baby under 12 months, if a child stops breastfeeding during the illness, or if anyone keeps vomiting and cannot keep fluids down. Diarrhoea for more than 7 days, or vomiting for more than 2 days, also needs a doctor.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Drink safe, clean water and handle stored water carefully. Wash hands with soap before cooking, before feeding a child and after cleaning a child's stool. Use a toilet, and get rid of children's stool quickly and safely. Give babies only breast milk for the first 6 months. Rotavirus vaccine is given free to babies under the Universal Immunisation Programme and protects against a virus that causes severe diarrhoea in infants.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "ASHA, ANM and anganwadi workers visit homes with children under 5, give ORS and zinc, and show mothers how to make ORS. Government health facilities set up ORS-zinc corners where staff show mothers how to give ORS and zinc. In an emergency, call 112, or 108 for an ambulance in most states.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Child is not able to drink or breastfeed, or drinks poorly",
+    "Blood in the stool",
+    "Child becomes sicker or develops a fever during treatment",
+    "Very sleepy or unconscious, sunken eyes, or skin that goes back very slowly when pinched (severe dehydration)",
+    "Keeps vomiting and cannot keep any fluid down",
+    "Diarrhoea that lasts 14 days or more"
+  ],
+  "helplines": [
+    {
+      "name": "National emergency number (single number for emergencies, including ambulance)",
+      "number": "112",
+      "source_ids": [
+        "s6"
+      ]
+    },
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s6"
+      ]
+    },
+    {
+      "name": "Patient transport for pregnant women, newborns and children (in many states)",
+      "number": "102",
+      "source_ids": [
+        "s6"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "diarrhoea",
+      "diarrhea",
+      "loose motion",
+      "loose motions",
+      "watery stool",
+      "ORS",
+      "ORS packet",
+      "zinc tablet",
+      "dysentery",
+      "blood in stool",
+      "child stomach upset",
+      "baby loose motion"
+    ],
+    "hi": [
+      "दस्त",
+      "पतले दस्त",
+      "लूज़ मोशन",
+      "पेचिश",
+      "ओआरएस",
+      "ओआरएस का घोल",
+      "जिंक की गोली",
+      "पेट खराब",
+      "खूनी दस्त",
+      "dast",
+      "loose motion",
+      "ORS ghol"
+    ],
+    "kn": [
+      "ಭೇದಿ",
+      "ಅತಿಸಾರ",
+      "ನೀರು ಭೇದಿ",
+      "ಲೂಸ್ ಮೋಷನ್",
+      "ಒಆರ್‌ಎಸ್",
+      "ಜಿಂಕ್ ಮಾತ್ರೆ",
+      "ಹೊಟ್ಟೆ ಕೆಟ್ಟಿದೆ",
+      "ರಕ್ತ ಭೇದಿ"
+    ],
+    "ta": [
+      "வயிற்றுப்போக்கு",
+      "பேதி",
+      "லூஸ் மோஷன்",
+      "ஓ.ஆர்.எஸ்",
+      "உப்பு சர்க்கரை கரைசல்",
+      "ஜிங்க் மாத்திரை",
+      "சீதபேதி",
+      "வயிறு சரியில்லை"
+    ],
+    "te": [
+      "విరేచనాలు",
+      "నీళ్ల విరేచనాలు",
+      "అతిసారం",
+      "లూజ్ మోషన్",
+      "ఓఆర్ఎస్",
+      "జింక్ మాత్ర",
+      "రక్త విరేచనాలు",
+      "కడుపు బాగాలేదు"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Diarrhoeal disease (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Intensified Diarrhoea Control Fortnight (IDCF) Operational Guidelines 2017",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/images/pdf/IDCF-2017/IDCF_guidelines_2017.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Dr. Bharati Pravin Pawar launches Intensified Diarrhoea Control Fortnight – 2022 (press release, 13 June 2022)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1833576",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Diarrhoea and vomiting",
+      "publisher": "NHS (UK National Health Service)",
+      "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Celebrating the Power of Vaccines (PIB Research Unit, March 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026320830601.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "Operational Guidelines for National Ambulance Service (NAS) 2026",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "The exact ORS mixing volume (for example one packet in one litre of water) was not stated on the fetched official pages, so the entry says to follow the packet label.",
+    "The IDCF 2017 guideline's monitoring checklist lists zinc doses of 10 mg for children aged 2 to 6 months and 20 mg for 6 months to 5 years, but it does not say how often in that checklist, so no dose is given here; the entry says to follow the label or ask a health worker.",
+    "The statement to use antibiotics only on a doctor's prescription is supported only indirectly (the IDCF 2017 guideline calls for rational use of antibiotics in diarrhoea); no fetched page gives a direct rule for families.",
+    "A search snippet said a Ministry release renamed the Intensified Diarrhoea Control Fortnight as the 'STOP Diarrhoea Campaign'; the release itself was not read, so the campaign's current name is not used.",
+    "The 2022 PIB release quotes the minister saying dehydration is 'the biggest cause of diarrhoea'; this wording conflicts with WHO, which describes dehydration as the main danger of diarrhoea, so it is not used."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

@@ -1,0 +1,212 @@
+{
+  "id": "anaemia-women-children",
+  "kind": "health",
+  "title": "Anaemia in women and children (Anaemia Mukt Bharat)",
+  "jurisdiction": "India",
+  "audience": "Women, pregnant and breastfeeding mothers, adolescents and young children",
+  "summary": "Anaemia means the blood has too little haemoglobin to carry oxygen, so you feel tired and weak. It is very common in young children, adolescent girls and women, especially in pregnancy. Lack of iron is the most common cause, and worms and malaria can also cause it. Under Anaemia Mukt Bharat, the government gives iron-folic acid (IFA) supplements, deworming, testing and treatment.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Anaemia means the number of red blood cells, or the haemoglobin in them, is lower than normal, so less oxygen reaches the body. It mainly affects young children, pregnant women and women after childbirth, and girls and women who have periods. Lack of iron in the diet is the most common cause; worms, malaria, heavy periods and inherited blood disorders like thalassaemia and sickle cell disease can also cause it. In pregnancy, anaemia is linked with premature birth, low birth weight and death of the mother. In children, severe anaemia can slow development and affect learning.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Tiredness and lack of energy, dizziness or feeling light-headed, and headache. Shortness of breath, especially during physical work. Pale skin, cold hands and feet, and noticeable heartbeats. A blood test for haemoglobin is used to find out if a person has anaemia.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Eat iron-rich foods such as dark green leafy vegetables, pulses like lentils and beans, and, if you eat them, meat, fish and poultry. Eat fruits and vegetables rich in vitamin C, because they help the body absorb iron. Avoid tea and coffee with iron-rich meals, because they reduce iron absorption. Take the IFA tablets or syrup given by your health worker regularly; follow the label or ask a doctor or pharmacist. Keep iron tablets out of children's reach, because an iron overdose can kill a young child.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "See a doctor or health worker early if you have signs of anaemia. Women with heavy periods should see a doctor for treatment. Anaemia testing gives special focus to pregnant women, so ask for a haemoglobin test at pregnancy check-ups. Severe anaemia in pregnant women is treated at health facilities, for example with iron given through a drip (IV) or with blood transfusion, and IV iron is also used for breastfeeding mothers whose anaemia is severe or does not improve with tablets.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Under Anaemia Mukt Bharat, children aged 6 to 59 months get IFA syrup, and children aged 5 to 9 years get a pink IFA tablet once a week. School-going adolescents aged 10 to 19, and adolescent girls of that age who are out of school, get a blue IFA tablet once a week. Women of reproductive age who are not pregnant or breastfeeding get a red IFA tablet once a week. Pregnant women take one red IFA tablet daily from the fourth month of pregnancy for at least 180 days, and continue for 180 days after delivery. Children and adolescents aged 1 to 19 get a deworming tablet on National Deworming Day, and pregnant women get one in the second trimester. Rice given through ration shops, school meals and anganwadi services is fortified with iron, folic acid and vitamin B12.",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "In June 2026, Anaemia Mukt Bharat became Anaemia Mukt Bharat Abhiyaan, with a Test, Treat, Talk and Track approach. Low birth weight babies up to 6 months were added as a new group, along with an 'Eating Right' push for iron-rich, varied food every day. Haemoglobin is tested with digital devices in the field, at sub-health centres and Health and Wellness Centres, and with lab machines at PHCs and above. ASHAs spread awareness and help with follow-up, so ask your ASHA, ANM or anganwadi worker about IFA and testing.",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Very pale lips, inside of the mouth, skin, or under the nails",
+    "Fast breathing or a fast heartbeat",
+    "Dizziness when standing up",
+    "A child who may have swallowed iron tablets: get emergency help at once"
+  ],
+  "helplines": [
+    {
+      "name": "National emergency number (single number for emergencies, including ambulance)",
+      "number": "112",
+      "source_ids": [
+        "s7"
+      ]
+    },
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s7"
+      ]
+    },
+    {
+      "name": "Patient transport for pregnant women, newborns and children (in many states)",
+      "number": "102",
+      "source_ids": [
+        "s7"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "anaemia",
+      "anemia",
+      "low blood",
+      "low haemoglobin",
+      "low HB",
+      "weakness",
+      "tiredness",
+      "pale skin",
+      "iron tablet",
+      "IFA tablet",
+      "pink tablet",
+      "blue tablet",
+      "red tablet",
+      "Anaemia Mukt Bharat",
+      "khoon ki kami"
+    ],
+    "hi": [
+      "खून की कमी",
+      "एनीमिया",
+      "हीमोग्लोबिन कम",
+      "कमज़ोरी",
+      "थकान",
+      "आयरन की गोली",
+      "आयरन फोलिक एसिड",
+      "लाल गोली",
+      "एनीमिया मुक्त भारत",
+      "khoon ki kami",
+      "iron ki goli",
+      "HB kam hai"
+    ],
+    "kn": [
+      "ರಕ್ತಹೀನತೆ",
+      "ರಕ್ತ ಕಡಿಮೆ",
+      "ಹಿಮೋಗ್ಲೋಬಿನ್ ಕಡಿಮೆ",
+      "ಸುಸ್ತು",
+      "ನಿಶ್ಶಕ್ತಿ",
+      "ಕಬ್ಬಿಣದ ಮಾತ್ರೆ",
+      "ಐಎಫ್‌ಎ ಮಾತ್ರೆ",
+      "ಅನೀಮಿಯಾ ಮುಕ್ತ ಭಾರತ"
+    ],
+    "ta": [
+      "இரத்த சோகை",
+      "ரத்தம் குறைவு",
+      "ஹீமோகுளோபின் குறைவு",
+      "சோர்வு",
+      "களைப்பு",
+      "இரும்புச்சத்து மாத்திரை",
+      "ஐஎஃப்ஏ மாத்திரை",
+      "அனீமியா முக்த் பாரத்"
+    ],
+    "te": [
+      "రక్తహీనత",
+      "రక్తం తక్కువ",
+      "హిమోగ్లోబిన్ తక్కువ",
+      "నీరసం",
+      "అలసట",
+      "ఐరన్ మాత్రలు",
+      "ఐఎఫ్ఏ మాత్రలు",
+      "అనీమియా ముక్త్ భారత్"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Anaemia (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Iron deficiency anaemia",
+      "publisher": "NHS (UK National Health Service)",
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Initiatives to tackle anaemia in Women and Children (press release, 24 March 2023)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910377",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Update on Anemia Mukt Bharat (press release, 1 April 2025)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2117215",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Union Health Minister Releases Anemia Mukt Bharat Abhiyaan Operational Guidelines during the 16th CCHFW Meeting (press release, 29 June 2026)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2279050",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "Update on RMNCAH+N (press release, 9 February 2024)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2004360",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s7",
+      "title": "Operational Guidelines for National Ambulance Service (NAS) 2026",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Source difference: the PIB release of 24 March 2023 gives the pink IFA tablet age group as 5 to 10 years, while the PIB release of 1 April 2025 says 5 to 9 years. The entry uses 5 to 9 years; check locally.",
+    "The official schedule says IFA syrup for children 6 to 59 months is given 'biweekly'; this word can mean twice a week or once every two weeks, so how often is not stated here. Follow the ASHA or ANM's advice.",
+    "The full 2026 Anaemia Mukt Bharat Abhiyaan Operational Guidelines were not read (only the PIB release), so new IFA schedules or treatment rules in them, if any, are not covered."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

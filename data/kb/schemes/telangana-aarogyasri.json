@@ -1,0 +1,62 @@
+{
+  "id": "telangana-aarogyasri",
+  "kind": "scheme",
+  "title": "Rajiv Aarogyasri health scheme",
+  "jurisdiction": "Telangana",
+  "audience": "Poor (below poverty line) families in Telangana",
+  "summary": "Rajiv Aarogyasri is Telangana's health scheme for poor families. Each family can get free treatment up to Rs 10 lakh in listed hospitals, including big private hospitals. Ask at a government hospital which hospitals are listed and which papers to bring.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "The Telangana government website lists the Cheyutha scheme, launched by Chief Minister A. Revanth Reddy, under the Rajiv Aarogyasri programme. Each family gets cover of up to Rs 10 lakh for medical treatment. Treatment is free in all empanelled (listed) hospitals, including corporate hospitals. The scheme has 1,672 medical packages and 21 specialty services.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "It is meant for economically backward families in Telangana. About 90.10 lakh below-poverty-line families are expected to benefit. The official page read does not list the exact eligibility rules or documents, so check before you go to hospital.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "Treatment in empanelled hospitals is free, up to the Rs 10 lakh family limit.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "The scheme is run by the Aarogyasri Health Care Trust under Telangana's Health, Medical and Family Welfare Department. Its website is aarogyasri.telangana.gov.in. In an emergency, call 108 for an ambulance.",
+      "source_ids": ["s2", "s3"]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask at your nearest government hospital or Primary Health Centre, or ask your ASHA, which hospitals are empanelled and which cards or papers you need. Rules can change, so confirm before admission.",
+      "source_ids": ["s1"]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    { "name": "Ambulance (emergency), Telangana", "number": "108", "source_ids": ["s2"] }
+  ],
+  "keywords": {
+    "en": ["Aarogyasri", "Rajiv Aarogyasri", "Arogyasri card", "Telangana health scheme", "10 lakh health cover", "free corporate hospital treatment", "Cheyutha scheme", "white ration card treatment", "free operation Telangana"],
+    "hi": ["आरोग्यश्री", "राजीव आरोग्यश्री", "तेलंगाना स्वास्थ्य योजना", "10 लाख तक इलाज", "मुफ्त इलाज", "आरोग्यश्री कार्ड", "aarogyasri card", "muft operation"],
+    "kn": ["ಆರೋಗ್ಯಶ್ರೀ", "ರಾಜೀವ್ ಆರೋಗ್ಯಶ್ರೀ", "ತೆಲಂಗಾಣ ಆರೋಗ್ಯ ಯೋಜನೆ", "ಉಚಿತ ಚಿಕಿತ್ಸೆ", "10 ಲಕ್ಷ ಚಿಕಿತ್ಸೆ", "ಆರೋಗ್ಯಶ್ರೀ ಕಾರ್ಡ್"],
+    "ta": ["ஆரோக்யஸ்ரீ", "ராஜீவ் ஆரோக்யஸ்ரீ", "தெலங்கானா மருத்துவத் திட்டம்", "இலவச சிகிச்சை", "10 லட்சம் சிகிச்சை", "ஆரோக்யஸ்ரீ கார்டு"],
+    "te": ["ఆరోగ్యశ్రీ", "రాజీవ్ ఆరోగ్యశ్రీ", "ఆరోగ్యశ్రీ కార్డు", "చేయూత పథకం", "ఉచిత వైద్యం", "10 లక్షల వైద్యం", "కార్పొరేట్ ఆసుపత్రి వైద్యం", "తెల్ల రేషన్ కార్డు", "ఆపరేషన్ ఖర్చు", "ఉచిత ఆపరేషన్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Government Initiatives (Cheyutha Scheme under Rajiv Arogyasri)", "publisher": "Government of Telangana", "url": "https://www.telangana.gov.in/government-initiatives/", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Health, Medical & Family Welfare, Science and Technology department page (organisations and contacts; emergency contacts)", "publisher": "Government of Telangana", "url": "https://www.telangana.gov.in/departments/health-medical-family-welfare-science-technology/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Department of Health, Medical & Family Welfare home page (related links)", "publisher": "Department of Health, Medical & Family Welfare, Government of Telangana", "url": "https://health.telangana.gov.in/", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "The Aarogyasri Trust website (aarogyasri.telangana.gov.in) could not be opened today, so eligibility rules, documents and the patient helpline were not checked there.",
+    "Eligibility through a white ration card or Aarogyasri card, and any income limit: reported by third-party sites, not confirmed.",
+    "Cover raised from Rs 5 lakh to Rs 10 lakh in December 2023: sources give different dates.",
+    "Third-party sites give 1,835 procedures; the official page read says 1,672 medical packages and 21 specialty services.",
+    "News (2025) says orphaned children get Aarogyasri cards with full Rs 10 lakh cover; not confirmed on an official page.",
+    "A patient toll-free number for Aarogyasri (often given as 104) was not confirmed on an official page today.",
+    "Telangana maternal kit: news reports from 2024 to 2026 say the KCR Kit (cash and kit for new mothers) was stalled or only partly given. The state health department page lists an 'MCH Kit' officer post, but no current official page describing a maternal kit benefit was found, so it is not included."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

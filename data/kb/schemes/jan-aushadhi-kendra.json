@@ -1,0 +1,132 @@
+{
+  "id": "jan-aushadhi-kendra",
+  "kind": "scheme",
+  "title": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana: Jan Aushadhi Kendras (low-cost medicines)",
+  "jurisdiction": "India",
+  "audience": "Anyone who buys medicines and wants lower prices",
+  "summary": "Jan Aushadhi Kendras are government-supported medicine shops that sell good-quality generic medicines at low prices. Their prices are about 50% to 80% lower than branded medicines in the market. You can find the nearest Kendra on the website or the Jan Aushadhi Sugam app.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Generic medicines are sold at 50% to 80% less than branded medicine prices in the open market. More than 2,000 medicines and 300 surgical items are available. Generic medicines have the same effect as branded medicines. Medicines are bought only from WHO-GMP certified makers, and each batch is tested in NABL-accredited labs. There were over 18,646 Jan Aushadhi Kendras by February 2026, and the scheme website says more than 19,000 by March 2026.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "The scheme aims to give quality medicines at affordable prices to the public. The medicines are sold through dedicated shops called Pradhan Mantri Bhartiya Janaushadhi Kendras.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Find the nearest Kendra using 'Locate Kendra' on janaushadhi.gov.in or the Jan Aushadhi Sugam app. Normal working hours of the Kendras are 8 AM to 8 PM. You can call the toll-free number for help.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "You pay the listed price (MRP) of each medicine, which is far lower than branded prices. Buying generic medicines can cut what a patient spends on medicines by a large amount.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Toll-free number: 1800-180-8080. Website: janaushadhi.gov.in; complaints can be emailed to complaints@janaushadhi.gov.in.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask the pharmacist whether your medicine is available, since more medicines are still being added to the list. The list of medicines and their prices is on the PMBI website.",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "Jan Aushadhi (PMBI) toll-free helpline",
+      "number": "1800-180-8080",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "jan aushadhi",
+      "cheap medicine",
+      "generic medicine shop",
+      "jan aushadhi kendra near me",
+      "low cost medicines",
+      "pmbjp",
+      "generic dawai",
+      "sugam app"
+    ],
+    "hi": [
+      "जन औषधि केंद्र",
+      "सस्ती दवा",
+      "जेनेरिक दवा",
+      "जन औषधि",
+      "सस्ती दवाई की दुकान",
+      "jan aushadhi",
+      "sasti dawai",
+      "generic dawa"
+    ],
+    "kn": [
+      "ಜನ ಔಷಧಿ ಕೇಂದ್ರ",
+      "ಕಡಿಮೆ ಬೆಲೆಯ ಔಷಧ",
+      "ಜನರಿಕ್ ಔಷಧ",
+      "ಅಗ್ಗದ ಮಾತ್ರೆ",
+      "ಜನೌಷಧಿ",
+      "ಔಷಧ ಅಂಗಡಿ"
+    ],
+    "ta": [
+      "ஜன் ஔஷதி மையம்",
+      "மலிவு விலை மருந்து",
+      "ஜெனரிக் மருந்து",
+      "மக்கள் மருந்தகம்",
+      "குறைந்த விலை மாத்திரை",
+      "மருந்துக் கடை"
+    ],
+    "te": [
+      "జన్ ఔషధి కేంద్రం",
+      "తక్కువ ధర మందులు",
+      "జనరిక్ మందులు",
+      "చౌక మందుల షాపు",
+      "జనౌషధి",
+      "మందుల దుకాణం"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Janaushadhi official website: FAQs, features and contact details (text published in the site's application)",
+      "publisher": "Pharmaceuticals & Medical Devices Bureau of India (PMBI), Department of Pharmaceuticals",
+      "url": "https://janaushadhi.gov.in/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Factsheet: Affordable and Accessible Healthcare for All (12 August 2026)",
+      "publisher": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150834",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "The website's own FAQ answers give older Kendra counts ('more than 10300' in the chatbot and 'more than 16000' in the FAQ), lower than the PIB figure of over 18,646 (February 2026) and the website's 'more than 19000' (March 2026) used in the sections.",
+    "Whether a doctor's prescription is needed to buy prescription medicines at Kendras: not stated on the pages I read."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

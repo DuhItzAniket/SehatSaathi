@@ -1,0 +1,184 @@
+{
+  "id": "tele-manas",
+  "kind": "scheme",
+  "title": "Tele-MANAS: free 24x7 mental health helpline 14416",
+  "jurisdiction": "India",
+  "audience": "Anyone feeling stressed, sad, worried or unwell in the mind, and their families",
+  "summary": "Tele-MANAS is the government's free mental health helpline. Call 14416 any time, day or night, to talk to a trained counsellor in your language. It helps with stress, worry, sadness, sleep problems, addiction and thoughts of suicide.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Free phone counselling, 24 hours a day, 7 days a week. A trained counsellor answers first, and if needed connects you to a specialist such as a clinical psychologist or psychiatrist. With your consent, a video consultation can be set up through an SMS link, and psychiatrists can give an e-prescription if medicine is needed. If you need in-person care, they refer you to the nearest health centre or hospital, or arrange a specialist consultation through eSanjeevani. It works in 20 languages across all 36 states and union territories. There is also a free Tele-MANAS mobile app with self-care information.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Anyone in India who reaches out, at any time. It helps with daily problems such as family or couple fights, money stress, work or exam stress, constant worry, poor sleep, too much phone or internet use, and tobacco, alcohol or drug use. It also helps people with sadness, anxiety, unexplained aches, suicidal thoughts, sudden changes in behaviour or confusion. Parents and caregivers of children with autism, ADHD, intellectual disability or behaviour problems can also call.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Dial 14416 or 1-800-891-4416 from any phone. Your call goes to the Tele-MANAS cell of your state; the line may give you an automatic call back, and a trained counsellor speaks to you in the language you choose. Name, age and other details are asked, but you can choose not to give them and still get counselling; a video consultation needs a photo ID and your name, age and gender. The audio of calls is not recorded, but your phone number is saved in masked form and the counsellor keeps notes. If there is a risk to someone's life, Tele-MANAS may share caller details with police or specialists as the law allows.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "The helpline and the mobile app are free of cost. The phone numbers are toll-free.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Toll-free numbers: 14416 or 1-800-891-4416. Website: telemanas.mohfw.gov.in.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "For face-to-face care, ask at your PHC or district hospital about the District Mental Health Programme. Tele-MANAS can also link you to mental health doctors at medical colleges for in-person visits.",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Thoughts of suicide or self-harm: call Tele-MANAS on 14416 now; it is open 24x7.",
+    "If someone's life is in immediate danger, call 108 for an emergency ambulance where that service runs in your state.",
+    "Sudden confusion or a sudden change in behaviour can sometimes be caused by a physical illness that needs immediate medical attention, so get the person seen by a doctor quickly."
+  ],
+  "helplines": [
+    {
+      "name": "Tele-MANAS mental health helpline (toll-free, 24x7)",
+      "number": "14416",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "name": "Tele-MANAS alternate toll-free number",
+      "number": "1-800-891-4416",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "name": "Dial 108 emergency ambulance (where available in your state)",
+      "number": "108",
+      "source_ids": [
+        "s4"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "tele manas",
+      "14416",
+      "mental health helpline",
+      "feeling sad",
+      "stress",
+      "tension",
+      "anxiety",
+      "cannot sleep",
+      "counsellor",
+      "suicidal thoughts",
+      "depression",
+      "alcohol addiction help"
+    ],
+    "hi": [
+      "टेली मानस",
+      "14416",
+      "मानसिक स्वास्थ्य हेल्पलाइन",
+      "तनाव",
+      "टेंशन",
+      "उदासी",
+      "घबराहट",
+      "नींद नहीं आती",
+      "मन उदास",
+      "tension",
+      "dimag ki pareshani",
+      "nasha chhudana"
+    ],
+    "kn": [
+      "ಟೆಲಿ ಮಾನಸ್",
+      "14416",
+      "ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸಹಾಯವಾಣಿ",
+      "ಒತ್ತಡ",
+      "ಟೆನ್ಷನ್",
+      "ದುಃಖ",
+      "ಆತಂಕ",
+      "ನಿದ್ರೆ ಬರುತ್ತಿಲ್ಲ"
+    ],
+    "ta": [
+      "டெலி மானஸ்",
+      "14416",
+      "மனநல உதவி எண்",
+      "மன அழுத்தம்",
+      "டென்ஷன்",
+      "கவலை",
+      "பதற்றம்",
+      "தூக்கம் வரவில்லை"
+    ],
+    "te": [
+      "టెలి మానస్",
+      "14416",
+      "మానసిక ఆరోగ్య హెల్ప్‌లైన్",
+      "ఒత్తిడి",
+      "టెన్షన్",
+      "బాధ",
+      "ఆందోళన",
+      "నిద్ర పట్టడం లేదు"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tele MANAS official website (About Us, Services and Privacy Policy text)",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare",
+      "url": "https://telemanas.mohfw.gov.in/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Ministry of Health and Family Welfare: Initiatives and Achievements 2024 (National Tele Mental Health Programme section)",
+      "publisher": "Ministry of Health and Family Welfare (via PIB)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202513480101.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Factsheet: Affordable and Accessible Healthcare for All (12 August 2026)",
+      "publisher": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150834",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "ERS / Patient Transport Service (National Ambulance Service, Dial 108/102)",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "112 as the national emergency number: the official 112.gov.in site could not be opened securely today (certificate error), so 112 is not listed.",
+    "The exact list of the 20 Tele-MANAS languages was not shown on the pages I read."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

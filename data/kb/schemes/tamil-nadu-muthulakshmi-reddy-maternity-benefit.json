@@ -1,0 +1,70 @@
+{
+  "id": "tamil-nadu-muthulakshmi-reddy-maternity-benefit",
+  "kind": "scheme",
+  "title": "Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS)",
+  "jurisdiction": "Tamil Nadu",
+  "audience": "Pregnant women and new mothers in Tamil Nadu from poorer and vulnerable groups",
+  "summary": "This Tamil Nadu scheme helps pregnant women and new mothers with money and nutrition kits. An eligible mother can get up to Rs 18,000 in steps during pregnancy and after the baby is born. First register your pregnancy with the village or urban health nurse to get an RCH ID.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "The Dr. Muthulakshmi Reddy Maternity Benefit Scheme started in Tamil Nadu in 2006. Under the joint MRMBS and PMMVY 2.0 plan, an eligible mother can get up to Rs 18,000 in steps linked to check-ups, hospital delivery and child care. For a first pregnancy the steps are: a nutrition kit in the 3rd month, Rs 6,000 in the 4th month of pregnancy, a second nutrition kit in the 6th month, Rs 6,000 four months after delivery, and Rs 2,000 nine months after delivery; each kit is counted as Rs 2,000. The amounts depend on which child it is and the mother's category; for example, mothers having a higher-order birth and migrant mothers from other states can get Rs 8,000 in total. The nutrition kits are given through Primary Health Centres and include items such as Mother's Health Mix and iron supplements. Separately, under the Thaimaaman Thanga Mothiram Thittam, every baby born in a government health facility gets a one-gram gold ring.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "It is for pregnant women from vulnerable groups. These include SC and ST families, BPL families, women with disabilities, PM-JAY beneficiaries, VB-GRAM workers, PM-Kisan beneficiaries, e-Shram card holders, NFSA ration card holders, ASHAs, and Anganwadi workers and helpers. Other eligible low-income women are also covered.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "You need an RCH ID, which only the Village Health Nurse or Urban Health Nurse can give. The mother's Aadhaar number is compulsory to apply for the maternity benefit. For a first delivery, the husband's Aadhaar number is also needed. For address proof you can use a bank passbook with photo, voter ID, ration card, passport, driving licence, MGNREGS job card, CMCHIS card or another government photo ID.",
+      "source_ids": ["s2"]
+    },
+    {
+      "heading": "How to apply",
+      "text": "All pregnancies in Tamil Nadu must be registered, and without an RCH ID you cannot get the baby's birth certificate. Meet your Village Health Nurse or Urban Health Nurse at least once to register and get the RCH ID. You can also pre-register yourself online on the PICME website, at an e-Seva centre, by calling 102, or at the nearest government hospital. Register in the place where you usually live; someone who has lived in a place for more than 6 months and will keep living there counts as a resident there.",
+      "source_ids": ["s2"]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "Pre-registering a pregnancy at an e-Seva centre is free of cost.",
+      "source_ids": ["s2"]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Call 102 to pre-register a pregnancy. Tamil Nadu's 104 health helpline works round the clock and gives advice to pregnant women and information about this scheme. Call 108 for an emergency ambulance. PICME website: picme.tn.gov.in.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Check locally",
+      "text": "The payment steps have changed over the years and differ by birth order and category. Confirm the current amounts and your eligibility with your Village Health Nurse, your Primary Health Centre or the 104 helpline.",
+      "source_ids": ["s1", "s2"]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    { "name": "Pregnancy pre-registration call centre, Tamil Nadu", "number": "102", "source_ids": ["s2"] },
+    { "name": "Tamil Nadu 104 health helpline (round the clock; maternity scheme information)", "number": "104", "source_ids": ["s1"] },
+    { "name": "Emergency ambulance, Tamil Nadu (free, 24x7)", "number": "108", "source_ids": ["s1"] }
+  ],
+  "keywords": {
+    "en": ["Muthulakshmi Reddy scheme", "maternity benefit 18000", "pregnancy money Tamil Nadu", "pregnant women help", "nutrition kit pregnancy", "PICME registration", "RCH ID", "delivery money", "mother scheme Tamil Nadu", "PMMVY Tamil Nadu", "gold ring newborn"],
+    "hi": ["गर्भवती महिला पैसा", "मातृत्व लाभ योजना", "प्रसूति सहायता", "पोषण किट", "डिलीवरी का पैसा", "मुथुलक्ष्मी रेड्डी योजना", "18000 रुपये", "garbhvati yojana", "delivery ka paisa", "pregnancy registration"],
+    "kn": ["ಗರ್ಭಿಣಿ ಸಹಾಯಧನ", "ಹೆರಿಗೆ ಸಹಾಯ", "ಪೌಷ್ಟಿಕ ಆಹಾರ ಕಿಟ್", "ಮುತ್ತುಲಕ್ಷ್ಮಿ ರೆಡ್ಡಿ ಯೋಜನೆ", "ತಾಯಿ ಸಹಾಯಧನ", "ಗರ್ಭಿಣಿ ನೋಂದಣಿ", "18000 ರೂಪಾಯಿ"],
+    "ta": ["டாக்டர் முத்துலட்சுமி ரெட்டி மகப்பேறு நிதி உதவித் திட்டம்", "மகப்பேறு உதவித் தொகை", "கர்ப்பிணி உதவி", "18000 ரூபாய்", "ஊட்டச்சத்துப் பெட்டகம்", "பிக்மி பதிவு", "ஆர்சிஎச் எண்", "கிராம சுகாதார செவிலியர்", "தாய்மாமன் தங்க மோதிரம்", "பிரசவ உதவி"],
+    "te": ["గర్భిణీ సహాయం", "ప్రసూతి సహాయం", "పోషకాహార కిట్", "ముత్తులక్ష్మి రెడ్డి పథకం", "కాన్పు డబ్బులు", "గర్భిణీ నమోదు", "18000 రూపాయలు"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Health and Family Welfare Department Policy Note 2026-2027 (sections 6.6.1 MRMBS with Table 6.1, 6.6.2 Thaimaaman Thanga Mothiram Thittam, 6.6.3 Maternal Nutrition Kit, 9.4.1 and 9.4.8 on 108 and 104)", "publisher": "Health and Family Welfare Department, Government of Tamil Nadu", "url": "https://cms.tn.gov.in/cms_migrated/document/docfiles/hfw_e_pn_2026_27.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "PICME Frequently Asked Questions (RCH ID, pre-registration, Dr. Muthulakshmi Reddy Maternity Benefit Scheme)", "publisher": "PICME, Government of Tamil Nadu", "url": "https://picme3.tn.gov.in/api/react2/commonImages/FAQ.pdf", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "The PICME FAQ (based on G.O. Ms. 118, dated 2 April 2018) lists an older schedule of five cash instalments plus two kits, including Rs 2,000 for registering within 12 weeks and an instalment after delivery in a government facility. The 2026-27 policy note shows a different schedule, which is used above.",
+    "News and third-party sites describe Rs 14,000 cash plus Rs 4,000 in kits, and a change to three instalments; the exact government order for the current schedule was not read.",
+    "Third-party sites say the mother must be 19 years or older and that benefits are limited to the first two deliveries; not confirmed on an official page.",
+    "What 'VB-GRAM workers' covers exactly was not explained in the policy note."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

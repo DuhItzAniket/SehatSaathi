@@ -1,0 +1,236 @@
+{
+  "id": "newborn-care-breastfeeding",
+  "kind": "health",
+  "title": "Newborn care and breastfeeding",
+  "jurisdiction": "India",
+  "audience": "New mothers, families and caregivers of newborn babies",
+  "summary": "The first month is the riskiest time in a baby's life. Keep the baby warm with skin-to-skin contact, keep the cord and skin clean, and start breastfeeding within one hour of birth. Give only breast milk for the first 6 months, not even water. Watch for danger signs and take the baby to a hospital quickly if any appear.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "The first month of life is the riskiest time for a baby, and most newborn deaths happen in the first week. Every baby needs warmth, clean cord and skin care, early breastfeeding with only breast milk, a check for health problems, and birth vaccines. Early breastfeeding with only breast milk protects babies from diarrhoea, pneumonia and other infections.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Start breastfeeding within one hour of birth, and give the baby the first milk (colostrum). Give only breast milk for the first 6 months, with no other food or drink, not even water, unless a doctor says it is needed. Breastfeed as often as the baby wants, day and night. Keep the baby warm with skin-to-skin contact, and keep the cord and skin clean. Everyone who cares for the baby should wash hands with soap. Small or early babies need extra skin-to-skin care (Kangaroo Mother Care) and frequent breastfeeding.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Take the baby to a hospital at once if the baby is not able to feed, has fits, or breathes 60 or more times in one minute. Also go urgently if the chest sinks in badly when breathing, the baby feels hot or feels cold to touch, or moves only when touched or does not move at all. Being less active than usual or having difficult breathing are also danger signs. On the way to the hospital, keep breastfeeding and keep the baby warm.",
+      "source_ids": [
+        "s1",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Make sure the baby gets the birth vaccines: BCG, polio drops and hepatitis B, with hepatitis B given at birth or within 24 hours. Register the baby's birth, and bring the baby for all vaccines on time as per the national schedule. Keep breastfeeding up to 2 years or more, and start other foods at 6 months. Breastfeeding also lowers the mother's risk of breast and ovarian cancer.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "After a hospital birth, your ASHA visits the baby at home on days 3, 7, 14, 21, 28 and 42; after a home birth, she makes an extra visit within 24 hours. Small, early or sick babies get extra visits. Under JSSK, sick infants up to one year of age get free treatment and referral at government health facilities, including free medicines, free blood and free transport. Government hospitals have special newborn care units and newborn stabilisation units for small and sick babies. Under the MAA programme, ASHAs, ANMs and nurses counsel mothers on breastfeeding, and mothers who need more help are referred to a health facility, sub-centre or the monthly Village Health and Nutrition Day.",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8",
+        "s9",
+        "s10"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Not able to feed, or stops breastfeeding",
+    "Fits (convulsions)",
+    "Fast breathing: 60 or more breaths in one minute",
+    "Chest sinks in badly with each breath, or difficult breathing",
+    "Feels hot (fever) or feels cold to touch",
+    "Moves only when touched, or does not move at all"
+  ],
+  "helplines": [
+    {
+      "name": "National emergency number (single number for emergencies, including ambulance)",
+      "number": "112",
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "name": "Patient transport for pregnant women, newborns and children (in many states)",
+      "number": "102",
+      "source_ids": [
+        "s11"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "newborn care",
+      "new baby",
+      "breastfeeding",
+      "mother's milk",
+      "first milk",
+      "colostrum",
+      "baby not feeding",
+      "keep baby warm",
+      "kangaroo care",
+      "umbilical cord",
+      "baby danger signs",
+      "ASHA home visit"
+    ],
+    "hi": [
+      "नवजात शिशु की देखभाल",
+      "नवजात",
+      "स्तनपान",
+      "मां का दूध",
+      "पहला दूध",
+      "खीस",
+      "बच्चा दूध नहीं पी रहा",
+      "बच्चे को गर्म रखना",
+      "कंगारू मदर केयर",
+      "नाल",
+      "stanpan",
+      "maa ka doodh",
+      "navjat shishu"
+    ],
+    "kn": [
+      "ನವಜಾತ ಶಿಶು ಆರೈಕೆ",
+      "ಎದೆಹಾಲು",
+      "ಸ್ತನ್ಯಪಾನ",
+      "ಮೊದಲ ಹಾಲು",
+      "ಗಿಣ್ಣು ಹಾಲು",
+      "ಮಗು ಹಾಲು ಕುಡಿಯುತ್ತಿಲ್ಲ",
+      "ಮಗುವನ್ನು ಬೆಚ್ಚಗಿಡುವುದು",
+      "ಕಾಂಗರೂ ಆರೈಕೆ",
+      "ಹೊಕ್ಕುಳ ಬಳ್ಳಿ"
+    ],
+    "ta": [
+      "பிறந்த குழந்தை பராமரிப்பு",
+      "தாய்ப்பால்",
+      "தாய்ப்பால் கொடுத்தல்",
+      "சீம்பால்",
+      "குழந்தை பால் குடிக்கவில்லை",
+      "குழந்தையை சூடாக வைத்தல்",
+      "கங்காரு பராமரிப்பு",
+      "தொப்புள் கொடி"
+    ],
+    "te": [
+      "నవజాత శిశువు సంరక్షణ",
+      "తల్లిపాలు",
+      "చనుబాలు",
+      "ముర్రుపాలు",
+      "బిడ్డ పాలు తాగడం లేదు",
+      "బిడ్డను వెచ్చగా ఉంచడం",
+      "కంగారు సంరక్షణ",
+      "బొడ్డు తాడు"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Newborn mortality (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/newborn-mortality",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Infant and young child feeding (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Home Based Newborn Care (HBNC) and Home Based Care for Young Child (HBYC) posters",
+      "publisher": "Ministry of Health and Family Welfare, Government of India (National Health Mission website)",
+      "url": "https://www.nhm.gov.in/New_Updates_2018/NNW/Posters/HBYC_Posters-English.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Improvement in tribal health and nutrition (press release, 25 March 2026)",
+      "publisher": "Press Information Bureau, Ministry of Tribal Affairs, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244953",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Guidance Note for Childhood Pneumonia Management (SAANS 2025-26)",
+      "publisher": "Ministry of Health and Family Welfare, Government of India (hosted by the National Centre for Disease Control)",
+      "url": "https://ncdc.mohfw.gov.in/uploads/pdf/SAANS%202025%20Guidance%20Note.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "Celebrating the Power of Vaccines (PIB Research Unit, March 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026320830601.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s7",
+      "title": "National Immunization Schedule (NIS) for Infants, Children and Pregnant Women",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/report/National_%20Immunization_Schedule.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s8",
+      "title": "Home Based Newborn Care programme (HBNC and HBYC)",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/index4.php?lang=1&level=0&linkid=491&lid=760",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s9",
+      "title": "Janani Shishu Suraksha Karyakaram (JSSK)",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://www.nhm.gov.in/showlink.php?id=178",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s10",
+      "title": "MAA (Mothers' Absolute Affection) programme",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=1450&lid=799",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s11",
+      "title": "Operational Guidelines for National Ambulance Service (NAS) 2026",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Specific cord-care rules (for example not putting anything on the cord) and advice on when to first bathe the baby were not found on the fetched pages; the entry only says to keep the cord clean.",
+    "Source difference on JSSK age: the NHM JSSK page says entitlements for sick newborns up to 30 days have been 'expanded to cover sick infants' without giving an age, while the MoHFW HBNC/HBYC posters say free treatment and referral for sick children up to one year of age. Search results said some state pages still say 30 days. Check locally.",
+    "Jaundice (yellow skin or eyes) as a newborn danger sign was not listed on the fetched pages, so it is not included."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

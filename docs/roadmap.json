@@ -1345,5 +1345,14 @@
       141
     ],
     "status": "complete"
+  },
+  {
+    "id": 143,
+    "title": "Build the local-AI voice assistant",
+    "acceptance": "PC server runs language-routed ASR, navigation intents, red-flag safety, cited-knowledge retrieval and a local LLM with streamed natural TTS in en/hi/kn/ta/te; the Android app supports live voice, the SeSha wake word and reply-language follow; measured component and end-to-end evaluation is reported",
+    "dependencies": [
+      142
+    ],
+    "status": "complete"
   }
 ]

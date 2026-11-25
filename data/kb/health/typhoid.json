@@ -1,0 +1,71 @@
+{
+  "id": "typhoid",
+  "kind": "health",
+  "title": "Typhoid fever",
+  "jurisdiction": "India",
+  "audience": "Anyone with a long fever, and families in areas without safe water",
+  "summary": "Typhoid is a serious infection caused by bacteria that spread through dirty food or water. It causes a high fever that lasts many days, with headache, tiredness and stomach pain. It needs antibiotics from a doctor, taken for the full course. Safe water, hot freshly cooked food and handwashing help prevent it.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Typhoid is a serious infection caused by bacteria called Salmonella Typhi. It spreads through food or water that has been made dirty (contaminated). The bacteria live only in humans and pass out in the stool of infected people. The risk is higher where safe drinking water and proper toilets are lacking, and children are at highest risk.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Signs usually start within 3 weeks of infection, but can take up to 6 weeks. The fever is high and lasts a long time, and it may slowly rise over a few days. Other signs are headache, tiredness, body aches, loss of appetite, nausea and stomach pain. There may be constipation or diarrhoea, and some people get a rash of light pink spots. A blood test can confirm typhoid.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Typhoid is treated with antibiotics; take them only if a doctor prescribes them. Take the antibiotics for as long as the doctor says, even if you feel better. Fever may continue for about 5 days after treatment starts. Wash your hands with soap and water after using the toilet. Do not cook or serve food for other people while you are ill.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "India is an area where typhoid occurs, so see a doctor if you feel unwell with fever. Without treatment, typhoid can cause serious problems like internal bleeding or an infection in the lining of the belly (peritonitis). Go back to the doctor if symptoms get worse, do not get better, or come back after treatment. Symptoms can return, usually within 2 weeks after finishing treatment. Some people still carry and spread the bacteria after they feel well, so ask the doctor about a test to check the bacteria have gone.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Drink boiled water or safe bottled water, and avoid ice unless it is made from safe water. Eat food that is freshly cooked and still hot, and avoid food that has been left uncovered. Drink only boiled or pasteurised milk. Wash fruits and vegetables well, and peel them if you can. Wash your hands with soap often, especially after using the toilet and before cooking or eating. Typhoid vaccines are available, including one that can be given to children from 6 months of age; ask a doctor.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Visit the nearest Primary Health Centre (PHC) or government hospital for a check-up and tests. For an emergency ambulance, dial 108 in most states, or call 112.",
+      "source_ids": ["s3", "s4"]
+    }
+  ],
+  "red_flags": [
+    "Sudden stomach pain that keeps getting worse",
+    "Black or dark red stools",
+    "Vomiting blood, or vomit that looks like coffee grounds",
+    "Symptoms getting worse, or coming back, after treatment"
+  ],
+  "helplines": [
+    { "name": "Emergency ambulance (most states)", "number": "108", "source_ids": ["s3"] },
+    { "name": "National emergency number (ERSS)", "number": "112", "source_ids": ["s4"] }
+  ],
+  "keywords": {
+    "en": ["typhoid", "typhoid fever", "enteric fever", "long fever", "fever for many days", "widal test", "stomach pain with fever", "dirty water fever"],
+    "hi": ["टाइफाइड", "टाइफॉइड बुखार", "मियादी बुखार", "मोतीझरा", "लंबा बुखार", "विडाल टेस्ट", "पेट दर्द और बुखार", "typhoid", "miyadi bukhar", "lamba bukhar"],
+    "kn": ["ಟೈಫಾಯಿಡ್", "ವಿಷಮಶೀತ ಜ್ವರ", "ಕರುಳು ಜ್ವರ", "ಬಹಳ ದಿನ ಜ್ವರ", "ಹೊಟ್ಟೆ ನೋವು ಜ್ವರ", "ವಿಡಾಲ್ ಪರೀಕ್ಷೆ", "ಕೊಳಕು ನೀರು"],
+    "ta": ["டைபாய்டு", "குடல் காய்ச்சல்", "நீண்ட நாள் காய்ச்சல்", "வயிற்று வலி காய்ச்சல்", "விடால் டெஸ்ட்", "அசுத்த நீர்", "டைபாய்டு காய்ச்சல்"],
+    "te": ["టైఫాయిడ్", "టైఫాయిడ్ జ్వరం", "విషజ్వరం", "ఎక్కువ రోజుల జ్వరం", "కడుపు నొప్పితో జ్వరం", "వైడల్ టెస్ట్", "మురికి నీరు"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Typhoid (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Typhoid fever", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/typhoid-fever/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "ERS/Patient Transport Service: National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW, Government of India", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Women safety initiatives: Emergency Response Support System (112) (press release, 29 March 2025)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "No Indian government public page on typhoid could be read today (the National Health Portal, nhp.gov.in, did not resolve). Medical content here comes from WHO and NHS only.",
+    "Whether the typhoid conjugate vaccine is part of India's routine immunization schedule or free in your state was not confirmed.",
+    "Reliability of the Widal test for diagnosing typhoid was not covered by the sources read; the word appears only as a search keyword.",
+    "Specific diet advice for typhoid (for example a soft diet) was not found on an authoritative page and is left out."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

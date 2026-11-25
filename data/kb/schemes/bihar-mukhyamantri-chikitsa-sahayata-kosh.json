@@ -1,0 +1,139 @@
+{
+  "id": "bihar-mukhyamantri-chikitsa-sahayata-kosh",
+  "kind": "scheme",
+  "title": "Bihar: Mukhyamantri Chikitsa Sahayata Kosh (Chief Minister Medical Assistance Fund)",
+  "jurisdiction": "Bihar",
+  "audience": "Low-income residents of Bihar who need treatment for a serious illness",
+  "summary": "The Mukhyamantri Chikitsa Sahayata Kosh is a Bihar government fund that gives money towards treatment of serious illnesses such as cancer and heart disease. It is for Bihar residents with low yearly income who are treated in a government hospital or a CGHS-approved hospital. The money is paid to the hospital. Official pages show different income limits, so check the current limit before applying.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "The fund gives a grant towards the treatment of serious illnesses for needy patients of Bihar. A Health Department note lists illnesses such as cancer, heart disease (for example a pacemaker or CABG bypass surgery), hip or knee replacement, spinal surgery and bone marrow transplant. A committee led by the Director-in-Chief can also approve illnesses that are not on the list. The amount depends on the illness and on whether treatment is inside or outside Bihar. The money is paid by cheque to the hospital, not to the patient.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "You must be a resident of Bihar. Your yearly income must be below the limit set by the government. The Bihar Bhawan page (last updated 12 November 2026) says the limit is ₹2,50,000 a year. An older Health Department note on the same website says ₹1 lakh, so ask which limit applies now. Treatment must be in a Bihar government hospital or a CGHS-approved hospital.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "A residence certificate issued by the competent authority. An income certificate; the note says it must be issued by the District Magistrate, the Sub-Divisional Officer or the Circle Officer (anchaladhikari). The treatment slip and the original cost estimate from a government hospital or a CGHS-approved hospital.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Send the application with all the papers to the Director-in-Chief, Health Services (Nideshak Pramukh, Swasthya Sevayen), Bihar, Patna. For treatment in a hospital outside Bihar, you can apply for this help at Bihar Bhawan, New Delhi.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Bihar Bhawan, New Delhi has a WhatsApp chat helpline: +91 8527595623. The fund's page is on biharbhawan.gov.in, under Chief Minister Medical Relief Fund.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Income limits, illness lists and forms can change. Before applying, ask the government hospital treating you, the office of the Director-in-Chief, Health Services in Patna, or the Bihar Bhawan WhatsApp helpline which limit and form apply now. Keep copies of all your papers.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "Bihar Bhawan, New Delhi WhatsApp chat helpline",
+      "number": "+91 8527595623",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "Mukhyamantri Chikitsa Sahayata Kosh",
+      "CM medical assistance fund Bihar",
+      "Chief Minister Medical Relief Fund",
+      "Bihar treatment money help",
+      "cancer treatment help Bihar",
+      "heart operation help Bihar",
+      "Bihar Bhawan medical aid",
+      "income certificate medical grant"
+    ],
+    "hi": [
+      "मुख्यमंत्री चिकित्सा सहायता कोष",
+      "बिहार इलाज सहायता",
+      "गंभीर बीमारी अनुदान",
+      "कैंसर इलाज के लिए पैसा",
+      "दिल का ऑपरेशन मदद",
+      "आय प्रमाण पत्र",
+      "सिविल सर्जन",
+      "chikitsa sahayata kosh",
+      "bihar ilaj ke liye paisa",
+      "CM relief fund bihar"
+    ],
+    "kn": [
+      "ಮುಖ್ಯಮಂತ್ರಿ ಚಿಕಿತ್ಸಾ ಸಹಾಯ ನಿಧಿ",
+      "ಬಿಹಾರ ವೈದ್ಯಕೀಯ ನೆರವು",
+      "ಗಂಭೀರ ಕಾಯಿಲೆ ಸಹಾಯ",
+      "ಕ್ಯಾನ್ಸರ್ ಚಿಕಿತ್ಸೆ ಸಹಾಯ",
+      "ಹೃದಯ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ಸಹಾಯ",
+      "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ"
+    ],
+    "ta": [
+      "முதலமைச்சர் மருத்துவ உதவி நிதி",
+      "பீகார் மருத்துவ உதவி",
+      "கடுமையான நோய் உதவி",
+      "புற்றுநோய் சிகிச்சை உதவி",
+      "இதய அறுவை சிகிச்சை உதவி",
+      "வருமானச் சான்றிதழ்"
+    ],
+    "te": [
+      "ముఖ్యమంత్రి వైద్య సహాయ నిధి",
+      "బీహార్ వైద్య సహాయం",
+      "తీవ్రమైన వ్యాధి సహాయం",
+      "క్యాన్సర్ చికిత్స సహాయం",
+      "గుండె ఆపరేషన్ సహాయం",
+      "ఆదాయ ధృవీకరణ పత్రం"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chief Minister Medical Relief Fund, Bihar Bhawan (page last updated 12 Nov 2026)",
+      "publisher": "Bihar Bhawan, New Delhi, Government of Bihar",
+      "url": "https://biharbhawan.gov.in/cmReliefFund.aspx",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Mukhyamantri Chikitsa Sahayata Kosh note (Hindi, 2 pages; PDF created April 2018)",
+      "publisher": "Health Department, Government of Bihar (hosted by Bihar Bhawan, New Delhi)",
+      "url": "https://biharbhawan.gov.in/Docs/CMMedicalReliefFund.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "News reports (for example Patna Press, 3 June 2026) say the Bihar cabinet raised the income limit from ₹2.5 lakh to ₹4 lakh and that up to ₹5 lakh can be given in regular cases; no official Bihar page confirming this was found today.",
+    "The 2018 Health Department note lists a fixed grant for each illness, from ₹10,000 to ₹1,50,000 (for example cancer with surgery: ₹40,000 inside Bihar and ₹60,000 outside Bihar); it also lists AIDS and major vascular surgery. These amounts date from 2018, when the income limit was ₹1 lakh, and the current amounts were not confirmed, so they are not used above.",
+    "A 2025 State Health Society Bihar tender mentions web and mobile applications for the Kosh; whether an online application portal is live was not confirmed.",
+    "An unofficial 2017 blog says the patient must be from a BPL family; not confirmed on an official page.",
+    "A Bihar Health Department key-contacts page reportedly lists a 'Director in chief, Chief Ministers Medical Assistance Fund' (email cmrfhealth-bih@gov.in); the page could not be opened today because of a certificate error."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

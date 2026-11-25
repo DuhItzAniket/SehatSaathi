@@ -1,0 +1,73 @@
+{
+  "id": "tamil-nadu-cmchis",
+  "kind": "scheme",
+  "title": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+  "jurisdiction": "Tamil Nadu",
+  "audience": "Low-income families living in Tamil Nadu, and some special groups",
+  "summary": "CMCHIS is the Tamil Nadu government's health insurance for low-income families. It pays for hospital treatment up to Rs 5 lakh per family per year at listed hospitals. Families with yearly income below Rs 1,20,000 can join. You do not pay at the hospital for covered treatment.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "CMCHIS gives cashless hospital treatment up to Rs 5 lakh per family per year, shared by the whole family. It covers hospital stays, major operations, tests, follow-up treatment, maternity and newborn care, cancer, heart and other serious illnesses, and ambulance and travel costs. Illnesses you already have are covered from the first day, with no waiting period. Since 23 September 2018 it has worked together with the central Ayushman Bharat PM-JAY scheme. As of March 2026, it covered 2,053 medical and surgical procedures in 2,226 listed hospitals, 981 of them government hospitals.",
+      "source_ids": ["s3", "s5"]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Families living in Tamil Nadu whose yearly family income is below Rs 1,20,000 can join. This limit comes from Government Order No. 560, dated 16 December 2021. The names of all family members must be on the family ration card. The husband or wife, children and dependent parents of the eligible person can be included. Some special groups are enrolled without strict income checks if they show an ID card or letter from the office concerned, such as people with disabilities, unorganised and construction workers, orphaned children, transgender persons, Sri Lankan Tamil refugees, people in old age homes and families of accredited journalists.",
+      "source_ids": ["s1", "s5"]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "An income certificate from the Village Administrative Officer (VAO). The family ration card. The Aadhaar card.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "How to apply",
+      "text": "First get an income certificate from the Village Administrative Officer. Take it with your ration card and Aadhaar card to the card-issuing centre at the District Collector's office. After checking, you get your CMCHIS card. You can also apply online on the CMCHIS website using 'CMCHIS – PMJAY Apply Now': enter your ration card number and upload the needed documents.",
+      "source_ids": ["s1", "s4"]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "You do not pay at a listed government or private hospital for covered treatment. The government pays the insurance premium. For PM-JAY families the central and state governments share it, and for other families the state pays all of it.",
+      "source_ids": ["s3", "s5"]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "CMCHIS toll-free helpline: 1800 425 3993. The website header shows it works Monday to Saturday, 10 am to 6 pm. The website is cmchistn.com, and it has a 'Search Beneficiary Details' option. Tamil Nadu's 104 health helpline, open round the clock, also gives information about CMCHIS.",
+      "source_ids": ["s2", "s5"]
+    },
+    {
+      "heading": "Check locally",
+      "text": "'May I Help You' desks in big government hospitals help with CMCHIS and PM-JAY enrolment and questions. The current 5-year insurance contract ends in January 2027, so rules may change after that. Before you go to hospital, confirm the latest rules by calling 1800 425 3993 or 104, or ask at the card-issuing centre in the District Collector's office.",
+      "source_ids": ["s1", "s2", "s5"]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    { "name": "CMCHIS toll-free helpline (website shows Mon-Sat, 10 am to 6 pm)", "number": "1800 425 3993", "source_ids": ["s2"] },
+    { "name": "Tamil Nadu 104 health helpline (round the clock; gives CMCHIS information)", "number": "104", "source_ids": ["s5"] }
+  ],
+  "keywords": {
+    "en": ["CMCHIS", "CM health insurance", "chief minister insurance card", "Tamil Nadu health card", "Kalaignar insurance scheme", "free hospital treatment Tamil Nadu", "5 lakh health insurance", "PMJAY Tamil Nadu", "ration card health insurance", "free operation", "insurance card hospital"],
+    "hi": ["मुख्यमंत्री स्वास्थ्य बीमा", "तमिलनाडु हेल्थ कार्ड", "मुफ्त इलाज", "स्वास्थ्य बीमा कार्ड", "अस्पताल का खर्चा", "पांच लाख बीमा", "आयुष्मान कार्ड तमिलनाडु", "CM insurance card", "muft ilaj", "sehat bima card"],
+    "kn": ["ಮುಖ್ಯಮಂತ್ರಿ ಆರೋಗ್ಯ ವಿಮೆ", "ತಮಿಳುನಾಡು ಆರೋಗ್ಯ ಕಾರ್ಡ್", "ಉಚಿತ ಚಿಕಿತ್ಸೆ", "ಆರೋಗ್ಯ ವಿಮೆ ಕಾರ್ಡ್", "ಆಸ್ಪತ್ರೆ ಖರ್ಚು", "ಐದು ಲಕ್ಷ ವಿಮೆ", "ಸಿಎಂ ವಿಮೆ ಕಾರ್ಡ್"],
+    "ta": ["முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம்", "முதல்வர் காப்பீட்டுத் திட்டம்", "காப்பீட்டு அட்டை", "மருத்துவக் காப்பீடு", "இலவச சிகிச்சை", "கலைஞர் காப்பீட்டுத் திட்டம்", "சிஎம் கார்டு", "ஆஸ்பத்திரி செலவு", "5 லட்சம் காப்பீடு", "வருமானச் சான்றிதழ்", "ரேஷன் கார்டு"],
+    "te": ["ముఖ్యమంత్రి ఆరోగ్య బీమా", "తమిళనాడు హెల్త్ కార్డు", "ఉచిత వైద్యం", "ఆరోగ్య బీమా కార్డు", "ఆసుపత్రి ఖర్చు", "ఐదు లక్షల బీమా", "సీఎం బీమా కార్డు"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Eligibility Requirements for CMCHIS", "publisher": "Chief Minister's Comprehensive Health Insurance Scheme, Government of Tamil Nadu", "url": "https://cmchistn.com/eligibility", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "CMCHIS home page (helpline, About CMCHIS, Search Beneficiary Details)", "publisher": "Chief Minister's Comprehensive Health Insurance Scheme, Government of Tamil Nadu", "url": "https://cmchistn.com/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "CMCHIS & PMJAY scheme details (opened from 'Read More' on the CMCHIS home page)", "publisher": "Chief Minister's Comprehensive Health Insurance Scheme, Government of Tamil Nadu", "url": "https://cmchistn.com/services/scheme-article", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "How to Enroll - English enrolment guide", "publisher": "Chief Minister's Comprehensive Health Insurance Scheme, Government of Tamil Nadu", "url": "https://docs.cmchistn.com/How-to-enroll-English.docx", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Health and Family Welfare Department Policy Note 2026-2027 (Chapter 9: CMCHIS; section 9.4.8: 104 helpline; section 9.7: May I Help You Desk)", "publisher": "Health and Family Welfare Department, Government of Tamil Nadu", "url": "https://cms.tn.gov.in/cms_migrated/document/docfiles/hfw_e_pn_2026_27.pdf", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Text inside the CMCHIS website code says the toll-free line works 24 hours, but the visible website header says Monday to Saturday, 10 am to 6 pm.",
+    "The CMCHIS website scheme page lists about 1,090 procedures and 800+ government and 900+ private hospitals; the 2026-27 policy note lists 2,053 procedures and 2,226 hospitals. The policy note figures are used above.",
+    "Older Tamil Nadu and third-party pages give an income limit of Rs 72,000 a year; the current official pages say Rs 1,20,000.",
+    "Third-party sites say there is no income limit for families with a differently-abled member or for Sri Lankan refugees with migration certificates; the official pages read only say these groups are enrolled without strict socio-economic filtering.",
+    "Online eligibility check by Family ID, Aadhaar or ration card number appears in the website code, but that page was not opened or tested today."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

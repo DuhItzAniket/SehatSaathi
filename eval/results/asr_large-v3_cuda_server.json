@@ -1,0 +1,143 @@
+{
+  "engine": "whisper",
+  "model": "large-v3",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "beam_size": 5,
+  "vad_filter": true,
+  "vad_parameters": {
+    "min_silence_duration_ms": 500
+  },
+  "no_speech_threshold": 0.6,
+  "hallucination_silence_threshold": null,
+  "server_config": true,
+  "initial_prompt_languages": [
+    "en",
+    "hi",
+    "kn",
+    "ta",
+    "te"
+  ],
+  "dataset": "team",
+  "model_load_s": 10.56,
+  "note": "References are best-effort team transcripts (machine-assisted, uncertain); treat as approximate.",
+  "reference_scope": {
+    "en": "first utterance only (reference omits the rest of each recording; read wer_prefix/cer_prefix)",
+    "kn": "best-effort draft; partial/paraphrased for some speakers (not verbatim)",
+    "ta": "best-effort draft; partial/paraphrased for some speakers (not verbatim)"
+  },
+  "complete": true,
+  "memory": {
+    "process_before_load": {
+      "rss_mib": 46,
+      "peak_mib": 46
+    },
+    "process_after_load": {
+      "rss_mib": 577,
+      "peak_mib": 3740
+    },
+    "process_after_eval": {
+      "rss_mib": 57,
+      "peak_mib": 3740
+    },
+    "gpu_used_mib_before_load": 2338,
+    "gpu_used_mib_after_load": 4299,
+    "gpu_used_mib_after_eval": 2362,
+    "gpu_note": "nvidia-smi total for the whole GPU (other processes included)"
+  },
+  "languages": {
+    "en": {
+      "clips": 20,
+      "wer": 2.6765,
+      "cer": 3.0095,
+      "wer_prefix": 0.0637,
+      "cer_prefix": 0.0533,
+      "hyp_ref_word_ratio": 3.63,
+      "ref_words_mean": 10.2,
+      "hyp_words_mean": 37,
+      "hyp_fraction_covered_by_ref": 0.27,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 3.34,
+      "p95_latency_s": 6.323,
+      "mean_audio_s": 15.9,
+      "rtf": 0.21,
+      "latency_5s_clip_mean_s": 0.931,
+      "latency_5s_clip_p95_s": 2.448,
+      "reference_scope": "first utterance only (reference omits the rest of each recording; read wer_prefix/cer_prefix)"
+    },
+    "hi": {
+      "clips": 13,
+      "wer": 0.1887,
+      "cer": 0.0594,
+      "wer_prefix": 0.1887,
+      "cer_prefix": 0.0594,
+      "hyp_ref_word_ratio": 1.0,
+      "ref_words_mean": 16.3,
+      "hyp_words_mean": 16.4,
+      "hyp_fraction_covered_by_ref": 1.0,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 3.559,
+      "p95_latency_s": 15.247,
+      "mean_audio_s": 7.73,
+      "rtf": 0.46,
+      "latency_5s_clip_mean_s": 4.955,
+      "latency_5s_clip_p95_s": 14.778
+    },
+    "kn": {
+      "clips": 31,
+      "wer": 1.6824,
+      "cer": 1.2529,
+      "wer_prefix": 0.8882,
+      "cer_prefix": 0.6468,
+      "hyp_ref_word_ratio": 1.76,
+      "ref_words_mean": 11.0,
+      "hyp_words_mean": 19.3,
+      "hyp_fraction_covered_by_ref": 0.12,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 7.703,
+      "p95_latency_s": 17.646,
+      "mean_audio_s": 13.27,
+      "rtf": 0.58,
+      "latency_5s_clip_mean_s": 4.86,
+      "latency_5s_clip_p95_s": 14.248,
+      "reference_scope": "best-effort draft; partial/paraphrased for some speakers (not verbatim)"
+    },
+    "ta": {
+      "clips": 24,
+      "wer": 1.2762,
+      "cer": 0.9045,
+      "wer_prefix": 0.8603,
+      "cer_prefix": 0.6099,
+      "hyp_ref_word_ratio": 1.39,
+      "ref_words_mean": 13.1,
+      "hyp_words_mean": 18.2,
+      "hyp_fraction_covered_by_ref": 0.35,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 17.079,
+      "p95_latency_s": 68.465,
+      "mean_audio_s": 11.79,
+      "rtf": 1.449,
+      "latency_5s_clip_mean_s": 2.055,
+      "latency_5s_clip_p95_s": 2.49,
+      "reference_scope": "best-effort draft; partial/paraphrased for some speakers (not verbatim)"
+    },
+    "te": {
+      "clips": 5,
+      "wer": 0.7556,
+      "cer": 0.5349,
+      "wer_prefix": 0.7556,
+      "cer_prefix": 0.5349,
+      "hyp_ref_word_ratio": 0.62,
+      "ref_words_mean": 9,
+      "hyp_words_mean": 5.6,
+      "hyp_fraction_covered_by_ref": 0.73,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 2.178,
+      "p95_latency_s": 2.755,
+      "mean_audio_s": 4.95,
+      "rtf": 0.44,
+      "latency_5s_clip_mean_s": 2.49,
+      "latency_5s_clip_p95_s": 3.193
+    }
+  }
+}

@@ -34,3 +34,7 @@ mobile/android/local.properties
 mobile/android/capacitor-cordova-android-plugins/
 mobile/android/app/src/main/assets/public/
 *.apk
+output/
+# generated binaries kept out of Git (the boundary check accepts only reviewed binaries)
+docs/ai/*.pptx
+mobile/android/gradle/wrapper/gradle-wrapper.jar

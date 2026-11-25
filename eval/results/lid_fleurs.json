@@ -1,0 +1,109 @@
+{
+  "dataset": "google/fleurs test (CC-BY-4.0), first 40 sentences per language",
+  "whisper_model": "large-v3-turbo (cpu int8)",
+  "indic": "IndicConformer-600M CTC confidence",
+  "method_a_whisper_only": {
+    "en": {
+      "n": 40,
+      "accuracy": 1.0,
+      "confusions": []
+    },
+    "hi": {
+      "n": 40,
+      "accuracy": 0.95,
+      "confusions": [
+        [
+          "en",
+          2
+        ]
+      ]
+    },
+    "kn": {
+      "n": 40,
+      "accuracy": 0.025,
+      "confusions": [
+        [
+          "ta",
+          37
+        ],
+        [
+          "hi",
+          2
+        ]
+      ]
+    },
+    "ta": {
+      "n": 40,
+      "accuracy": 1.0,
+      "confusions": []
+    },
+    "te": {
+      "n": 40,
+      "accuracy": 0.0,
+      "confusions": [
+        [
+          "ta",
+          35
+        ],
+        [
+          "hi",
+          4
+        ],
+        [
+          "en",
+          1
+        ]
+      ]
+    },
+    "overall": 0.595
+  },
+  "method_b_whisper_plus_indic_confidence": {
+    "en": {
+      "n": 40,
+      "accuracy": 1.0,
+      "confusions": []
+    },
+    "hi": {
+      "n": 40,
+      "accuracy": 0.95,
+      "confusions": [
+        [
+          "en",
+          2
+        ]
+      ]
+    },
+    "kn": {
+      "n": 40,
+      "accuracy": 0.95,
+      "confusions": [
+        [
+          "hi",
+          2
+        ]
+      ]
+    },
+    "ta": {
+      "n": 40,
+      "accuracy": 1.0,
+      "confusions": []
+    },
+    "te": {
+      "n": 40,
+      "accuracy": 0.875,
+      "confusions": [
+        [
+          "hi",
+          4
+        ],
+        [
+          "en",
+          1
+        ]
+      ]
+    },
+    "overall": 0.955
+  },
+  "mean_lid_s_cpu": 5.384,
+  "mean_indic_check_s": 0.853
+}

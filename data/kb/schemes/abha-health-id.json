@@ -1,0 +1,175 @@
+{
+  "id": "abha-health-id",
+  "kind": "scheme",
+  "title": "ABHA health ID (Ayushman Bharat Health Account)",
+  "jurisdiction": "India",
+  "audience": "Anyone in India who wants to keep health records digitally",
+  "summary": "ABHA is a 14-digit health number under the Ayushman Bharat Digital Mission. It helps you keep lab reports, prescriptions and vaccine records in one place and share them with doctors when you agree. Making an ABHA is your choice, and you only need your Aadhaar number and mobile number.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "ABHA is a 14-digit number that links your health records from hospitals, labs and health programmes, with your consent. In the ABHA app you can link, see and manage records like lab reports, prescriptions and vaccination certificates. You can share these records with registered doctors. At participating hospitals you can scan a QR code to get your OPD registration token faster. Records are shared only with your consent, and that consent is time-bound and can be taken back.",
+      "source_ids": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "ABHA is a unique number for each citizen. Creating an ABHA is voluntary. You can also opt out later by deactivating your ABHA number.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "Only your Aadhaar number and a mobile number are needed; no other document is required. If your mobile number is not linked with Aadhaar, you can create ABHA with biometrics at an ABDM-registered health facility. The ABHA portal also has a driving licence option: you get an enrolment number, and the ABHA number is given after a physical check at a participating facility, so you must carry your driving licence to the nearest ABDM participating facility for that check.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Visit abha.abdm.gov.in or scan the QR code on official ABHA posters. You can also create it through ABDM-compliant apps such as the ABHA app and Aarogya Setu. When you use Aadhaar, an OTP is sent to the mobile number linked with your Aadhaar. You can also make an ABHA address, a username that looks like yourname@abdm, to log in and share records.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "ABDM toll-free number: 1800-11-4477 or 14477. Website: abha.abdm.gov.in. Complaints should be filed on grievance.abdm.gov.in.",
+      "source_ids": [
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "If you cannot do it on a phone, ask at an ABDM-registered health facility near you. Your nearest government hospital registration counter can tell you whether they create ABHA.",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "ABDM / ABHA toll-free helpline",
+      "number": "1800-11-4477 or 14477",
+      "source_ids": [
+        "s5",
+        "s3"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "abha card",
+      "abha number",
+      "health id",
+      "digital health card",
+      "health records online",
+      "abha app",
+      "14 digit health number",
+      "ayushman bharat health account",
+      "abha address",
+      "health locker"
+    ],
+    "hi": [
+      "आभा कार्ड",
+      "आभा नंबर",
+      "हेल्थ आईडी",
+      "डिजिटल हेल्थ कार्ड",
+      "स्वास्थ्य खाता",
+      "abha card",
+      "health id card",
+      "रिपोर्ट ऑनलाइन",
+      "abha kaise banaye"
+    ],
+    "kn": [
+      "ಆಭಾ ಕಾರ್ಡ್",
+      "ಆಭಾ ಸಂಖ್ಯೆ",
+      "ಹೆಲ್ತ್ ಐಡಿ",
+      "ಡಿಜಿಟಲ್ ಆರೋಗ್ಯ ಕಾರ್ಡ್",
+      "ಆರೋಗ್ಯ ಖಾತೆ",
+      "ಆರೋಗ್ಯ ದಾಖಲೆಗಳು",
+      "ಆಭಾ ಆ್ಯಪ್"
+    ],
+    "ta": [
+      "ஆபா அட்டை",
+      "ஆபா எண்",
+      "ஹெல்த் ஐடி",
+      "டிஜிட்டல் சுகாதார அட்டை",
+      "சுகாதாரக் கணக்கு",
+      "மருத்துவப் பதிவுகள்",
+      "ஆபா செயலி"
+    ],
+    "te": [
+      "ఆభా కార్డు",
+      "ఆభా నంబర్",
+      "హెల్త్ ఐడి",
+      "డిజిటల్ హెల్త్ కార్డు",
+      "ఆరోగ్య ఖాతా",
+      "ఆరోగ్య రికార్డులు",
+      "ఆభా యాప్"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Update on Ayushman Bharat Digital Mission: more than 52.5 crore ABHA IDs created (6 February 2024)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2003068",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "ABDM standee: Access all your health records with one single number",
+      "publisher": "Ayushman Bharat Digital Mission (National Health Authority)",
+      "url": "https://abdm.gov.in/strapicms/uploads/ABDM_STANDEE_24aabea939.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "ABHA Banao, Digital Ho Jao banner",
+      "publisher": "Ayushman Bharat Digital Mission / Ministry of Health and Family Welfare",
+      "url": "https://abdm.gov.in/strapicms/uploads/BANNER_YELLOW_ENGLISH_7f6cca9102.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Ayushman Bharat Digital Mission: India's Digital Health Backbone (6 July 2026)",
+      "publisher": "Press Information Bureau",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202676912801.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "ABHA portal (on-screen text: contact, voluntary opt-out, driving licence enrolment)",
+      "publisher": "National Health Authority",
+      "url": "https://abha.abdm.gov.in/abha/v3/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "Introduction of Pradhan Mantri National Dialysis Program (section on ABHA number and ABHA address)",
+      "publisher": "Ministry of Health and Family Welfare",
+      "url": "https://pmndp.mohfw.gov.in/en/introduction-of-pradhan-mantri-national-dialysis-program-pmndp",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "ABHA creation is free of cost: stated by third-party sites; the official pages I read did not state the cost.",
+    "Driving licence details are matched against the national driving licence database (Sarathi): seen only in non-official developer notes."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

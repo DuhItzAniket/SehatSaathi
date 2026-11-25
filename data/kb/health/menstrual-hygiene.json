@@ -1,0 +1,69 @@
+{
+  "id": "menstrual-hygiene",
+  "kind": "health",
+  "title": "Menstrual hygiene and period care",
+  "jurisdiction": "India",
+  "audience": "Girls and women who have periods, and their families",
+  "summary": "A period is normal monthly bleeding and nothing to be ashamed of. Use a clean pad or cloth, change it often, and wash your hands with soap and water. Wash cloth well and dry it fully, best in sunlight. See a doctor for very heavy bleeding, very bad pain, or bleeding between periods.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "A period is when a woman bleeds from the vagina for a few days as part of the monthly cycle. It is a natural process of the body and not something to be ashamed of. Periods usually start around age 12, but some girls start earlier or later.",
+      "source_ids": ["s1", "s7"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "A period usually comes every 21 to 35 days and lasts 2 to 7 days. Bleeding is usually heaviest in the first 2 days. The blood may be red, pink or brown. Pain or discomfort before or during a period is common.",
+      "source_ids": ["s1", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Use a clean pad, cloth or other product, and change it in private as often as you need. A disposable pad is usually worn for about 3 to 6 hours, and never more than 8 hours. For pain, a warm bath, or a hot water bottle wrapped in a cloth on the tummy, can help. Gentle exercise like walking may also help. A painkiller such as paracetamol may help; follow the label or ask a doctor or pharmacist.",
+      "source_ids": ["s3", "s4"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Wash your hands and body with soap and clean water after changing. After each use, soak cloth or reusable pads in water and wash them well with soap. Dry them fully, preferably in sunlight, and keep them in a clean, dry place. Wearing damp or dirty material can cause rashes and infections. Wrap a used pad in paper and put it in a dustbin; do not flush it down the toilet.",
+      "source_ids": ["s4", "s5"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "See a doctor if you change a pad every 1 to 2 hours, bleed for more than 7 days, pass clots bigger than about 2.5 cm, or bleed through to clothes or bedding. See a doctor if pain stops your daily work, or if periods become more painful, heavier or irregular. Bleeding between periods, after sex, or after periods have stopped for good needs a check. If you miss a period after sex, you could be pregnant. If you miss 3 periods in a row and a pregnancy test is negative, see a doctor.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Under the Menstrual Hygiene Scheme, rural girls aged 10 to 19 can buy a pack of 6 sanitary napkins from the ASHA at a low price; the NHM page shows Rs 6 per pack. In April 2026 the Health Ministry reminded states of a Supreme Court order that every school, government or private, must give girl students sanitary pads free of cost. The ASHA also holds monthly meetings for girls at the Anganwadi centre to talk about periods. Jan Aushadhi Kendras sell 'Suvidha' sanitary pads at Rs 1 per pad. Some states give pads free or at low cost, and some schools have pad vending machines. Ask your ASHA, ANM, school teacher or health centre what is available near you.",
+      "source_ids": ["s6", "s7", "s8"]
+    }
+  ],
+  "red_flags": [
+    "Very bad period pain that is worse than usual and does not get better with painkillers"
+  ],
+  "helplines": [],
+  "keywords": {
+    "en": ["periods", "menstruation", "monthly bleeding", "MC", "sanitary pad", "napkin", "cloth during periods", "period pain", "heavy bleeding", "missed period", "irregular periods", "pad disposal"],
+    "hi": ["माहवारी", "मासिक धर्म", "पीरियड", "महीना आना", "सैनिटरी पैड", "कपड़ा", "पीरियड में पेट दर्द", "ज्यादा खून आना", "पीरियड नहीं आया", "पैड कहाँ फेंकें", "mahwari", "periods", "MC"],
+    "kn": ["ಮುಟ್ಟು", "ಋತುಸ್ರಾವ", "ಪೀರಿಯಡ್ಸ್", "ತಿಂಗಳ ಸ್ರಾವ", "ಸ್ಯಾನಿಟರಿ ಪ್ಯಾಡ್", "ಮುಟ್ಟಿನ ಬಟ್ಟೆ", "ಮುಟ್ಟಿನ ನೋವು", "ಹೆಚ್ಚು ರಕ್ತಸ್ರಾವ", "ಮುಟ್ಟು ತಪ್ಪಿದೆ", "ಮುಟ್ಟಿನ ಸ್ವಚ್ಛತೆ"],
+    "ta": ["மாதவிடாய்", "மாதவிலக்கு", "பீரியட்ஸ்", "தூரம்", "நாப்கின்", "சானிட்டரி பேட்", "மாதவிடாய் துணி", "மாதவிடாய் வலி", "அதிக இரத்தப்போக்கு", "மாதவிடாய் தள்ளிப்போனது", "மாதவிடாய் சுகாதாரம்"],
+    "te": ["నెలసరి", "రుతుస్రావం", "పీరియడ్స్", "ముట్టు", "బయట ఉండటం", "శానిటరీ ప్యాడ్", "నెలసరి బట్ట", "నెలసరి నొప్పి", "ఎక్కువ రక్తస్రావం", "నెలసరి రాలేదు", "నెలసరి పరిశుభ్రత"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Periods", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/periods/", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Heavy periods", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/heavy-periods/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Period pain", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/period-pain/", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Guide to menstrual hygiene materials (May 2019, first edition)", "publisher": "UNICEF", "url": "https://www.unicef.org/media/91346/file/unicef-guide-menstrual-hygiene-materials-2019.pdf", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Menstrual Health and Hygiene Training of Trainers Toolkit (first edition 2025)", "publisher": "Ministry of Health, United Republic of Tanzania (published on the UNICEF Tanzania website)", "url": "https://www.unicef.org/tanzania/media/4956/file/05_Toolkit%20on%20MHH%20Facilities%20_without%20blank%20pages%20(1).pdf.pdf", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Menstrual Hygiene Scheme (MHS)", "publisher": "National Health Mission, Ministry of Health and Family Welfare", "url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=1021&lid=391", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Menstrual Hygiene Policy for School-going Girls", "publisher": "Ministry of Health and Family Welfare (hosted by National Health Mission)", "url": "https://nhm.gov.in/New-Update-2025-26/Adolescent-Health/Menstrual-Hygiene-Policy/Menstrual-Hygiene-Policy-for-School-Going-Girls.pdf", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "D.O. letter on the updated Menstrual Hygiene Scheme in compliance with the Supreme Court's direction (April 2026)", "publisher": "Department of Health and Family Welfare, Ministry of Health and Family Welfare (hosted by National Health Mission)", "url": "https://nhm.gov.in/showlink.php?id=860", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "The NHM page links to revised scheme guidelines (a March 2016 letter that keeps the price at Rs 6 per pack of 6) and to the April 2026 D.O. letter. Both are scanned images and were read visually, not as text. The April 2026 letter says states may decide to give pads free under the scheme within approved budgets, so in some states the price may now be lower or free; current state-wise prices were not checked.",
+    "Recommended times for changing cloth differ between sources (one toolkit says every 2 to 3 hours; a UNICEF guide gives an estimate of about 2 to 4 hours and says there is no clear guidance), so no time is given for cloth.",
+    "One toolkit claims good menstrual hygiene reduces the risk of cervical cancer and infertility; this was not confirmed on another authoritative page and is not included.",
+    "Ibuprofen is also named by the NHS for period pain but is left out under the medicine rules for this knowledge base."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

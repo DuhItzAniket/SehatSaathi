@@ -1,0 +1,59 @@
+{
+  "engine": "whisper",
+  "model": "large-v3",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "beam_size": 5,
+  "vad_filter": false,
+  "vad_parameters": null,
+  "no_speech_threshold": null,
+  "hallucination_silence_threshold": null,
+  "server_config": false,
+  "initial_prompt_languages": [],
+  "dataset": "team",
+  "model_load_s": 31.51,
+  "note": "References are best-effort team transcripts (machine-assisted, uncertain); treat as approximate.",
+  "reference_scope": {
+    "en": "first utterance only (reference omits the rest of each recording; read wer_prefix/cer_prefix)",
+    "kn": "best-effort draft; partial/paraphrased for some speakers (not verbatim)",
+    "ta": "best-effort draft; partial/paraphrased for some speakers (not verbatim)"
+  },
+  "complete": true,
+  "memory": {
+    "process_before_load": {
+      "rss_mib": 46,
+      "peak_mib": 46
+    },
+    "process_after_load": {
+      "rss_mib": 119,
+      "peak_mib": 2185
+    },
+    "process_after_eval": {
+      "rss_mib": 320,
+      "peak_mib": 2185
+    },
+    "gpu_used_mib_before_load": 4645,
+    "gpu_used_mib_after_load": 5650,
+    "gpu_used_mib_after_eval": 5373,
+    "gpu_note": "nvidia-smi total for the whole GPU (other processes included)"
+  },
+  "languages": {
+    "en": {
+      "clips": 20,
+      "wer": 2.6667,
+      "cer": 3.0129,
+      "wer_prefix": 0.0539,
+      "cer_prefix": 0.0533,
+      "hyp_ref_word_ratio": 3.62,
+      "ref_words_mean": 10.2,
+      "hyp_words_mean": 36.9,
+      "hyp_fraction_covered_by_ref": 0.26,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 1.531,
+      "p95_latency_s": 1.823,
+      "mean_audio_s": 15.9,
+      "rtf": 0.096,
+      "reference_scope": "first utterance only (reference omits the rest of each recording; read wer_prefix/cer_prefix)"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "engine": "whisper",
+  "model": "large-v3",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "beam_size": 5,
+  "vad_filter": true,
+  "vad_parameters": null,
+  "no_speech_threshold": null,
+  "hallucination_silence_threshold": null,
+  "server_config": false,
+  "initial_prompt_languages": [],
+  "dataset": "team",
+  "model_load_s": 43.5,
+  "note": "References are best-effort team transcripts (machine-assisted, uncertain); treat as approximate.",
+  "reference_scope": {
+    "en": "first utterance only (reference omits the rest of each recording; read wer_prefix/cer_prefix)",
+    "kn": "best-effort draft; partial/paraphrased for some speakers (not verbatim)",
+    "ta": "best-effort draft; partial/paraphrased for some speakers (not verbatim)"
+  },
+  "complete": true,
+  "memory": {
+    "process_before_load": {
+      "rss_mib": 46,
+      "peak_mib": 46
+    },
+    "process_after_load": {
+      "rss_mib": 119,
+      "peak_mib": 1624
+    },
+    "process_after_eval": {
+      "rss_mib": 506,
+      "peak_mib": 2513
+    },
+    "gpu_used_mib_before_load": 3314,
+    "gpu_used_mib_after_load": 5638,
+    "gpu_used_mib_after_eval": 2190,
+    "gpu_note": "nvidia-smi total for the whole GPU (other processes included)"
+  },
+  "languages": {
+    "en": {
+      "clips": 20,
+      "wer": 2.6667,
+      "cer": 3.0146,
+      "wer_prefix": 0.0539,
+      "cer_prefix": 0.0542,
+      "hyp_ref_word_ratio": 3.62,
+      "ref_words_mean": 10.2,
+      "hyp_words_mean": 37.0,
+      "hyp_fraction_covered_by_ref": 0.27,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 15.937,
+      "p95_latency_s": 35.742,
+      "mean_audio_s": 15.9,
+      "rtf": 1.002,
+      "latency_5s_clip_mean_s": 17.833,
+      "latency_5s_clip_p95_s": 76.333,
+      "reference_scope": "first utterance only (reference omits the rest of each recording; read wer_prefix/cer_prefix)"
+    },
+    "hi": {
+      "clips": 13,
+      "wer": 0.1981,
+      "cer": 0.0688,
+      "wer_prefix": 0.1981,
+      "cer_prefix": 0.0688,
+      "hyp_ref_word_ratio": 0.99,
+      "ref_words_mean": 16.3,
+      "hyp_words_mean": 16.2,
+      "hyp_fraction_covered_by_ref": 1.0,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 1.768,
+      "p95_latency_s": 2.529,
+      "mean_audio_s": 7.73,
+      "rtf": 0.229,
+      "latency_5s_clip_mean_s": 3.637,
+      "latency_5s_clip_p95_s": 22.93
+    },
+    "te": {
+      "clips": 5,
+      "wer": 0.7556,
+      "cer": 0.5378,
+      "wer_prefix": 0.7556,
+      "cer_prefix": 0.5378,
+      "hyp_ref_word_ratio": 0.62,
+      "ref_words_mean": 9,
+      "hyp_words_mean": 5.6,
+      "hyp_fraction_covered_by_ref": 0.73,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 1.625,
+      "p95_latency_s": 2.099,
+      "mean_audio_s": 4.95,
+      "rtf": 0.328,
+      "latency_5s_clip_mean_s": 1.84,
+      "latency_5s_clip_p95_s": 2.057
+    }
+  }
+}

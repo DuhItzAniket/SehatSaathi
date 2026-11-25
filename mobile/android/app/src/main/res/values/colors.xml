@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ivory paper of the app theme (the paper colour in src/styles.css and the splash). -->
+    <color name="sehat_ivory">#FBF4E6</color>
+</resources>

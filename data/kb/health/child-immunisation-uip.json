@@ -1,0 +1,174 @@
+{
+  "id": "child-immunisation-uip",
+  "kind": "health",
+  "title": "Child vaccination schedule (Universal Immunisation Programme)",
+  "jurisdiction": "India",
+  "audience": "Parents of babies and children, adolescents, and pregnant women",
+  "summary": "Under the Universal Immunisation Programme, vaccines are free for babies, children, adolescents and pregnant women. They protect against 12 serious diseases. Vaccines are given at birth, at 6, 10 and 14 weeks, at 9 to 12 months, at 16 to 24 months, at 5 to 6 years, and at 10 and 16 years. Ask your ASHA or ANM for the next date and do not miss a dose.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "The Universal Immunisation Programme (UIP) of the Ministry of Health and Family Welfare gives free vaccines to newborns, children, adolescents and pregnant women. It protects against 12 diseases: severe childhood TB, diphtheria, whooping cough, tetanus, polio, measles, rubella, hepatitis B, Hib meningitis and pneumonia, rotavirus diarrhoea, pneumococcal pneumonia and Japanese encephalitis. Japanese encephalitis vaccine is given only in districts where the disease is common. A child is called fully immunised when the child gets all vaccines due under the national schedule within the first year of life.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Remember your child's vaccine dates and go on time, because vaccines work best when given before a child is exposed to these diseases. The U-WIN app and portal helps you find nearby vaccination centres, book appointments and keep vaccination records. One mobile number can register up to 10 people, including pregnant women, babies and children. Make sure your baby gets all 3 doses of PCV (pneumonia vaccine) within the first year of life.",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "If your child has missed a vaccine, talk to your ANM or health centre as soon as possible. Some vaccines can still be given later: BCG up to 1 year of age, pentavalent and rotavirus vaccine up to 1 year, and polio drops and measles vaccine up to 5 years. The hepatitis B birth dose should be given at birth or within 24 hours.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "text": "At birth: BCG, polio drops (OPV-0) and the hepatitis B birth dose. At 6 weeks: polio drops, pentavalent, rotavirus, a fractional dose of injectable polio vaccine (fIPV) and PCV; at 10 weeks: polio drops, pentavalent and rotavirus. At 14 weeks: polio drops, pentavalent, rotavirus, fIPV and PCV. At 9 to 12 months: measles-rubella (MR), PCV booster and JE (only in some districts), with the first vitamin A dose at 9 months. At 16 to 24 months: second MR dose, DPT booster, polio booster and second JE dose, and a second DPT booster at 5 to 6 years. Td vaccine is given at 10 and 16 years, and pregnant women get two Td doses, or one booster dose if they had two Td doses in a pregnancy within the last 3 years.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "UIP vaccines are free at Primary Health Centres, Community Health Centres, government hospitals and sub-centres, and at outreach sessions in anganwadi centres or other places in the village. ASHAs and anganwadi workers help bring children and pregnant women to vaccination sessions, so ask them for the next session day. Mission Indradhanush drives reach children and pregnant women who were missed or only partly vaccinated. In 2026, the government started a free HPV vaccination campaign for 14-year-old girls at government health facilities, to protect against cervical cancer.",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "National emergency number (single number for emergencies, including ambulance)",
+      "number": "112",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s5"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "vaccination",
+      "vaccine",
+      "immunisation",
+      "immunization",
+      "baby injection",
+      "polio drops",
+      "BCG",
+      "measles vaccine",
+      "vaccination card",
+      "vaccine schedule",
+      "next vaccine date",
+      "U-WIN",
+      "Mission Indradhanush",
+      "tika"
+    ],
+    "hi": [
+      "टीकाकरण",
+      "टीका",
+      "बच्चे का टीका",
+      "पोलियो की दवा",
+      "पोलियो ड्रॉप",
+      "खसरे का टीका",
+      "टीकाकरण कार्ड",
+      "अगला टीका कब",
+      "मिशन इंद्रधनुष",
+      "tika",
+      "teekakaran",
+      "bachche ka tika"
+    ],
+    "kn": [
+      "ಲಸಿಕೆ",
+      "ಮಗುವಿಗೆ ಲಸಿಕೆ",
+      "ಚುಚ್ಚುಮದ್ದು",
+      "ಪೋಲಿಯೋ ಹನಿ",
+      "ದಡಾರ ಲಸಿಕೆ",
+      "ಲಸಿಕಾ ಕಾರ್ಡ್",
+      "ಮುಂದಿನ ಲಸಿಕೆ ಯಾವಾಗ",
+      "ಮಿಷನ್ ಇಂದ್ರಧನುಷ್",
+      "ಬಿಸಿಜಿ"
+    ],
+    "ta": [
+      "தடுப்பூசி",
+      "குழந்தை தடுப்பூசி",
+      "போலியோ சொட்டு மருந்து",
+      "தட்டம்மை தடுப்பூசி",
+      "தடுப்பூசி அட்டை",
+      "அடுத்த தடுப்பூசி எப்போது",
+      "மிஷன் இந்திரதனுஷ்",
+      "பிசிஜி"
+    ],
+    "te": [
+      "టీకా",
+      "టీకాలు",
+      "పిల్లల టీకాలు",
+      "వ్యాక్సిన్",
+      "పోలియో చుక్కలు",
+      "తట్టు టీకా",
+      "టీకా కార్డు",
+      "తర్వాతి టీకా ఎప్పుడు",
+      "మిషన్ ఇంద్రధనుష్"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Celebrating the Power of Vaccines (PIB Research Unit, March 2026)",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026320830601.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Immunization",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=824&lid=220",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "National Immunization Schedule (NIS) for Infants, Children and Pregnant Women",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/report/National_%20Immunization_Schedule.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Guidance Note for Childhood Pneumonia Management (SAANS 2025-26)",
+      "publisher": "Ministry of Health and Family Welfare, Government of India (hosted by the National Centre for Disease Control)",
+      "url": "https://ncdc.mohfw.gov.in/uploads/pdf/SAANS%202025%20Guidance%20Note.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Operational Guidelines for National Ambulance Service (NAS) 2026",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Source difference: the older NHM schedule PDF and NHM immunisation page say PCV and rotavirus vaccine were given only in selected states; the March 2026 PIB document says all UIP vaccines except JE are given nationally, and the SAANS 2025 note says PCV is now free to all eligible children across the country. The entry follows the newer documents.",
+    "The vitamin A schedule (first dose at 9 months, then every 6 months up to 5 years) comes only from the older NHM schedule PDF and was not re-confirmed on a 2026 page; only the first dose is mentioned.",
+    "U-WIN is stated to be available in 12 languages including English; whether Hindi, Kannada, Tamil and Telugu are among them was not confirmed.",
+    "No official page was found on what to do for reactions after vaccination (for example fever or swelling), so this is not covered."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

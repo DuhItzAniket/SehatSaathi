@@ -1,0 +1,196 @@
+{
+  "id": "madhya-pradesh-ayushman-niramayam",
+  "kind": "scheme",
+  "title": "Madhya Pradesh: Ayushman Bharat Niramayam Yojana (free hospital treatment up to ₹5 lakh)",
+  "jurisdiction": "Madhya Pradesh",
+  "audience": "Poor and eligible families, and people aged 70 and above, in Madhya Pradesh",
+  "summary": "Niramayam is Madhya Pradesh's name for Ayushman Bharat PM-JAY. Eligible families get cashless hospital treatment up to ₹5 lakh per family each year. District pages list poor families in the 2011 census data, Sambal Yojana families and food-slip families as eligible. Everyone aged 70 and above can get the Ayushman Vay Vandana card.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Niramayam is the Madhya Pradesh version of Ayushman Bharat PM-JAY. A 2025 state health policy says it gives families cashless hospital treatment worth up to ₹5 lakh each year. The Betul district page gives the start date as 23 September 2018.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "A Betul district page (last updated 2020) lists three groups: families below the poverty line in the 2011 census data, families in the Mukhyamantri Sambal Yojana, and families with a food slip (khadyan parchi) under the state food security programme. A Bhopal district notice from 2020 also names Sambal families, food-slip holders and SECC families. Every person aged 70 or above can get an Ayushman Vay Vandana card, whatever their income. A person aged 70 or above in a family that is already covered gets an extra cover of up to ₹5 lakh a year for themselves.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "The Betul district page lists the Samagra ID and the Aadhaar card for making the Ayushman card. At the hospital, the Ayushman Mitra may ask for an ID such as a ration card (Neemuch district page, 2019).",
+      "source_ids": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "To make the Ayushman card, go to a government hospital, an identified private hospital, or a Common Service Centre (CSC). At the hospital, the Ayushman Mitra checks your ID and gives you a printed e-card with your photo. People aged 70 or above can also register themselves in the Ayushman app or on beneficiary.nha.gov.in.",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "For eligible families, treatment at empanelled hospitals is cashless and free up to ₹5 lakh per family each year. The Betul district page says this cover is available every year. Any fee for making the card was not confirmed today, so ask at the CSC or hospital first.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "The Betul district page gives the free helpline numbers 18002332085 and 14555. 14555 is the national Ayushman Bharat toll-free number, and you can give a missed call on 1800110770 for Vay Vandana card information. The state scheme website is ayushmanbharat.mp.gov.in.",
+      "source_ids": [
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "The district pages used here are from 2019 and 2020, so rules may have changed. Ask your ASHA or ANM, the nearest government hospital, or a CSC to check if your family is on the list. For pregnant women and children, Madhya Pradesh uses Janani Express vehicles for transport to hospital; ask your ASHA how to call it.",
+      "source_ids": [
+        "s2",
+        "s6"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "Ayushman Bharat Niramayam helpline (Madhya Pradesh, as listed on Betul district page)",
+      "number": "18002332085",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "name": "Ayushman Bharat national toll-free",
+      "number": "14555",
+      "source_ids": [
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "name": "Ayushman Vay Vandana card missed call",
+      "number": "1800110770",
+      "source_ids": [
+        "s5"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "Ayushman Bharat Niramayam",
+      "Niramayam Yojana",
+      "Ayushman card MP",
+      "Madhya Pradesh health scheme",
+      "Sambal card treatment",
+      "food slip Ayushman",
+      "Samagra ID Ayushman",
+      "free treatment 5 lakh MP",
+      "Vay Vandana card",
+      "Janani Express"
+    ],
+    "hi": [
+      "आयुष्मान भारत निरामयम",
+      "निरामयम योजना",
+      "आयुष्मान कार्ड",
+      "संबल कार्ड इलाज",
+      "खाद्यान्न पर्ची",
+      "समग्र आईडी",
+      "मध्य प्रदेश मुफ्त इलाज",
+      "जननी एक्सप्रेस",
+      "ayushman card MP",
+      "niramayam yojana",
+      "vay vandana card"
+    ],
+    "kn": [
+      "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ನಿರಾಮಯಂ",
+      "ಮಧ್ಯಪ್ರದೇಶ ಆರೋಗ್ಯ ಯೋಜನೆ",
+      "ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್",
+      "ಉಚಿತ ಚಿಕಿತ್ಸೆ",
+      "ಐದು ಲಕ್ಷ ಆರೋಗ್ಯ ವಿಮೆ",
+      "ವಯ ವಂದನಾ ಕಾರ್ಡ್"
+    ],
+    "ta": [
+      "ஆயுஷ்மான் பாரத் நிராமயம்",
+      "மத்தியப் பிரதேச சுகாதாரத் திட்டம்",
+      "ஆயுஷ்மான் அட்டை",
+      "இலவச சிகிச்சை",
+      "ஐந்து லட்சம் மருத்துவக் காப்பீடு",
+      "வய வந்தனா அட்டை"
+    ],
+    "te": [
+      "ఆయుష్మాన్ భారత్ నిరామయం",
+      "మధ్యప్రదేశ్ ఆరోగ్య పథకం",
+      "ఆయుష్మాన్ కార్డు",
+      "ఉచిత వైద్యం",
+      "ఐదు లక్షల ఆరోగ్య బీమా",
+      "వయ వందన కార్డు"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Madhya Pradesh Health Sector Investment Promotion Policy, 2025",
+      "publisher": "Department of Public Health & Family Welfare / Department of Public Health and Medical Education, Government of Madhya Pradesh",
+      "url": "https://sws.invest.mp.gov.in/assets/pdfs/MP-Health-Sector-Investment-Promotion-Policy-2025.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "\"Niramayam\" Ayushman Bharat Scheme (page last updated 18.02.2020)",
+      "publisher": "District Betul, Government of Madhya Pradesh (NIC)",
+      "url": "https://betul.nic.in/en/scheme/niramayam-ayushman-bharat-scheme/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Ayushman scheme Camps (notice, November 2020)",
+      "publisher": "District Bhopal, Government of Madhya Pradesh (NIC)",
+      "url": "https://bhopal.nic.in/en/notice/ayushman-scheme-camps/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Ayushman Bharat Yojana (page last updated 17.07.2019)",
+      "publisher": "District Neemuch, Government of Madhya Pradesh (NIC)",
+      "url": "https://neemuch.nic.in/en/scheme/ayushman-bharat-yojana/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Enrollment for Ayushman Vay Vandana Cards reaches 25 lakhs (9 December 2024)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082288",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "National Ambulance Service (NAS)",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "The official Ayushman Bharat MP portal (ayushmanbharat.mp.gov.in) and health.mp.gov.in could not be opened safely today (the server presented an untrusted certificate), so the current full eligibility list could not be checked. Search summaries mention construction-worker families as an added group; not confirmed.",
+    "A Bhopal district notice (November 2020) said making the Ayushman card at a CSC cost ₹30; this may be outdated and was not used.",
+    "Rajya Bimari Sahayata Nidhi (State Illness Assistance Fund): a Panna district page (last updated 2019) describes help for BPL families through the CMHO office, with up to ₹1 lakh approved at district level and more at division and state level. Non-government sites disagree on whether it was merged into Ayushman Bharat Niramayam. Its current status was not confirmed.",
+    "The Madhya Pradesh ambulance and Janani Express phone numbers were not confirmed on an MP official page today."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

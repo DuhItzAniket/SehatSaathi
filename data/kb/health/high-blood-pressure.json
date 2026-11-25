@@ -1,0 +1,71 @@
+{
+  "id": "high-blood-pressure",
+  "kind": "health",
+  "title": "High blood pressure (hypertension)",
+  "jurisdiction": "India",
+  "audience": "Adults, especially people aged 30 and above",
+  "summary": "High blood pressure often has no signs, so the only way to know is to get it checked. If it is not treated, it can cause heart attack, stroke and kidney damage. Less salt, more activity, no tobacco and taking medicines as prescribed help control it. Government health centres check people aged 30 and above, and people found to have high blood pressure get medicines free.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Blood pressure is the pressure of blood in your blood vessels. High blood pressure, or hypertension, means the top number is 140 or more, or the bottom number is 90 or more (written 140/90), when measured on two different days. It is common, but it can be serious if not treated. It can lead to heart attack, stroke, heart failure and kidney damage.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Most people with high blood pressure do not feel anything. The only way to know is to have your blood pressure checked; it is quick and painless. Very high blood pressure, usually 180/120 or more, can cause severe headache, chest pain, dizziness, difficulty breathing, nausea or vomiting. It can also cause blurred vision, worry, confusion, buzzing in the ears, nosebleeds or an irregular heartbeat.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Take your blood pressure medicines as your doctor prescribes, and keep all your check-up visits. Eat more vegetables and fruits. Eat less salt: WHO advises adults to eat less than 5 grams of salt a day, which is just under one teaspoon. Eat mostly fresh food, and limit packaged and processed foods, which often contain a lot of salt. Sit less and be active for at least 150 minutes a week. Lose weight if you are overweight.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "If you have very high blood pressure with any of the signs above, seek care immediately. Sudden face drooping, weakness in one arm, or slurred speech can be a stroke; call an ambulance at once. Get your blood pressure checked regularly, even if you feel well. People with high blood pressure should have a full eye check at least once a year.",
+      "source_ids": ["s1", "s4", "s6"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Do not smoke or use tobacco. Do not drink too much alcohol. Stay active and keep a healthy weight. Lowering high blood pressure helps prevent heart attack, stroke and kidney damage.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Your ASHA uses a checklist to find people aged 30 and above who may be at risk, and brings them to the Ayushman Arogya Mandir for a check. People found to have high blood pressure under the government NCD programme get free medicines and regular follow-up. Essential blood pressure medicines are available at Ayushman Arogya Mandirs, PHCs, CHCs and district hospitals. Health workers advise on diet, physical activity, and stopping tobacco and alcohol. This was stated by the Health Ministry in August 2025; check locally with your ASHA or health centre.",
+      "source_ids": ["s3"]
+    }
+  ],
+  "red_flags": [
+    "Very high blood pressure with severe headache, chest pain, difficulty breathing, blurred vision or confusion: seek care immediately",
+    "Sudden face drooping, arm weakness or slurred speech: call an ambulance at once"
+  ],
+  "helplines": [
+    { "name": "Ambulance for emergencies (in most states)", "number": "108", "source_ids": ["s5"] },
+    { "name": "National emergency number", "number": "112", "source_ids": ["s7"] }
+  ],
+  "keywords": {
+    "en": ["high blood pressure", "BP", "high BP", "hypertension", "pressure problem", "BP tablet", "BP check", "less salt", "headache", "dizziness", "BP machine"],
+    "hi": ["उच्च रक्तचाप", "हाई बीपी", "ब्लड प्रेशर", "बीपी", "रक्तचाप", "बीपी की गोली", "बीपी चेक", "कम नमक", "सिर दर्द", "चक्कर आना", "BP high", "bp ki bimari", "pressure badh gaya"],
+    "kn": ["ಅಧಿಕ ರಕ್ತದೊತ್ತಡ", "ಬಿಪಿ", "ಹೈ ಬಿಪಿ", "ರಕ್ತದೊತ್ತಡ", "ಬಿಪಿ ಮಾತ್ರೆ", "ಬಿಪಿ ಪರೀಕ್ಷೆ", "ಕಡಿಮೆ ಉಪ್ಪು", "ತಲೆನೋವು", "ತಲೆ ಸುತ್ತು", "ಪ್ರೆಷರ್"],
+    "ta": ["உயர் இரத்த அழுத்தம்", "பிபி", "ஹை பிபி", "இரத்த அழுத்தம்", "பிரஷர்", "பிபி மாத்திரை", "பிபி பரிசோதனை", "உப்பு குறைவு", "தலைவலி", "தலைசுற்றல்"],
+    "te": ["అధిక రక్తపోటు", "బీపీ", "హై బీపీ", "రక్తపోటు", "ప్రెషర్", "బీపీ మాత్రలు", "బీపీ చెకప్", "ఉప్పు తగ్గించడం", "తలనొప్పి", "తల తిరగడం"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Hypertension: fact sheet (25 September 2025)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Sodium reduction / salt: fact sheet (page dated 11 May 2026)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/salt-reduction", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Steps taken to Control Hypertension and Diabetes (12 August 2025)", "publisher": "Press Information Bureau, Ministry of Health and Family Welfare", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155451", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Training Manual on Eye Care for Community Health Officer at Ayushman Bharat Health and Wellness Centres (2021)", "publisher": "Ministry of Health and Family Welfare (hosted by NHSRC)", "url": "https://nhsrcindia.org/sites/default/files/2021-12/Eye%20Care%20Training%20Manual%20for%20CHO.pdf", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Public-Private Partnerships in Health Care under the National Health Mission in India: A Review (December 2021), section on emergency ambulance services", "publisher": "National Health Systems Resource Centre (NHSRC)", "url": "https://nhsrcindia.org/sites/default/files/2022-09/PPP%20BOOK%2027.05.2022_0.pdf", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Stroke: symptoms", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Emergency Response Support System (ERSS 2.0) Guidelines, January 2026", "publisher": "Ministry of Home Affairs, Government of India", "url": "https://www.mha.gov.in/files/inline-documents/GuidelinesERSS20_03112026.pdf", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "The WHO hypertension page says to 'try to stay under 2 grams per day' of salty food without saying whether this means salt or sodium; the WHO salt fact sheet (less than 5 g salt, which equals 2 g sodium) is used instead.",
+    "The WHO page names blood pressure medicines; names and doses are deliberately not included under the medicine rules for this knowledge base.",
+    "WHO's alcohol limit (one drink a day for women, two for men) is on the page but is not stated here, because a 'drink' size is not defined for Indian users."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

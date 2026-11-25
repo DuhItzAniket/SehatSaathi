@@ -1,0 +1,195 @@
+{
+  "id": "fractures-sprains-first-aid",
+  "kind": "health",
+  "title": "Broken bones (fractures) and sprains first aid",
+  "jurisdiction": "India",
+  "audience": "Anyone helping a person after a fall, accident or twisting injury",
+  "summary": "If a bone may be broken, keep the injured part still with a splint, put a wrapped cold pack on it, raise it, and take the person to a doctor quickly. Never rub, massage or try to straighten it. Do not move a person who may have a neck or back injury. Most sprains get better with rest, cold packs, a support bandage and keeping the part raised.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "A fracture is a broken bone. A sprain is a twisted or torn ligament, the tissue that joins bones at a joint, and is common in the ankle, wrist, thumb and knee. A strain is a pulled or torn muscle. Sprains and strains happen when a muscle or joint is overstretched or twisted.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Common signs",
+      "text": "A broken bone may cause severe pain, swelling, bruising, and trouble moving the part or putting weight on it. The limb may look bent, twisted or shorter, the person may have felt or heard the break, and the bone may come through the skin. A sprain or strain causes pain, tenderness, swelling or bruising, and you may not be able to use the part normally.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "For a possible broken bone, keep the person still and calm. Rest the part by tying a splint, such as a stick, strips of bark, cardboard or rolled newspaper, so the joints above and below the injury cannot move. If there is no open wound, put ice wrapped in cloth on it, wrap a bandage that is not too tight, and raise the part. If the skin is broken, cover the wound with a clean cloth. Then take the person to a doctor quickly.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "What NOT to do: never rub or massage the injured part. Do not try to straighten the bone or push it back, and do not test whether it can move. If the neck or back may be hurt, do not move the person and keep the head and neck still. After a motorbike accident, do not take off the helmet; only open the face shield. Do not move a person with a hip or thigh injury unless it is truly needed.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "For a sprain or strain, for the first 2 to 3 days protect the injury and rest it. Put an ice pack wrapped in a cloth on it for up to 20 minutes every 2 to 3 hours. Use a support bandage in the day and keep the part raised on a pillow. Avoid heat, alcohol and massage for the first few days. Paracetamol can help with pain; follow the label or ask a doctor or pharmacist. Most sprains and strains feel better after about 2 weeks.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Any possible broken bone needs a doctor. Call an ambulance if the person is unconscious, may have a broken neck, back, hip or thigh, has heavy bleeding, has bone through the skin, or the part below the injury is pale, cold or blue. If a young child will not use an arm or leg after a fall, treat it as a broken bone and get help. For a sprain, see a doctor if the pain is severe or getting worse, swelling is large, you cannot walk more than a few steps, it is not getting better, or you get a fever.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Wear a helmet and other protective gear when cycling or playing sports. Make the home safe for small children, such as a gate at stairs. Do not stand on chairs or other unsteady things. Use handrails on stairs and remove loose mats and wires from the floor, especially for older people.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Call the emergency ambulance on 108 in most states, or 112, the single emergency number, for a serious fall or accident. Then go to the nearest health facility so a doctor can check the injury.",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Unconscious or confused after a fall or accident",
+    "Possible injury to the neck, back, hip or thigh",
+    "Bone poking through the skin",
+    "Arm, leg, hand or foot below the injury is pale, cold or blue",
+    "Heavy bleeding with the injury",
+    "Limb looks bent, twisted or shorter than the other",
+    "A young child will not use an arm or leg after a fall"
+  ],
+  "helplines": [
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "name": "Emergency Response Support System (all emergencies)",
+      "number": "112",
+      "source_ids": [
+        "s5"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "broken bone",
+      "fracture",
+      "sprain",
+      "twisted ankle",
+      "fell and hurt leg",
+      "bone broken",
+      "swollen wrist",
+      "splint",
+      "pulled muscle",
+      "accident injury"
+    ],
+    "hi": [
+      "हड्डी टूटना",
+      "हड्डी टूट गई",
+      "फ्रैक्चर",
+      "मोच",
+      "पैर मुड़ गया",
+      "मोच आ गई",
+      "गिरने से चोट",
+      "haddi toot gayi",
+      "moch aa gayi"
+    ],
+    "kn": [
+      "ಮೂಳೆ ಮುರಿತ",
+      "ಮೂಳೆ ಮುರಿದಿದೆ",
+      "ಉಳುಕು",
+      "ಕಾಲು ಉಳುಕಿದೆ",
+      "ಫ್ರ್ಯಾಕ್ಚರ್",
+      "ಬಿದ್ದು ಗಾಯ",
+      "ಊತ"
+    ],
+    "ta": [
+      "எலும்பு முறிவு",
+      "எலும்பு உடைந்தது",
+      "சுளுக்கு",
+      "கால் சுளுக்கு",
+      "ஃப்ராக்சர்",
+      "விழுந்து அடிபட்டது",
+      "வீக்கம்"
+    ],
+    "te": [
+      "ఎముక విరగడం",
+      "ఎముక విరిగింది",
+      "బెణుకు",
+      "కాలు బెణికింది",
+      "ఫ్రాక్చర్",
+      "పడి దెబ్బ తగిలింది",
+      "వాపు"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Emergency Care for FLW: Trauma and Burns",
+      "publisher": "National Health Systems Resource Centre (NHSRC), MoHFW",
+      "url": "https://www.nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW-Trauma%20and%20Burns.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Broken bone (Medical Encyclopedia, reviewed 14 January 2026)",
+      "publisher": "MedlinePlus, US National Library of Medicine",
+      "url": "https://medlineplus.gov/ency/article/000001.htm",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Sprains and strains (page last reviewed 23 April 2024)",
+      "publisher": "NHS (UK National Health Service)",
+      "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "National Ambulance Service (NAS)",
+      "publisher": "National Health Mission, MoHFW",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Press release on women's safety measures, including the Emergency Response Support System (ERSS-112), 29 March 2025",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "MedlinePlus says a trained person may gently realign a limb if blood flow is poor and no help is near; this is left out because it is not safe advice for untrained helpers.",
+    "Bone-setting by traditional healers (common in villages) was not covered by any source read today, so no statement about it is made."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

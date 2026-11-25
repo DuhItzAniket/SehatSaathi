@@ -1,0 +1,172 @@
+{"id": "nav-en-001", "language": "en", "script": "latn", "text": "open schemes", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-002", "language": "en", "script": "latn", "text": "show me the government schemes page", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-003", "language": "en", "script": "latn", "text": "how do I apply for the Ayushman card", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-en-004", "language": "en", "script": "latn", "text": "go to hospitals", "intent": "navigate", "action": {"type": "navigate", "screen": "hospitals"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-005", "language": "en", "script": "latn", "text": "open health topics", "intent": "navigate", "action": {"type": "navigate", "screen": "health"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-006", "language": "en", "script": "latn", "text": "my child has fever, which hospital should I go to?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-en-007", "language": "en", "script": "latn", "text": "emergency screen please", "intent": "navigate", "action": {"type": "navigate", "screen": "emergency"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-008", "language": "en", "script": "latn", "text": "open settings", "intent": "navigate", "action": {"type": "navigate", "screen": "settings"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-009", "language": "en", "script": "latn", "text": "is the 108 ambulance free?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-en-010", "language": "en", "script": "latn", "text": "open the chat screen", "intent": "navigate", "action": {"type": "navigate", "screen": "chat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-011", "language": "en", "script": "latn", "text": "call ambulance", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-012", "language": "en", "script": "latn", "text": "can I stop my BP tablets if I feel fine?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-en-013", "language": "en", "script": "latn", "text": "call 112 now", "intent": "call", "action": {"type": "call", "number": "112"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-014", "language": "en", "script": "latn", "text": "call 102, my wife has to go for delivery", "intent": "call", "action": {"type": "call", "number": "102"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-015", "language": "en", "script": "latn", "text": "if the baby vomits the ORS, should I repeat it?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-en-016", "language": "en", "script": "latn", "text": "call the mental health helpline", "intent": "call", "action": {"type": "call", "number": "14416"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-017", "language": "en", "script": "latn", "text": "show hospitals in Mysuru on the map", "intent": "open_maps", "action": {"type": "open_maps", "query": "Mysuru", "query_alt": ["Mysore"]}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-018", "language": "en", "script": "latn", "text": "how to clear phlegm from my chest", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-en-019", "language": "en", "script": "latn", "text": "show hospitals near me on the map", "intent": "open_maps", "action": {"type": "open_maps", "query": "near me"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-020", "language": "en", "script": "latn", "text": "change language to Tamil", "intent": "set_language", "action": {"type": "set_language", "language": "ta"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-021", "language": "en", "script": "latn", "text": "which schemes are there for pregnant women in Karnataka?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-en-022", "language": "en", "script": "latn", "text": "speak in Hindi", "intent": "set_language", "action": {"type": "set_language", "language": "hi"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-023", "language": "en", "script": "latn", "text": "stop", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-024", "language": "en", "script": "latn", "text": "what to eat when you have sugar", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-en-025", "language": "en", "script": "latn", "text": "stop talking", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-026", "language": "en", "script": "latn", "text": "say that again", "intent": "repeat", "action": {"type": "repeat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-027", "language": "en", "script": "latn", "text": "where do I get the rabies injection after a dog bite", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-en-028", "language": "en", "script": "latn", "text": "clear the chat", "intent": "clear", "action": {"type": "clear"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-029", "language": "en", "script": "latn", "text": "go back", "intent": "back", "action": {"type": "back"}, "source": "ai-authored-synthetic"}
+{"id": "nav-en-030", "language": "en", "script": "latn", "text": "what is an emergency pill and where do I get it", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-001", "language": "hi", "script": "deva", "text": "योजनाएं खोलो", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-001", "language": "hi", "script": "latn", "text": "scheme wala page kholo", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-002", "language": "hi", "script": "deva", "text": "सरकारी योजना वाला पेज दिखाओ", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-002", "language": "hi", "script": "latn", "text": "hospital wala page dikhao", "intent": "navigate", "action": {"type": "navigate", "screen": "hospitals"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-003", "language": "hi", "script": "deva", "text": "आयुष्मान कार्ड कैसे बनता है?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-003", "language": "hi", "script": "latn", "text": "Ayushman card kaise banwaye?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-004", "language": "hi", "script": "deva", "text": "अस्पताल वाला पेज खोलो", "intent": "navigate", "action": {"type": "navigate", "screen": "hospitals"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-004", "language": "hi", "script": "latn", "text": "settings mein jao", "intent": "navigate", "action": {"type": "navigate", "screen": "settings"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-005", "language": "hi", "script": "deva", "text": "सेहत की जानकारी वाला पेज दिखाओ", "intent": "navigate", "action": {"type": "navigate", "screen": "health"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-005", "language": "hi", "script": "latn", "text": "emergency wala kholo jaldi", "intent": "navigate", "action": {"type": "navigate", "screen": "emergency"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-006", "language": "hi", "script": "deva", "text": "बच्चे को बुखार है, कौन से अस्पताल ले जाऊं?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-006", "language": "hi", "script": "latn", "text": "bacche ko bukhar hai, kaunse hospital le jaun?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-007", "language": "hi", "script": "deva", "text": "इमरजेंसी वाला खोलो", "intent": "navigate", "action": {"type": "navigate", "screen": "emergency"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-007", "language": "hi", "script": "latn", "text": "ambulance bulao", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-008", "language": "hi", "script": "deva", "text": "सेटिंग में जाओ", "intent": "navigate", "action": {"type": "navigate", "screen": "settings"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-008", "language": "hi", "script": "latn", "text": "112 pe call karo", "intent": "call", "action": {"type": "call", "number": "112"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-009", "language": "hi", "script": "deva", "text": "क्या 108 एम्बुलेंस का पैसा लगता है?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-009", "language": "hi", "script": "latn", "text": "sugar mein chawal kha sakte hai kya?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-010", "language": "hi", "script": "deva", "text": "चैट खोलो", "intent": "navigate", "action": {"type": "navigate", "screen": "chat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-010", "language": "hi", "script": "latn", "text": "Patna ke paas hospital map pe dikhao", "intent": "open_maps", "action": {"type": "open_maps", "query": "Patna"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-011", "language": "hi", "script": "deva", "text": "एम्बुलेंस बुलाओ", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-011", "language": "hi", "script": "latn", "text": "paas ka hospital map pe dikhao", "intent": "open_maps", "action": {"type": "open_maps", "query": "near me"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-012", "language": "hi", "script": "deva", "text": "ठीक लगने लगे तो बीपी की गोली बंद कर सकते हैं क्या?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-012", "language": "hi", "script": "latn", "text": "BP ki goli band kar du kya, ab theek lag raha hai", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-013", "language": "hi", "script": "deva", "text": "एक सौ आठ पे फोन लगाओ", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-013", "language": "hi", "script": "latn", "text": "Kannada mein bolo", "intent": "set_language", "action": {"type": "set_language", "language": "kn"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-014", "language": "hi", "script": "deva", "text": "पुलिस को फोन करो, एक सौ बारह", "intent": "call", "action": {"type": "call", "number": "112"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-014", "language": "hi", "script": "latn", "text": "bas karo", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-015", "language": "hi", "script": "deva", "text": "बच्चे ने ओआरएस पीकर उल्टी कर दी, फिर से दूं क्या?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-015", "language": "hi", "script": "latn", "text": "garmi mein lu lag jaye to kya kare?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-016", "language": "hi", "script": "deva", "text": "डिलीवरी वाली गाड़ी के लिए 102 मिलाओ", "intent": "call", "action": {"type": "call", "number": "102"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-016", "language": "hi", "script": "latn", "text": "dobara bolo", "intent": "repeat", "action": {"type": "repeat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-017", "language": "hi", "script": "deva", "text": "टेली मानस को फोन लगाओ", "intent": "call", "action": {"type": "call", "number": "14416"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-017", "language": "hi", "script": "latn", "text": "sab clear kar do", "intent": "clear", "action": {"type": "clear"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-018", "language": "hi", "script": "deva", "text": "छाती का बलगम कैसे साफ करें?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-latn-018", "language": "hi", "script": "latn", "text": "peeche jao", "intent": "back", "action": {"type": "back"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-019", "language": "hi", "script": "deva", "text": "लखनऊ के पास अस्पताल नक्शे पे दिखाओ", "intent": "open_maps", "action": {"type": "open_maps", "query": "लखनऊ", "query_alt": ["Lucknow"]}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-020", "language": "hi", "script": "deva", "text": "पास वाला अस्पताल नक्शे पे दिखाओ", "intent": "open_maps", "action": {"type": "open_maps", "query": "near me"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-021", "language": "hi", "script": "deva", "text": "जो औरतें पेट से हैं, उनके लिए कौन सी सरकारी योजना है?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-022", "language": "hi", "script": "deva", "text": "तमिल में बोलो", "intent": "set_language", "action": {"type": "set_language", "language": "ta"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-023", "language": "hi", "script": "deva", "text": "अंग्रेज़ी में कर दो", "intent": "set_language", "action": {"type": "set_language", "language": "en"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-024", "language": "hi", "script": "deva", "text": "शुगर में क्या खाना चाहिए?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-025", "language": "hi", "script": "deva", "text": "बस करो", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-026", "language": "hi", "script": "deva", "text": "रुको", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-027", "language": "hi", "script": "deva", "text": "कुत्ते ने काटा तो इंजेक्शन कहां लगता है?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-028", "language": "hi", "script": "deva", "text": "फिर से बोलो", "intent": "repeat", "action": {"type": "repeat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-029", "language": "hi", "script": "deva", "text": "सब मिटा दो", "intent": "clear", "action": {"type": "clear"}, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-030", "language": "hi", "script": "deva", "text": "पेट के कीड़े की दवा बच्चों को कब देते हैं?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-hi-031", "language": "hi", "script": "deva", "text": "पीछे जाओ", "intent": "back", "action": {"type": "back"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-001", "language": "kn", "script": "knda", "text": "ಯೋಜನೆಗಳನ್ನು ತೋರಿಸು", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-002", "language": "kn", "script": "knda", "text": "ಸರ್ಕಾರಿ ಯೋಜನೆ ಪೇಜ್ ತೆಗಿ", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-003", "language": "kn", "script": "knda", "text": "ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್ ಹೇಗೆ ಮಾಡಿಸೋದು?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-004", "language": "kn", "script": "knda", "text": "ಆಸ್ಪತ್ರೆ ಪೇಜ್ ತೆಗಿ", "intent": "navigate", "action": {"type": "navigate", "screen": "hospitals"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-005", "language": "kn", "script": "knda", "text": "ಆರೋಗ್ಯ ಮಾಹಿತಿ ಪೇಜ್ ತೋರಿಸು", "intent": "navigate", "action": {"type": "navigate", "screen": "health"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-006", "language": "kn", "script": "knda", "text": "ಮಗುವಿಗೆ ಜ್ವರ ಬಂದಿದೆ, ಯಾವ ಆಸ್ಪತ್ರೆಗೆ ಕರ್ಕೊಂಡು ಹೋಗ್ಲಿ?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-007", "language": "kn", "script": "knda", "text": "ತುರ್ತು ಪೇಜ್ ಓಪನ್ ಮಾಡು", "intent": "navigate", "action": {"type": "navigate", "screen": "emergency"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-008", "language": "kn", "script": "knda", "text": "ಸೆಟ್ಟಿಂಗ್ಸ್ ತೆಗಿ", "intent": "navigate", "action": {"type": "navigate", "screen": "settings"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-009", "language": "kn", "script": "knda", "text": "108 ಆಂಬುಲೆನ್ಸ್‌ಗೆ ದುಡ್ಡು ಕೊಡಬೇಕಾ?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-010", "language": "kn", "script": "knda", "text": "ಚಾಟ್‌ಗೆ ಹೋಗು", "intent": "navigate", "action": {"type": "navigate", "screen": "chat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-011", "language": "kn", "script": "knda", "text": "ಆಂಬುಲೆನ್ಸ್ ಕರೀರಿ", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-012", "language": "kn", "script": "knda", "text": "ಆರಾಮ ಆದ್ಮೇಲೆ ಬಿಪಿ ಮಾತ್ರೆ ನಿಲ್ಲಿಸಬಹುದಾ?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-013", "language": "kn", "script": "knda", "text": "ನೂರೆಂಟಕ್ಕೆ ಫೋನ್ ಮಾಡು", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-014", "language": "kn", "script": "knda", "text": "112ಕ್ಕೆ ಕಾಲ್ ಮಾಡು", "intent": "call", "action": {"type": "call", "number": "112"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-015", "language": "kn", "script": "knda", "text": "ಮಗು ಓಆರ್‌ಎಸ್ ವಾಂತಿ ಮಾಡಿದ್ರೆ ಮತ್ತೆ ಕೊಡಬೇಕಾ?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-016", "language": "kn", "script": "knda", "text": "ಹೆರಿಗೆಗೆ 102 ಆಂಬುಲೆನ್ಸ್‌ಗೆ ಫೋನ್ ಮಾಡು", "intent": "call", "action": {"type": "call", "number": "102"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-017", "language": "kn", "script": "knda", "text": "ಟೆಲಿ ಮಾನಸ್‌ಗೆ ಕಾಲ್ ಮಾಡು", "intent": "call", "action": {"type": "call", "number": "14416"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-018", "language": "kn", "script": "knda", "text": "ಎದೆಯಲ್ಲಿರೋ ಕಫ ಹೇಗೆ ಕಡಿಮೆ ಮಾಡೋದು?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-019", "language": "kn", "script": "knda", "text": "ಮೈಸೂರು ಹತ್ತಿರ ಇರೋ ಆಸ್ಪತ್ರೆ ಮ್ಯಾಪ್‌ನಲ್ಲಿ ತೋರಿಸು", "intent": "open_maps", "action": {"type": "open_maps", "query": "ಮೈಸೂರು", "query_alt": ["Mysuru", "Mysore"]}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-020", "language": "kn", "script": "knda", "text": "ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆ ಮ್ಯಾಪ್‌ನಲ್ಲಿ ತೋರಿಸು", "intent": "open_maps", "action": {"type": "open_maps", "query": "near me"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-021", "language": "kn", "script": "knda", "text": "ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಕಾರ್ಡ್‌ಗೆ ಯಾವ ದಾಖಲೆ ಬೇಕು?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-022", "language": "kn", "script": "knda", "text": "ಹಿಂದಿಯಲ್ಲಿ ಮಾತಾಡು", "intent": "set_language", "action": {"type": "set_language", "language": "hi"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-023", "language": "kn", "script": "knda", "text": "ಇಂಗ್ಲಿಷ್‌ಗೆ ಬದಲಾಯಿಸು", "intent": "set_language", "action": {"type": "set_language", "language": "en"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-024", "language": "kn", "script": "knda", "text": "ಸಕ್ಕರೆ ಕಾಯಿಲೆ ಇದ್ರೆ ಏನು ತಿನ್ನಬೇಕು?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-025", "language": "kn", "script": "knda", "text": "ನಿಲ್ಲಿಸು", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-026", "language": "kn", "script": "knda", "text": "ಸಾಕು, ನಿಲ್ಲಿಸಿ", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-027", "language": "kn", "script": "knda", "text": "ನಾಯಿ ಕಚ್ಚಿದ್ರೆ ಇಂಜೆಕ್ಷನ್ ಎಲ್ಲಿ ಸಿಗುತ್ತೆ?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-028", "language": "kn", "script": "knda", "text": "ಇನ್ನೊಂದ್ಸಲ ಹೇಳು", "intent": "repeat", "action": {"type": "repeat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-029", "language": "kn", "script": "knda", "text": "ಎಲ್ಲಾ ಅಳಿಸಿಬಿಡು", "intent": "clear", "action": {"type": "clear"}, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-030", "language": "kn", "script": "knda", "text": "ಗರ್ಭಿಣಿ ಎಷ್ಟು ಸಲ ಚೆಕಪ್ ಮಾಡಿಸ್ಕೋಬೇಕು?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-kn-031", "language": "kn", "script": "knda", "text": "ಹಿಂದಕ್ಕೆ ಹೋಗು", "intent": "back", "action": {"type": "back"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-001", "language": "ta", "script": "taml", "text": "திட்டங்கள் பக்கத்தை திற", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-002", "language": "ta", "script": "taml", "text": "அரசு திட்டம் எல்லாம் காட்டு", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-003", "language": "ta", "script": "taml", "text": "ஆயுஷ்மான் கார்டு எப்படி வாங்குறது?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-004", "language": "ta", "script": "taml", "text": "ஆஸ்பத்திரி பக்கம் ஓப்பன் பண்ணு", "intent": "navigate", "action": {"type": "navigate", "screen": "hospitals"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-005", "language": "ta", "script": "taml", "text": "உடல்நல தகவல் பக்கம் காட்டு", "intent": "navigate", "action": {"type": "navigate", "screen": "health"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-006", "language": "ta", "script": "taml", "text": "குழந்தைக்கு காய்ச்சல், எந்த ஆஸ்பத்திரிக்கு கூட்டிட்டு போகணும்?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-007", "language": "ta", "script": "taml", "text": "அவசர பக்கம் திற", "intent": "navigate", "action": {"type": "navigate", "screen": "emergency"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-008", "language": "ta", "script": "taml", "text": "செட்டிங்ஸ் ஓப்பன் பண்ணு", "intent": "navigate", "action": {"type": "navigate", "screen": "settings"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-009", "language": "ta", "script": "taml", "text": "108 ஆம்புலன்ஸ்க்கு காசு கட்டணுமா?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-010", "language": "ta", "script": "taml", "text": "சாட்டுக்கு போ", "intent": "navigate", "action": {"type": "navigate", "screen": "chat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-011", "language": "ta", "script": "taml", "text": "ஆம்புலன்ஸ் கூப்பிடு", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-012", "language": "ta", "script": "taml", "text": "உடம்பு சரியானதும் பிபி மாத்திரையை நிறுத்தலாமா?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-013", "language": "ta", "script": "taml", "text": "நூத்தியெட்டுக்கு போன் போடு", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-014", "language": "ta", "script": "taml", "text": "112க்கு கால் பண்ணு", "intent": "call", "action": {"type": "call", "number": "112"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-015", "language": "ta", "script": "taml", "text": "குழந்தை ஓ.ஆர்.எஸ் வாந்தி எடுத்தா திரும்ப கொடுக்கணுமா?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-016", "language": "ta", "script": "taml", "text": "பிரசவத்துக்கு 102 ஆம்புலன்ஸ் கூப்பிடு", "intent": "call", "action": {"type": "call", "number": "102"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-017", "language": "ta", "script": "taml", "text": "டெலி மானஸ் ஹெல்ப்லைனுக்கு கால் பண்ணு", "intent": "call", "action": {"type": "call", "number": "14416"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-018", "language": "ta", "script": "taml", "text": "நெஞ்சுல இருக்கற சளி எப்படி போகும்?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-019", "language": "ta", "script": "taml", "text": "மதுரை பக்கத்துல இருக்கற ஆஸ்பத்திரியை மேப்ல காட்டு", "intent": "open_maps", "action": {"type": "open_maps", "query": "மதுரை", "query_alt": ["Madurai"]}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-020", "language": "ta", "script": "taml", "text": "பக்கத்துல இருக்கற ஆஸ்பத்திரி மேப்ல காட்டு", "intent": "open_maps", "action": {"type": "open_maps", "query": "near me"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-021", "language": "ta", "script": "taml", "text": "முதலமைச்சர் காப்பீட்டு திட்டத்துல யாரு சேரலாம்?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-022", "language": "ta", "script": "taml", "text": "தெலுங்குல பேசு", "intent": "set_language", "action": {"type": "set_language", "language": "te"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-023", "language": "ta", "script": "taml", "text": "இங்கிலீஷுக்கு மாத்து", "intent": "set_language", "action": {"type": "set_language", "language": "en"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-024", "language": "ta", "script": "taml", "text": "சுகர் இருந்தா என்ன சாப்பிடலாம்?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-025", "language": "ta", "script": "taml", "text": "நிறுத்து", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-026", "language": "ta", "script": "taml", "text": "போதும், நிறுத்து", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-027", "language": "ta", "script": "taml", "text": "நாய் கடிச்சா ஊசி எங்க போடுவாங்க?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-028", "language": "ta", "script": "taml", "text": "இன்னொரு தடவை சொல்லு", "intent": "repeat", "action": {"type": "repeat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-029", "language": "ta", "script": "taml", "text": "எல்லாத்தையும் அழிச்சிடு", "intent": "clear", "action": {"type": "clear"}, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-030", "language": "ta", "script": "taml", "text": "கர்ப்பமா இருக்கும்போது எத்தனை தடவை செக்கப் போகணும்?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-ta-031", "language": "ta", "script": "taml", "text": "பின்னாடி போ", "intent": "back", "action": {"type": "back"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-001", "language": "te", "script": "telu", "text": "పథకాలు చూపించు", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-002", "language": "te", "script": "telu", "text": "ప్రభుత్వ పథకాల పేజీ తెరువు", "intent": "navigate", "action": {"type": "navigate", "screen": "schemes"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-003", "language": "te", "script": "telu", "text": "ఆయుష్మాన్ కార్డు ఎలా తీసుకోవాలి?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-004", "language": "te", "script": "telu", "text": "హాస్పిటల్ పేజీ ఓపెన్ చెయ్యి", "intent": "navigate", "action": {"type": "navigate", "screen": "hospitals"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-005", "language": "te", "script": "telu", "text": "ఆరోగ్య సమాచారం పేజీ చూపించు", "intent": "navigate", "action": {"type": "navigate", "screen": "health"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-006", "language": "te", "script": "telu", "text": "పిల్లాడికి జ్వరం వచ్చింది, ఏ హాస్పిటల్‌కి తీసుకెళ్ళాలి?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-007", "language": "te", "script": "telu", "text": "ఎమర్జెన్సీ పేజీ తెరువు", "intent": "navigate", "action": {"type": "navigate", "screen": "emergency"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-008", "language": "te", "script": "telu", "text": "సెట్టింగ్స్ ఓపెన్ చెయ్యి", "intent": "navigate", "action": {"type": "navigate", "screen": "settings"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-009", "language": "te", "script": "telu", "text": "108 అంబులెన్స్‌కి డబ్బులు కట్టాలా?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-010", "language": "te", "script": "telu", "text": "చాట్‌కి వెళ్ళు", "intent": "navigate", "action": {"type": "navigate", "screen": "chat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-011", "language": "te", "script": "telu", "text": "అంబులెన్స్ పిలువు", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-012", "language": "te", "script": "telu", "text": "బాగున్నప్పుడు బీపీ మాత్రలు ఆపేయొచ్చా?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-013", "language": "te", "script": "telu", "text": "నూట ఎనిమిదికి ఫోన్ చెయ్యి", "intent": "call", "action": {"type": "call", "number": "108"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-014", "language": "te", "script": "telu", "text": "112కి కాల్ చెయ్యి", "intent": "call", "action": {"type": "call", "number": "112"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-015", "language": "te", "script": "telu", "text": "పిల్లాడు ఓఆర్ఎస్ వాంతి చేసుకుంటే మళ్ళీ ఇవ్వాలా?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-016", "language": "te", "script": "telu", "text": "డెలివరీ కోసం 102 అంబులెన్స్‌కి ఫోన్ చెయ్యి", "intent": "call", "action": {"type": "call", "number": "102"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-017", "language": "te", "script": "telu", "text": "టెలి మానస్‌కి కాల్ చెయ్యి", "intent": "call", "action": {"type": "call", "number": "14416"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-018", "language": "te", "script": "telu", "text": "ఛాతీలో కఫం ఎలా తగ్గుతుంది?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-019", "language": "te", "script": "telu", "text": "వరంగల్ దగ్గర ఉన్న హాస్పిటల్ మ్యాప్‌లో చూపించు", "intent": "open_maps", "action": {"type": "open_maps", "query": "వరంగల్", "query_alt": ["Warangal"]}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-020", "language": "te", "script": "telu", "text": "దగ్గర్లో ఉన్న హాస్పిటల్ మ్యాప్‌లో చూపించు", "intent": "open_maps", "action": {"type": "open_maps", "query": "near me"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-021", "language": "te", "script": "telu", "text": "ఆరోగ్యశ్రీ కార్డు ఉంటే ఏ హాస్పిటల్‌లో ఫ్రీగా చూస్తారు?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-022", "language": "te", "script": "telu", "text": "తమిళంలో మాట్లాడు", "intent": "set_language", "action": {"type": "set_language", "language": "ta"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-023", "language": "te", "script": "telu", "text": "కన్నడలోకి మార్చు", "intent": "set_language", "action": {"type": "set_language", "language": "kn"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-024", "language": "te", "script": "telu", "text": "షుగర్ ఉంటే ఏం తినాలి?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-025", "language": "te", "script": "telu", "text": "ఆపు", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-026", "language": "te", "script": "telu", "text": "చాలు, ఆపేయ్", "intent": "stop", "action": {"type": "stop"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-027", "language": "te", "script": "telu", "text": "కుక్క కరిస్తే ఇంజెక్షన్ ఎక్కడ వేస్తారు?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-028", "language": "te", "script": "telu", "text": "మళ్ళీ చెప్పు", "intent": "repeat", "action": {"type": "repeat"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-029", "language": "te", "script": "telu", "text": "అంతా క్లియర్ చెయ్యి", "intent": "clear", "action": {"type": "clear"}, "source": "ai-authored-synthetic"}
+{"id": "nav-te-030", "language": "te", "script": "telu", "text": "గర్భంతో ఉన్నప్పుడు ఎన్ని సార్లు చెకప్ చేయించుకోవాలి?", "intent": "chat", "action": null, "source": "ai-authored-synthetic"}
+{"id": "nav-te-031", "language": "te", "script": "telu", "text": "వెనక్కి వెళ్ళు", "intent": "back", "action": {"type": "back"}, "source": "ai-authored-synthetic"}

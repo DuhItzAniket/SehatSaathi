@@ -1,0 +1,68 @@
+{
+  "id": "mental-health-tele-manas",
+  "kind": "health",
+  "title": "Mental health and the Tele-MANAS helpline (14416)",
+  "jurisdiction": "India",
+  "audience": "Anyone feeling sad, stressed or worried, and families who want to help",
+  "summary": "Depression is common, and it can be treated. If a low mood or loss of interest lasts two weeks or more, talk to someone and get help. Tele-MANAS is the government's free mental health helpline, open day and night: call 14416. If someone may harm themselves, call 112 now.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Depression is a common mental illness. It means a sad, irritable or empty mood, or losing interest or pleasure in things, for a long time. The feelings last most of the day, nearly every day, for at least two weeks. There are good treatments, and help is available.",
+      "source_ids": ["s4"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Signs include a sad, irritable or empty mood, and losing interest in things you used to enjoy. Other signs are poor concentration, feeling guilty or worthless, and feeling hopeless about the future. Sleep problems and changes in appetite or weight are also common. Some people have thoughts about dying or suicide. After childbirth, some mothers feel very sad, anxious, exhausted or unable to cope.",
+      "source_ids": ["s4", "s6"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Keep doing the things you used to enjoy. Stay in touch with family and friends, and talk to someone you trust. Exercise regularly, even for a short time. Keep regular times for eating and sleeping. Avoid alcohol and drugs, because they can make depression worse. If you are worried about someone, gently get them to talk, listen, and take what they say seriously.",
+      "source_ids": ["s4", "s5"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "If these feelings last most of the day, nearly every day, for two weeks or more, get help. Talk to a health worker or doctor, or call Tele-MANAS on 14416. Treatment can include talking therapy and medicines. If you feel you may harm yourself, call 112 or go to the nearest hospital now; you can ask someone to call for you or take you.",
+      "source_ids": ["s2", "s4", "s5", "s7"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Tele-MANAS is the government's free mental health helpline, open 24 hours a day, every day. Call the short number 14416 or the toll-free number 1-800-891-4416. Trained counsellors talk with you, and you can be connected to psychiatrists or psychologists if needed. It works in 20 Indian languages, depending on what your state has chosen. It can also link you to in-person care under the District Mental Health Programme at government hospitals. A Tele-MANAS mobile app is also available.",
+      "source_ids": ["s1", "s2", "s3"]
+    }
+  ],
+  "red_flags": [
+    "Thoughts of suicide or of harming yourself, especially if you feel you may act on them",
+    "A new mother with thoughts of harming herself or her baby"
+  ],
+  "helplines": [
+    { "name": "Tele-MANAS mental health helpline (free, 24x7)", "number": "14416", "source_ids": ["s1", "s2"] },
+    { "name": "Tele-MANAS toll-free number", "number": "1-800-891-4416", "source_ids": ["s2", "s3"] },
+    { "name": "National emergency number", "number": "112", "source_ids": ["s7"] }
+  ],
+  "keywords": {
+    "en": ["mental health", "stress", "tension", "depression", "sadness", "feeling low", "anxiety", "worry", "can't sleep", "suicidal thoughts", "Tele MANAS", "14416", "counselling"],
+    "hi": ["मानसिक स्वास्थ्य", "तनाव", "टेंशन", "डिप्रेशन", "उदासी", "मन उदास", "घबराहट", "चिंता", "नींद नहीं आती", "आत्महत्या के विचार", "टेली मानस", "काउंसलिंग", "tension", "man udaas hai"],
+    "kn": ["ಮಾನಸಿಕ ಆರೋಗ್ಯ", "ಒತ್ತಡ", "ಟೆನ್ಷನ್", "ಖಿನ್ನತೆ", "ದುಃಖ", "ಆತಂಕ", "ಚಿಂತೆ", "ನಿದ್ರೆ ಬರುತ್ತಿಲ್ಲ", "ಆತ್ಮಹತ್ಯೆ ಯೋಚನೆ", "ಟೆಲಿ ಮಾನಸ್", "ಕೌನ್ಸೆಲಿಂಗ್"],
+    "ta": ["மனநலம்", "மன அழுத்தம்", "டென்ஷன்", "மனச்சோர்வு", "கவலை", "பதட்டம்", "தூக்கம் வரவில்லை", "தற்கொலை எண்ணம்", "டெலி மானஸ்", "ஆலோசனை", "மனசு சரியில்லை"],
+    "te": ["మానసిక ఆరోగ్యం", "ఒత్తిడి", "టెన్షన్", "డిప్రెషన్", "బాధ", "ఆందోళన", "దిగులు", "నిద్ర పట్టడం లేదు", "ఆత్మహత్య ఆలోచనలు", "టెలి మానస్", "కౌన్సెలింగ్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "National Mental Health Programme (including National Tele Mental Health Programme, Tele MANAS)", "publisher": "Directorate General of Health Services, Ministry of Health and Family Welfare", "url": "https://dghs.mohfw.gov.in/national-mental-health-programme.php", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "PIB Backgrounder: Advancing India's Mental Healthcare and Well-Being (11 February 2026)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226319", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Digital India Programme backgrounder (27 June 2026), section on Tele MANAS", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Depressive disorder (depression): fact sheet (page dated 11 September 2026)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/depression", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Help for suicidal thoughts", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Keeping well during pregnancy and after childbirth", "publisher": "World Health Organization", "url": "https://www.who.int/tools/your-life-your-health/life-phase/pregnancy--birth-and-after-childbirth/keeping-well-during-pregnancy-and-after-childbirth", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Emergency Response Support System (ERSS 2.0) Guidelines, January 2026", "publisher": "Ministry of Home Affairs, Government of India", "url": "https://www.mha.gov.in/files/inline-documents/GuidelinesERSS20_03112026.pdf", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "The DGHS page writes the toll-free number as 1800-89-14416 and PIB writes it as 1-800-891-4416; these are the same digits (18008914416).",
+    "The list of the 20 languages, and whether Kannada, Tamil and Telugu are offered for callers from every state, was not confirmed; the official Tele-MANAS website (telemanas.mohfw.gov.in) did not show its content when fetched.",
+    "Call-volume figures differ between releases (for example, over 40.42 lakh calls as of June 2026 in one PIB release), so no figure is included.",
+    "Names or doses of mental health medicines are deliberately not included."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

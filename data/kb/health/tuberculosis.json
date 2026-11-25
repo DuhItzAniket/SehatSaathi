@@ -1,0 +1,77 @@
+{
+  "id": "tuberculosis",
+  "kind": "health",
+  "title": "Tuberculosis (TB)",
+  "jurisdiction": "India",
+  "audience": "Anyone with a long cough or other TB signs, TB patients and their families",
+  "summary": "TB is an infection caused by bacteria that usually affects the lungs and spreads through the air when a person with lung TB coughs or sneezes. A cough for two weeks or more is a key warning sign. TB can be cured if the medicines are taken every day for the full course. Tests and treatment are free at government health centres, and the TB helpline is 1800-11-6666.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "TB (tuberculosis) is an infectious disease caused by bacteria. It usually affects the lungs, but it can also affect the brain, kidneys, spine, bones and glands. TB spreads through the air when a person with active lung TB coughs, sneezes or talks. It does not spread by shaking hands, sharing food or utensils, or using public toilets. TB is curable if the medicines are taken regularly for the full course.",
+      "source_ids": ["s1", "s3"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "A cough that lasts two weeks or more is a key sign of lung TB. Other signs are chest pain, shortness of breath and blood in the sputum (phlegm). Signs common to all types of TB are weight loss, tiredness, fever that rises in the evening, and night sweats. TB in other parts of the body can cause swollen glands or damage to bones and joints. Some people have TB signs that stay mild for months.",
+      "source_ids": ["s1", "s5"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Take TB medicines every day exactly as prescribed, and finish the full course even when you feel better. Never stop the medicines on your own, because stopping early can make the TB germs resistant to medicines. If you get side effects like nausea, vomiting or itching, contact your treatment provider instead of stopping. Cover your mouth and nose when coughing or sneezing, and wear a mask if you have a cough. Eat a nutritious, balanced diet with cereals, pulses, and eggs or fish if you eat them. People with lung TB usually stop spreading it after at least 2 weeks of proper treatment.",
+      "source_ids": ["s1", "s3", "s5"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "If you have a cough for two weeks or more, or other TB signs, visit a health centre and get tested quickly. If you live with someone who has lung TB, ask the health centre for advice and testing. Early treatment helps stop the spread and improves the chance of recovery. TB is tested using sputum (phlegm) tests, chest X-ray, and quick molecular tests (NAAT). See a doctor urgently if you cough up blood.",
+      "source_ids": ["s1", "s5", "s6"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Finding and treating TB early stops it from spreading to others. Family members of TB patients, people with HIV or diabetes, people who are undernourished and people who use tobacco are at higher risk, so they should get checked for TB. TB spreads more easily in crowded rooms with poor air flow, so keep rooms well ventilated. If a doctor gives TB preventive treatment, complete the full course. The BCG vaccine given to babies protects children from serious forms of TB.",
+      "source_ids": ["s1", "s3", "s5"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "TB tests and treatment are free at government health facilities and at identified private and NGO treatment centres. Call the free Ni-kshay Sampark helpline 1800-11-6666 for advice and to find a centre. The TB Aarogya Saathi app also shows nearby TB centres. Under Ni-kshay Poshan Yojana, each notified TB patient gets ₹1,000 per month for nutrition during treatment, paid into the bank account, according to a March 2026 government note. Ask your ASHA or TB centre to check your registration and payments. If you move to another place, tell the TB programme staff so that your treatment and support can continue there.",
+      "source_ids": ["s1", "s2", "s3", "s4"]
+    }
+  ],
+  "red_flags": [
+    "Coughing up blood, or blood in the phlegm",
+    "Stiff neck with a severe headache, or pain when looking at bright light",
+    "A fit (seizure), or sudden confusion or change in behaviour",
+    "Weakness or loss of movement in part of the body"
+  ],
+  "helplines": [
+    { "name": "Ni-kshay Sampark TB and Hepatitis helpline (toll-free)", "number": "1800-11-6666", "source_ids": ["s1", "s2", "s3"] },
+    { "name": "Emergency ambulance (most states)", "number": "108", "source_ids": ["s7"] },
+    { "name": "National emergency number (ERSS)", "number": "112", "source_ids": ["s8"] }
+  ],
+  "keywords": {
+    "en": ["TB", "tuberculosis", "cough for two weeks", "blood in cough", "lung TB", "night sweats", "weight loss", "TB medicine", "free TB treatment", "Nikshay", "Nikshay Poshan Yojana", "TB helpline"],
+    "hi": ["टीबी", "क्षय रोग", "तपेदिक", "दो हफ्ते से खांसी", "खांसी में खून", "बलगम में खून", "रात को पसीना", "वजन घटना", "निक्षय पोषण योजना", "TB", "tapedik", "khansi me khoon"],
+    "kn": ["ಕ್ಷಯ", "ಟಿಬಿ", "ಕ್ಷಯರೋಗ", "ಎರಡು ವಾರದ ಕೆಮ್ಮು", "ಕೆಮ್ಮಿನಲ್ಲಿ ರಕ್ತ", "ರಾತ್ರಿ ಬೆವರು", "ತೂಕ ಇಳಿಕೆ", "ನಿಕ್ಷಯ್"],
+    "ta": ["காசநோய்", "டிபி", "என்புருக்கி நோய்", "இரண்டு வாரம் இருமல்", "இருமலில் ரத்தம்", "இரவு வியர்வை", "எடை குறைவு", "நிக்ஷய்"],
+    "te": ["క్షయ", "టీబీ", "క్షయ వ్యాధి", "రెండు వారాల దగ్గు", "దగ్గులో రక్తం", "రాత్రి చెమటలు", "బరువు తగ్గడం", "నిక్షయ్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "FAQs (tuberculosis)", "publisher": "Central TB Division, National TB Elimination Programme, MoHFW, Government of India", "url": "https://tbcindia.mohfw.gov.in/faqs/", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "TB Mukt Bharat home page (free TB services; Nikshay Sampark helpline)", "publisher": "Central TB Division, National TB Elimination Programme, MoHFW, Government of India", "url": "https://tbcindia.mohfw.gov.in/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "India Speeding Towards TB Elimination (24 March 2026)", "publisher": "Press Information Bureau, Government of India", "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026324833001.pdf", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Union Health Minister unveils key initiatives to boost nutrition support for TB patients and their families (7 October 2024)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2062928", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Tuberculosis (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Tuberculosis (TB)", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/tuberculosis-tb/", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "ERS/Patient Transport Service: National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW, Government of India", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "Women safety initiatives: Emergency Response Support System (112) (press release, 29 March 2025)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Ni-kshay Poshan Yojana amount: the Central TB Division FAQ page still says ₹500 per month, while PIB (7 October 2024 and 24 March 2026) says it was raised to ₹1,000 per month. The newer PIB figure is used; confirm at the TB centre.",
+    "Energy-dense nutrition supplements for underweight TB patients (BMI below 18.5) for the first two months were announced by PIB on 7 October 2024; how this is delivered locally was not confirmed, so it is not in the sections.",
+    "Treatment length: the Central TB Division FAQ says 6 to 9 months for drug-sensitive TB, while WHO says 4 to 6 months of daily medicine. Because they differ, no duration is given in the sections.",
+    "Whether BCG is given at birth under India's immunization schedule was not checked today; only the WHO statement about BCG for babies is used.",
+    "The NHS page uses a 3-week cough as its warning sign; the Indian programme uses two weeks or more, which is used here."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

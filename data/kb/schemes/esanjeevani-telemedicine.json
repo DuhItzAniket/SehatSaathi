@@ -1,0 +1,149 @@
+{
+  "id": "esanjeevani-telemedicine",
+  "kind": "scheme",
+  "title": "eSanjeevani: free online doctor consultation (telemedicine)",
+  "jurisdiction": "India",
+  "audience": "Anyone in India who wants to consult a doctor without travelling",
+  "summary": "eSanjeevani is the government's free telemedicine service. You can talk to a doctor online from home on your phone, or from your nearby Ayushman Arogya Mandir. It works in many languages, including Hindi, Kannada, Tamil and Telugu.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Free online consultations with doctors. eSanjeevani OPD lets you consult a doctor from home on a mobile phone or computer. eSanjeevani AB-AAM connects your Ayushman Arogya Mandir to specialist doctors at district hospitals and medical colleges. It helps people in rural and remote areas see a doctor without travelling. Over 49 crore consultations have been given since 2019 (as of August 2026).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Citizens across India can use it. It is available in all 28 states and 8 union territories.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Use the eSanjeevani website (esanjeevani.mohfw.gov.in) or the mobile app. The website works in 13 languages and the app in 12, including English, Hindi, Kannada, Tamil and Telugu. You can also visit your nearest Ayushman Arogya Mandir and ask for an eSanjeevani consultation. The website lists OPD timings for the online doctors.",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "Consultations on eSanjeevani are free of cost. You do not need to travel to a distant hospital for an online consultation.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask the health worker at your Ayushman Arogya Mandir which days specialist consultations are available. In an emergency, call 108 for an ambulance where that service runs in your state.",
+      "source_ids": [
+        "s1",
+        "s5"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "Dial 108 emergency ambulance (where available in your state)",
+      "number": "108",
+      "source_ids": [
+        "s5"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "esanjeevani",
+      "online doctor",
+      "doctor on phone",
+      "video call doctor",
+      "telemedicine",
+      "free online consultation",
+      "doctor from home",
+      "esanjeevani opd"
+    ],
+    "hi": [
+      "ई-संजीवनी",
+      "ऑनलाइन डॉक्टर",
+      "फोन पर डॉक्टर",
+      "वीडियो कॉल डॉक्टर",
+      "घर बैठे डॉक्टर",
+      "मुफ्त ऑनलाइन सलाह",
+      "esanjeevani",
+      "online doctor free"
+    ],
+    "kn": [
+      "ಇ-ಸಂಜೀವಿನಿ",
+      "ಆನ್‌ಲೈನ್ ವೈದ್ಯರು",
+      "ಫೋನ್‌ನಲ್ಲಿ ವೈದ್ಯರು",
+      "ವೀಡಿಯೊ ಕರೆ ವೈದ್ಯರು",
+      "ಮನೆಯಿಂದಲೇ ವೈದ್ಯ ಸಲಹೆ",
+      "ಉಚಿತ ವೈದ್ಯ ಸಲಹೆ"
+    ],
+    "ta": [
+      "இ-சஞ்சீவனி",
+      "ஆன்லைன் மருத்துவர்",
+      "தொலை மருத்துவம்",
+      "வீடியோ அழைப்பு மருத்துவர்",
+      "வீட்டிலிருந்தே மருத்துவ ஆலோசனை",
+      "இலவச மருத்துவ ஆலோசனை"
+    ],
+    "te": [
+      "ఈ-సంజీవని",
+      "ఆన్‌లైన్ డాక్టర్",
+      "ఫోన్‌లో డాక్టర్",
+      "వీడియో కాల్ డాక్టర్",
+      "ఇంటి నుంచే వైద్య సలహా",
+      "ఉచిత వైద్య సలహా"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ministry of Health and Family Welfare: Initiatives and Achievements 2025 (eSanjeevani section)",
+      "publisher": "Ministry of Health and Family Welfare (via PIB)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Ministry of Health and Family Welfare: Initiatives and Achievements 2024 (eSanjeevani section)",
+      "publisher": "Ministry of Health and Family Welfare (via PIB)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202513480101.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Factsheet: Affordable and Accessible Healthcare for All (12 August 2026)",
+      "publisher": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150834",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "eSanjeevani official website (menu: About, OPD Timing, FAQ, Support)",
+      "publisher": "Ministry of Health and Family Welfare / C-DAC",
+      "url": "https://esanjeevani.mohfw.gov.in/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "ERS / Patient Transport Service (National Ambulance Service, Dial 108/102)",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Exact OPD timings, registration steps (for example mobile OTP) and any eSanjeevani helpline number: the official site loads them dynamically and I could not read them.",
+    "Whether eSanjeevani e-prescriptions are accepted at all pharmacies."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

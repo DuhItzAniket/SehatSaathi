@@ -1,0 +1,73 @@
+{
+  "id": "scorpion-sting",
+  "kind": "health",
+  "title": "Scorpion sting first aid",
+  "jurisdiction": "India",
+  "audience": "Families, farm workers and anyone helping a person stung by a scorpion, especially a child",
+  "summary": "A scorpion sting usually causes strong pain, but in children it can be life-threatening. Wash the sting, put a cold cloth or wrapped ice on it, and keep the person still. Take a stung child, or anyone with vomiting, sweating, cold hands and feet or breathing trouble, to hospital at once.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Scorpion stings are common in rural India, mostly at night and in summer. Scorpions hide in cracks in houses, under logs and rubbish, in paddy husk and in fields and plantations. The Indian red scorpion is the most dangerous kind in India. In adults a sting usually causes only severe pain, but in children it can be a life-threatening emergency.",
+      "source_ids": ["s2"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "A mild sting causes burning pain, itching, swelling and numbness near the sting. Danger signs are vomiting, heavy sweating, cold hands and feet, restlessness, watery eyes and drooling. A fast heartbeat, chest pain or trouble breathing are also danger signs. In boys and men, an erection that does not go away is an early warning sign.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Keep the person calm and keep the stung part as still as possible. Wash the sting area well with soap and water. Put ice wrapped in a clean cloth, or a cold compress, on the sting to ease pain; with ice, keep it on for 10 minutes and off for 10 minutes. Take off rings and other tight items near the sting. Then take the person to a health centre, and do not delay if a child was stung.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Treat every scorpion sting in a child as an emergency and go to hospital at once. Children who get treatment more than 6 hours after the sting are at high risk of serious problems and death. Delay in getting treatment is the most common reason children die. Adults with any danger sign also need urgent hospital care. Hospitals have effective treatment, and giving it early lowers the risk of serious heart problems and death.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Shake out and check clothes, shoes and bedding before use. Clear rubbish and debris from around the house. Use a torch at night, wear footwear and avoid sleeping on the ground. Do not put your hands or feet into cracks or under stones and logs where scorpions hide.",
+      "source_ids": ["s2", "s3"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Call 108 for an emergency ambulance in most states, or 112, the single emergency number. Go to the nearest PHC or hospital; staff there will refer serious cases, especially children, to a bigger hospital.",
+      "source_ids": ["s1", "s4", "s5"]
+    }
+  ],
+  "red_flags": [
+    "A child has been stung",
+    "Vomiting after a sting",
+    "Heavy sweating with cold hands and feet",
+    "Trouble breathing, chest pain or a very fast heartbeat",
+    "Restlessness, watery eyes or drooling",
+    "In boys or men, an erection that does not go away"
+  ],
+  "helplines": [
+    { "name": "Emergency ambulance (in most states)", "number": "108", "source_ids": ["s4"] },
+    { "name": "Emergency Response Support System (all emergencies)", "number": "112", "source_ids": ["s5"] }
+  ],
+  "keywords": {
+    "en": ["scorpion sting", "scorpion bite", "stung by a scorpion", "red scorpion", "black scorpion", "scorpion poison", "scorpion sting pain"],
+    "hi": ["बिच्छू", "बिच्छू का डंक", "बिच्छू ने काटा", "बिच्छू ने डंक मारा", "बिच्छू का ज़हर", "लाल बिच्छू", "bichhu ne kaata", "bichchu ka dank"],
+    "kn": ["ಚೇಳು", "ಚೇಳು ಕಡಿತ", "ಚೇಳು ಕುಟುಕಿದೆ", "ಚೇಳು ಕಚ್ಚಿದೆ", "ಚೇಳಿನ ವಿಷ", "ಕೆಂಪು ಚೇಳು"],
+    "ta": ["தேள்", "தேள் கடி", "தேள் கொட்டியது", "தேள் விஷம்", "செந்தேள்", "கருந்தேள்"],
+    "te": ["తేలు", "తేలు కాటు", "తేలు కుట్టింది", "తేలు విషం", "ఎర్ర తేలు", "నల్ల తేలు"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Emergency Care for FLW: Bites", "publisher": "National Health Systems Resource Centre (NHSRC), MoHFW", "url": "https://www.nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW-%20Bites.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "An update on epidemiology and management practices of scorpion envenomation in India (J Family Med Prim Care, 2022)", "publisher": "Journal of Family Medicine and Primary Care, via PubMed Central (US National Library of Medicine)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9731072/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Scorpion sting (Medical Encyclopedia, reviewed 1 July 2025)", "publisher": "MedlinePlus, US National Library of Medicine", "url": "https://medlineplus.gov/ency/article/002850.htm", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Press release on women's safety measures, including the Emergency Response Support System (ERSS-112), 29 March 2025", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "No MoHFW public first-aid page or national treatment guideline for scorpion sting was found; the India-specific content relies on an NHSRC training module and a peer-reviewed Indian review article.",
+    "Medicines at home: the NHSRC frontline-worker module lists an antihistamine and a painkiller, MedlinePlus (US) suggests an antihistamine, but the Indian review reports higher death rates in children given steroids and antihistamines. Because sources conflict, no medicine advice is given here.",
+    "The 10-minutes-on, 10-minutes-off ice timing comes from a US source (MedlinePlus); the NHSRC module says only to apply ice packs and a cold compress."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

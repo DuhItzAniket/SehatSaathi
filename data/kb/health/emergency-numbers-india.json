@@ -1,0 +1,283 @@
+{
+  "id": "emergency-numbers-india",
+  "kind": "health",
+  "title": "Emergency and health helpline numbers in India (112, 108, 102 and more)",
+  "jurisdiction": "India",
+  "audience": "Everyone in India who needs an ambulance, emergency help or a health helpline",
+  "summary": "112 is India's single emergency number for police, fire and health emergencies. 108 is the emergency ambulance in most states, and 102 is the free transport ambulance for pregnant women and sick babies in many states. Numbers can differ by state, so save your local ambulance number. For poisoning call 1800 116 117, and for mental health support call Tele-MANAS on 14416.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "India has one emergency number, 112, through the Emergency Response Support System. It is meant to bring together older numbers such as 100 for police, 101 for fire and 108 for ambulance. Ambulances under the National Health Mission are called on 108 or 102, and 35 States and Union Territories have this facility. Which number connects you to an ambulance can depend on your state.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Call 112 or 108 at once for a life-threatening emergency, such as a road accident or a serious injury. 108 is mainly for critical illness, injuries and accident victims. Emergencies like stroke, heart attack, poisoning, burns and snakebites also need quick hospital care. For heat stroke, the health ministry says to call 112 if a very hot person is unconscious, confused or has stopped sweating.",
+      "source_ids": [
+        "s2",
+        "s8",
+        "s9"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Call 102 for transport for a pregnant woman going to deliver, or for a mother or sick child who needs to go to a government hospital. Under the Janani Shishu Suraksha Karyakram, pregnant women delivering in government hospitals get free transport from home, between hospitals if referred, and back home. Sick newborns and babies up to one year old get similar free care in government hospitals. Other patients can also use 102.",
+      "source_ids": [
+        "s2",
+        "s7"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "You can reach 112 by phone call, SMS, email, SOS signal or the ERSS web portal, and the '112 India' mobile app can send an alert with your location. Each state has a control room that sends police, fire or health help. 108 and 102 are toll-free calls, and their running cost is supported under the National Health Mission.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "For any poisoning, the National Poisons Information Centre at AIIMS New Delhi answers 24 hours a day on toll-free 1800 116 117. For stress, sadness, thoughts of self-harm or other mental health worries, call Tele-MANAS on 14416 or 1-800-891-4416, which offers many languages. For dog bites and snakebites, the helpline 15400 currently works only in Andhra Pradesh, Madhya Pradesh, Assam, Puducherry and Delhi. For violence against women, call the Women Helpline 181.",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5",
+        "s6",
+        "s11"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Person is unconscious or not breathing normally",
+    "Serious road accident or heavy bleeding",
+    "Signs of stroke or heart attack",
+    "Poisoning, severe burns or a snakebite",
+    "Very hot person who is confused, unconscious or not sweating",
+    "Pregnant woman in labour who needs to reach hospital"
+  ],
+  "helplines": [
+    {
+      "name": "Emergency Response Support System: police, fire and health emergencies",
+      "number": "112",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "name": "Ambulance / patient transport for pregnant women and children (in many states)",
+      "number": "102",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "name": "Police",
+      "number": "100",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "name": "Fire",
+      "number": "101",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "name": "National Poisons Information Centre, AIIMS New Delhi (toll-free, 24x7)",
+      "number": "1800 116 117",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "name": "Tele-MANAS mental health helpline (toll-free)",
+      "number": "14416",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "name": "Tele-MANAS mental health helpline (toll-free, alternate number)",
+      "number": "1-800-891-4416",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "name": "Rabies and snakebite helpline (currently Andhra Pradesh, Madhya Pradesh, Assam, Puducherry and Delhi only)",
+      "number": "15400",
+      "source_ids": [
+        "s6"
+      ]
+    },
+    {
+      "name": "Women Helpline",
+      "number": "181",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "ambulance number",
+      "emergency number",
+      "call ambulance",
+      "108",
+      "102",
+      "112",
+      "police number",
+      "free ambulance for delivery",
+      "helpline number",
+      "poison helpline",
+      "mental health helpline"
+    ],
+    "hi": [
+      "एम्बुलेंस",
+      "एम्बुलेंस का नंबर",
+      "इमरजेंसी नंबर",
+      "एक सौ आठ",
+      "एक सौ दो",
+      "एक सौ बारह",
+      "हेल्पलाइन",
+      "ambulance bulao",
+      "emergency number kya hai",
+      "jachcha ke liye gaadi"
+    ],
+    "kn": [
+      "ಆಂಬುಲೆನ್ಸ್",
+      "ಆಂಬುಲೆನ್ಸ್ ನಂಬರ್",
+      "ತುರ್ತು ಸಂಖ್ಯೆ",
+      "ನೂರ ಎಂಟು",
+      "ನೂರ ಎರಡು",
+      "ನೂರ ಹನ್ನೆರಡು",
+      "ಸಹಾಯವಾಣಿ",
+      "ಹೆರಿಗೆಗೆ ಆಂಬುಲೆನ್ಸ್"
+    ],
+    "ta": [
+      "ஆம்புலன்ஸ்",
+      "ஆம்புலன்ஸ் எண்",
+      "அவசர எண்",
+      "நூற்றி எட்டு",
+      "நூற்றி இரண்டு",
+      "நூற்றி பன்னிரண்டு",
+      "உதவி எண்",
+      "பிரசவத்துக்கு ஆம்புலன்ஸ்"
+    ],
+    "te": [
+      "అంబులెన్స్",
+      "అంబులెన్స్ నంబర్",
+      "అత్యవసర నంబర్",
+      "నూట ఎనిమిది",
+      "నూట రెండు",
+      "నూట పన్నెండు",
+      "హెల్ప్‌లైన్",
+      "కాన్పుకు అంబులెన్స్"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Press release on women's safety measures, including the Emergency Response Support System (ERSS-112) and Women Helpline 181, 29 March 2025",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "National Ambulance Service (NAS)",
+      "publisher": "National Health Mission, MoHFW",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Helpline directory: Emergency Numbers",
+      "publisher": "National Portal of India (india.gov.in)",
+      "url": "https://www.india.gov.in/directory/helpline",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Tele-MANAS toll-free helpline crosses 10 lakh calls (29 May 2024)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2022057",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "National Poisons Information Centre (NPIC): Introduction",
+      "publisher": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "url": "https://aiims.edu/index.php/en/npic_intro",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "National Rabies Control Program: Frequently Asked Questions and Rabies Helpline (15400)",
+      "publisher": "National Rabies Control Program, NCDC, MoHFW",
+      "url": "https://rabiesfreeindia.mohfw.gov.in/faq",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s7",
+      "title": "Janani Shishu Suraksha Karyakram (JSSK)",
+      "publisher": "National Health Mission, MoHFW",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=842&lid=308",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s8",
+      "title": "Health Impact of Heat: Heat-Related Illnesses - 2026",
+      "publisher": "National Programme on Climate Change and Human Health (NPCCHH), NCDC, MoHFW",
+      "url": "https://ncdc.mohfw.gov.in/uploads/pdf/6.%20Health%20Impact%20of%20Heat_Heat%20Related%20Illnesses.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s9",
+      "title": "Health Transport (108) and (102)",
+      "publisher": "National Health Mission, Himachal Pradesh",
+      "url": "https://nhm.hp.gov.in/health-transport",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s10",
+      "title": "Standard Treatment Guidelines: Management of Snake Bite (August 2017), first aid section on ambulance transport",
+      "publisher": "Ministry of Health and Family Welfare, Government of India (hosted by NCDC)",
+      "url": "https://ncdc.mohfw.gov.in/uploads/pdf/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s11",
+      "title": "Tele MANAS official website (site description)",
+      "publisher": "Ministry of Health and Family Welfare, Government of India",
+      "url": "https://telemanas.mohfw.gov.in/",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Whether 112 is fully live in every State and UT today: an older PIB/Lok Sabha reply listed several states as still in progress, while the 112.gov.in FAQ (seen only as a search snippet; the site could not be opened because of a certificate error) says it is operational in all States/UTs.",
+    "The PIB release says 112 unifies 100, 101, 108 and 181, but the india.gov.in directory still lists 102, 100 and 101 separately, so older numbers appear to still work alongside 112. Which ambulance number (108 or 102) a caller should use varies by state and was not checked state by state.",
+    "Tele-MANAS being available 24x7 and in about 20 languages was seen only in search snippets, not on the official page read today; only 'toll-free' and 'multi-language support' are stated.",
+    "The NCDC/NHSRC frontline-worker module tells health workers to call 102 for any emergency, which differs from the NHM description of 102 as basic patient transport; the NHM description is used here."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

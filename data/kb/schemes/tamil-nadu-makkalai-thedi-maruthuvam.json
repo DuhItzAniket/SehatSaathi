@@ -1,0 +1,58 @@
+{
+  "id": "tamil-nadu-makkalai-thedi-maruthuvam",
+  "kind": "scheme",
+  "title": "Makkalai Thedi Maruthuvam (health care at your doorstep)",
+  "jurisdiction": "Tamil Nadu",
+  "audience": "People in Tamil Nadu with BP, diabetes or other long-term illness, and people who need care at home",
+  "summary": "Makkalai Thedi Maruthuvam is a Tamil Nadu government programme that brings health care to people's homes. Health volunteers check blood pressure and sugar, and BP and diabetes medicines are brought home for eligible people aged 45 and above. It also gives comfort (palliative) care, physiotherapy and dialysis support at home.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Makkalai Thedi Maruthuvam (MTM) is a Tamil Nadu government programme started on 5 August 2021 to bring health care to people's doorsteps. Health workers check people for high blood pressure (BP) and diabetes (sugar). BP and sugar medicines are delivered to the homes of eligible people aged 45 years and above. An MTM team with a palliative care nurse and a physiotherapist gives comfort (palliative) care and physiotherapy at home. People with kidney failure who use bag dialysis at home (CAPD) get support, including dialysis bags. MTM also links people to checks for kidney disease, diabetes problems, lung disease (COPD), fatty liver and cancer, with referral and follow-up.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Home delivery of BP and sugar medicines is for eligible people aged 45 years and above. At government health centres, NCD clinics check adults for BP, diabetes and mouth cancer. Women aged 30 and above are also checked for cervical and breast cancer. Since July 2023, people aged 30 and above get a simple urine test at primary health centres to find kidney disease early.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Women Health Volunteers from Self-Help Groups visit homes to do the first BP and sugar checks. Volunteers also check whether patients are taking their medicines and measure BP and sugar. People found with BP, diabetes or cancer are listed on the MTM portal so treatment and follow-up can be tracked. You can also go to the NCD clinic at your nearest Primary Health Centre or government hospital.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Tamil Nadu's 104 health helpline works round the clock and gives medical advice. Call 108 for an emergency ambulance; it is free and works 24 hours a day.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask the Women Health Volunteer, the health staff at your nearest Primary Health Centre, or the 104 helpline whether you are on the MTM list and when your medicines will come.",
+      "source_ids": ["s1"]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    { "name": "Tamil Nadu 104 health helpline (round the clock)", "number": "104", "source_ids": ["s1"] },
+    { "name": "Emergency ambulance, Tamil Nadu (free, 24x7)", "number": "108", "source_ids": ["s1"] }
+  ],
+  "keywords": {
+    "en": ["Makkalai Thedi Maruthuvam", "MTM scheme", "medicine at home", "doorstep health care", "BP tablets at home", "sugar tablets home delivery", "health volunteer visit", "home physiotherapy", "palliative care at home", "BP sugar check at home", "home dialysis bag"],
+    "hi": ["घर पर दवा", "घर-घर इलाज", "बीपी की दवा घर पर", "शुगर की दवा घर पर", "मक्कलै तेडी मरुत्तुवम", "घर पर फिजियोथेरेपी", "ghar par dawai", "BP sugar check ghar par", "ghar ghar ilaj"],
+    "kn": ["ಮನೆಗೆ ಔಷಧಿ", "ಮನೆ ಬಾಗಿಲಿಗೆ ಆರೋಗ್ಯ ಸೇವೆ", "ಬಿಪಿ ಮಾತ್ರೆ", "ಸಕ್ಕರೆ ಕಾಯಿಲೆ ಮಾತ್ರೆ", "ಮಕ್ಕಳೈ ತೇಡಿ ಮರುತ್ತುವಂ", "ಮನೆಯಲ್ಲೇ ಫಿಸಿಯೋಥೆರಪಿ", "ಆರೋಗ್ಯ ಸ್ವಯಂಸೇವಕಿ"],
+    "ta": ["மக்களைத் தேடி மருத்துவம்", "வீடு தேடி மருந்து", "பிபி மாத்திரை", "சர்க்கரை நோய் மாத்திரை", "ரத்த அழுத்தம்", "நீரிழிவு நோய்", "வீட்டில் பிசியோதெரபி", "நோய் ஆதரவு சிகிச்சை", "பெண் சுகாதார தன்னார்வலர்", "டயாலிசிஸ் பை"],
+    "te": ["ఇంటికే మందులు", "ఇంటి వద్ద వైద్యం", "బీపీ మాత్రలు", "షుగర్ మాత్రలు", "మక్కలై తేడి మరుత్తువం", "ఇంట్లో ఫిజియోథెరపీ", "ఆరోగ్య వాలంటీర్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Health and Family Welfare Department Policy Note 2026-2027 (section 3.17.1 NCD interventions; section 6.10 Makkalai Thedi Maruthuvam; sections 9.4.1 and 9.4.8 on 108 and 104)", "publisher": "Health and Family Welfare Department, Government of Tamil Nadu", "url": "https://cms.tn.gov.in/cms_migrated/document/docfiles/hfw_e_pn_2026_27.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Chennai: health services at your doorstep (feature story, 1 June 2023)", "publisher": "World Health Organization, India", "url": "https://www.who.int/india/news/feature-stories/detail/chennai--health-services-at-your-doorstep", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "That all MTM services and medicines are free of charge: widely reported, but the pages read did not state the cost.",
+    "A news report says patients diagnosed under MTM must visit a health centre every two months; not confirmed on an official page.",
+    "Exact rules for who counts as an 'eligible beneficiary' for home medicine delivery (beyond age 45 and above) were not given on the pages read."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

@@ -1,0 +1,56 @@
+{
+  "engine": "whisper",
+  "model": "large-v3-turbo",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "beam_size": 5,
+  "vad_filter": true,
+  "vad_parameters": null,
+  "no_speech_threshold": null,
+  "hallucination_silence_threshold": null,
+  "server_config": false,
+  "initial_prompt_languages": [],
+  "dataset": "fleurs",
+  "model_load_s": 6.27,
+  "note": "Public FLEURS test subset (read speech, human references, CC-BY-4.0); general ASR accuracy, not health questions.",
+  "reference_scope": {},
+  "complete": true,
+  "memory": {
+    "process_before_load": {
+      "rss_mib": 38,
+      "peak_mib": 38
+    },
+    "process_after_load": {
+      "rss_mib": 571,
+      "peak_mib": 2343
+    },
+    "process_after_eval": {
+      "rss_mib": 810,
+      "peak_mib": 2343
+    },
+    "gpu_used_mib_before_load": 143,
+    "gpu_used_mib_after_load": 1240,
+    "gpu_used_mib_after_eval": 5734,
+    "gpu_note": "nvidia-smi total for the whole GPU (other processes included)"
+  },
+  "languages": {
+    "en": {
+      "clips": 40,
+      "wer": 0.0468,
+      "cer": 0.0214,
+      "wer_prefix": 0.0468,
+      "cer_prefix": 0.0206,
+      "hyp_ref_word_ratio": 1.0,
+      "ref_words_mean": 21.4,
+      "hyp_words_mean": 21.4,
+      "hyp_fraction_covered_by_ref": 0.99,
+      "empty_hypotheses": 0,
+      "mean_latency_s": 0.651,
+      "p95_latency_s": 0.428,
+      "mean_audio_s": 9.4,
+      "rtf": 0.069,
+      "latency_5s_clip_mean_s": 0.335,
+      "latency_5s_clip_p95_s": 0.369
+    }
+  }
+}

@@ -1,0 +1,847 @@
+{
+  "summary": {
+    "worker": "speech_workers/tts_worker.py on 127.0.0.1:8791 (CPU, 8 torch threads, one inference lock)",
+    "engines": {
+      "en": "Kokoro-82M v1.0, voice af_heart (Apache-2.0), 24 kHz",
+      "hi": "AI4Bharat Indic-TTS v1 FastPitch + HiFi-GAN v1, female speaker (MIT), 22.05 kHz",
+      "kn": "AI4Bharat Indic-TTS v1 FastPitch + HiFi-GAN v1, female speaker (MIT), 22.05 kHz",
+      "ta": "AI4Bharat Indic-TTS v1 FastPitch + HiFi-GAN v1, female speaker (MIT), 22.05 kHz",
+      "te": "AI4Bharat Indic-TTS v1 FastPitch + HiFi-GAN v1, female speaker (MIT), 22.05 kHz"
+    },
+    "vocoder": "HiFi-GAN exported to ONNX and run with onnxruntime (max abs diff vs PyTorch < 1e-5; ~25-30% faster)",
+    "english_choice": "Kokoro af_heart kept as default: round-trip CER 0.32% vs 0.81% for the Indic-TTS Indian-English female voice; the Indic-TTS voice is faster (RTF ~0.25 vs ~0.36) and can be selected with SEHAT_TTS_EN_ENGINE=indic. No human listening test was run; naturalness is not measured here.",
+    "conditions": "Measured on 24 Nov 2026 while other agents ran Whisper/IndicConformer evaluations, Ollama and the AI server on the same laptop, so latency and memory are pessimistic and noisy.",
+    "test_sentences": "Synthetic sentences written for the benchmark (speech_workers/bench_tts.py), general health wording; not user data."
+  },
+  "synthesis": {
+    "measured_at": "2026-11-24 23:52:07",
+    "hardware": "i7-14650HX (16C/24T), 16 GB RAM; inference on CPU",
+    "device": "cpu",
+    "threads": 8,
+    "worker_startup_s_all_languages": 70.3,
+    "worker_rss_mb_after_startup": 2663.8,
+    "worker_private_mb_after_startup": 4518.7,
+    "worker_rss_mb_after_benchmark": 1164.4,
+    "worker_private_mb_after_benchmark": 5100.7,
+    "memory_note": "rss = Windows working set (trimmed under memory pressure); private = committed private bytes. Other agents' ASR evals, Ollama and the AI server were running.",
+    "vocoders": {
+      "en": "torch (istftnet)",
+      "hi": "onnxruntime",
+      "kn": "onnxruntime",
+      "ta": "onnxruntime",
+      "te": "onnxruntime"
+    },
+    "worker_load_seconds": {
+      "en": 25.97,
+      "hi": 29.88,
+      "kn": 2.24,
+      "ta": 2.13,
+      "te": 1.91
+    },
+    "per_language_isolated_load": {
+      "en": {
+        "language": "en",
+        "engine": "kokoro-82m/af_heart",
+        "voice": "af_heart",
+        "sample_rate": 24000,
+        "import_s": 12.37,
+        "import_rss_mb": 646.0,
+        "load_s": 2.24,
+        "warmup_s": 1.36,
+        "rss_after_load_mb": 1630.8,
+        "rss_after_warmup_mb": 1447.5,
+        "private_before_load_mb": 750.0,
+        "private_after_warmup_mb": 1872.8
+      },
+      "hi": {
+        "language": "hi",
+        "engine": "ai4bharat-indic-tts-v1/hi-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "import_s": 16.46,
+        "import_rss_mb": 712.1,
+        "load_s": 1.16,
+        "warmup_s": 0.73,
+        "rss_after_load_mb": 1488.3,
+        "rss_after_warmup_mb": 1532.9,
+        "private_before_load_mb": 804.5,
+        "private_after_warmup_mb": 1895.8
+      },
+      "kn": {
+        "language": "kn",
+        "engine": "ai4bharat-indic-tts-v1/kn-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "import_s": 16.84,
+        "import_rss_mb": 710.7,
+        "load_s": 1.21,
+        "warmup_s": 0.84,
+        "rss_after_load_mb": 1486.8,
+        "rss_after_warmup_mb": 1543.8,
+        "private_before_load_mb": 802.0,
+        "private_after_warmup_mb": 1893.2
+      },
+      "ta": {
+        "language": "ta",
+        "engine": "ai4bharat-indic-tts-v1/ta-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "import_s": 15.63,
+        "import_rss_mb": 709.7,
+        "load_s": 1.11,
+        "warmup_s": 0.89,
+        "rss_after_load_mb": 1487.6,
+        "rss_after_warmup_mb": 1546.3,
+        "private_before_load_mb": 800.8,
+        "private_after_warmup_mb": 1889.1
+      },
+      "te": {
+        "language": "te",
+        "engine": "ai4bharat-indic-tts-v1/te-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "import_s": 15.58,
+        "import_rss_mb": 710.4,
+        "load_s": 1.21,
+        "warmup_s": 0.72,
+        "rss_after_load_mb": 1484.4,
+        "rss_after_warmup_mb": 1530.3,
+        "private_before_load_mb": 802.3,
+        "private_after_warmup_mb": 1893.7
+      }
+    },
+    "per_language": {
+      "en": {
+        "engine": "kokoro-82m/af_heart",
+        "voice": "af_heart",
+        "sample_rate": 24000,
+        "short": {
+          "words": 6,
+          "chars": 32,
+          "audio_s": 2.45,
+          "latency_s_median": 1.074,
+          "latency_s_min": 0.995,
+          "server_synth_ms_median": 1055,
+          "rtf": 0.438,
+          "runs": 3
+        },
+        "medium": {
+          "words": 25,
+          "chars": 127,
+          "audio_s": 7.55,
+          "latency_s_median": 2.723,
+          "latency_s_min": 2.644,
+          "server_synth_ms_median": 2703,
+          "rtf": 0.361,
+          "runs": 3
+        },
+        "mixed_input": {
+          "en": {
+            "ok": true,
+            "audio_s": 6.47
+          }
+        },
+        "speed_1_25_duration_ratio": 0.857
+      },
+      "hi": {
+        "engine": "ai4bharat-indic-tts-v1/hi-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "short": {
+          "words": 7,
+          "chars": 33,
+          "audio_s": 2.28,
+          "latency_s_median": 0.93,
+          "latency_s_min": 0.833,
+          "server_synth_ms_median": 904,
+          "rtf": 0.409,
+          "runs": 3
+        },
+        "medium": {
+          "words": 23,
+          "chars": 118,
+          "audio_s": 7.17,
+          "latency_s_median": 3.069,
+          "latency_s_min": 2.987,
+          "server_synth_ms_median": 3041,
+          "rtf": 0.428,
+          "runs": 3
+        },
+        "mixed_input": {
+          "hi": {
+            "ok": true,
+            "audio_s": 8.38
+          },
+          "hi_hinglish": {
+            "ok": true,
+            "audio_s": 4.1
+          }
+        },
+        "speed_1_25_duration_ratio": 0.821
+      },
+      "kn": {
+        "engine": "ai4bharat-indic-tts-v1/kn-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "short": {
+          "words": 7,
+          "chars": 53,
+          "audio_s": 4.41,
+          "latency_s_median": 1.96,
+          "latency_s_min": 1.958,
+          "server_synth_ms_median": 1957,
+          "rtf": 0.444,
+          "runs": 3
+        },
+        "medium": {
+          "words": 23,
+          "chars": 155,
+          "audio_s": 14.23,
+          "latency_s_median": 6.324,
+          "latency_s_min": 4.976,
+          "server_synth_ms_median": 6314,
+          "rtf": 0.444,
+          "runs": 3
+        },
+        "mixed_input": {
+          "kn": {
+            "ok": true,
+            "audio_s": 11.88
+          }
+        },
+        "speed_1_25_duration_ratio": 0.808
+      },
+      "ta": {
+        "engine": "ai4bharat-indic-tts-v1/ta-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "short": {
+          "words": 6,
+          "chars": 48,
+          "audio_s": 3.9,
+          "latency_s_median": 1.496,
+          "latency_s_min": 1.325,
+          "server_synth_ms_median": 1473,
+          "rtf": 0.383,
+          "runs": 3
+        },
+        "medium": {
+          "words": 21,
+          "chars": 200,
+          "audio_s": 14.04,
+          "latency_s_median": 4.238,
+          "latency_s_min": 4.055,
+          "server_synth_ms_median": 4217,
+          "rtf": 0.302,
+          "runs": 3
+        },
+        "mixed_input": {
+          "ta": {
+            "ok": true,
+            "audio_s": 9.79
+          }
+        },
+        "speed_1_25_duration_ratio": 0.815
+      },
+      "te": {
+        "engine": "ai4bharat-indic-tts-v1/te-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "short": {
+          "words": 7,
+          "chars": 54,
+          "audio_s": 4.48,
+          "latency_s_median": 1.303,
+          "latency_s_min": 1.291,
+          "server_synth_ms_median": 1287,
+          "rtf": 0.291,
+          "runs": 3
+        },
+        "medium": {
+          "words": 22,
+          "chars": 160,
+          "audio_s": 9.93,
+          "latency_s_median": 2.84,
+          "latency_s_min": 2.706,
+          "server_synth_ms_median": 2831,
+          "rtf": 0.286,
+          "runs": 3
+        },
+        "mixed_input": {
+          "te": {
+            "ok": true,
+            "audio_s": 8.34
+          }
+        },
+        "speed_1_25_duration_ratio": 0.811
+      }
+    },
+    "latency_note": "client wall time over HTTP on 127.0.0.1, median of runs after one warm request; RTF = latency / audio duration (lower is faster; <1 is faster than real time)",
+    "sentences_note": "synthetic test sentences written for this benchmark (bench_tts.py)"
+  },
+  "synthesis_indic_en": {
+    "measured_at": "2026-11-24 23:27:58",
+    "hardware": "i7-14650HX (16C/24T), 16 GB RAM; inference on CPU",
+    "device": "cpu",
+    "threads": 8,
+    "worker_startup_s_all_languages": 21.0,
+    "worker_rss_mb_all_languages_loaded": 1646.4,
+    "worker_private_mb_all_languages_loaded": 2249.1,
+    "worker_load_seconds": {
+      "en": 15.95
+    },
+    "per_language_isolated_load": {
+      "en": {
+        "language": "en",
+        "engine": "ai4bharat-indic-tts-v1/en-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "import_s": 16.71,
+        "import_rss_mb": 709.9,
+        "load_s": 1.08,
+        "warmup_s": 0.68,
+        "rss_after_load_mb": 1486.9,
+        "rss_after_warmup_mb": 1544.4,
+        "private_before_load_mb": 801.2,
+        "private_after_warmup_mb": 1888.6
+      }
+    },
+    "per_language": {
+      "en": {
+        "engine": "ai4bharat-indic-tts-v1/en-fastpitch-hifigan",
+        "voice": "female",
+        "sample_rate": 22050,
+        "short": {
+          "words": 6,
+          "chars": 32,
+          "audio_s": 3.13,
+          "latency_s_median": 0.825,
+          "latency_s_min": 0.795,
+          "server_synth_ms_median": 822,
+          "rtf": 0.263,
+          "runs": 3
+        },
+        "medium": {
+          "words": 25,
+          "chars": 127,
+          "audio_s": 7.88,
+          "latency_s_median": 1.991,
+          "latency_s_min": 1.963,
+          "server_synth_ms_median": 1973,
+          "rtf": 0.253,
+          "runs": 3
+        },
+        "mixed_input": {
+          "en": {
+            "ok": true,
+            "audio_s": 6.35
+          }
+        },
+        "speed_1_25_duration_ratio": 0.811
+      }
+    },
+    "latency_note": "client wall time over HTTP on 127.0.0.1, median of runs after one warm request; RTF = latency / audio duration (lower is faster; <1 is faster than real time)",
+    "sentences_note": "synthetic test sentences written for this benchmark (bench_tts.py)"
+  },
+  "roundtrip_asr": {
+    "measured_at": "2026-11-24 23:38:25",
+    "method": "synthesise the bench_tts.py round-trip sentences, transcribe, CER vs input text (normalised; see tts_roundtrip_asr.py docstring)",
+    "asr": {
+      "whisper_large_v3": "faster-whisper large-v3 (cpu), language forced, beam 5",
+      "indicconformer_600m": "AI4Bharat IndicConformer-600M CTC ONNX (CPU), language forced"
+    },
+    "per_language": {
+      "en": {
+        "whisper_large_v3": {
+          "n": 5,
+          "cer_mean": 0.0032,
+          "cer_nospace_mean": 0.004,
+          "cer_per_utterance": [
+            0.0,
+            0.016,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "hi": {
+        "whisper_large_v3": {
+          "n": 5,
+          "cer_mean": 0.0449,
+          "cer_nospace_mean": 0.0532,
+          "cer_per_utterance": [
+            0.0333,
+            0.0526,
+            0.0571,
+            0.038,
+            0.0435
+          ]
+        },
+        "indicconformer_600m": {
+          "n": 5,
+          "cer_mean": 0.0025,
+          "cer_nospace_mean": 0.0031,
+          "cer_per_utterance": [
+            0.0,
+            0.0,
+            0.0,
+            0.0127,
+            0.0
+          ]
+        }
+      },
+      "kn": {
+        "whisper_large_v3": {
+          "n": 5,
+          "cer_mean": 0.1239,
+          "cer_nospace_mean": 0.1344,
+          "cer_per_utterance": [
+            0.0769,
+            0.1242,
+            0.1351,
+            0.0568,
+            0.2264
+          ]
+        },
+        "indicconformer_600m": {
+          "n": 5,
+          "cer_mean": 0.0121,
+          "cer_nospace_mean": 0.0125,
+          "cer_per_utterance": [
+            0.0,
+            0.0065,
+            0.0541,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ta": {
+        "whisper_large_v3": {
+          "n": 5,
+          "cer_mean": 0.0278,
+          "cer_nospace_mean": 0.0297,
+          "cer_per_utterance": [
+            0.0638,
+            0.0152,
+            0.0426,
+            0.0,
+            0.0172
+          ]
+        },
+        "indicconformer_600m": {
+          "n": 5,
+          "cer_mean": 0.002,
+          "cer_nospace_mean": 0.0022,
+          "cer_per_utterance": [
+            0.0,
+            0.0101,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "te": {
+        "whisper_large_v3": {
+          "n": 5,
+          "cer_mean": 0.1364,
+          "cer_nospace_mean": 0.1357,
+          "cer_per_utterance": [
+            0.1321,
+            0.2975,
+            0.0488,
+            0.0909,
+            0.1129
+          ]
+        },
+        "indicconformer_600m": {
+          "n": 5,
+          "cer_mean": 0.0122,
+          "cer_nospace_mean": 0.014,
+          "cer_per_utterance": [
+            0.0,
+            0.0127,
+            0.0,
+            0.0,
+            0.0484
+          ]
+        }
+      }
+    }
+  },
+  "roundtrip_asr_indic_en": {
+    "measured_at": "2026-11-24 23:40:12",
+    "method": "synthesise the bench_tts.py round-trip sentences, transcribe, CER vs input text (normalised; see tts_roundtrip_asr.py docstring)",
+    "asr": {
+      "whisper_large_v3": "faster-whisper large-v3 (cpu), language forced, beam 5",
+      "indicconformer_600m": "AI4Bharat IndicConformer-600M CTC ONNX (CPU), language forced"
+    },
+    "per_language": {
+      "en": {
+        "whisper_large_v3": {
+          "n": 5,
+          "cer_mean": 0.0081,
+          "cer_nospace_mean": 0.0098,
+          "cer_per_utterance": [
+            0.0,
+            0.016,
+            0.0,
+            0.0247,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "independent_verification": {
+    "measured_at": "2026-11-25 00:00-00:35",
+    "method": "Fresh worker started with speech_workers/start_tts_worker.cmd; new synthetic sentences (not the bench_tts.py set): per language 3 native sentences (rt) + 1 'mixed' sentence with the number 108 and the English word 'ambulance' inside Indic text (+1 romanised Hinglish for hi) + a 3-sentence reply. Latency = client wall time over HTTP, median of 3 for mixed/long, 1 run for rt, after one warm request; CPU, 8 threads; other agents' ASR evaluation, Ollama and the AI server were running, and the PC was paging (free RAM 0.3-3 GB). CER: IndicConformer-600M int8 (hi/kn/ta/te) and faster-whisper large-v3-turbo int8 on CPU (all); reference = input text for rt, worker-prepared spoken text (digits spelt, loanwords transliterated) for mixed/hinglish; normalisation as tts_roundtrip_asr.py. n is small (3 rt + 1 mixed per language); treat as a smoke check, not an accuracy figure. No human listening test.",
+    "startup": {
+      "ready_after_s": [
+        48,
+        51
+      ],
+      "private_mb_at_ready": [
+        4709,
+        4523
+      ],
+      "private_mb_after_sustained_use": {
+        "min": 5549,
+        "max": 6099
+      },
+      "note": "working set was trimmed to 10-500 MB at times by the OS: the laptop was out of free RAM with the AI server, Ollama and ASR evaluations running"
+    },
+    "binding": "127.0.0.1:8791 only (netstat)",
+    "logging": "uvicorn access log has paths only; sehat.tts logs language, char count, durations; 0 of 188 distinct test words found in the logs",
+    "per_language": {
+      "en": {
+        "engine": "kokoro-82m/af_heart",
+        "single_sentence_latency_s": {
+          "min": 1.171,
+          "median": 1.631,
+          "max": 1.846
+        },
+        "single_sentence_audio_s": {
+          "min": 3.675,
+          "max": 5.425
+        },
+        "single_sentence_rtf_median": 0.383,
+        "three_sentence_reply": {
+          "audio_s": 14.25,
+          "latency_s": 7.513,
+          "rtf": 0.527
+        },
+        "wav_valid_all": true,
+        "roundtrip_cer": {
+          "whisper_large-v3-turbo": {
+            "mixed": {
+              "n": 1,
+              "cer": 0.0,
+              "cer_nospace": 0.0,
+              "per_utt": [
+                0.0
+              ]
+            },
+            "rt": {
+              "n": 3,
+              "cer": 0.0227,
+              "cer_nospace": 0.0271,
+              "per_utt": [
+                0.0,
+                0.0364,
+                0.0317
+              ]
+            }
+          }
+        },
+        "number_108_heard": {
+          "whisper_heard_108": true
+        }
+      },
+      "hi": {
+        "engine": "ai4bharat-indic-tts-v1/hi-fastpitch-hifigan (female, onnxruntime HiFi-GAN)",
+        "single_sentence_latency_s": {
+          "min": 1.213,
+          "median": 1.777,
+          "max": 1.844
+        },
+        "single_sentence_audio_s": {
+          "min": 2.81,
+          "max": 4.807
+        },
+        "single_sentence_rtf_median": 0.486,
+        "three_sentence_reply": {
+          "audio_s": 14.267,
+          "latency_s": 8.235,
+          "rtf": 0.577
+        },
+        "wav_valid_all": true,
+        "roundtrip_cer": {
+          "indicconformer_600m": {
+            "mixed": {
+              "n": 1,
+              "cer": 0.0,
+              "cer_nospace": 0.0,
+              "per_utt": [
+                0.0
+              ]
+            },
+            "rt": {
+              "n": 3,
+              "cer": 0.0093,
+              "cer_nospace": 0.0119,
+              "per_utt": [
+                0.0278,
+                0.0,
+                0.0
+              ]
+            },
+            "hinglish": {
+              "n": 1,
+              "cer": 0.0,
+              "cer_nospace": 0.0,
+              "per_utt": [
+                0.0
+              ]
+            }
+          },
+          "whisper_large-v3-turbo": {
+            "mixed": {
+              "n": 1,
+              "cer": 0.0145,
+              "cer_nospace": 0.0185,
+              "per_utt": [
+                0.0145
+              ]
+            },
+            "rt": {
+              "n": 3,
+              "cer": 0.0161,
+              "cer_nospace": 0.02,
+              "per_utt": [
+                0.0278,
+                0.0204,
+                0.0
+              ]
+            },
+            "hinglish": {
+              "n": 1,
+              "cer": 0.0,
+              "cer_nospace": 0.0,
+              "per_utt": [
+                0.0
+              ]
+            }
+          }
+        },
+        "number_108_heard": {
+          "indicconformer_heard_108": true,
+          "whisper_heard_108": true
+        }
+      },
+      "kn": {
+        "engine": "ai4bharat-indic-tts-v1/kn-fastpitch-hifigan (female, onnxruntime HiFi-GAN)",
+        "single_sentence_latency_s": {
+          "min": 2.555,
+          "median": 2.981,
+          "max": 3.479
+        },
+        "single_sentence_audio_s": {
+          "min": 5.132,
+          "max": 6.966
+        },
+        "single_sentence_rtf_median": 0.522,
+        "three_sentence_reply": {
+          "audio_s": 16.764,
+          "latency_s": 5.507,
+          "rtf": 0.329
+        },
+        "wav_valid_all": true,
+        "roundtrip_cer": {
+          "indicconformer_600m": {
+            "mixed": {
+              "n": 1,
+              "cer": 0.0735,
+              "cer_nospace": 0.069,
+              "per_utt": [
+                0.0735
+              ]
+            },
+            "rt": {
+              "n": 3,
+              "cer": 0.0339,
+              "cer_nospace": 0.0377,
+              "per_utt": [
+                0.0,
+                0.0,
+                0.1017
+              ]
+            }
+          },
+          "whisper_large-v3-turbo": {
+            "mixed": {
+              "n": 1,
+              "cer": 0.0735,
+              "cer_nospace": 0.069,
+              "per_utt": [
+                0.0735
+              ]
+            },
+            "rt": {
+              "n": 3,
+              "cer": 0.1002,
+              "cer_nospace": 0.0932,
+              "per_utt": [
+                0.0656,
+                0.0317,
+                0.2034
+              ]
+            }
+          }
+        },
+        "number_108_heard": {
+          "indicconformer_heard_108": true,
+          "whisper_heard_108": true
+        }
+      },
+      "ta": {
+        "engine": "ai4bharat-indic-tts-v1/ta-fastpitch-hifigan (female, onnxruntime HiFi-GAN)",
+        "single_sentence_latency_s": {
+          "min": 2.083,
+          "median": 2.196,
+          "max": 2.446
+        },
+        "single_sentence_audio_s": {
+          "min": 4.238,
+          "max": 5.759
+        },
+        "single_sentence_rtf_median": 0.469,
+        "three_sentence_reply": {
+          "audio_s": 16.427,
+          "latency_s": 6.072,
+          "rtf": 0.37
+        },
+        "wav_valid_all": true,
+        "roundtrip_cer": {
+          "indicconformer_600m": {
+            "mixed": {
+              "n": 1,
+              "cer": 0.0361,
+              "cer_nospace": 0.0274,
+              "per_utt": [
+                0.0361
+              ]
+            },
+            "rt": {
+              "n": 3,
+              "cer": 0.0153,
+              "cer_nospace": 0.0119,
+              "per_utt": [
+                0.0,
+                0.0317,
+                0.0141
+              ]
+            }
+          },
+          "whisper_large-v3-turbo": {
+            "mixed": {
+              "n": 1,
+              "cer": 0.0602,
+              "cer_nospace": 0.0548,
+              "per_utt": [
+                0.0602
+              ]
+            },
+            "rt": {
+              "n": 3,
+              "cer": 0.0768,
+              "cer_nospace": 0.0858,
+              "per_utt": [
+                0.1228,
+                0.0794,
+                0.0282
+              ]
+            }
+          }
+        },
+        "number_108_heard": {
+          "indicconformer_heard_108": true,
+          "whisper_heard_108": true
+        }
+      },
+      "te": {
+        "engine": "ai4bharat-indic-tts-v1/te-fastpitch-hifigan (female, onnxruntime HiFi-GAN)",
+        "single_sentence_latency_s": {
+          "min": 1.658,
+          "median": 1.996,
+          "max": 2.618
+        },
+        "single_sentence_audio_s": {
+          "min": 3.889,
+          "max": 6.931
+        },
+        "single_sentence_rtf_median": 0.435,
+        "three_sentence_reply": {
+          "audio_s": 14.059,
+          "latency_s": 6.575,
+          "rtf": 0.468
+        },
+        "wav_valid_all": true,
+        "roundtrip_cer": {
+          "indicconformer_600m": {
+            "mixed": {
+              "n": 1,
+              "cer": 0.0864,
+              "cer_nospace": 0.1,
+              "per_utt": [
+                0.0864
+              ]
+            },
+            "rt": {
+              "n": 3,
+              "cer": 0.0245,
+              "cer_nospace": 0.0205,
+              "per_utt": [
+                0.0545,
+                0.0,
+                0.0189
+              ]
+            }
+          },
+          "whisper_large-v3-turbo": {
+            "mixed": {
+              "n": 1,
+              "cer": 0.1481,
+              "cer_nospace": 0.1429,
+              "per_utt": [
+                0.1481
+              ]
+            },
+            "rt": {
+              "n": 3,
+              "cer": 0.17,
+              "cer_nospace": 0.1486,
+              "per_utt": [
+                0.1818,
+                0.1017,
+                0.2264
+              ]
+            }
+          }
+        },
+        "number_108_heard": {
+          "indicconformer_heard_108": true,
+          "whisper_heard_108": false
+        }
+      }
+    },
+    "fixes_verified_after_restart": {
+      "real_reply_forms": "₹5 लाख/ಲಕ್ಷ/லட்சம்/లక్షల, 108ಗೆ/108-க்கு/108కి, Dr., 100.4°F, 1800-180-1104, 24x7: IndicConformer heard 108 and 'five lakh' in hi/kn/ta/te (CER 0.0/0.0/5.6/4.7%); Whisper turbo read the English sentence back correctly",
+      "validation_422_echo": "fixed: 422 bodies no longer echo submitted text",
+      "registry_integration": "ai_server.tts.TTSRegistry with LocalTTSWorkerEngine(engine_id='local'): synthesize and synthesize_long return audio/wav for all 5 languages; worker errors surface as TTSError",
+      "pool_order": "3 concurrent requests (AI server pool size) finished in submission order"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "model": "large-v3",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "beam_size": 5,
+  "model_load_s": 10.62,
+  "note": "References are best-effort team transcripts (machine-assisted, uncertain); treat as approximate.",
+  "languages": {
+    "ta": {
+      "clips": 24,
+      "wer": 1.0317,
+      "cer": 0.7619,
+      "mean_latency_s": 7.283,
+      "p95_latency_s": 21.65,
+      "mean_audio_s": 11.79,
+      "rtf": 0.618
+    },
+    "kn": {
+      "clips": 31,
+      "wer": 1.6441,
+      "cer": 1.2188,
+      "mean_latency_s": 6.462,
+      "p95_latency_s": 11.156,
+      "mean_audio_s": 13.27,
+      "rtf": 0.487
+    },
+    "te": {
+      "clips": 5,
+      "wer": 0.7556,
+      "cer": 0.5378,
+      "mean_latency_s": 1.79,
+      "p95_latency_s": 2.057,
+      "mean_audio_s": 4.95,
+      "rtf": 0.362
+    },
+    "en": {
+      "clips": 20,
+      "wer": 2.6667,
+      "cer": 3.0146,
+      "mean_latency_s": 1.348,
+      "p95_latency_s": 1.866,
+      "mean_audio_s": 15.9,
+      "rtf": 0.085
+    },
+    "hi": {
+      "clips": 13,
+      "wer": 0.1981,
+      "cer": 0.0688,
+      "mean_latency_s": 1.838,
+      "p95_latency_s": 2.317,
+      "mean_audio_s": 7.73,
+      "rtf": 0.238
+    }
+  }
+}

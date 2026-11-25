@@ -1,0 +1,138 @@
+{
+  "id": "pm-matru-vandana-yojana",
+  "kind": "scheme",
+  "title": "Pradhan Mantri Matru Vandana Yojana (PMMVY) maternity benefit",
+  "jurisdiction": "India",
+  "audience": "Pregnant women and new mothers from poor or disadvantaged groups",
+  "summary": "PMMVY gives ₹5,000 to a mother for her first child, paid in two parts. If the second child is a girl, the mother gets ₹6,000. The money goes to the mother's Aadhaar-linked bank or post office account. Your Anganwadi worker or ASHA can fill the form for you.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "For the first child you get ₹5,000 in two parts. The first part of ₹3,000 comes after the pregnancy is registered and at least two antenatal check-ups are done. The second part of ₹2,000 comes after the birth is registered and the baby gets the first round of vaccines (14 weeks). If the second child is a girl, you get ₹6,000 in one payment; the pregnancy must be registered with at least two antenatal check-ups, and the money comes after her birth is registered and her 14-week vaccines are done. The money partly makes up for lost wages so the mother can rest before and after delivery. You can also get JSY money after an institutional delivery.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Any one of these makes you eligible: SC or ST woman; disability of 40% or more; BPL ration card or NFSA ration card; PM-JAY (Ayushman) beneficiary; e-Shram card; woman farmer under PM-Kisan; MGNREGA job card; or family income below ₹8 lakh a year. Pregnant or breastfeeding Anganwadi workers, Anganwadi helpers and ASHAs are also eligible. The mother should be between 18 years 7 months and 55 years old when the baby is born. You can register up to 270 days after the birth. After a miscarriage or stillbirth, a later pregnancy is treated as a fresh case. Telangana and Odisha do not run PMMVY, because they run their own maternity benefit schemes.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "Your Aadhaar is compulsory; your husband's Aadhaar is not needed. You need a bank or post office account linked with Aadhaar, and a mobile number. Keep one eligibility proof, such as an SC/ST certificate, BPL or NFSA ration card, e-Shram card, MGNREGA job card or PM-JAY card. Also keep your MCP card, the date of your last period (LMP), check-up dates, and later the birth certificate and vaccination details.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Your nearest Anganwadi worker or ASHA can fill the form online for you. You can also apply yourself on pmmvy.wcd.gov.in or the PMMVY mobile app. After the block-level officer approves it, the money is sent straight to your Aadhaar-linked account (DBT). If your account is not linked with Aadhaar, visit your bank or post office to link it.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "PMMVY helpline: 1515, from 9 am to 6 pm. Website: pmmvy.wcd.gov.in, where you can also track your application.",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "In Telangana or Odisha, ask your Anganwadi centre or PHC about the state's own maternity scheme. Your Anganwadi worker or ASHA can check the status of your application on the portal or app.",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "PMMVY helpline (9 am to 6 pm)",
+      "number": "1515",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "matru vandana",
+      "pmmvy",
+      "5000 rupees pregnancy",
+      "pregnant women 5000",
+      "maternity benefit",
+      "second girl child 6000",
+      "anganwadi pregnancy money",
+      "pradhan mantri matru vandana yojana"
+    ],
+    "hi": [
+      "मातृ वंदना योजना",
+      "प्रधानमंत्री मातृ वंदना योजना",
+      "गर्भवती महिला 5000 रुपये",
+      "पहले बच्चे के 5000",
+      "दूसरी बेटी 6000",
+      "मातृत्व लाभ",
+      "matru vandana",
+      "pmmvy",
+      "aanganwadi se paisa"
+    ],
+    "kn": [
+      "ಮಾತೃ ವಂದನಾ ಯೋಜನೆ",
+      "ಗರ್ಭಿಣಿಯರಿಗೆ 5000 ರೂಪಾಯಿ",
+      "ಹೆರಿಗೆ ಭತ್ಯೆ",
+      "ಎರಡನೇ ಹೆಣ್ಣು ಮಗು 6000",
+      "ಅಂಗನವಾಡಿ ನೋಂದಣಿ",
+      "ತಾಯಿ ಸಹಾಯಧನ"
+    ],
+    "ta": [
+      "மாத்ரு வந்தனா யோஜனா",
+      "கர்ப்பிணி 5000 ரூபாய்",
+      "மகப்பேறு உதவித்தொகை",
+      "இரண்டாவது பெண் குழந்தை 6000",
+      "அங்கன்வாடி பதிவு",
+      "தாய்மை உதவி"
+    ],
+    "te": [
+      "మాతృ వందన యోజన",
+      "గర్భిణీలకు 5000 రూపాయలు",
+      "ప్రసూతి ప్రయోజనం",
+      "రెండో ఆడపిల్లకు 6000",
+      "అంగన్వాడీ నమోదు",
+      "తల్లి సహాయధనం"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "PMMVY Frequently Asked Questions",
+      "publisher": "Ministry of Women and Child Development",
+      "url": "https://pmmvy.wcd.gov.in/Home/FrequentlyAskedQuestions",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "PMMVY Contact Us (helpline)",
+      "publisher": "Ministry of Women and Child Development",
+      "url": "https://pmmvy.wcd.gov.in/Home/Contact",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Pradhan Mantri Matru Vandana Yojana portal home (Track Status; figures updated 31 October 2026)",
+      "publisher": "Ministry of Women and Child Development",
+      "url": "https://pmmvy.wcd.gov.in/",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "The PMMVY 2.0 rules sit under the Mission Shakti guidelines for 2021-22 to 2025-26; I could not confirm a newer guideline period, although the portal was active and updated on 31 October 2026."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

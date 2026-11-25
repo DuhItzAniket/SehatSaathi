@@ -1,0 +1,83 @@
+{
+  "id": "jaundice-hepatitis-a-e",
+  "kind": "health",
+  "title": "Jaundice and hepatitis A and E",
+  "jurisdiction": "India",
+  "audience": "Anyone with yellow eyes or skin, pregnant women, and families in areas with unsafe water",
+  "summary": "Jaundice means the eyes or skin turn yellow, and it needs a doctor's check. In India, a common cause is hepatitis A or E, liver infections that spread through dirty water or food. Most people recover fully with rest and fluids, but hepatitis E can be very dangerous in pregnancy. Do not take medicines, even paracetamol, unless a doctor advises.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Jaundice means the skin or the whites of the eyes turn yellow. It can be a sign of a serious problem such as liver disease, so it needs medical help. In India, hepatitis A and hepatitis E are important causes; these are liver infections caused by viruses. These viruses spread through water or food that has been dirtied by the stool of an infected person. Most people with hepatitis A or E recover fully, but recovery can take several weeks or months.",
+      "source_ids": ["s1", "s2", "s3", "s5"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Illness often starts with mild fever, loss of appetite, nausea, vomiting and tiredness. Then the eyes and skin may turn yellow. Urine becomes dark, and stools may become pale or clay-coloured. There may be pain in the upper right side of the stomach, and itching. Young children often have mild illness or no signs at all.",
+      "source_ids": ["s1", "s2", "s3", "s4"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "There is no specific medicine that cures hepatitis A or E; care means rest, fluids and good food. Rest and drink plenty of fluids. Do not drink alcohol. Do not take any medicine, including paracetamol, unless a doctor tells you to, because some medicines can harm the liver. Wash your hands well after using the toilet, and do not cook or serve food for others while you are ill. Fatty foods may cause vomiting, so avoid them while you are very ill.",
+      "source_ids": ["s2", "s3", "s4", "s7"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "See a doctor soon if your skin or the whites of your eyes look yellow. A pregnant woman with jaundice needs medical care quickly, because hepatitis E can be very dangerous in pregnancy and may need hospital care. People over 60 or with an existing liver disease should also get urgent advice. A blood test can confirm hepatitis A or E. Yellow skin is common in newborn babies and is usually harmless, but get the baby checked, and go at once if the baby is very sleepy, not feeding, or turned yellow in the first 24 hours.",
+      "source_ids": ["s1", "s3", "s4", "s5", "s6"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Drink safe water; if you are not sure, boil it, because boiling is the best way to kill the hepatitis A virus. Avoid drinking water or ice when you do not know if it is clean. Wash your hands with soap before eating and cooking, and after using the toilet. Use a proper toilet and keep sewage away from drinking water. A vaccine against hepatitis A is available; ask a doctor if it is suitable for you.",
+      "source_ids": ["s1", "s2", "s3", "s7"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "The free national hepatitis helpline under the National Viral Hepatitis Control Program is 1800-11-6666. Visit your nearest Primary Health Centre (PHC) or government hospital for a check-up and blood tests. In an emergency, dial 108 for an ambulance in most states, or call 112.",
+      "source_ids": ["s8", "s9", "s10", "s11"]
+    }
+  ],
+  "red_flags": [
+    "Confusion, unusual behaviour, or restlessness",
+    "Sleeping in the day and staying awake at night (changed sleep pattern)",
+    "Very drowsy or hard to wake",
+    "Vomiting that does not stop",
+    "Bleeding from any part of the body",
+    "Jaundice in a pregnant woman",
+    "A newborn with yellow skin who is very sleepy, not feeding, floppy or stiff, or less than 24 hours old"
+  ],
+  "helplines": [
+    { "name": "NVHCP / Ni-kshay Sampark TB and Hepatitis helpline (toll-free)", "number": "1800-11-6666", "source_ids": ["s8", "s9"] },
+    { "name": "Emergency ambulance (most states)", "number": "108", "source_ids": ["s10"] },
+    { "name": "National emergency number (ERSS)", "number": "112", "source_ids": ["s11"] }
+  ],
+  "keywords": {
+    "en": ["jaundice", "yellow eyes", "yellow skin", "hepatitis", "hepatitis A", "hepatitis E", "liver infection", "dark urine", "yellow urine", "pale stool", "newborn jaundice"],
+    "hi": ["पीलिया", "आंखें पीली", "पीला पेशाब", "हेपेटाइटिस", "लिवर की बीमारी", "जिगर", "कामला", "piliya", "aankhen peeli", "peela peshab"],
+    "kn": ["ಕಾಮಾಲೆ", "ಜಾಂಡೀಸ್", "ಕಣ್ಣು ಹಳದಿ", "ಹಳದಿ ಮೂತ್ರ", "ಹೆಪಟೈಟಿಸ್", "ಯಕೃತ್ತು", "ಲಿವರ್ ಸಮಸ್ಯೆ"],
+    "ta": ["மஞ்சள் காமாலை", "காமாலை", "கண் மஞ்சள்", "மஞ்சள் சிறுநீர்", "ஹெபடைடிஸ்", "கல்லீரல் நோய்", "மஞ்சள் காமாலை குழந்தை"],
+    "te": ["పచ్చ కామెర్లు", "కామెర్లు", "కళ్ళు పచ్చగా", "పచ్చ మూత్రం", "హెపటైటిస్", "కాలేయం", "లివర్ సమస్య"]
+  },
+  "sources": [
+    { "id": "s1", "title": "National Guidelines for Diagnosis & Management of Viral Hepatitis", "publisher": "National Viral Hepatitis Control Program (NVHCP), MoHFW, Government of India", "url": "https://nvhcp.mohfw.gov.in/common_libs/diagnosis-management-viral-hepatitis.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Hepatitis A (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Hepatitis E (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-e", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Hepatitis A", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/hepatitis-a/", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Jaundice", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/jaundice/", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Jaundice in babies", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/jaundice-in-babies/", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Hepatitis A", "publisher": "MedlinePlus, US National Library of Medicine", "url": "https://medlineplus.gov/ency/article/000278.htm", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "National Viral Hepatitis Control Program home page (helpline)", "publisher": "National Viral Hepatitis Control Program (NVHCP), MoHFW, Government of India", "url": "https://nvhcp.mohfw.gov.in/", "accessed": "2026-11-24" },
+    { "id": "s9", "title": "India Speeding Towards TB Elimination (24 March 2026), naming the Ni-kshay Sampark TB and Hepatitis helpline", "publisher": "Press Information Bureau, Government of India", "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026324833001.pdf", "accessed": "2026-11-24" },
+    { "id": "s10", "title": "ERS/Patient Transport Service: National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW, Government of India", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s11", "title": "Women safety initiatives: Emergency Response Support System (112) (press release, 29 March 2025)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Paracetamol: WHO advises avoiding unnecessary liver-harming medicines such as paracetamol in hepatitis A and E, while the NVHCP guideline mentions paracetamol 'if needed' for fever in acute liver failure under hospital care. The sections therefore leave any medicine to the doctor.",
+    "Whether hepatitis A and E tests and care are free for patients at all government facilities: the NVHCP guideline budgets grant-in-aid for hepatitis A and E case management at treatment centres, but patient charges were not confirmed.",
+    "Whether a hepatitis A vaccine is offered free under India's public programme was not confirmed; only the general WHO and NVHCP statements that a vaccine exists are used.",
+    "Jaundice has other causes too (for example gallstones, alcohol-related liver disease, malaria, leptospirosis); this entry focuses on hepatitis A and E and does not try to tell causes apart.",
+    "The NVHCP website certificate chain could not be verified by the standard Python client; pages were read with the Windows system client instead."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

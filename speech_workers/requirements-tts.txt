@@ -1,0 +1,28 @@
+# Local TTS worker (speech_workers/tts_worker.py) - Python 3.11, Windows 11.
+#
+# The venv is created with --system-site-packages so it reuses the global
+# torch 2.5.1+cu121 / torchaudio 2.5.1 instead of downloading another copy:
+#   py -3.11 -m venv --system-site-packages .venv-tts
+#   .venv-tts\Scripts\python.exe -m pip install -r speech_workers\requirements-tts.txt -c speech_workers\constraints-tts.txt
+# constraints-tts.txt pins torch/torchaudio/numpy so pip can never replace them.
+# After installing, check:  .venv-tts\Scripts\python.exe -c "import torch; print(torch.__version__)"  -> 2.5.1+cu121
+#
+# Model weights are not pip packages:
+#   * Indic-TTS v1 checkpoints (MIT): https://github.com/AI4Bharat/Indic-TTS/releases/tag/v1-checkpoints-release
+#     {hi,kn,ta,te,en}.zip -> data/models/indic-tts via speech_workers/prepare_indic_tts.py
+#   * Kokoro-82M (Apache-2.0): hexgrad/Kokoro-82M in the Hugging Face cache (kokoro-v1_0.pth + voices/af_heart.pt)
+
+coqui-tts==0.27.5            # MPL-2.0; FastPitch + HiFi-GAN inference for Indic-TTS
+coqui-tts-trainer==0.3.3
+transformers==4.57.1         # imported by coqui-tts at package import
+kokoro==0.9.4                # Apache-2.0; English voice
+misaki[en]==0.9.4            # Kokoro G2P (spaCy + espeak-ng fallback)
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+espeakng-loader==0.2.4
+num2words==0.5.14
+soundfile==0.14.0
+scipy==1.17.1
+fastapi==0.136.0
+uvicorn==0.44.0
+psutil==7.2.2
+loguru==0.8.0

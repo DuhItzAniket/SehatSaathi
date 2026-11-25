@@ -1,0 +1,79 @@
+{
+  "id": "heart-attack-stroke-signs",
+  "kind": "health",
+  "title": "Heart attack and stroke warning signs (FAST)",
+  "jurisdiction": "India",
+  "audience": "Everyone, especially older adults and people with high blood pressure, diabetes or tobacco use",
+  "summary": "A heart attack or a stroke is an emergency. Chest pain, or a drooping face, a weak arm or slurred speech, means call 108 or 112 at once. Do not wait to see if it goes away. The sooner treatment starts, the better the chance of a good recovery.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "A heart attack happens when blood flow to part of the heart is blocked, usually by a blood clot. A stroke happens when blood flow to part of the brain stops, or when a blood vessel in the brain bursts. Both are medical emergencies. The sooner treatment starts, the less damage is done and the better the chance of a good recovery.",
+      "source_ids": ["s2", "s4", "s6"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Heart attack: chest pain or a tight, squeezing feeling, which may spread to the arm, shoulder, neck, jaw or back. There may also be shortness of breath, sweating, feeling sick or vomiting, or feeling weak, light-headed or faint. Women more often also have unusual tiredness and nausea. Stroke: remember FAST. Face drooping on one side, Arm weakness so one arm cannot be held up, Speech that is slurred or confused, and Time to call an ambulance at once. Other stroke signs are weakness or numbness on one side of the body, blurred vision or loss of sight, dizziness or a fall, and a severe headache.",
+      "source_ids": ["s1", "s2", "s3", "s4", "s5"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Call 108 or 112 at once, and follow what the call-taker tells you. Do not drive yourself to the hospital. For a possible heart attack, help the person sit and rest with the back supported. If the person stops responding and stops breathing, start CPR if you know how. Tell the doctor when the stroke signs started, because some stroke treatment works only if started within about four and a half hours.",
+      "source_ids": ["s1", "s2", "s3", "s7", "s8"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Any of these signs is an emergency, even if it seems mild. People with these signs should get medical care immediately. Stroke signs can stop after a short time, but you still need help straight away. If you had stroke signs in the last 24 hours, even if they have stopped, get emergency help.",
+      "source_ids": ["s1", "s5"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Stop smoking and using tobacco. Eat a balanced diet with less salt and less saturated fat. Keep a healthy weight, be active, and cut down on alcohol. Get your blood pressure checked and keep it under control, because high blood pressure can cause heart attack and stroke.",
+      "source_ids": ["s5", "s6", "s9"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "In most states you can dial 108 for an emergency ambulance. 112 is India's single emergency number for all kinds of emergencies. Under the government NCD programme, NCD clinics run at district level and at community health centres, and Cardiac Care Units have been set up.",
+      "source_ids": ["s7", "s8", "s10"]
+    }
+  ],
+  "red_flags": [
+    "Chest pain, pressure or a squeezing feeling, which may spread to the arm, neck, jaw or back",
+    "Shortness of breath, sweating, vomiting, or feeling faint, with chest discomfort",
+    "Face drooping on one side",
+    "Weakness or numbness in one arm or one side of the body",
+    "Slurred speech or confusion",
+    "Blurred vision or loss of sight, dizziness or a fall, or a severe headache",
+    "Stroke signs that came and went in the last 24 hours"
+  ],
+  "helplines": [
+    { "name": "Ambulance for emergencies (in most states)", "number": "108", "source_ids": ["s7"] },
+    { "name": "National emergency number", "number": "112", "source_ids": ["s8"] }
+  ],
+  "keywords": {
+    "en": ["heart attack", "chest pain", "stroke", "paralysis", "face drooping", "arm weakness", "slurred speech", "FAST", "brain attack", "sudden numbness", "ambulance", "chest tightness"],
+    "hi": ["दिल का दौरा", "हार्ट अटैक", "सीने में दर्द", "छाती में दर्द", "लकवा", "पक्षाघात", "ब्रेन स्ट्रोक", "मुंह टेढ़ा होना", "हाथ में कमजोरी", "बोलने में दिक्कत", "lakwa", "heart attack", "seene mein dard"],
+    "kn": ["ಹೃದಯಾಘಾತ", "ಹಾರ್ಟ್ ಅಟ್ಯಾಕ್", "ಎದೆನೋವು", "ಪಾರ್ಶ್ವವಾಯು", "ಲಕ್ವಾ", "ಸ್ಟ್ರೋಕ್", "ಮುಖ ಸೊಟ್ಟಗಾಗುವುದು", "ಕೈ ದುರ್ಬಲ", "ಮಾತು ತೊದಲುವುದು", "ಆಂಬ್ಯುಲೆನ್ಸ್"],
+    "ta": ["மாரடைப்பு", "ஹார்ட் அட்டாக்", "நெஞ்சு வலி", "பக்கவாதம்", "ஸ்ட்ரோக்", "முகம் கோணுதல்", "கை பலவீனம்", "பேச்சு குழறல்", "வாதம்", "ஆம்புலன்ஸ்"],
+    "te": ["గుండెపోటు", "హార్ట్ అటాక్", "ఛాతి నొప్పి", "పక్షవాతం", "స్ట్రోక్", "ముఖం వంకర", "చేయి బలహీనత", "మాట తడబడటం", "లకవా", "అంబులెన్స్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Stroke: symptoms", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Stroke (medical encyclopedia)", "publisher": "MedlinePlus, US National Library of Medicine", "url": "https://medlineplus.gov/ency/article/000726.htm", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Heart attack: symptoms", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "About heart attack and symptoms", "publisher": "US Centers for Disease Control and Prevention (CDC)", "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Cardiovascular diseases (CVDs): fact sheet (31 July 2025)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Heart attack", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/heart-attack/", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Public-Private Partnerships in Health Care under the National Health Mission in India: A Review (December 2021), section on emergency ambulance services", "publisher": "National Health Systems Resource Centre (NHSRC)", "url": "https://nhsrcindia.org/sites/default/files/2022-09/PPP%20BOOK%2027.05.2022_0.pdf", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "Emergency Response Support System (ERSS 2.0) Guidelines, January 2026", "publisher": "Ministry of Home Affairs, Government of India", "url": "https://www.mha.gov.in/files/inline-documents/GuidelinesERSS20_03112026.pdf", "accessed": "2026-11-24" },
+    { "id": "s9", "title": "Hypertension: fact sheet (25 September 2025)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension", "accessed": "2026-11-24" },
+    { "id": "s10", "title": "Steps taken to Control Hypertension and Diabetes (12 August 2025)", "publisher": "Press Information Bureau, Ministry of Health and Family Welfare", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155451", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "The NHS heart attack page advises taking aspirin 300 mg while waiting for help, if not allergic. This is a medicine dose and is deliberately left out under the medicine rules for this knowledge base; the ambulance call-taker or a doctor can advise.",
+    "The newer 'BE FAST' version (adding balance loss and eye changes) from the American Stroke Association was seen only in search results; the page was not opened, so it is not included.",
+    "The number of states using 108 comes from a December 2021 NHSRC review (33 States and UTs could dial 108 or 102) and may have changed; the text says 'in most states'."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

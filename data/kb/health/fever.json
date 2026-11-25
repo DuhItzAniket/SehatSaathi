@@ -1,0 +1,77 @@
+{
+  "id": "fever",
+  "kind": "health",
+  "title": "Fever (high temperature) in adults and children",
+  "jurisdiction": "India",
+  "audience": "Anyone with a fever, and parents or carers of a child with fever",
+  "summary": "Fever means the body is hotter than normal, usually 38°C or more. It is often the body fighting an infection such as a cold or flu, and many fevers get better in a few days. In places where malaria or dengue is common, a fever may need a quick blood test. Some danger signs mean you must get help at once.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "A fever is when your body temperature is higher than normal. A temperature of 38°C or more is usually called a fever. It is often the body's way of fighting an infection, such as a cold or flu. Fever is very common in young children, and it usually settles in 1 to 4 days.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "The chest or back feels hotter than usual. You may feel hot or cold, shiver or sweat, and a child may look or feel unwell. A digital thermometer can be used under the arm, or under the tongue for adults. You may have a fever even if the thermometer shows less than 38°C but you feel hot, cold or shivery.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Rest and drink plenty of fluids, such as water. If your baby is breastfed, keep breastfeeding as usual. Paracetamol can ease discomfort; follow the label or ask a doctor or pharmacist, and do not give paracetamol to a baby under 2 months. Do not give aspirin to children under 16 years. If the fever could be dengue, do not take aspirin or ibuprofen, because they can increase bleeding. Do not cover a child with too many clothes or blankets.",
+      "source_ids": ["s1", "s2", "s6"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "See a doctor if the fever is not getting better or is getting worse. An adult with fever for more than 2 to 3 days should contact a doctor. A baby under 3 months with a temperature of 38°C or more needs medical advice quickly. Get help if a child's fever lasts 5 days or more, or if the child does not want to eat or is not their usual self. In areas where malaria is common, a fever should be tested for malaria with a quick test (RDT) or a blood slide. Anyone who may have dengue should see a doctor at once.",
+      "source_ids": ["s1", "s2", "s3", "s4", "s5"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Your ASHA worker can do a quick malaria test for fever and can send you to the Primary Health Centre (PHC) if needed. For an emergency ambulance, dial 108 in most states. In many states, 102 is the ambulance number for pregnant women and children. You can also call 112, the national emergency number.",
+      "source_ids": ["s4", "s7", "s8"]
+    }
+  ],
+  "red_flags": [
+    "Stiff neck, very bad headache, or pain when looking at bright light",
+    "A rash that does not fade when you press a glass against it",
+    "A fit (seizure), or shaking that will not stop",
+    "Very sleepy, hard to wake, or confused",
+    "Difficulty breathing, very fast breathing, or blue, grey or very pale lips or tongue",
+    "Unusually cold hands and feet, or blotchy, blue, grey or very pale skin",
+    "Not able to drink or breastfeed, or vomiting again and again",
+    "A child with signs of dehydration: very little urine, sunken eyes, no tears when crying",
+    "A baby under 3 months with a temperature of 38°C or more",
+    "Bleeding from the gums or nose, or blood in vomit or stools, during or after a fever"
+  ],
+  "helplines": [
+    { "name": "Emergency ambulance (most states)", "number": "108", "source_ids": ["s7"] },
+    { "name": "Ambulance for pregnant women and children (many states)", "number": "102", "source_ids": ["s7"] },
+    { "name": "National emergency number (ERSS)", "number": "112", "source_ids": ["s8"] }
+  ],
+  "keywords": {
+    "en": ["fever", "high temperature", "body is hot", "feverish", "shivering", "chills", "child has fever", "baby fever", "temperature", "viral fever", "fever not going"],
+    "hi": ["बुखार", "तेज़ बुखार", "ज्वर", "बदन गरम", "कंपकंपी", "ठंड लगना", "बच्चे को बुखार", "तापमान", "bukhar", "tez bukhar", "badan garam", "bachche ko bukhar"],
+    "kn": ["ಜ್ವರ", "ಜೋರು ಜ್ವರ", "ಮೈ ಬಿಸಿ", "ಚಳಿ ಜ್ವರ", "ನಡುಕ", "ಮಗುವಿಗೆ ಜ್ವರ", "ತಾಪಮಾನ", "ಮೈಕೈ ನೋವು"],
+    "ta": ["காய்ச்சல்", "ஜுரம்", "கடும் காய்ச்சல்", "உடம்பு சூடு", "குளிர் காய்ச்சல்", "நடுக்கம்", "குழந்தைக்கு காய்ச்சல்", "வெப்பநிலை"],
+    "te": ["జ్వరం", "తీవ్ర జ్వరం", "ఒళ్ళు వేడి", "చలి జ్వరం", "వణుకు", "పిల్లలకు జ్వరం", "ఉష్ణోగ్రత", "ఒళ్ళు నొప్పులు"]
+  },
+  "sources": [
+    { "id": "s1", "title": "High temperature (fever) in adults", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/symptoms/fever-in-adults/", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "High temperature (fever) in children", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/symptoms/fever-in-children/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Fever", "publisher": "MedlinePlus, US National Library of Medicine", "url": "https://medlineplus.gov/ency/article/003090.htm", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Malaria Training Module for ASHA (2025)", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/Doc/Malaria-Training-Module-ASHA-2025.pdf", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "What Is Dengue", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=535&lid=3710", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Dengue and severe dengue (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "ERS/Patient Transport Service: National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW, Government of India", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "Women safety initiatives: Emergency Response Support System (112) (press release, 29 March 2025)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Sponging with tap or lukewarm water for high fever: recommended in the NCVBDC malaria ASHA module and the NCVBDC chikungunya guideline, but the NHS page advises not to sponge children to cool them, while MedlinePlus says a lukewarm sponge bath may help after fever medicine is given. Because the sources disagree, sponging is left out.",
+    "Ibuprofen for fever: the NHS pages list it, but WHO advises avoiding ibuprofen and aspirin in dengue because of bleeding risk. Ibuprofen is not suggested here.",
+    "Exact paracetamol doses by age (shown in the NCVBDC ASHA module) are not given here; users are told to follow the label or ask a doctor or pharmacist.",
+    "Fever cut-offs in NHS and MedlinePlus pages are written for UK and US health systems (NHS 111/999, US 911); the Indian emergency numbers used here come from NHM and PIB pages."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

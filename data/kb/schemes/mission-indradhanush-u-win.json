@@ -1,0 +1,159 @@
+{
+  "id": "mission-indradhanush-u-win",
+  "kind": "scheme",
+  "title": "Free vaccination: Universal Immunisation Programme, Mission Indradhanush and U-WIN",
+  "jurisdiction": "India",
+  "audience": "Pregnant women, babies, children and adolescents",
+  "summary": "The government gives vaccines free to children and pregnant women at government health centres and village sessions. Mission Indradhanush is a catch-up drive to reach those who missed doses. U-WIN is the online system that records every dose and gives you a digital vaccine certificate.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Free vaccines protect against 12 diseases: severe childhood TB, diphtheria, whooping cough, tetanus, polio, measles, rubella, hepatitis B, Hib (meningitis and pneumonia), rotavirus diarrhoea, pneumococcal pneumonia and Japanese encephalitis. The Japanese encephalitis vaccine is given only in districts where that disease is found. Vaccines are given at PHCs, CHCs, government hospitals, sub-centres and outreach sessions at Anganwadi centres in villages. Mission Indradhanush is a catch-up drive for children and pregnant women who are unvaccinated or have missed some doses. U-WIN records every dose and gives a QR-code e-vaccination certificate that updates after each dose. U-WIN also sends SMS reminders for the next due dose.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "All pregnant women and children can get these vaccines, and adolescents can also be registered on U-WIN. A baby's vaccine visits are at birth, 6 weeks, 10 weeks, 14 weeks, 9 to 12 months and 16 to 24 months. Further doses are given at 5 to 6 years, 10 years and 16 years. Pregnant women get the Td (tetanus and adult diphtheria) vaccine. In February 2026 a free HPV vaccine campaign was started for 14-year-old girls to protect against cervical cancer.",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "To register on U-WIN you need a mobile number and one photo ID, such as Aadhaar, voter ID, ration card with photo, driving licence or PAN card. The mother, father or guardian registers first, and the child is then registered under that account. Carry the Mother and Child Protection (MCP) card or proof of earlier vaccines.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Register on uwin.mohfw.gov.in or the 'U-WIN Citizen' app, or simply go to a vaccination session and the vaccinator registers you on the spot. Self-registration is not compulsory for routine vaccination. Up to 10 people can be registered with one mobile number. You can book an appointment or walk in, and you can get vaccinated in any state or district. After vaccination you get an SMS with a link to download the certificate.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "Vaccination is free at all government vaccination centres. There is no registration charge on U-WIN.",
+      "source_ids": [
+        "s3",
+        "s1"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask your ANM or ASHA for the date of the next vaccination session near you, often held at the Anganwadi. If a dose was missed, carry the old record so the due dose can be given as per the national schedule.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [],
+  "keywords": {
+    "en": [
+      "vaccination",
+      "baby vaccine",
+      "tika",
+      "u-win",
+      "mission indradhanush",
+      "vaccine schedule",
+      "vaccination certificate",
+      "missed vaccine",
+      "immunisation card",
+      "polio drops",
+      "td injection pregnancy"
+    ],
+    "hi": [
+      "टीकाकरण",
+      "बच्चे का टीका",
+      "मिशन इंद्रधनुष",
+      "यू-विन",
+      "टीका कार्ड",
+      "टीके का सर्टिफिकेट",
+      "छूटा हुआ टीका",
+      "tika",
+      "teeka lagwana",
+      "polio ki dawa",
+      "गर्भवती का टीका"
+    ],
+    "kn": [
+      "ಲಸಿಕೆ",
+      "ಮಗುವಿಗೆ ಲಸಿಕೆ",
+      "ಮಿಷನ್ ಇಂದ್ರಧನುಷ್",
+      "ಯು-ವಿನ್",
+      "ಲಸಿಕೆ ಪ್ರಮಾಣಪತ್ರ",
+      "ತಪ್ಪಿದ ಲಸಿಕೆ",
+      "ಪೋಲಿಯೋ ಹನಿ",
+      "ಚುಚ್ಚುಮದ್ದು"
+    ],
+    "ta": [
+      "தடுப்பூசி",
+      "குழந்தை தடுப்பூசி",
+      "மிஷன் இந்திரதனுஷ்",
+      "யு-வின்",
+      "தடுப்பூசி சான்றிதழ்",
+      "விடுபட்ட தடுப்பூசி",
+      "போலியோ சொட்டு மருந்து",
+      "கர்ப்பிணி தடுப்பூசி"
+    ],
+    "te": [
+      "టీకా",
+      "పిల్లల టీకాలు",
+      "మిషన్ ఇంద్రధనుష్",
+      "యు-విన్",
+      "టీకా సర్టిఫికెట్",
+      "తప్పిన టీకా",
+      "పోలియో చుక్కలు",
+      "గర్భిణీ టీకా"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Celebrating the Power of Vaccines (17 March 2026)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026320830601.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "World Immunization Day 2024: India's Immunization Drive (7 November 2024)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/nov/doc2024119432301.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "U-WIN portal: FAQs, privacy policy and terms (English text of the official site)",
+      "publisher": "Ministry of Health and Family Welfare",
+      "url": "https://uwin.mohfw.gov.in/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Factsheet: Affordable and Accessible Healthcare for All (12 August 2026)",
+      "publisher": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150834",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "The age range covered by U-WIN differs across official pages (birth to 17 years in a 2024 PIB document; 'children till 6 years and adolescents till 18 years' in the U-WIN FAQ; groups up to 19 years in a 2026 PIB document), so no exact upper age is stated in the sections.",
+    "Mission Indradhanush start year: 2014 in the August 2026 PIB factsheet, December 2014 in the November 2024 PIB document, and 2015 in the March 2026 PIB document.",
+    "Number of U-WIN languages: 11 regional languages (2024) and 12 languages (2026) in different PIB documents.",
+    "Whether the February 2026 HPV vaccine campaign (described as a three-month campaign) is still running.",
+    "One New India Samachar issue (March 2026) mentions 13 vaccine-preventable diseases; the PIB documents read here say 12."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

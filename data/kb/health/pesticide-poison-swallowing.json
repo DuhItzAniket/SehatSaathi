@@ -1,0 +1,83 @@
+{
+  "id": "pesticide-poison-swallowing",
+  "kind": "health",
+  "title": "Pesticide or poison swallowed: first aid",
+  "jurisdiction": "India",
+  "audience": "Families and farm workers when someone has swallowed, breathed in or spilled pesticide or another poison",
+  "summary": "Swallowing pesticide or any poison is an emergency, even if the person looks fine. Take them to the nearest hospital at once and carry the bottle or packet. Do not try to make them vomit and do not give food or drink. You can call the National Poisons Information Centre at AIIMS on 1800 116 117 at any time.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Poisoning happens when a harmful substance is swallowed, breathed in or soaks through the skin. Strong farm insecticides, such as organophosphates and carbamates, can be very dangerous. With these, paralysis and death can come very quickly. Do not wait for the person to look or feel sick before getting help.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Signs can include vomiting, diarrhoea, stomach cramps, sleepiness, blurred vision, confusion, trouble breathing, fits and loss of consciousness. With farm insecticides, look also for drooling, watery eyes, small pupils, wheezing, weakness, a slow heartbeat and blue lips. Some signs may start only after a few hours.",
+      "source_ids": ["s2", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Take the person to the nearest hospital or health facility at once; do not try to treat them yourself. Do not make them vomit, because they could choke and stop breathing. Do not give anything to eat or drink. If they are unconscious but breathing, lay them on their side and keep checking their breathing. Take the pesticide bottle, packet or label with you to show the doctor.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "If pesticide got on the skin or in the eyes, wash with plenty of water for at least 15 minutes. Wash skin quickly, because some farm insecticides soak in through bare skin. If the person breathed in the poison, move them to fresh air right away. If the person vomits, keep a little of the vomit in a container for the doctors if you can.",
+      "source_ids": ["s2", "s3"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Every case of swallowed pesticide or poison needs hospital care, even with no signs. The person may need to be watched for several hours in case they get worse. Call an ambulance at once if the person is unconscious, has trouble breathing or has a fit.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Store pesticides, medicines and chemicals out of children's reach, ideally locked away. Keep pesticides in their original containers so no one mistakes them for a drink. Wear gloves, goggles or a mask when mixing or spraying chemicals. Keeping pesticides out of easy reach is also one of the key ways to prevent suicide.",
+      "source_ids": ["s2", "s4"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Call 108 for an emergency ambulance in most states, or 112, the single emergency number. The National Poisons Information Centre at AIIMS New Delhi answers 24 hours a day on toll-free 1800 116 117. If someone took poison on purpose, or is thinking of harming themselves, the toll-free Tele-MANAS mental health helpline 14416 or 1-800-891-4416 offers support in many languages.",
+      "source_ids": ["s1", "s5", "s6", "s7"]
+    }
+  ],
+  "red_flags": [
+    "Swallowed any pesticide, insecticide or unknown chemical, even with no signs yet",
+    "Unconscious, very sleepy or confused",
+    "Trouble breathing or wheezing",
+    "Fits (seizures)",
+    "Drooling, watery eyes and very small pupils after pesticide contact",
+    "Blue lips or fingernails"
+  ],
+  "helplines": [
+    { "name": "National Poisons Information Centre, AIIMS New Delhi (toll-free, 24x7)", "number": "1800 116 117", "source_ids": ["s1"] },
+    { "name": "Emergency ambulance (in most states)", "number": "108", "source_ids": ["s6"] },
+    { "name": "Emergency Response Support System (all emergencies)", "number": "112", "source_ids": ["s7"] },
+    { "name": "Tele-MANAS mental health helpline (toll-free)", "number": "14416", "source_ids": ["s5"] },
+    { "name": "Tele-MANAS mental health helpline (toll-free, alternate number)", "number": "1-800-891-4416", "source_ids": ["s5"] }
+  ],
+  "keywords": {
+    "en": ["pesticide poisoning", "drank pesticide", "swallowed poison", "insecticide", "poison", "organophosphate", "farm spray poisoning", "drank chemical by mistake", "keetnashak"],
+    "hi": ["कीटनाशक पी लिया", "ज़हर पी लिया", "ज़हर खा लिया", "कीटनाशक दवा", "स्प्रे की दवा", "ज़हर", "keetnashak pee liya", "zeher kha liya", "dawai pee li"],
+    "kn": ["ಕೀಟನಾಶಕ ಕುಡಿದಿದ್ದಾರೆ", "ವಿಷ ಕುಡಿದಿದ್ದಾರೆ", "ವಿಷ ಸೇವನೆ", "ಕ್ರಿಮಿನಾಶಕ", "ಸಿಂಪಡಣೆ ಔಷಧಿ", "ವಿಷ"],
+    "ta": ["பூச்சிக்கொல்லி குடித்தார்", "விஷம் குடித்தார்", "விஷம்", "பூச்சி மருந்து", "மருந்து தெளிப்பு", "விஷம் அருந்துதல்"],
+    "te": ["పురుగుమందు తాగారు", "విషం తాగారు", "విషం మింగారు", "విషం", "పురుగుల మందు", "మందు పిచికారీ"]
+  },
+  "sources": [
+    { "id": "s1", "title": "National Poisons Information Centre (NPIC): Introduction", "publisher": "All India Institute of Medical Sciences (AIIMS), New Delhi", "url": "https://aiims.edu/index.php/en/npic_intro", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Poisoning (page last reviewed 12 June 2025)", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/poisoning/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Insecticide poisoning (Medical Encyclopedia)", "publisher": "MedlinePlus, US National Library of Medicine", "url": "https://medlineplus.gov/ency/article/002832.htm", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Suicide fact sheet (3 November 2026)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/suicide", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Tele-MANAS toll-free helpline crosses 10 lakh calls (29 May 2024)", "publisher": "Press Information Bureau, Ministry of Health and Family Welfare", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2022057", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Press release on women's safety measures, including the Emergency Response Support System (ERSS-112), 29 March 2025", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "No Indian government public first-aid page specific to pesticide swallowing was readable today (the MoHFW ASHA emergency care module server did not respond), so the first-aid steps rely on AIIMS NPIC, NHS and MedlinePlus.",
+    "Some extension-service pages say small sips of water or milk may be given if a poison centre advises it; NHS says give nothing to eat or drink. The safer NHS advice is used here; follow what the poison centre or doctor says on the phone.",
+    "Rat poison and aluminium phosphide (grain tablet) poisoning were not researched for this entry."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

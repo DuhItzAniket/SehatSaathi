@@ -1,0 +1,150 @@
+{
+  "id": "nikshay-poshan-yojana",
+  "kind": "scheme",
+  "title": "Ni-kshay Poshan Yojana: ₹1,000 a month for TB patients",
+  "jurisdiction": "India",
+  "audience": "People being treated for TB (tuberculosis) and their families",
+  "summary": "Every TB patient registered with the government gets ₹1,000 a month for nutrition during the whole treatment. The money is sent to the bank account. TB tests and treatment are free at government health centres.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "₹1,000 per month for nutrition support for the full duration of TB treatment; this was raised from ₹500 in October 2024. In total a patient gets about ₹3,000 to ₹6,000, depending on how long treatment lasts. The government also decided to give energy-dense nutrition supplements to underweight patients (BMI below 18.5) for the first two months of treatment. Ni-kshay Mitras (volunteers, NGOs, companies and others) give food baskets to TB patients, and this support was extended to their family members.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "All notified TB patients, whether treated in government or private care. The patient must be registered or notified on the Ni-kshay portal. The scheme runs in all states and union territories.",
+      "source_ids": [
+        "s3",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "A bank account is needed, preferably one linked with Aadhaar. For a child with TB, the money can go to a parent's or guardian's account. If you have no bank account or Aadhaar, health staff should help you open an account (for example under Jan Dhan) and enrol for Aadhaar.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "When TB is diagnosed and notified, health staff enter your details and bank account on Ni-kshay. The money is sent directly to your bank account through Direct Benefit Transfer (DBT).",
+      "source_ids": [
+        "s3",
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "TB tests and treatment are free under government programmes at all public health facilities. Many private health centres also give free TB screening and treatment under the national programme.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Ni-kshay Sampark TB and hepatitis helpline (toll-free): 1800-11-6666. The TB Aarogya Sathi app shows nearby TB centres and gives advice on medicine side effects and food for TB patients.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Some states may give food (in kind) instead of cash, with the approval of the Health Ministry. Ask your TB health worker, ASHA or PHC if a payment has not reached you.",
+      "source_ids": [
+        "s3"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    {
+      "name": "Ni-kshay Sampark TB and Hepatitis helpline (toll-free)",
+      "number": "1800-11-6666",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "nikshay poshan",
+      "tb patient money",
+      "1000 rupees tb",
+      "tb nutrition support",
+      "nikshay mitra",
+      "tb food basket",
+      "tuberculosis help",
+      "tb dbt"
+    ],
+    "hi": [
+      "निक्षय पोषण योजना",
+      "टीबी मरीज को पैसे",
+      "टीबी 1000 रुपये",
+      "टीबी पोषण",
+      "निक्षय मित्र",
+      "क्षय रोग",
+      "tb ka paisa",
+      "nikshay",
+      "टीबी राशन किट"
+    ],
+    "kn": [
+      "ನಿಕ್ಷಯ ಪೋಷಣ ಯೋಜನೆ",
+      "ಟಿಬಿ ರೋಗಿಗೆ ಹಣ",
+      "ಕ್ಷಯ ರೋಗ",
+      "ಟಿಬಿ ಪೌಷ್ಟಿಕ ಆಹಾರ",
+      "ನಿಕ್ಷಯ ಮಿತ್ರ",
+      "ಟಿಬಿ 1000 ರೂಪಾಯಿ"
+    ],
+    "ta": [
+      "நிக்ஷய் போஷண் யோஜனா",
+      "காசநோய் உதவித்தொகை",
+      "டிபி நோயாளி பணம்",
+      "காசநோய் ஊட்டச்சத்து",
+      "நிக்ஷய் மித்ரா",
+      "டிபி 1000 ரூபாய்"
+    ],
+    "te": [
+      "నిక్షయ్ పోషణ్ యోజన",
+      "టీబీ రోగికి డబ్బు",
+      "క్షయ వ్యాధి",
+      "టీబీ పోషకాహారం",
+      "నిక్షయ్ మిత్ర",
+      "టీబీ 1000 రూపాయలు"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Union Health Minister unveils key initiatives to boost nutrition support for TB patients (7 October 2024)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2062928",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "India Speeding Towards TB Elimination (24 March 2026)",
+      "publisher": "Press Information Bureau / Ministry of Health and Family Welfare",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026324833001.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Nutritional Support to TB patients (Nikshay Poshan Yojana): scheme details (2018 scheme document, at the original ₹500 rate)",
+      "publisher": "Central TB Division, Ministry of Health and Family Welfare",
+      "url": "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/6851513623Nutrition-support-DBT-Scheme-details.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Exact start date of the ₹1,000 rate (1 November 2024 according to secondary sources); the PIB announcement is dated 7 October 2024.",
+    "The instalment schedule in the 2018 scheme document was set for the ₹500 rate; the current schedule at ₹1,000 was not confirmed.",
+    "Whether energy-dense nutrition supplements are being given in every district."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

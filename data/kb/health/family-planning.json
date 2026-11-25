@@ -1,0 +1,57 @@
+{
+  "id": "family-planning",
+  "kind": "health",
+  "title": "Family planning methods free at government health centres",
+  "jurisdiction": "India",
+  "audience": "Couples and women aged 15 to 49 who want to delay, space or stop having children",
+  "summary": "Family planning helps you choose whether and when to have children. Government health centres and ASHAs give many methods free of cost: condoms, pills, the Antara injection, Copper-T, and operations for women and men. Ask your ASHA or ANM which method suits you.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Family planning helps a couple decide whether and when to have children. Wait until age 18 before the first pregnancy. After a baby is born, wait at least 24 months before the next pregnancy. After a miscarriage or abortion, wait at least 6 months. A woman can get pregnant again even before her periods come back after childbirth.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Use a new condom every time, and check the packet for any tear or damage. Mala-N pills are taken every day without a break; ask your ASHA or ANM how to start and what to do if you miss a pill. Chhaya is a weekly pill with no hormones; the ASHA or ANM will explain when to take it. Your ASHA can bring condoms, Mala-N, Chhaya and the emergency pill to your home. If you had sex without protection, ask your ASHA or ANM about the emergency pill.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "The first Antara injection is given after a check by a trained doctor, and the next dose is due after 3 months. After a Copper-T is put in, visit the health centre at 6 weeks or after your first period, whichever comes first. Slight bleeding, cramps or heavier periods in the first few months after a Copper-T are expected and are not harmful. After a woman's family planning operation, the first check is on the 7th day. After a man's operation, use another method until a semen test at 3 months shows the operation has worked.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "All these methods are free at government health centres and through ASHAs. Methods for spacing children are the Nirodh condom, the Mala-N daily pill, the Chhaya weekly pill, the Antara injection that protects for 3 months, and the Copper-T that protects for 5 or 10 years depending on the type. A Copper-T put in within 5 days after sex without protection can also work as emergency protection. Condoms are the only method that also protects against sexually transmitted infections and HIV. Permanent methods are an operation for women, or a no-cut, no-stitch operation for men, for couples whose family is complete. For the operation, a person should be married or have been married, aged 22 to 49 for women or 22 to 60 for men, and usually have at least one child over one year old.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Ask your ASHA, ANM, or the Community Health Officer at the Ayushman Arogya Mandir. Condoms, pills and the emergency pill are also given at the monthly village health and nutrition day. Copper-T and the Antara injection are given at health centres, and operations are done at the PHC, CHC or bigger hospitals. A Copper-T can be put in within 48 hours after delivery or during a caesarean; the CHO guidance booklet (posted in 2022) says the woman is paid Rs 300 for travel costs. Your ASHA can also give you a Nishchay kit to test for pregnancy at home. Payments can change, so check locally with your ASHA or health centre.",
+      "source_ids": ["s1", "s2"]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [],
+  "keywords": {
+    "en": ["family planning", "contraception", "Copper-T", "condom", "Nirodh", "Mala-N pill", "Chhaya pill", "Antara injection", "nasbandi", "operation to stop children", "gap between children", "emergency pill", "Nishchay pregnancy test"],
+    "hi": ["परिवार नियोजन", "गर्भनिरोधक", "कॉपर टी", "निरोध", "कंडोम", "माला एन", "छाया गोली", "अंतरा इंजेक्शन", "नसबंदी", "बच्चों में अंतर", "बच्चा रोकने की गोली", "nasbandi", "copper T", "bachcha rokne ki goli"],
+    "kn": ["ಕುಟುಂಬ ಯೋಜನೆ", "ಗರ್ಭನಿರೋಧಕ", "ಕಾಪರ್ ಟಿ", "ಕಾಂಡೋಮ್", "ನಿರೋಧ್", "ಮಾಲಾ ಎನ್ ಮಾತ್ರೆ", "ಛಾಯಾ ಮಾತ್ರೆ", "ಅಂತರಾ ಇಂಜೆಕ್ಷನ್", "ಸಂತಾನಹರಣ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ", "ಆಪರೇಷನ್", "ಮಕ್ಕಳ ನಡುವೆ ಅಂತರ"],
+    "ta": ["குடும்பக் கட்டுப்பாடு", "கருத்தடை", "காப்பர் டி", "ஆணுறை", "நிரோத்", "மாலா என் மாத்திரை", "சாயா மாத்திரை", "அந்தரா ஊசி", "கருத்தடை அறுவை சிகிச்சை", "குடும்பக் கட்டுப்பாடு ஆபரேஷன்", "குழந்தைகளுக்கு இடைவெளி"],
+    "te": ["కుటుంబ నియంత్రణ", "గర్భనిరోధకం", "కాపర్ టి", "కండోమ్", "నిరోధ్", "మాలా ఎన్ మాత్ర", "ఛాయా మాత్ర", "అంతరా ఇంజెక్షన్", "కుటుంబ నియంత్రణ ఆపరేషన్", "పిల్లల మధ్య దూరం", "ట్యూబెక్టమీ"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Family Planning Program: Guidance Booklet for Community Health Officer (CHO)", "publisher": "Ministry of Health and Family Welfare, hosted by National Health Systems Resource Centre (NHSRC)", "url": "https://nhsrcindia.org/sites/default/files/2022-05/Family_Planning_Guidance_Booklet_for_CHO.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Maternal Health: Guidance Booklet for Community Health Officers (February 2022), services at Village Health, Sanitation and Nutrition Day", "publisher": "Maternal Health Division, Ministry of Health and Family Welfare (hosted by National Health Mission)", "url": "https://nhm.gov.in/New_Update-2022-23/MH/GUIDELINES-%20MH/CHO_Booklet_%20Maternal_Health-English.pdf", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Sterilisation compensation amounts appear in a picture table in the CHO family planning booklet and could not be read, so no amount is stated.",
+    "The Rs 300 payment for a Copper-T after delivery or abortion is from the booklet posted on the NHSRC site in May 2022 (the booklet itself shows no date); it may have changed and may differ by state.",
+    "No national family planning helpline number was confirmed on an official page during this review, so none is listed.",
+    "The time limit for taking the emergency contraceptive pill was not stated in the sources read, so it is not given here.",
+    "No official list of danger signs after Copper-T, Antara or sterilisation was read today, so red_flags is left empty."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "dengue",
+  "kind": "health",
+  "title": "Dengue fever",
+  "jurisdiction": "India",
+  "audience": "Anyone with fever in a dengue area, and families caring for them",
+  "summary": "Dengue is a fever caused by a virus that spreads through the bite of the Aedes mosquito, which bites in the daytime. It causes high fever, headache, pain behind the eyes and body pain. Most people get better in 1 to 2 weeks, but some become seriously ill, often after the fever goes down. See a doctor at once if you think you have dengue.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Dengue is a fever caused by a virus. It spreads through the bite of an infected Aedes mosquito, which bites during the day. A person usually falls ill 5 to 6 days after the bite. Dengue cases are reported from all states and union territories except Ladakh. Most people get better in 1 to 2 weeks, but some get severe dengue and need hospital care.",
+      "source_ids": ["s1", "s3", "s7"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Dengue starts suddenly with a high fever. Other signs are a severe headache in the forehead, pain behind the eyes that gets worse when the eyes move, and muscle and joint pain. There can be loss of taste and appetite, nausea and vomiting. A rash like measles may appear on the chest and arms. Danger signs often come after the fever has gone down.",
+      "source_ids": ["s2", "s7"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "There is no specific medicine that cures dengue. Rest and drink plenty of fluids. Paracetamol is the pain-relief medicine WHO recommends for dengue; follow the label or ask a doctor or pharmacist. Do not take aspirin or ibuprofen, because they can increase bleeding. A sick person can pass the virus to mosquitoes, so sleep under a mosquito net, even in the daytime.",
+      "source_ids": ["s7"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Anyone who may have dengue should see a doctor at once. Early diagnosis and proper medical care greatly lower the risk of death from severe dengue. Go to a hospital quickly if any danger sign appears, even if the fever has gone. Dengue treatment is mainly supportive, and severe cases are treated in hospital with fluids, correction of body salts and sometimes blood transfusion.",
+      "source_ids": ["s1", "s6", "s7"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Aedes mosquitoes breed in any container that holds even a little water, such as coolers, drums, pots, buckets, flower vases, tyres and coconut shells. Empty water from coolers and small containers at least once a week, and keep stored water covered. Wear full-sleeved shirts and full pants, and use mosquito repellent creams, coils or mats. Let infants and young children sleep under a bed net during the day. Water left standing in drains, garbage or coolers for more than a week is a warning sign for dengue.",
+      "source_ids": ["s3", "s4", "s5"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Government Sentinel Surveillance Hospitals have laboratory support to test for dengue, and there were 869 such hospitals in 2025. Ask your ASHA, ANM or the nearest Primary Health Centre (PHC) where testing is available near you. For an emergency ambulance, dial 108 in most states, or call 112.",
+      "source_ids": ["s8", "s9", "s10"]
+    }
+  ],
+  "red_flags": [
+    "Severe stomach pain",
+    "Vomiting again and again, with or without blood",
+    "Bleeding from the nose, mouth or gums",
+    "Blood in vomit or in stools",
+    "Fast breathing",
+    "Very tired, weak, restless or very sleepy",
+    "Unusual thirst",
+    "Pale, cold skin",
+    "Any of these signs after the fever has gone down still needs a hospital at once"
+  ],
+  "helplines": [
+    { "name": "Emergency ambulance (most states)", "number": "108", "source_ids": ["s9"] },
+    { "name": "National emergency number (ERSS)", "number": "112", "source_ids": ["s10"] }
+  ],
+  "keywords": {
+    "en": ["dengue", "dengue fever", "platelets low", "platelet count", "break-bone fever", "Aedes mosquito", "day mosquito bite", "pain behind eyes", "fever with rash", "dengue test"],
+    "hi": ["डेंगू", "डेंगू बुखार", "प्लेटलेट्स कम", "प्लेटलेट", "हड्डी तोड़ बुखार", "मच्छर काटना", "आंखों के पीछे दर्द", "dengue", "platelet kam", "dengu bukhar"],
+    "kn": ["ಡೆಂಗ್ಯೂ", "ಡೆಂಗ್ಯೂ ಜ್ವರ", "ಪ್ಲೇಟ್‌ಲೆಟ್ ಕಡಿಮೆ", "ಸೊಳ್ಳೆ ಕಡಿತ", "ಕಣ್ಣಿನ ಹಿಂದೆ ನೋವು", "ಮೂಳೆ ನೋವು ಜ್ವರ", "ಡೆಂಗ್ಯೂ ಪರೀಕ್ಷೆ"],
+    "ta": ["டெங்கு", "டெங்கு காய்ச்சல்", "பிளேட்லெட் குறைவு", "கொசு கடி", "கண்ணுக்கு பின்னால் வலி", "எலும்பு வலி காய்ச்சல்", "டெங்கு பரிசோதனை"],
+    "te": ["డెంగ్యూ", "డెంగ్యూ జ్వరం", "ప్లేట్‌లెట్స్ తగ్గడం", "దోమ కాటు", "కళ్ళ వెనుక నొప్పి", "ఎముకల నొప్పి జ్వరం", "డెంగ్యూ పరీక్ష"]
+  },
+  "sources": [
+    { "id": "s1", "title": "What Is Dengue", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=535&lid=3710", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Signs & Symptoms of Dengue Fever", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=436&lid=3711", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Vector of Dengue Fever", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=449&lid=3719", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Vector Control Measures (dengue)", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=448&lid=3722", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Do's and Don'ts (dengue)", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=442&lid=3724", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Management of Dengue Case", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=446&lid=3723", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Dengue and severe dengue (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "GoI Initiatives for Dengue and Chikungunya", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=444&lid=3726", "accessed": "2026-11-24" },
+    { "id": "s9", "title": "ERS/Patient Transport Service: National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW, Government of India", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s10", "title": "Women safety initiatives: Emergency Response Support System (112) (press release, 29 March 2025)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Whether dengue blood tests are free for patients at every government hospital: NCVBDC says the Government of India bears the cost of IgM ELISA test kits supplied to Sentinel Surveillance Hospitals, but does not state what patients pay.",
+    "Advice not to rely only on platelet count and not to insist on hospital admission unless a doctor advises: seen in a search summary of a national Do's and Don'ts sheet reproduced by Delhi University, but the PDF link returned an error and the claim was not confirmed on an official page today.",
+    "Avoiding nimesulide in dengue: seen only in that same unconfirmed search summary.",
+    "WHO notes one dengue vaccine (QDenga) is licensed in some countries for ages 6 to 16 in high-transmission areas; its availability in India was not checked, so it is not mentioned in the sections.",
+    "NCVBDC names Aedes aegypti as the dengue mosquito and says illness starts 5 to 6 days after the bite; WHO says symptoms usually start 4 to 10 days after infection. The NCVBDC figure is used."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

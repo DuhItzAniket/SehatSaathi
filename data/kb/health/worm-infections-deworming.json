@@ -1,0 +1,206 @@
+{
+  "id": "worm-infections-deworming",
+  "kind": "health",
+  "title": "Worm infections and National Deworming Day",
+  "jurisdiction": "India",
+  "audience": "Parents, children and adolescents aged 1 to 19, and pregnant women",
+  "summary": "Worms that live in the gut are common in Indian children. They spread through soil dirtied by stool, unwashed hands, unwashed food and dirty water. Worms can cause anaemia, poor growth and weakness. On National Deworming Day, children aged 1 to 19 are given a deworming tablet (albendazole) at schools and anganwadi centres.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Soil-transmitted worms, such as roundworm, whipworm and hookworm, live in the human gut and eat nutrients meant for the body. Their eggs pass out in stool and dirty the soil where people defecate in the open. People get infected by eating vegetables that are not washed, peeled or cooked well, by drinking dirty water, or when children put soil-covered hands in their mouth. Hookworm can enter through the skin when people walk barefoot on dirty soil. Worms can cause blood loss, anaemia and poor growth.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Common signs",
+      "text": "People with only a few worms usually have no symptoms. Heavier infection can cause diarrhoea, stomach pain, weakness and loss of appetite. Over time, worms can lead to anaemia, malnutrition and poor physical and mental development. Children with heavy infection may be too sick or tired to concentrate or attend school. Very heavy infection can block the gut and needs surgery.",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Make sure your child takes the deworming tablet on National Deworming Day, even if the child looks healthy. Teachers in government and government-aided schools and anganwadi workers give albendazole to children aged 1 to 19, whether or not they go to school. The tablet can be taken on an empty stomach. For young children, the tablet is broken and crushed and given with water. Mild effects like nausea, dizziness, headache or vomiting can happen and usually go away on their own. A child who is sick on that day should not take it, and can get it on the mop-up day or later when well.",
+      "source_ids": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "If side effects after the tablet do not go away within 24 hours, or are very severe, take the child to the nearest health facility. If a child chokes on the tablet and is coughing loudly, keep calm, stay with the child and let the child keep coughing. If the cough is silent or the child cannot breathe in properly, shout for help and give up to 5 firm back blows on the upper back with the child leaning forward. If the tablet does not come out, call 112 or 108 at once. Even if it does come out, get the child checked by a health worker.",
+      "source_ids": [
+        "s4",
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Use a toilet and do not defecate in the open. Wash hands with soap, especially before eating and after using the toilet. Wear slippers or shoes. Wash fruits and vegetables in clean water, cook food properly and drink safe water. Keep nails short and clean.",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "National Deworming Day is held in all states in two rounds every year, on 10 February and 10 August. Teachers and anganwadi workers give the tablets at schools and anganwadi centres, with support from ASHAs and the health system. Ask your school, anganwadi worker or ASHA for the date in your area. Pregnant women are given a deworming tablet in the second trimester (after the first three months) at antenatal check-ups.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Side effects after the deworming tablet that are very severe or last more than 24 hours",
+    "Choking on the tablet with a silent cough or trouble breathing in, or that does not clear with back blows: call 112 or 108"
+  ],
+  "helplines": [
+    {
+      "name": "National emergency number (single number for emergencies, including ambulance)",
+      "number": "112",
+      "source_ids": [
+        "s7"
+      ]
+    },
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s7"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "worms",
+      "stomach worms",
+      "worms in stool",
+      "roundworm",
+      "hookworm",
+      "deworming",
+      "deworming tablet",
+      "albendazole",
+      "National Deworming Day",
+      "worm medicine",
+      "keede ki dawai"
+    ],
+    "hi": [
+      "पेट के कीड़े",
+      "कृमि",
+      "केंचुए",
+      "कीड़े की दवा",
+      "कीड़े की गोली",
+      "राष्ट्रीय कृमि मुक्ति दिवस",
+      "कृमि मुक्ति दिवस",
+      "एल्बेंडाजोल",
+      "pet ke keede",
+      "keede ki goli",
+      "kirmi mukti diwas"
+    ],
+    "kn": [
+      "ಹೊಟ್ಟೆ ಹುಳು",
+      "ಜಂತುಹುಳು",
+      "ಹುಳುಗಳು",
+      "ಹುಳು ಮಾತ್ರೆ",
+      "ಜಂತುಹುಳು ನಿವಾರಣಾ ದಿನ",
+      "ರಾಷ್ಟ್ರೀಯ ಜಂತುಹುಳು ನಿವಾರಣಾ ದಿನ",
+      "ಅಲ್ಬೆಂಡಜೋಲ್",
+      "ಕೊಕ್ಕೆಹುಳು"
+    ],
+    "ta": [
+      "வயிற்றுப் புழு",
+      "குடற்புழு",
+      "புழு",
+      "புழு மாத்திரை",
+      "குடற்புழு நீக்க நாள்",
+      "தேசிய குடற்புழு நீக்க தினம்",
+      "அல்பெண்டசோல்",
+      "கொக்கிப்புழு"
+    ],
+    "te": [
+      "కడుపులో పురుగులు",
+      "నులిపురుగులు",
+      "ఏలికపాములు",
+      "పురుగుల మాత్ర",
+      "నులిపురుగుల నివారణ",
+      "జాతీయ నులిపురుగుల నిర్మూలన దినోత్సవం",
+      "ఆల్బెండజోల్",
+      "కొంకి పురుగులు"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Soil-transmitted helminth infections (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "National Deworming Day",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=1454&lid=803",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "National Deworming Day Fact Sheet: Soil-Transmitted Helminth Infections and Anganwadi and School-Based Deworming",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/images/pdf/NDD/FAQ/Fact_Sheet_on_Soil_Transmitted_Helminths_Infection_Eng.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "National Deworming Day (NDD) Frequently Asked Questions for Anganwadi Workers, ASHA and Teachers",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/images/pdf/NDD/FAQ/FAQ_for_NDD-FrontlineWorkers_Eng.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Initiatives to tackle anaemia in Women and Children (press release, 24 March 2023)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910377",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "Update on RMNCAH+N (press release, 9 February 2024)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2004360",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s7",
+      "title": "Operational Guidelines for National Ambulance Service (NAS) 2026",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s8",
+      "title": "How to stop a child from choking",
+      "publisher": "NHS (UK National Health Service)",
+      "url": "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "News and secondary reports say the deworming tablet is given free of cost; this was not stated on the fetched official pages.",
+    "News reports show some states holding deworming rounds on other dates (for example July or November) and with their own mop-up days; the official NHM page gives 10 February and 10 August. Users should check the date locally.",
+    "The NHM FAQ (from the 2015 launch) mentions a single annual round on 10 February; the current NHM page and PIB releases say two rounds (February and August). The entry uses the current two-round schedule.",
+    "Source difference on choking: the 2015 NHM FAQ tells teachers to give a choking child drinking water and to call a helpline or health worker if back blows fail. The entry instead follows NHS child-choking first aid (keep coughing, back blows, emergency call if it does not come out), which does not include giving water. NHS also describes abdominal thrusts for children over 1 year; they are left out of this spoken entry."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

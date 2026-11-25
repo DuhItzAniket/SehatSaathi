@@ -1,0 +1,72 @@
+{
+  "id": "andhra-pradesh-ntr-vaidya-seva",
+  "kind": "scheme",
+  "title": "Dr. NTR Vaidya Seva health scheme (earlier Dr. YSR Aarogyasri)",
+  "jurisdiction": "Andhra Pradesh",
+  "audience": "Poor (BPL) families in Andhra Pradesh with a white or other BPL ration card",
+  "summary": "Dr. NTR Vaidya Seva is the Andhra Pradesh government's health scheme for poor families. It gives cashless treatment for listed serious illnesses in network hospitals. Families with a valid white ration card are covered automatically. A helper called Vaidya Mithra at the hospital guides you, and you can call 104.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Dr. NTR Vaidya Seva is the Andhra Pradesh government's health insurance scheme for poor (BPL) families, run by the Dr. Nandamuri Taraka Rama Rao Vaidya Seva Trust. It gives cashless treatment in network hospitals for listed serious illnesses, such as heart, kidney, cancer, brain, burns and accident cases. Treatment is cashless from the time you reach the network hospital until 10 days of medicines after discharge, and complications up to 30 days after discharge are covered. Illnesses you already had are covered if they are on the scheme's list, and food and transport are included. Free screening and outpatient check-ups are given in health camps and network hospitals, and follow-up packages are given for one year for some treatments. The trust's FAQ page says cover is up to Rs 25 lakh per family per year, but the main scheme page on the same website still says Rs 5 lakh per family per year, so confirm the limit with the Vaidya Mithra or by calling 104.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Families below the poverty line with a BPL ration card are eligible: white, Annapurna, Antyodaya Anna Yojana, RAP and TAP cards. The person's name and photo must be on the health card or ration card. The scheme page says the white ration card should be linked with Aadhaar in Civil Supplies records.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "Your white ration card or Dr. NTR Vaidya Seva health card. Any medical reports you already have.",
+      "source_ids": ["s2"]
+    },
+    {
+      "heading": "How to apply",
+      "text": "There is no separate enrolment; families with a valid white ration card are covered automatically. Go to a PHC, CHC, area or district hospital, any government hospital, or a health camp near you; in an emergency you can go straight to a network hospital. A helper called Vaidya Mithra at the hospital help desk registers you, takes your photo and guides you. Your fingerprint is recorded when you first register at a network hospital. The hospital gets approval from the Trust before treatment, and in emergencies this can be done by phone. If your illness is not on the scheme list, you are sent to the nearest government hospital for care.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "The government pays the whole premium for BPL families. The scheme page says there is no co-payment. Treatment under this scheme is in the general ward.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Toll-free 104, a 24-hour call centre, guides you about illnesses covered and gives the list of network hospitals. Website: drntrvaidyaseva.ap.gov.in. Older notices on the same website use the earlier name 'Dr. YSR Aarogyasri'.",
+      "source_ids": ["s2", "s3"]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask the Vaidya Mithra at your PHC or government hospital, or call 104, to check which hospitals and treatments are covered near you and the current money limit.",
+      "source_ids": ["s2"]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    { "name": "Dr. NTR Vaidya Seva 24-hour toll-free call centre", "number": "104", "source_ids": ["s2", "s3"] }
+  ],
+  "keywords": {
+    "en": ["NTR Vaidya Seva", "Dr NTR Vaidya Seva card", "Aarogyasri Andhra", "YSR Aarogyasri", "Andhra health card", "Vaidya Mithra", "white ration card treatment", "free operation Andhra Pradesh", "104 call centre", "network hospital"],
+    "hi": ["एनटीआर वैद्य सेवा", "आंध्र प्रदेश आरोग्यश्री", "वाईएसआर आरोग्यश्री", "मुफ्त इलाज", "वैद्य मित्र", "सफेद राशन कार्ड इलाज", "ntr vaidya seva card", "muft operation andhra"],
+    "kn": ["ಎನ್‌ಟಿಆರ್ ವೈದ್ಯ ಸೇವಾ", "ಆಂಧ್ರ ಆರೋಗ್ಯಶ್ರೀ", "ವೈಎಸ್‌ಆರ್ ಆರೋಗ್ಯಶ್ರೀ", "ಉಚಿತ ಚಿಕಿತ್ಸೆ", "ವೈದ್ಯ ಮಿತ್ರ", "ಬಿಳಿ ರೇಷನ್ ಕಾರ್ಡ್"],
+    "ta": ["என்டிஆர் வைத்ய சேவா", "ஆந்திர ஆரோக்யஸ்ரீ", "ஒய்எஸ்ஆர் ஆரோக்யஸ்ரீ", "இலவச சிகிச்சை", "வைத்ய மித்ரா", "வெள்ளை ரேஷன் கார்டு"],
+    "te": ["డా. ఎన్టీఆర్ వైద్య సేవ", "ఎన్టీఆర్ వైద్య సేవ కార్డు", "ఆరోగ్యశ్రీ", "వైఎస్ఆర్ ఆరోగ్యశ్రీ", "వైద్య మిత్ర", "తెల్ల రేషన్ కార్డు", "ఉచిత ఆపరేషన్", "ఆరోగ్య కార్డు", "నెట్‌వర్క్ ఆసుపత్రి", "104 కాల్ సెంటర్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Dr. NTR Vaidya Seva Scheme (scheme page: introduction, coverage, patient process flow)", "publisher": "Dr. Nandamuri Taraka Rama Rao Vaidya Seva Trust, Government of Andhra Pradesh", "url": "https://drntrvaidyaseva.ap.gov.in/web/guest/asri", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Frequently Asked Questions (Dr. NTR Vaidya Seva section)", "publisher": "Dr. Nandamuri Taraka Rama Rao Vaidya Seva Trust, Government of Andhra Pradesh", "url": "https://drntrvaidyaseva.ap.gov.in/faq", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Dr. NTR Vaidya Seva Trust home page (Call 104; news and circulars)", "publisher": "Dr. Nandamuri Taraka Rama Rao Vaidya Seva Trust, Government of Andhra Pradesh", "url": "https://drntrvaidyaseva.ap.gov.in/", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "The money limit is given differently on the official website: Rs 25 lakh per family per year on the FAQ page, Rs 5 lakh per family per year on the scheme page and in the FAQ's EHS comparison.",
+    "News reports (2025) say the first Rs 2.5 lakh is paid through an insurance company and amounts above that, up to Rs 25 lakh, by the Trust; not confirmed on an official page.",
+    "The number of listed treatments differs on the official website: 3,257 therapies (scheme page), 2,434 and 2,436 procedures (FAQ).",
+    "Name history (Rajiv Aarogyasri from 2007, then Dr. YSR Aarogyasri, renamed Dr. NTR Vaidya Seva in 2024) comes mainly from news and third-party sites.",
+    "News in 2025 reported a planned universal health policy expansion and 197 added services, and disputes over unpaid bills where private hospitals threatened to stop services; current status not confirmed.",
+    "The FAQ says complaints can be lodged by calling 104, but that answer is in the employees' health scheme (EHS) section, so it was not confirmed for Vaidya Seva patients.",
+    "An income ceiling of Rs 5 lakh is mentioned by aggregator sites, not by the official pages read."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

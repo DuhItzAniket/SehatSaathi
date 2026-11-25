@@ -1,0 +1,68 @@
+{
+  "id": "cataract-eye-care",
+  "kind": "health",
+  "title": "Cataract (safed motia) and eye care",
+  "jurisdiction": "India",
+  "audience": "Adults over 50, people with diabetes or high blood pressure, and their families",
+  "summary": "A cataract makes the lens of the eye cloudy, so vision slowly becomes blurred. Eye drops cannot cure it; only an operation can. Cataract operation with a new lens is free in government hospitals. If you are 50 or older, get your eyes checked even if you have no problem.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "A cataract is a cloudy area in the lens of the eye; in Hindi it is called 'safed motia'. It stops light from passing through, so vision becomes poor. It is mostly seen in people over 50 as part of ageing. It can also happen with diabetes, after an eye injury, after long use of steroid medicines, and sometimes in children. Cataract is one of the major causes of blindness in India. Worldwide, cataract and needing glasses are the leading causes of poor vision and blindness.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Vision becomes cloudy or blurred, slowly and without pain, in one or both eyes. Lights may seem too bright, with coloured rings around them. Colours may look faded, and seeing at night may become hard. Some people see double in one eye. You may need to change your glasses often and still not see clearly. The black centre of the eye may look white or grey.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "No eye drops or ointment can cure a cataract; only an operation can. Do not put any medicine in your eyes unless a doctor has prescribed it. In the early stage, brighter light or new glasses may help. After the operation, wear the eye shield, do not rub the eye, and do not let water go into it. Use the eye drops exactly as the eye doctor prescribed. Do not take a head bath for at least 5 days, and avoid dust, smoke and lifting heavy things for as long as the doctor advises.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Everyone aged 50 and above should get their eyes checked for cataract, even without any problem. Get checked earlier if you have diabetes or high blood pressure, use steroid medicines, or had eye surgery before. People with diabetes or high blood pressure should have a full eye check at least once a year. Ask the eye doctor when to have the operation; India's eye-care guidance says delaying it can raise the chance of problems after surgery. After the operation, see the eye doctor after one week and again after one month.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Protect your eyes from strong sunlight with a hat, scarf, umbrella or sunglasses. Do not smoke. Wear protective glasses for work that can hurt the eyes, such as welding, chemicals, metal or wood work, and farming. If you have diabetes or high blood pressure, check your sugar and blood pressure regularly. Keep eyes clean by washing them with clean water, and wipe them only with your own clean cloth. Do not put kajal or surma in children's eyes.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Under the National Programme for Control of Blindness and Visual Impairment, cataract operation with a new lens is free in all government hospitals. Government eye hospitals and partner NGO eye hospitals also do free cataract operations. Spectacles are free in government health institutions, and school children with weak eyesight get free spectacles. Older people who need reading glasses, and people after a cataract operation, can also get free spectacles. The programme also holds eye camps; for example, a camp in Manipur in September 2025 gave free cataract operations. Your ASHA can send you to the Ayushman Arogya Mandir for any eye problem; ask there for the nearest eye surgeon or camp.",
+      "source_ids": ["s1", "s4", "s5"]
+    }
+  ],
+  "red_flags": [
+    "An eye injury, a painful eye, or vision that suddenly becomes poor: go to a health centre immediately",
+    "A chemical or anything that burns or stings gets into the eye: rinse with clean water for at least 15 minutes, then go to the nearest health centre",
+    "Redness, pain or poorer vision in the eye after a cataract operation: contact the eye doctor immediately",
+    "A baby with discharge from the eyes: needs treatment immediately"
+  ],
+  "helplines": [],
+  "keywords": {
+    "en": ["cataract", "white in the eye", "cloudy vision", "blurry eyes", "eye operation", "lens operation", "spectacles", "glasses", "eye check-up", "glare", "motiyabind", "eye camp"],
+    "hi": ["मोतियाबिंद", "सफेद मोतिया", "धुंधला दिखना", "आंख का ऑपरेशन", "लेंस डालना", "चश्मा", "आंख की जांच", "नज़र कमजोर", "आंख में चोट", "नेत्र शिविर", "motiyabind", "aankh ka operation", "dhundhla dikhta hai"],
+    "kn": ["ಕಣ್ಣಿನ ಪೊರೆ", "ಕ್ಯಾಟರಾಕ್ಟ್", "ಮಸುಕಾದ ದೃಷ್ಟಿ", "ಕಣ್ಣು ಮಂಜು", "ಕಣ್ಣಿನ ಆಪರೇಷನ್", "ಕನ್ನಡಕ", "ಕಣ್ಣು ಪರೀಕ್ಷೆ", "ದೃಷ್ಟಿ ಕಡಿಮೆ", "ಕಣ್ಣಿಗೆ ಗಾಯ", "ಕಣ್ಣಿನ ಶಿಬಿರ"],
+    "ta": ["கண்புரை", "காட்ராக்ட்", "மங்கலான பார்வை", "கண் ஆபரேஷன்", "லென்ஸ் வைப்பது", "கண்ணாடி", "கண் பரிசோதனை", "பார்வை குறைவு", "கண்ணில் அடி", "கண் முகாம்"],
+    "te": ["కంటిశుక్లం", "శుక్లాలు", "క్యాటరాక్ట్", "మసకబారిన చూపు", "కంటి ఆపరేషన్", "కళ్లద్దాలు", "కంటి పరీక్ష", "చూపు తగ్గడం", "కంటికి దెబ్బ", "కంటి శిబిరం"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Training Manual on Eye Care for Community Health Officer at Ayushman Bharat Health and Wellness Centres (2021)", "publisher": "Ministry of Health and Family Welfare (hosted by NHSRC)", "url": "https://nhsrcindia.org/sites/default/files/2021-12/Eye%20Care%20Training%20Manual%20for%20CHO.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Cataracts", "publisher": "National Eye Institute, US National Institutes of Health", "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/cataracts", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Blindness and vision impairment: fact sheet (10 February 2026)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Ministry of Health and Family Welfare: Initiatives and Achievements 2025 (section 33, NPCBVI)", "publisher": "Press Information Bureau / Ministry of Health and Family Welfare", "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Health Camps Conducted under Swasth Nari, Sashakt Parivar Abhiyaan in Bishnupur District; Mega Eye Camp Concludes in Ukhrul (25 September 2025)", "publisher": "Press Information Bureau, Imphal", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171343", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Source conflict: the US National Eye Institute says most people do not need to rush cataract surgery and waiting usually does not harm the eyes, while the MoHFW eye-care manual for CHOs (2021) says delaying surgery may increase complications and early surgery is better. The Indian guidance is used, with advice to ask the eye doctor about timing.",
+    "The NPCBVI official website (npcbvi.mohfw.gov.in) and the primary eye care guidelines on aam.mohfw.gov.in could not be opened (connection and certificate errors).",
+    "Cataract surgery and spectacle numbers from the 2025 progress report are not included."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

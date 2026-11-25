@@ -1,0 +1,80 @@
+{
+  "id": "pregnancy-care",
+  "kind": "health",
+  "title": "Pregnancy care: check-ups and danger signs",
+  "jurisdiction": "India",
+  "audience": "Pregnant women, new mothers and their families",
+  "summary": "Register your pregnancy at the health centre in the first three months and go for every check-up. Check-ups, delivery and transport are free in government hospitals. Learn the danger signs. If you see any danger sign, take the woman to the hospital at once.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Pregnancy care means regular check-ups from early pregnancy until the baby is born. Register your pregnancy with the ANM or health centre in the first three months. The government programme asks health workers to make sure every pregnant woman gets four check-ups. WHO advises at least eight check-ups with a health worker, starting as soon as you know you are pregnant.",
+      "source_ids": ["s1", "s2", "s5"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Eat many kinds of food, and eat more than you normally do. Take the food given at the Anganwadi centre regularly, and use only iodised salt. Rest for about two hours in the day and eight hours at night. The Mother and Child Protection card advises one iron-folic acid (IFA) tablet a day for at least six months after the first three months of pregnancy. Follow the label or ask a doctor, ANM or pharmacist about any tablet. Ask a health worker for help to stop or avoid tobacco and alcohol.",
+      "source_ids": ["s2", "s6"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "If you or your family see any danger sign, take the woman to the hospital immediately. Every pregnant woman should be checked by a doctor at least once between the fourth and ninth month. Under PMSMA, free check-ups by a doctor are held on the 9th day of every month. Women found to be at high risk get extra visits and are sent to a bigger hospital. If you feel very sad, worried or unable to cope, or have thoughts of harming yourself or your baby, tell a health worker.",
+      "source_ids": ["s1", "s2", "s3", "s6"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "At each check-up, your blood pressure and weight are checked, and your blood and urine are tested. Tests include haemoglobin, urine sugar and albumin, HIV, syphilis and blood group. All pregnant women get the Td injection as per schedule. Plan to deliver in a hospital, and choose the hospital and arrange transport in advance. Stay in the hospital for 48 hours after delivery.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Your ASHA, ANM and Anganwadi worker can help you, and check-ups are given at the monthly village health and nutrition day. Under JSSK, delivery in a government hospital is free, including a caesarean operation. Medicines, tests, food during the stay, and blood if needed are also free. Transport from home to hospital, between hospitals if referred, and back home after 48 hours is free. Register for Janani Suraksha Yojana (JSY), a cash benefit for delivering in a government hospital; who can get it and how much differs by state, so ask your ASHA for details.",
+      "source_ids": ["s1", "s2", "s4"]
+    }
+  ],
+  "red_flags": [
+    "Bleeding from the vagina during pregnancy",
+    "Heavy bleeding during or after delivery, or passing large clots after birth",
+    "High fever during pregnancy or in the month after delivery",
+    "Headache, blurred vision, fits, or swelling all over the body",
+    "Sudden swelling, or a headache that does not go away",
+    "Pain in the belly, or an injury to the belly",
+    "A change in the baby's movements",
+    "Severe anaemia, with or without breathlessness",
+    "Labour pain for more than 12 hours",
+    "The water bag breaks without labour pain",
+    "After delivery: red or swollen legs, chest pain, difficulty breathing, fits, or a wound that does not heal",
+    "Thoughts of harming yourself or your baby"
+  ],
+  "helplines": [
+    { "name": "Ambulance for emergencies (in most states)", "number": "108", "source_ids": ["s7", "s3"] },
+    { "name": "Free transport for pregnant women and children (in many states)", "number": "102", "source_ids": ["s7", "s3"] },
+    { "name": "National emergency number", "number": "112", "source_ids": ["s8"] }
+  ],
+  "keywords": {
+    "en": ["pregnancy", "pregnant", "pregnancy check-up", "antenatal care", "ANC", "baby in the womb", "bleeding in pregnancy", "swelling in pregnancy", "delivery", "iron tablet", "9th of month check-up", "free delivery", "ASHA didi"],
+    "hi": ["गर्भावस्था", "गर्भवती", "प्रेगनेंसी", "पेट में बच्चा", "गर्भ की जांच", "प्रसव", "डिलीवरी", "आयरन की गोली", "खून की कमी", "पैर में सूजन", "खून आना", "pregnancy check-up", "garbhvati", "bachcha hone wala hai"],
+    "kn": ["ಗರ್ಭಧಾರಣೆ", "ಗರ್ಭಿಣಿ", "ಬಸುರಿ", "ಹೆರಿಗೆ", "ಗರ್ಭಿಣಿ ತಪಾಸಣೆ", "ಕಬ್ಬಿಣದ ಮಾತ್ರೆ", "ರಕ್ತಸ್ರಾವ", "ಕಾಲು ಊತ", "ಮಗುವಿನ ಚಲನೆ", "ಆಶಾ ಕಾರ್ಯಕರ್ತೆ", "ಉಚಿತ ಹೆರಿಗೆ"],
+    "ta": ["கர்ப்பம்", "கர்ப்பிணி", "மாசமா இருக்கேன்", "பிரசவம்", "கர்ப்ப கால பரிசோதனை", "இரும்புச்சத்து மாத்திரை", "இரத்தப்போக்கு", "கால் வீக்கம்", "குழந்தை அசைவு", "வயிற்றில் குழந்தை", "இலவச பிரசவம்"],
+    "te": ["గర్భం", "గర్భిణి", "కడుపుతో ఉంది", "ప్రసవం", "కాన్పు", "గర్భిణి పరీక్ష", "ఐరన్ మాత్రలు", "రక్తస్రావం", "కాళ్ల వాపు", "బిడ్డ కదలికలు", "ఉచిత కాన్పు"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Maternal Health: Guidance Booklet for Community Health Officers (February 2022)", "publisher": "Maternal Health Division, Ministry of Health and Family Welfare (hosted by National Health Mission)", "url": "https://nhm.gov.in/New_Update-2022-23/MH/GUIDELINES-%20MH/CHO_Booklet_%20Maternal_Health-English.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Mother and Child Protection Card (English version)", "publisher": "Ministry of Health and Family Welfare and Ministry of Women and Child Development (hosted by National Health Mission)", "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/MCP_Card_English_version.pdf", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) guidelines", "publisher": "Ministry of Health and Family Welfare (hosted by National Health Mission)", "url": "https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Pradhan_Mantri_Surakshit_Matritva_Abhiyan.pdf", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Janani Shishu Suraksha Karyakram (JSSK): free entitlements", "publisher": "National Health Mission, Ministry of Health and Family Welfare", "url": "https://www.nhm.gov.in/showlink.php?id=178", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "World Health Day 2025: key messages (healthy beginnings, hopeful futures)", "publisher": "World Health Organization", "url": "https://www.who.int/campaigns/world-health-day/2025/key-messages", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Keeping well during pregnancy and after childbirth", "publisher": "World Health Organization", "url": "https://www.who.int/tools/your-life-your-health/life-phase/pregnancy--birth-and-after-childbirth/keeping-well-during-pregnancy-and-after-childbirth", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Public-Private Partnerships in Health Care under the National Health Mission in India: A Review (December 2021), section on emergency ambulance services", "publisher": "National Health Systems Resource Centre (NHSRC)", "url": "https://nhsrcindia.org/sites/default/files/2022-09/PPP%20BOOK%2027.05.2022_0.pdf", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "Emergency Response Support System (ERSS 2.0) Guidelines, January 2026", "publisher": "Ministry of Home Affairs, Government of India", "url": "https://www.mha.gov.in/files/inline-documents/GuidelinesERSS20_03112026.pdf", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "JSY cash amounts are not shown on the pages read and differ by state and category, so no amount is stated here.",
+    "Source conflict: the older Mother and Child Protection card on nhm.gov.in says 'at least 3 antenatal checkups' and 'T.T. injections', while the February 2022 MoHFW booklet says four antenatal checks and Td. The newer 2022 wording is used here.",
+    "'Swollen feet' as a WHO danger sign appeared only in a search-result snippet and not on the WHO page fetched today; only 'sudden swelling' (WHO World Health Day 2025 messages) is used.",
+    "The revised 2018 Mother and Child Protection card on hbnc-hbyc.mohfw.gov.in could not be opened (connection failed), so its exact wording was not checked.",
+    "The MCP card also gives calcium and albendazole doses; these are deliberately left out under the medicine rules for this knowledge base."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

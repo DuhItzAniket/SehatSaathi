@@ -1,0 +1,72 @@
+{
+  "id": "burns-first-aid",
+  "kind": "health",
+  "title": "Burns and scalds first aid",
+  "jurisdiction": "India",
+  "audience": "Families and anyone helping a person burnt by fire, hot liquid, steam, electricity or chemicals",
+  "summary": "Stop the burning, take off burnt clothes and jewellery that are not stuck, and cool the burn under cool running water for at least 10 minutes. Cover it with a clean cloth. Do not put ice, oil, butter, toothpaste or home pastes on a burn. Large, deep, electrical or chemical burns, and burns on the face, hands, feet or private parts, need a hospital.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "A burn is an injury to the skin from fire, hot objects, hot liquids or steam, electricity, lightning or chemicals. Chemical burns can come from acid, lime or some toilet cleaners. Children are especially at risk of scalds from hot liquids. Almost all burns can be prevented.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "First make sure you are safe, then stop the burning; if clothes catch fire, do not run. Take off burnt clothes, rings, bangles and watches, but do not pull off cloth stuck to the skin. Cool the burn under cool running tap water for at least 10 minutes; about 20 minutes is often advised for small burns. If there is no running water, use cool clean water or a wet cloth. Keep the rest of the body warm, especially in babies and old people, and cover the burn with a clean cloth.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "What NOT to do: do not put ice directly on a burn. Do not put oil, butter, toothpaste, creams, lotions or home pastes on it. Do not burst blisters or peel off burnt skin, and do not use sticky plasters. For chemical burns, do not touch the chemical; brush off dry powder, remove soiled clothes carefully, and wash with plenty of water.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Go to hospital for burns that are large or deep, or on the face, hands, feet, private parts or bottom. Burns from electricity or chemicals, and anyone who breathed in smoke or hot gases, also need urgent care. Treat every lightning injury as an emergency; a pregnant woman hit by lightning needs a hospital with an obstetric surgeon. Small burns can often be cared for at home and take about 2 weeks to heal; paracetamol may help with pain, but follow the label or ask a doctor or pharmacist.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Never leave children alone in the kitchen, and switch off the stove when not in use. Be careful with hot liquids and with steam from pressure cookers. Store acids, lime and toilet cleaners safely out of reach. Keep children away from electric plug points, keep electrical items away from water, and wear rubber slippers when handling wires. During thunderstorms go indoors and do not shelter under a lone tree.",
+      "source_ids": ["s1"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "For serious burns call the emergency ambulance on 108 in most states, or 112, the single emergency number. Keep the phone numbers of local ambulance services and your nearest health centre handy.",
+      "source_ids": ["s1", "s4", "s5"]
+    }
+  ],
+  "red_flags": [
+    "Burn that is large or deep",
+    "Burn on the face, hands, feet, private parts or bottom",
+    "Burn from electricity, lightning, acid or other chemicals",
+    "Breathed in smoke or hot gases",
+    "Pregnant woman struck by lightning",
+    "Loss of consciousness, memory loss or confusion after a lightning strike"
+  ],
+  "helplines": [
+    { "name": "Emergency ambulance (in most states)", "number": "108", "source_ids": ["s4"] },
+    { "name": "Emergency Response Support System (all emergencies)", "number": "112", "source_ids": ["s5"] }
+  ],
+  "keywords": {
+    "en": ["burn", "burnt hand", "scald", "hot water burn", "fire burn", "acid burn", "electric shock burn", "burn blister", "pressure cooker steam burn", "hot oil burn"],
+    "hi": ["जलना", "जल गया", "हाथ जल गया", "गरम पानी से जला", "आग से जलना", "छाला पड़ गया", "तेज़ाब से जलना", "jal gaya", "garam tel se jala", "bijli ka jhatka"],
+    "kn": ["ಸುಟ್ಟ ಗಾಯ", "ಕೈ ಸುಟ್ಟಿದೆ", "ಬಿಸಿ ನೀರು ಬಿದ್ದು ಸುಟ್ಟಿದೆ", "ಬೆಂಕಿ ಗಾಯ", "ಬೊಬ್ಬೆ", "ಆಸಿಡ್ ಸುಟ್ಟಿದೆ", "ಕರೆಂಟ್ ಶಾಕ್"],
+    "ta": ["தீக்காயம்", "கை சுட்டுவிட்டது", "வெந்நீர் கொட்டி காயம்", "நெருப்பு காயம்", "கொப்புளம்", "ஆசிட் காயம்", "கரண்ட் ஷாக்"],
+    "te": ["కాలిన గాయం", "చెయ్యి కాలింది", "వేడి నీళ్లు పడి కాలింది", "మంట గాయం", "బొబ్బలు", "యాసిడ్ కాలిన గాయం", "కరెంట్ షాక్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Emergency Care for FLW: Trauma and Burns", "publisher": "National Health Systems Resource Centre (NHSRC), MoHFW", "url": "https://www.nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW-Trauma%20and%20Burns.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Burns fact sheet (21 October 2026)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/burns", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Burns and scalds (page last reviewed 31 March 2026)", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/burns-and-scalds/", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Press release on women's safety measures, including the Emergency Response Support System (ERSS-112), 29 March 2025", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Cooling time differs between sources: NHSRC (India) says at least 10 minutes, while WHO and NHS say about 20 minutes. Both are kept here; neither was overridden.",
+    "NHS suggests laying cling film over a cooled burn; this is not part of Indian guidance read today and is left out."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

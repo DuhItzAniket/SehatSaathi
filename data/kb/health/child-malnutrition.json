@@ -1,0 +1,256 @@
+{
+  "id": "child-malnutrition",
+  "kind": "health",
+  "title": "Child malnutrition (undernutrition)",
+  "jurisdiction": "India",
+  "audience": "Parents and caregivers of children under 6, and pregnant and breastfeeding women",
+  "summary": "Malnutrition means a child does not get the right food and nutrients to grow well. A child may be too thin for their height (wasting), too short for their age (stunting) or too light for their age (underweight). It weakens the body and makes illness more dangerous. Anganwadi centres give extra nutrition and help track growth, and very sick, thin children can be treated at Nutrition Rehabilitation Centres.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Undernutrition means the body does not get enough food or nutrients. Wasting means a child is too thin for their height, often after sudden weight loss from too little food or an illness like diarrhoea. Stunting means a child is too short for their age, caused by long-term poor nutrition, poor health of the mother, frequent illness and poor feeding in early life. Stunting holds back a child's body and brain, and it cannot be reversed after about age two. Nearly half of deaths in children under 5 are linked to undernutrition.",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Common signs",
+      "text": "The child is not growing or not putting on weight as expected. The child may look very thin, feel weak or tired, not want to eat, and fall ill often and take a long time to recover. Some very thin (wasted) children also have swelling of the face, feet and limbs, called nutritional oedema. Stunting is often hard to see, so the child's growth should be checked regularly using the MCP card.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s6"
+      ]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Give only breast milk for the first 6 months, and keep breastfeeding up to 2 years or beyond. From 6 months, start small amounts of other foods and slowly increase the amount, thickness and variety. Feed 2 to 3 meals a day at 6 to 8 months, and 3 to 4 meals a day from 9 to 23 months, with 1 to 2 snacks if needed. During illness, give more fluids, breastfeed more often and offer soft, favourite foods. Give home-cooked, nutritious food made from locally available foods, and keep hands and food clean.",
+      "source_ids": [
+        "s5",
+        "s13"
+      ]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "See a doctor or health worker if you are worried your child is malnourished, for example if the child is losing weight, not gaining weight, or looks very thin or weak. A child who is moderately or severely wasted has a higher risk of death, but treatment is possible. Children under 5 with severe acute malnutrition and medical complications are admitted to Nutrition Rehabilitation Centres (NRCs) at government health facilities for medical care and feeding. NRCs also teach mothers how to feed and care for the child. Take the child to a hospital urgently if the child cannot drink or breastfeed, vomits everything, has fits, or is very sleepy or unconscious.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7",
+        "s10"
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Good nutrition matters most in the first 1000 days, from pregnancy to the child's second birthday. A mother who is malnourished during pregnancy is more likely to have a malnourished baby, so pregnant women need an adequate diet. Lack of clean water, toilets and hygiene leads to illnesses like diarrhoea that cause malnutrition. Use safe drinking water, use a toilet and wash hands with soap.",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Under Mission Poshan 2.0, anganwadi centres give supplementary nutrition to children aged 6 months to 6 years, pregnant women and breastfeeding mothers. ASHAs visit young children at home at 3, 6, 9, 12 and 15 months to advise on feeding and to spot growth problems early. A Village Health, Sanitation and Nutrition Day is held every month at the anganwadi centre for mother and child care, including nutrition. Under PM POSHAN, government and government-aided schools give one hot cooked meal to children from pre-school (Balvatika) to Class 8.",
+      "source_ids": [
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ]
+    }
+  ],
+  "red_flags": [
+    "Child looks very thin or is losing weight quickly",
+    "Swelling of the face, feet or legs in a child",
+    "Child is not able to drink or breastfeed, vomits everything, has fits, or is very sleepy or unconscious"
+  ],
+  "helplines": [
+    {
+      "name": "National emergency number (single number for emergencies, including ambulance)",
+      "number": "112",
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "name": "Emergency ambulance (in most states)",
+      "number": "108",
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "name": "Patient transport for pregnant women, newborns and children (in many states)",
+      "number": "102",
+      "source_ids": [
+        "s11"
+      ]
+    }
+  ],
+  "keywords": {
+    "en": [
+      "malnutrition",
+      "child too thin",
+      "weak child",
+      "not gaining weight",
+      "underweight",
+      "stunting",
+      "short for age",
+      "wasting",
+      "kuposhan",
+      "anganwadi food",
+      "take home ration",
+      "NRC",
+      "Poshan"
+    ],
+    "hi": [
+      "कुपोषण",
+      "कुपोषित बच्चा",
+      "बच्चा दुबला है",
+      "वजन नहीं बढ़ रहा",
+      "कमज़ोर बच्चा",
+      "बौनापन",
+      "आंगनवाड़ी का खाना",
+      "पोषण पुनर्वास केंद्र",
+      "पोषण ट्रैकर",
+      "kuposhan",
+      "bachcha kamzor hai",
+      "vajan nahi badh raha"
+    ],
+    "kn": [
+      "ಅಪೌಷ್ಟಿಕತೆ",
+      "ಮಗು ತೆಳ್ಳಗಿದೆ",
+      "ತೂಕ ಹೆಚ್ಚುತ್ತಿಲ್ಲ",
+      "ದುರ್ಬಲ ಮಗು",
+      "ಕುಂಠಿತ ಬೆಳವಣಿಗೆ",
+      "ಅಂಗನವಾಡಿ ಆಹಾರ",
+      "ಪೌಷ್ಟಿಕ ಪುನರ್ವಸತಿ ಕೇಂದ್ರ",
+      "ಪೋಷಣ್"
+    ],
+    "ta": [
+      "ஊட்டச்சத்து குறைபாடு",
+      "குழந்தை மெலிவு",
+      "எடை கூடவில்லை",
+      "பலவீனமான குழந்தை",
+      "வளர்ச்சி குன்றல்",
+      "அங்கன்வாடி உணவு",
+      "ஊட்டச்சத்து மறுவாழ்வு மையம்",
+      "போஷன்"
+    ],
+    "te": [
+      "పోషకాహార లోపం",
+      "బిడ్డ సన్నగా ఉంది",
+      "బరువు పెరగడం లేదు",
+      "బలహీనమైన బిడ్డ",
+      "ఎదుగుదల లోపం",
+      "అంగన్వాడీ ఆహారం",
+      "పోషకాహార పునరావాస కేంద్రం",
+      "పోషణ్"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Malnutrition (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/malnutrition",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Malnutrition",
+      "publisher": "NHS (UK National Health Service)",
+      "url": "https://www.nhs.uk/conditions/malnutrition/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Nutrition and care for children with wasting",
+      "publisher": "UNICEF",
+      "url": "https://www.unicef.org/nutrition/child-wasting",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Stop stunting",
+      "publisher": "UNICEF India",
+      "url": "https://www.unicef.org/india/what-we-do/stop-stunting",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "Infant and young child feeding (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s6",
+      "title": "Home Based Newborn Care programme (HBNC and HBYC)",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/index4.php?lang=1&level=0&linkid=491&lid=760",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s7",
+      "title": "Update on RMNCAH+N (press release, 9 February 2024)",
+      "publisher": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2004360",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s8",
+      "title": "Ministry of Women and Child Development issues Guidelines of 'Saksham Anganwadi and Poshan 2.0' (press release, 2 August 2022)",
+      "publisher": "Press Information Bureau, Ministry of Women and Child Development, Government of India",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1847548",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s9",
+      "title": "Improvement in tribal health and nutrition (press release, 25 March 2026)",
+      "publisher": "Press Information Bureau, Ministry of Tribal Affairs, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244953",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s10",
+      "title": "Guidance Note for Childhood Pneumonia Management (SAANS 2025-26)",
+      "publisher": "Ministry of Health and Family Welfare, Government of India (hosted by the National Centre for Disease Control)",
+      "url": "https://ncdc.mohfw.gov.in/uploads/pdf/SAANS%202025%20Guidance%20Note.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s11",
+      "title": "Operational Guidelines for National Ambulance Service (NAS) 2026",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "url": "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s12",
+      "title": "Nutrition",
+      "publisher": "UNICEF India",
+      "url": "https://www.unicef.org/india/what-we-do/nutrition",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s13",
+      "title": "Home Based Newborn Care (HBNC) and Home Based Care for Young Child (HBYC) posters",
+      "publisher": "Ministry of Health and Family Welfare, Government of India (National Health Mission website)",
+      "url": "https://www.nhm.gov.in/New_Updates_2018/NNW/Posters/HBYC_Posters-English.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Arm-circumference (MUAC) cut-offs for severe acute malnutrition (for example below 115 mm or 110 mm) appeared only in secondary or news sources and are not included.",
+    "Details of the October 2023 national protocol for community-based management of malnutrition at anganwadi level (for example appetite tests and home treatment) were seen only in news reports and are not included.",
+    "Whether ready-to-use therapeutic food is given in India for home treatment of wasting was not confirmed; UNICEF's statement on home treatment is global and is not used.",
+    "Source difference on adolescent girls: the 2022 PIB release limits supplementary nutrition for girls aged 14 to 18 to Aspirational Districts and the North-East, while 2024 and 2026 PIB releases list adolescent girls without that limit. The entry leaves adolescent girls out; check locally."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

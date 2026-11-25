@@ -1,0 +1,117 @@
+{
+  "id": "pm-surakshit-matritva-abhiyan",
+  "kind": "scheme",
+  "title": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): free pregnancy check-up on the 9th",
+  "jurisdiction": "India",
+  "audience": "All pregnant women, especially in the 4th to 9th month of pregnancy",
+  "summary": "On the 9th of every month, chosen government health centres hold a free check-up day for pregnant women. A doctor checks you, and you get tests, an ultrasound and medicines such as iron tablets. Women with a high-risk pregnancy get extra follow-up.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "A free, full antenatal check-up on the 9th of every month at identified government health facilities such as PHCs, CHCs, district hospitals and urban health centres. A specialist or doctor checks you at least once in the 2nd or 3rd trimester; private doctors also volunteer. A minimum package of tests is given, including one ultrasound in the 2nd trimester. Medicines such as iron-folic acid (IFA) and calcium are given; take them as the label says or as your doctor or pharmacist advises. Your MCP card gets a green sticker if no risk is found, or a red sticker for a high-risk pregnancy.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "All pregnant women in the 2nd or 3rd trimester of pregnancy. Special effort is made to reach women who missed check-ups and women with a high-risk pregnancy.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Go to the PMSMA clinic at your nearest identified government health facility on the 9th of the month. You will get a Mother and Child Protection (MCP) card and a safe motherhood booklet. Under extended PMSMA (started January 2022), a high-risk pregnancy is tracked by name until 45 days after delivery, with SMS alerts to the woman and her ASHA.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "The check-up is free of cost. A woman with a high-risk pregnancy may get ₹100 per visit for travel, for up to 3 follow-up check-ups.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Some areas can hold extra PMSMA sessions, up to 4 in a month, for high-risk women. Ask your ASHA, ANM or PHC for the exact place and day of the PMSMA clinic near you.",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [],
+  "keywords": {
+    "en": [
+      "pmsma",
+      "9th of month checkup",
+      "free pregnancy checkup",
+      "free ultrasound pregnancy",
+      "antenatal checkup",
+      "high risk pregnancy",
+      "red sticker mcp card",
+      "surakshit matritva"
+    ],
+    "hi": [
+      "प्रधानमंत्री सुरक्षित मातृत्व अभियान",
+      "9 तारीख जांच",
+      "गर्भावस्था मुफ्त जांच",
+      "मुफ्त अल्ट्रासाउंड",
+      "प्रसव पूर्व जांच",
+      "हाई रिस्क प्रेगनेंसी",
+      "nau tarikh checkup",
+      "pregnancy checkup free"
+    ],
+    "kn": [
+      "ಸುರಕ್ಷಿತ ಮಾತೃತ್ವ ಅಭಿಯಾನ",
+      "ತಿಂಗಳ 9ನೇ ತಾರೀಖು ತಪಾಸಣೆ",
+      "ಉಚಿತ ಗರ್ಭಿಣಿ ತಪಾಸಣೆ",
+      "ಉಚಿತ ಸ್ಕ್ಯಾನಿಂಗ್",
+      "ಅಪಾಯದ ಗರ್ಭಧಾರಣೆ",
+      "ಕಬ್ಬಿಣದ ಮಾತ್ರೆ"
+    ],
+    "ta": [
+      "சுரக்ஷித் மாத்ருத்வ அபியான்",
+      "மாதம் 9ஆம் தேதி பரிசோதனை",
+      "இலவச கர்ப்ப பரிசோதனை",
+      "இலவச ஸ்கேன்",
+      "அதிக ஆபத்துள்ள கர்ப்பம்",
+      "இரும்புச்சத்து மாத்திரை"
+    ],
+    "te": [
+      "సురక్షిత మాతృత్వ అభియాన్",
+      "నెల 9వ తేదీ పరీక్ష",
+      "ఉచిత గర్భిణీ పరీక్ష",
+      "ఉచిత స్కానింగ్",
+      "హై రిస్క్ గర్భం",
+      "ఐరన్ మాత్రలు"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "About Pradhan Mantri Surakshit Matritva Abhiyan",
+      "publisher": "Ministry of Health and Family Welfare (PMSMA portal)",
+      "url": "https://pmsma.mohfw.gov.in/about-scheme/",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Ministry of Health and Family Welfare: Initiatives and Achievements 2025",
+      "publisher": "Ministry of Health and Family Welfare (via PIB)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "What happens when the 9th falls on a Sunday or holiday (for example, moving to the next working day): not stated on the pages I read."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

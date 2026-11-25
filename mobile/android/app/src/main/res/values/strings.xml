@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SehatSaathi</string>
+    <string name="title_activity_main">SehatSaathi</string>
+    <string name="package_name">in.sehatsaathi.app</string>
+    <string name="custom_url_scheme">in.sehatsaathi.app</string>
+</resources>

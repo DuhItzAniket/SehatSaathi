@@ -1,0 +1,73 @@
+{
+  "id": "karnataka-ab-arogya-karnataka",
+  "kind": "scheme",
+  "title": "Ayushman Bharat - Arogya Karnataka (AB-ArK)",
+  "jurisdiction": "Karnataka",
+  "audience": "People living in Karnataka; ration card decides eligible or general patient",
+  "summary": "Arogya Karnataka is the Karnataka government's health scheme for residents of the state. You enrol once at a government health centre using Aadhaar and get an ArK card. Families with an eligible ration card under the food security law are 'eligible patients'; others are 'general patients' who pay part of the cost. Call 104 to check the current cover.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Ayushman Bharat - Arogya Karnataka is run by Karnataka's Department of Health and Family Welfare. Its aim is health cover for all residents of Karnataka, with primary care and listed secondary and specialist hospital treatment. The scheme text from 2018 says older schemes such as Vajpayee Arogyashree, Yeshasvini, Rajiv Arogya Bhagya and RSBY were to be brought under it. The official website pages read do not state the rupee limit of the cover.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Eligible patient: a Karnataka resident whose household is an 'eligible household' under the National Food Security Act, 2013. This is checked from the ration (PDS) card in the Food and Civil Supplies records. General patient: a Karnataka resident who is not in an eligible household, or who does not show the eligible household card. Anyone without a PDS card is enrolled as a general patient. For general patients, treatment is on a co-payment basis, so you pay part of the cost.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "Aadhaar card or number, because enrolment is based on Aadhaar. Ration (PDS) card, which decides whether you are an eligible or general patient. A printed self-declaration (consent) form, including a statement that you do not have insurance under any other scheme.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Go to a government (public) health institution; staff there enrol you once on the Arogya Karnataka portal. Your fingerprint is checked with Aadhaar. If that fails, OTP, the Aadhaar QR code or Food Department records can be used. You get a unique ArK ID and a card with your photo, name and ID, and an SMS if you gave a mobile number. Aadhaar check is compulsory if you are referred to a private hospital. On later visits you only need the Arogya Karnataka card, not Aadhaar or the ration card.",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "The first card costs Rs 10. A new card in place of a lost one costs Rs 20. General patients pay part of the treatment cost (co-payment).",
+      "source_ids": ["s1", "s2"]
+    },
+    {
+      "heading": "Helpline and website",
+      "text": "Toll-free number 104. Helpline 1800 425 8330. Office: Department of Health and Family Welfare Services, Arogya Soudha, Bengaluru 560023. Website: arogya.karnataka.gov.in.",
+      "source_ids": ["s1", "s3"]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Much of the website text dates from the scheme's 2018 launch. Before treatment, confirm the current cover, hospital list and rules by calling 104 or 1800 425 8330, or ask at your nearest government hospital.",
+      "source_ids": ["s2", "s3"]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [
+    { "name": "Arogya Karnataka toll-free number", "number": "104", "source_ids": ["s3"] },
+    { "name": "Arogya Karnataka helpline", "number": "1800 425 8330", "source_ids": ["s3"] }
+  ],
+  "keywords": {
+    "en": ["Arogya Karnataka", "AB-ArK card", "Ayushman Bharat Karnataka", "Karnataka health card", "ArK ID", "free treatment Karnataka", "BPL health card Karnataka", "ration card hospital treatment", "Suvarna Arogya Suraksha Trust", "Ayushman card Karnataka"],
+    "hi": ["आरोग्य कर्नाटक", "आयुष्मान भारत कर्नाटक", "कर्नाटक हेल्थ कार्ड", "मुफ्त इलाज", "राशन कार्ड से इलाज", "बीपीएल कार्ड इलाज", "arogya karnataka card", "ayushman card karnataka"],
+    "kn": ["ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಆರೋಗ್ಯ ಕರ್ನಾಟಕ", "ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಕಾರ್ಡ್", "ಆರೋಗ್ಯ ಕರ್ನಾಟಕ", "ಉಚಿತ ಚಿಕಿತ್ಸೆ", "ಬಿಪಿಎಲ್ ಕಾರ್ಡ್", "ಪಡಿತರ ಚೀಟಿ", "ರೇಷನ್ ಕಾರ್ಡ್", "ಆಸ್ಪತ್ರೆ ಖರ್ಚು", "ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್", "ಸುವರ್ಣ ಆರೋಗ್ಯ ಸುರಕ್ಷಾ ಟ್ರಸ್ಟ್"],
+    "ta": ["ஆரோக்கிய கர்நாடகா", "ஆயுஷ்மான் பாரத் கர்நாடகா", "கர்நாடக சுகாதார அட்டை", "இலவச சிகிச்சை", "ரேஷன் கார்டு சிகிச்சை", "ஆயுஷ்மான் கார்டு"],
+    "te": ["ఆరోగ్య కర్ణాటక", "ఆయుష్మాన్ భారత్ కర్ణాటక", "కర్ణాటక హెల్త్ కార్డు", "ఉచిత చికిత్స", "రేషన్ కార్డు వైద్యం", "ఆయుష్మాన్ కార్డు"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Arogya Karnataka home page (Eligible Beneficiaries, Enrolment, Scheme Objective)", "publisher": "Department of Health and Family Welfare, Government of Karnataka", "url": "https://arogya.karnataka.gov.in/", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "About Arogya Karnataka Scheme", "publisher": "Department of Health and Family Welfare, Government of Karnataka", "url": "https://arogya.karnataka.gov.in/Forms/Aboutus.aspx", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Arogya Karnataka - Contact Us", "publisher": "Department of Health and Family Welfare, Government of Karnataka", "url": "https://arogya.karnataka.gov.in/Forms/Contact.aspx", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Cover of Rs 5 lakh per family per year for eligible (NFSA/BPL) families: widely reported by third-party sites, but not shown on the official pages read today.",
+    "For general (APL) patients, a cap of Rs 1.5 lakh per family per year with a 30% / 70% cost split: third-party sites disagree on who pays 30% and who pays 70%.",
+    "A September 2025 news report says AB-ArK was extended to all residents aged 70 and above; no government order was read.",
+    "News reports (2026) describe a 'Sandhya Kiran' cashless scheme for Karnataka state pensioners under the AB-ArK framework; not confirmed on an official page.",
+    "Third-party sites say emergency treatment is free for APL patients too and that cover works only at listed hospitals inside Karnataka; not confirmed.",
+    "The list of older schemes brought under Arogya Karnataka comes from the 2018 website text; whether each one (for example Yeshasvini) is still part of it today was not checked.",
+    "Karnataka maternal and child benefits (Madilu kit, Prasoothi Araike, Thayi Bhagya): search results point to Karnataka NHM pages, but those pages could not be opened today, so no details are included."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

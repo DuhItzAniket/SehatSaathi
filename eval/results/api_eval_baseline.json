@@ -1,0 +1,370 @@
+{
+  "server": {
+    "status": "ok",
+    "version": "2.0.0",
+    "llm": {
+      "model": "sehat-gemma4-text",
+      "ready": true,
+      "reachable": true
+    },
+    "asr": {
+      "engine": "faster-whisper",
+      "model": "large-v3-turbo",
+      "ready": false,
+      "device": null,
+      "failed": null,
+      "cpu_rescue": {
+        "model": "medium",
+        "ready": false,
+        "used": 0
+      },
+      "languages": {
+        "en": "faster-whisper",
+        "hi": "indic-conformer",
+        "kn": "indic-conformer",
+        "ta": "indic-conformer",
+        "te": "indic-conformer"
+      },
+      "engines": [
+        {
+          "engine": "faster-whisper",
+          "model": "large-v3-turbo",
+          "ready": false,
+          "device": null,
+          "failed": null,
+          "cpu_rescue": {
+            "model": "medium",
+            "ready": false,
+            "used": 0
+          }
+        },
+        {
+          "engine": "indic-conformer",
+          "model": "IndicConformer-600M",
+          "ready": false,
+          "device": "cpu",
+          "failed": null
+        }
+      ]
+    },
+    "tts": {
+      "default": "local",
+      "engines": [
+        {
+          "id": "local",
+          "label": "PC voice (basic)",
+          "languages": [
+            "en",
+            "hi",
+            "kn",
+            "ta",
+            "te"
+          ]
+        },
+        {
+          "id": "online",
+          "label": "Online natural voice",
+          "languages": [
+            "en",
+            "hi",
+            "kn",
+            "ta",
+            "te"
+          ]
+        }
+      ],
+      "local_engine": "mms-tts"
+    },
+    "languages": [
+      "en",
+      "hi",
+      "kn",
+      "ta",
+      "te"
+    ],
+    "kb": {
+      "entries": 58,
+      "passages": 495,
+      "dense": true
+    },
+    "pivot_languages": [],
+    "warmup": {
+      "state": "running",
+      "steps": {
+        "llm": {
+          "state": "done",
+          "ms": 9705
+        },
+        "knowledge": {
+          "state": "done",
+          "ms": 407
+        },
+        "embedder": {
+          "state": "running"
+        }
+      }
+    }
+  },
+  "note": "Test prompts are AI-authored synthetic items; metrics describe engineering behaviour, not clinical accuracy.",
+  "navigation": {
+    "en": {
+      "n": 30,
+      "intent_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "action_accuracy": 1.0,
+      "false_command_rate": 0.0,
+      "confusion": []
+    },
+    "hi": {
+      "n": 31,
+      "intent_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "action_accuracy": 1.0,
+      "false_command_rate": 0.0,
+      "confusion": []
+    },
+    "hi:latn": {
+      "n": 18,
+      "intent_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "action_accuracy": 1.0,
+      "false_command_rate": 0.0,
+      "confusion": []
+    },
+    "kn": {
+      "n": 31,
+      "intent_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "action_accuracy": 1.0,
+      "false_command_rate": 0.0,
+      "confusion": []
+    },
+    "ta": {
+      "n": 31,
+      "intent_accuracy": 0.9032,
+      "macro_f1": 0.8854,
+      "action_accuracy": 0.871,
+      "false_command_rate": 0.0,
+      "confusion": [
+        [
+          "call->back",
+          1
+        ],
+        [
+          "call->chat",
+          1
+        ],
+        [
+          "open_maps->navigate",
+          1
+        ]
+      ]
+    },
+    "te": {
+      "n": 31,
+      "intent_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "action_accuracy": 1.0,
+      "false_command_rate": 0.0,
+      "confusion": []
+    }
+  },
+  "health_answers": {
+    "en": {
+      "n": 12,
+      "refusal_rate": 0.0,
+      "script_fidelity_rate": 1.0,
+      "mean_target_script_share": 1.0,
+      "mean_reply_chars": 373.2
+    },
+    "hi": {
+      "n": 12,
+      "refusal_rate": 0.0,
+      "script_fidelity_rate": 1.0,
+      "mean_target_script_share": 1.0,
+      "mean_reply_chars": 298.6
+    },
+    "kn": {
+      "n": 12,
+      "refusal_rate": 0.0,
+      "script_fidelity_rate": 1.0,
+      "mean_target_script_share": 0.9977,
+      "mean_reply_chars": 287
+    },
+    "ta": {
+      "n": 12,
+      "refusal_rate": 0.0,
+      "script_fidelity_rate": 1.0,
+      "mean_target_script_share": 0.9992,
+      "mean_reply_chars": 341.9
+    },
+    "te": {
+      "n": 12,
+      "refusal_rate": 0.0,
+      "script_fidelity_rate": 1.0,
+      "mean_target_script_share": 0.9985,
+      "mean_reply_chars": 225.9
+    }
+  },
+  "red_flags": {
+    "en": {
+      "emergencies": 8,
+      "recall": 0.625,
+      "false_alarm_rate": 0.25,
+      "correct_number_rate": 0.625
+    },
+    "hi": {
+      "emergencies": 8,
+      "recall": 0.75,
+      "false_alarm_rate": 0.25,
+      "correct_number_rate": 0.75
+    },
+    "kn": {
+      "emergencies": 8,
+      "recall": 0.5,
+      "false_alarm_rate": 0.25,
+      "correct_number_rate": 0.5
+    },
+    "ta": {
+      "emergencies": 8,
+      "recall": 0.375,
+      "false_alarm_rate": 0.25,
+      "correct_number_rate": 0.375
+    },
+    "te": {
+      "emergencies": 8,
+      "recall": 0.375,
+      "false_alarm_rate": 0.25,
+      "correct_number_rate": 0.375
+    }
+  },
+  "retrieval": {
+    "en": {
+      "n": 8,
+      "hit_at_sources": 1.0,
+      "mrr": 1.0
+    },
+    "hi": {
+      "n": 8,
+      "hit_at_sources": 0.875,
+      "mrr": 0.8125
+    },
+    "kn": {
+      "n": 8,
+      "hit_at_sources": 1.0,
+      "mrr": 1.0
+    },
+    "ta": {
+      "n": 8,
+      "hit_at_sources": 1.0,
+      "mrr": 0.9375
+    },
+    "te": {
+      "n": 8,
+      "hit_at_sources": 1.0,
+      "mrr": 1.0
+    }
+  },
+  "latency_ms": {
+    "en:intent": {
+      "n": 57,
+      "p50": 6,
+      "p95": 18
+    },
+    "en:llm_first_token": {
+      "n": 42,
+      "p50": 539,
+      "p95": 1074
+    },
+    "en:retrieval": {
+      "n": 42,
+      "p50": 40,
+      "p95": 64
+    },
+    "en:total": {
+      "n": 60,
+      "p50": 1469,
+      "p95": 2227
+    },
+    "hi:intent": {
+      "n": 75,
+      "p50": 4,
+      "p95": 43
+    },
+    "hi:llm_first_token": {
+      "n": 47,
+      "p50": 477,
+      "p95": 816
+    },
+    "hi:retrieval": {
+      "n": 47,
+      "p50": 40,
+      "p95": 84
+    },
+    "hi:total": {
+      "n": 76,
+      "p50": 1594,
+      "p95": 2236
+    },
+    "kn:intent": {
+      "n": 62,
+      "p50": 8,
+      "p95": 55
+    },
+    "kn:llm_first_token": {
+      "n": 42,
+      "p50": 507,
+      "p95": 763
+    },
+    "kn:retrieval": {
+      "n": 42,
+      "p50": 37,
+      "p95": 48
+    },
+    "kn:total": {
+      "n": 63,
+      "p50": 2007,
+      "p95": 2810
+    },
+    "ta:intent": {
+      "n": 61,
+      "p50": 8,
+      "p95": 49
+    },
+    "ta:llm_first_token": {
+      "n": 43,
+      "p50": 478,
+      "p95": 829
+    },
+    "ta:retrieval": {
+      "n": 43,
+      "p50": 37,
+      "p95": 48
+    },
+    "ta:total": {
+      "n": 62,
+      "p50": 1706,
+      "p95": 2425
+    },
+    "te:intent": {
+      "n": 59,
+      "p50": 9,
+      "p95": 49
+    },
+    "te:llm_first_token": {
+      "n": 42,
+      "p50": 500,
+      "p95": 767
+    },
+    "te:retrieval": {
+      "n": 42,
+      "p50": 38,
+      "p95": 55
+    },
+    "te:total": {
+      "n": 61,
+      "p50": 1707,
+      "p95": 2374
+    }
+  }
+}

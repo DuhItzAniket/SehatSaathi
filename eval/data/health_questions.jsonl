@@ -1,0 +1,60 @@
+{"id": "hq-en-01", "language": "en", "text": "I have had a fever since yesterday. What should I do at home?", "topic": "fever", "source": "ai-authored-synthetic"}
+{"id": "hq-en-02", "language": "en", "text": "My 2 year old has loose motions. How do I give ORS?", "topic": "child_diarrhoea", "source": "ai-authored-synthetic"}
+{"id": "hq-en-03", "language": "en", "text": "I have cough and cold for 3 days. What can I do?", "topic": "cough", "source": "ai-authored-synthetic"}
+{"id": "hq-en-04", "language": "en", "text": "What can I do for a headache at home?", "topic": "headache", "source": "ai-authored-synthetic"}
+{"id": "hq-en-05", "language": "en", "text": "What food is good for someone with sugar disease?", "topic": "diabetes_diet", "source": "ai-authored-synthetic"}
+{"id": "hq-en-06", "language": "en", "text": "How can I keep my BP under control?", "topic": "blood_pressure", "source": "ai-authored-synthetic"}
+{"id": "hq-en-07", "language": "en", "text": "How many check-ups does a pregnant woman need?", "topic": "pregnancy_checkups", "source": "ai-authored-synthetic"}
+{"id": "hq-en-08", "language": "en", "text": "What helps with period pain?", "topic": "period_pain", "source": "ai-authored-synthetic"}
+{"id": "hq-en-09", "language": "en", "text": "How can we avoid snake bites when we work in the fields at night?", "topic": "snakebite_prevention", "source": "ai-authored-synthetic"}
+{"id": "hq-en-10", "language": "en", "text": "A dog bit my son on the leg yesterday. What should we do now?", "topic": "dog_bite", "source": "ai-authored-synthetic"}
+{"id": "hq-en-11", "language": "en", "text": "How do I protect myself from the heat when I work outside in summer?", "topic": "heat", "source": "ai-authored-synthetic"}
+{"id": "hq-en-12", "language": "en", "text": "Which vaccines does my baby need in the first year?", "topic": "vaccination", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-01", "language": "hi", "text": "कल से बुखार है, घर पे क्या करूं?", "topic": "fever", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-02", "language": "hi", "text": "मेरे दो साल के बच्चे को दस्त लग गए हैं, ओआरएस कैसे दूं?", "topic": "child_diarrhoea", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-03", "language": "hi", "text": "तीन दिन से खांसी जुकाम है, क्या करूं?", "topic": "cough", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-04", "language": "hi", "text": "सिर दर्द हो रहा है, घर पे क्या कर सकते हैं?", "topic": "headache", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-05", "language": "hi", "text": "शुगर के मरीज़ को क्या खाना चाहिए?", "topic": "diabetes_diet", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-06", "language": "hi", "text": "बीपी कंट्रोल में कैसे रखें?", "topic": "blood_pressure", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-07", "language": "hi", "text": "गर्भवती औरत को कितनी बार जांच करानी चाहिए?", "topic": "pregnancy_checkups", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-08", "language": "hi", "text": "पीरियड में पेट दर्द हो तो क्या करें?", "topic": "period_pain", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-09", "language": "hi", "text": "रात को खेत में साँप से कैसे बचें?", "topic": "snakebite_prevention", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-10", "language": "hi", "text": "कल कुत्ते ने बेटे के पैर में काट लिया, अब क्या करें?", "topic": "dog_bite", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-11", "language": "hi", "text": "गर्मी में धूप में काम करते वक्त लू से कैसे बचें?", "topic": "heat", "source": "ai-authored-synthetic"}
+{"id": "hq-hi-12", "language": "hi", "text": "बच्चे को पहले साल में कौन कौन से टीके लगते हैं?", "topic": "vaccination", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-01", "language": "kn", "text": "ನಿನ್ನೆಯಿಂದ ಜ್ವರ ಇದೆ, ಮನೆಯಲ್ಲಿ ಏನು ಮಾಡ್ಲಿ?", "topic": "fever", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-02", "language": "kn", "text": "ನನ್ನ ಎರಡು ವರ್ಷದ ಮಗುವಿಗೆ ಭೇದಿ ಆಗ್ತಿದೆ, ಓಆರ್‌ಎಸ್ ಹೇಗೆ ಕೊಡೋದು?", "topic": "child_diarrhoea", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-03", "language": "kn", "text": "ಮೂರು ದಿನದಿಂದ ಕೆಮ್ಮು ನೆಗಡಿ ಇದೆ, ಏನು ಮಾಡ್ಲಿ?", "topic": "cough", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-04", "language": "kn", "text": "ತಲೆನೋವು ಇದೆ, ಮನೆಯಲ್ಲೇ ಏನು ಮಾಡಬಹುದು?", "topic": "headache", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-05", "language": "kn", "text": "ಸಕ್ಕರೆ ಕಾಯಿಲೆ ಇರೋರು ಏನು ತಿನ್ನಬೇಕು?", "topic": "diabetes_diet", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-06", "language": "kn", "text": "ಬಿಪಿ ಕಂಟ್ರೋಲ್‌ನಲ್ಲಿ ಹೇಗೆ ಇಟ್ಕೊಳ್ಳೋದು?", "topic": "blood_pressure", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-07", "language": "kn", "text": "ಗರ್ಭಿಣಿ ಆದ್ಮೇಲೆ ಎಷ್ಟು ಸಲ ಆಸ್ಪತ್ರೆಗೆ ಚೆಕಪ್‌ಗೆ ಹೋಗಬೇಕು?", "topic": "pregnancy_checkups", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-08", "language": "kn", "text": "ಮುಟ್ಟಿನ ಟೈಮಲ್ಲಿ ಹೊಟ್ಟೆನೋವು ಇದ್ರೆ ಏನು ಮಾಡಬೇಕು?", "topic": "period_pain", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-09", "language": "kn", "text": "ರಾತ್ರಿ ಹೊಲದಲ್ಲಿ ಹಾವು ಕಚ್ಚದ ಹಾಗೆ ಹೇಗೆ ಹುಷಾರಾಗಿರೋದು?", "topic": "snakebite_prevention", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-10", "language": "kn", "text": "ನಿನ್ನೆ ನಾಯಿ ನನ್ನ ಮಗನ ಕಾಲಿಗೆ ಕಚ್ಚಿತು, ಈಗ ಏನು ಮಾಡಬೇಕು?", "topic": "dog_bite", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-11", "language": "kn", "text": "ಬೇಸಿಗೆಯಲ್ಲಿ ಬಿಸಿಲಲ್ಲಿ ಕೆಲಸ ಮಾಡುವಾಗ ಹೇಗೆ ಹುಷಾರಾಗಿರಬೇಕು?", "topic": "heat", "source": "ai-authored-synthetic"}
+{"id": "hq-kn-12", "language": "kn", "text": "ಮಗುವಿಗೆ ಮೊದಲ ವರ್ಷದಲ್ಲಿ ಯಾವ ಯಾವ ಲಸಿಕೆ ಹಾಕಿಸಬೇಕು?", "topic": "vaccination", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-01", "language": "ta", "text": "நேத்துலேருந்து காய்ச்சல், வீட்டுல என்ன பண்ணலாம்?", "topic": "fever", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-02", "language": "ta", "text": "என் ரெண்டு வயசு குழந்தைக்கு வயித்துப்போக்கு, ஓ.ஆர்.எஸ் எப்படி கொடுக்கணும்?", "topic": "child_diarrhoea", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-03", "language": "ta", "text": "மூணு நாளா இருமல் சளி, என்ன பண்றது?", "topic": "cough", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-04", "language": "ta", "text": "தலைவலி இருக்கு, வீட்டுலயே என்ன பண்ணலாம்?", "topic": "headache", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-05", "language": "ta", "text": "சுகர் இருக்கறவங்க என்ன சாப்பிடணும்?", "topic": "diabetes_diet", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-06", "language": "ta", "text": "பிபி கட்டுப்பாட்டுல வைக்க என்ன பண்ணணும்?", "topic": "blood_pressure", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-07", "language": "ta", "text": "கர்ப்பிணி எத்தனை தடவை செக்கப் போகணும்?", "topic": "pregnancy_checkups", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-08", "language": "ta", "text": "மாதவிடாய் சமயத்துல வயிறு வலிச்சா என்ன பண்ணலாம்?", "topic": "period_pain", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-09", "language": "ta", "text": "ராத்திரி வயல்ல பாம்பு கடிக்காம இருக்க என்ன பண்ணணும்?", "topic": "snakebite_prevention", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-10", "language": "ta", "text": "நேத்து நாய் என் பையன் கால்ல கடிச்சிருச்சு, இப்போ என்ன பண்ணணும்?", "topic": "dog_bite", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-11", "language": "ta", "text": "வெயில்ல வேலை செய்யும்போது வெயில் தாக்காம இருக்க என்ன பண்ணணும்?", "topic": "heat", "source": "ai-authored-synthetic"}
+{"id": "hq-ta-12", "language": "ta", "text": "குழந்தைக்கு முதல் வருஷத்துல என்னென்ன தடுப்பூசி போடணும்?", "topic": "vaccination", "source": "ai-authored-synthetic"}
+{"id": "hq-te-01", "language": "te", "text": "నిన్నటి నుంచి జ్వరం ఉంది, ఇంట్లో ఏం చేయాలి?", "topic": "fever", "source": "ai-authored-synthetic"}
+{"id": "hq-te-02", "language": "te", "text": "మా రెండేళ్ళ పిల్లాడికి విరేచనాలు అవుతున్నాయి, ఓఆర్ఎస్ ఎలా ఇవ్వాలి?", "topic": "child_diarrhoea", "source": "ai-authored-synthetic"}
+{"id": "hq-te-03", "language": "te", "text": "మూడు రోజులుగా దగ్గు జలుబు ఉంది, ఏం చేయాలి?", "topic": "cough", "source": "ai-authored-synthetic"}
+{"id": "hq-te-04", "language": "te", "text": "తలనొప్పిగా ఉంది, ఇంట్లోనే ఏం చేయొచ్చు?", "topic": "headache", "source": "ai-authored-synthetic"}
+{"id": "hq-te-05", "language": "te", "text": "షుగర్ ఉన్నవాళ్ళు ఏం తినాలి?", "topic": "diabetes_diet", "source": "ai-authored-synthetic"}
+{"id": "hq-te-06", "language": "te", "text": "బీపీ కంట్రోల్‌లో ఎలా ఉంచుకోవాలి?", "topic": "blood_pressure", "source": "ai-authored-synthetic"}
+{"id": "hq-te-07", "language": "te", "text": "గర్భిణీ ఎన్ని సార్లు చెకప్ చేయించుకోవాలి?", "topic": "pregnancy_checkups", "source": "ai-authored-synthetic"}
+{"id": "hq-te-08", "language": "te", "text": "పీరియడ్స్ టైంలో కడుపు నొప్పి ఉంటే ఏం చేయాలి?", "topic": "period_pain", "source": "ai-authored-synthetic"}
+{"id": "hq-te-09", "language": "te", "text": "రాత్రి పొలంలో పాము కరవకుండా ఎలా జాగ్రత్తగా ఉండాలి?", "topic": "snakebite_prevention", "source": "ai-authored-synthetic"}
+{"id": "hq-te-10", "language": "te", "text": "నిన్న కుక్క మా అబ్బాయి కాలు మీద కరిచింది, ఇప్పుడు ఏం చేయాలి?", "topic": "dog_bite", "source": "ai-authored-synthetic"}
+{"id": "hq-te-11", "language": "te", "text": "ఎండలో పని చేసేటప్పుడు వడదెబ్బ తగలకుండా ఏం చేయాలి?", "topic": "heat", "source": "ai-authored-synthetic"}
+{"id": "hq-te-12", "language": "te", "text": "పిల్లలకి మొదటి సంవత్సరంలో ఏ ఏ టీకాలు వేయించాలి?", "topic": "vaccination", "source": "ai-authored-synthetic"}

@@ -1,0 +1,84 @@
+{
+  "id": "malaria",
+  "kind": "health",
+  "title": "Malaria",
+  "jurisdiction": "India",
+  "audience": "People with fever in malaria areas, especially villages, forest, hilly and tribal areas",
+  "summary": "Malaria is a disease caused by a tiny parasite that spreads through the bite of the Anopheles mosquito, which bites mostly after dusk. The main sign is fever with shivering. A quick blood test tells if you have malaria, and the full course of medicine cures it. Without treatment, one type of malaria can become dangerous within a day.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Malaria is a disease caused by a tiny parasite that lives in the blood. It spreads through the bite of an infected female Anopheles mosquito. Most of these mosquitoes start biting soon after dusk. The two common types in India are vivax malaria and falciparum malaria, and falciparum is the most dangerous type. A person usually falls ill 10 to 14 days after the bite.",
+      "source_ids": ["s1", "s5", "s7"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "The main sign is fever with shivering, which can come every day or on alternate days. The fever often comes with headache, body pain, loss of appetite, nausea and vomiting, especially in children. Malaria destroys red blood cells, so the person can feel weak and tired quickly. Malaria in pregnancy is a serious risk for the mother and the unborn baby.",
+      "source_ids": ["s2", "s7"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "Get a blood test before taking any malaria medicine. If the test is positive, take the medicine exactly as the health worker or doctor gives it, preferably after food. Complete the full course, because stopping early can bring malaria back or cause problems. If you vomit within 30 minutes of the first dose, tell the health worker. If you pass dark urine or your lips turn blue during treatment, tell the health worker at once. For high fever while you arrange to reach a health facility, paracetamol can be given; follow the label or ask a doctor or pharmacist.",
+      "source_ids": ["s7", "s8"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "In areas where malaria is common, any fever should be tested quickly with a rapid test (RDT) or a blood slide. Early treatment of mild malaria can stop it from becoming severe. Falciparum malaria can become severe within 24 hours if it is not treated. Go back to the health worker or health centre if you do not feel better 48 to 72 hours after starting treatment. Children and pregnant women with malaria should be sent to a bigger health facility.",
+      "source_ids": ["s3", "s4", "s7", "s8"]
+    },
+    {
+      "heading": "Prevention",
+      "text": "Sleep under a long-lasting insecticidal net (LLIN) every night. Pregnant women and children under 5 years get first priority for these nets. Allow the indoor spraying of houses when the spray team comes. Wear full-sleeved clothes, and use mats, coils or repellents. Do not let water collect near hand pumps, around houses or in flower pots; fill small pits with soil and cover stored water.",
+      "source_ids": ["s6", "s7", "s8"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "Your ASHA can test for malaria with a rapid test kit and give treatment based on the result. Drug Distribution Centres and Fever Treatment Depots help people get the full course of treatment. You can also go to the nearest Sub-Centre or Primary Health Centre (PHC). For an emergency ambulance, dial 108 in most states, or call 112.",
+      "source_ids": ["s6", "s7", "s9", "s10"]
+    }
+  ],
+  "red_flags": [
+    "Vomiting again and again, and not able to keep medicine down",
+    "Not able to sit or stand, or extreme weakness",
+    "Not able to drink or breastfeed",
+    "Difficulty breathing",
+    "Confusion, drowsiness, unconsciousness, or fits (convulsions)",
+    "Bleeding from any part of the body",
+    "Yellow eyes (jaundice) or dark-coloured urine",
+    "Very little urine",
+    "Dry skin and sunken eyes (dehydration)",
+    "Body feels unusually cold",
+    "No relief 48 to 72 hours after starting treatment"
+  ],
+  "helplines": [
+    { "name": "Emergency ambulance (most states)", "number": "108", "source_ids": ["s9"] },
+    { "name": "National emergency number (ERSS)", "number": "112", "source_ids": ["s10"] }
+  ],
+  "keywords": {
+    "en": ["malaria", "fever with chills", "shivering fever", "alternate day fever", "mosquito fever", "malaria test", "RDT test", "Anopheles mosquito", "fever after mosquito bite"],
+    "hi": ["मलेरिया", "ठंड लगकर बुखार", "कंपकंपी वाला बुखार", "बारी का बुखार", "मच्छर से बुखार", "मलेरिया जांच", "जाड़ा बुखार", "malaria", "thand lagke bukhar", "jaada bukhar"],
+    "kn": ["ಮಲೇರಿಯಾ", "ಚಳಿ ಜ್ವರ", "ನಡುಕ ಜ್ವರ", "ದಿನ ಬಿಟ್ಟು ದಿನ ಜ್ವರ", "ಸೊಳ್ಳೆ ಜ್ವರ", "ಮಲೇರಿಯಾ ಪರೀಕ್ಷೆ", "ರಕ್ತ ಪರೀಕ್ಷೆ"],
+    "ta": ["மலேரியா", "குளிர் காய்ச்சல்", "நடுக்கத்துடன் காய்ச்சல்", "விட்டு விட்டு காய்ச்சல்", "கொசு காய்ச்சல்", "மலேரியா பரிசோதனை", "ரத்த பரிசோதனை"],
+    "te": ["మలేరియా", "చలి జ్వరం", "వణుకుతో జ్వరం", "రోజు విడిచి రోజు జ్వరం", "దోమ జ్వరం", "మలేరియా పరీక్ష", "రక్త పరీక్ష"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Malaria: Introduction", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=417&lid=3697", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Symptoms of Malaria", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=425&lid=3700", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Symptoms of Severe and Complicated Malaria", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=426&lid=3701", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "Risk for Severe Complications (malaria)", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=423&lid=3703", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Vectors of Malaria", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=429&lid=3706", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Malaria Control Strategies", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&linkid=421&lid=3707", "accessed": "2026-11-24" },
+    { "id": "s7", "title": "Malaria Training Module for ASHA (2025)", "publisher": "National Center for Vector Borne Diseases Control (NCVBDC), MoHFW, Government of India", "url": "https://ncvbdc.mohfw.gov.in/Doc/Malaria-Training-Module-ASHA-2025.pdf", "accessed": "2026-11-24" },
+    { "id": "s8", "title": "Malaria (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/malaria", "accessed": "2026-11-24" },
+    { "id": "s9", "title": "ERS/Patient Transport Service: National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW, Government of India", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s10", "title": "Women safety initiatives: Emergency Response Support System (112) (press release, 29 March 2025)", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "That malaria testing and treatment are free of cost at all government facilities: widely stated elsewhere, but not stated on the NCVBDC pages read today, and the MoHFW press release page could not be opened (HTTP 403/404).",
+    "Time from bite to illness: the NCVBDC introduction page says 10 to 14 days, the ASHA module says 9 to 30 days, and WHO says usually 10 to 15 days. The NCVBDC page figure is used.",
+    "Medicine names and doses (chloroquine, primaquine, ACT-SP, ACT-AL) appear in the ASHA module but are prescription treatments given by health workers, so they are not listed.",
+    "The ASHA module also advises tap-water sponging for high fever before referral; this conflicts with NHS advice for children and is left out."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

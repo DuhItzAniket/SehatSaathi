@@ -1,0 +1,120 @@
+{
+  "id": "rashtriya-bal-swasthya-karyakram",
+  "kind": "scheme",
+  "title": "Rashtriya Bal Swasthya Karyakram (RBSK): free health check-ups for children",
+  "jurisdiction": "India",
+  "audience": "Children and adolescents from birth to 18 years",
+  "summary": "RBSK is a free health check-up programme for children from birth to 18 years. Government health teams check children at Anganwadi centres and government schools for birth defects, deficiencies, diseases and delays in development. Children who need care are sent to a district centre for free treatment and follow-up.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "Children are checked for the '4 Ds': defects at birth, deficiencies, diseases and developmental delays. Examples include cleft lip, club foot, heart defects at birth, anaemia, severe malnutrition, dental caries, ear infections, TB, diabetes, vision and hearing problems, and delays in movement, speech or learning. Children found with a problem are referred to the District Early Intervention Centre (DEIC), which has child doctors, therapists, psychologists and other staff. If surgery is needed, the child is linked to higher-level (tertiary) hospital services. Under RBSK 2.0 (2026 guidelines), every child who is screened gets a digital health card.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "Children and adolescents aged 0 to 18 years, including those in Anganwadi centres and in government and government-aided schools. Newborns born in government hospitals are checked for birth defects before they go home.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Babies born in public hospitals are checked at the delivery point, and ASHAs check newborns up to 6 weeks during home visits. Mobile Health Teams check children aged 6 weeks to 6 years at Anganwadi centres at least twice a year. They check children in government and aided schools at least once every school year. In 2025 there were 451 DEICs and 11,531 Mobile Health Teams working across states.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "All services at DEICs are to be free for eligible children. The programme aims to cut what families spend from their own pocket on treatment.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask your Anganwadi worker, school teacher or ASHA when the RBSK team will next visit. If you are worried about your child's growth, hearing, sight or development, ask your health worker about referral to the DEIC.",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [],
+  "keywords": {
+    "en": [
+      "rbsk",
+      "child health check",
+      "school health check",
+      "anganwadi health check",
+      "birth defect treatment free",
+      "child growth delay",
+      "free child surgery",
+      "deic",
+      "mobile health team"
+    ],
+    "hi": [
+      "राष्ट्रीय बाल स्वास्थ्य कार्यक्रम",
+      "आरबीएसके",
+      "बच्चों की स्वास्थ्य जांच",
+      "स्कूल में जांच",
+      "जन्मजात दोष",
+      "बच्चे का विकास देर से",
+      "rbsk team",
+      "bacchon ki jaanch",
+      "कटे होंठ का इलाज"
+    ],
+    "kn": [
+      "ರಾಷ್ಟ್ರೀಯ ಬಾಲ ಸ್ವಾಸ್ಥ್ಯ ಕಾರ್ಯಕ್ರಮ",
+      "ಮಕ್ಕಳ ಆರೋಗ್ಯ ತಪಾಸಣೆ",
+      "ಶಾಲಾ ಆರೋಗ್ಯ ತಪಾಸಣೆ",
+      "ಹುಟ್ಟು ದೋಷ",
+      "ಬೆಳವಣಿಗೆ ವಿಳಂಬ",
+      "ಅಂಗನವಾಡಿ ತಪಾಸಣೆ"
+    ],
+    "ta": [
+      "ராஷ்ட்ரிய பால ஸ்வாஸ்த்ய கார்யக்ரம்",
+      "குழந்தைகள் சுகாதார பரிசோதனை",
+      "பள்ளி சுகாதார பரிசோதனை",
+      "பிறவிக் குறைபாடு",
+      "வளர்ச்சி தாமதம்",
+      "அங்கன்வாடி பரிசோதனை"
+    ],
+    "te": [
+      "రాష్ట్రీయ బాల స్వాస్థ్య కార్యక్రమం",
+      "పిల్లల ఆరోగ్య పరీక్ష",
+      "పాఠశాల ఆరోగ్య పరీక్ష",
+      "పుట్టుకతో వచ్చే లోపాలు",
+      "ఎదుగుదల ఆలస్యం",
+      "అంగన్వాడీ పరీక్ష"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Rashtriya Bal Swasthya Karyakram 2.0: Operational Guidelines 2026",
+      "publisher": "Child Health Division, Ministry of Health and Family Welfare (hosted on nhm.gov.in)",
+      "url": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Ministry of Health and Family Welfare: Initiatives and Achievements 2025",
+      "publisher": "Ministry of Health and Family Welfare (via PIB)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "The number of covered health conditions differs between sources (30 or 32 in older material; the 2026 RBSK 2.0 list has more items), so no total is stated.",
+    "Whether children in private schools are screened by RBSK teams: the 2026 guidelines name Anganwadi centres and government or government-aided schools only."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

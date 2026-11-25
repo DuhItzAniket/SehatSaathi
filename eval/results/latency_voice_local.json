@@ -1,0 +1,198 @@
+{
+  "voice": "local",
+  "runs": 3,
+  "host": "local-pc",
+  "server": {
+    "llm": {
+      "model": "sehat-gemma4-text",
+      "ready": true,
+      "reachable": true
+    },
+    "asr": {
+      "engine": "faster-whisper",
+      "model": "large-v3-turbo",
+      "ready": true,
+      "device": "cuda",
+      "failed": null,
+      "cpu_rescue": {
+        "model": "medium",
+        "ready": true,
+        "used": 0
+      },
+      "languages": {
+        "en": "faster-whisper",
+        "hi": "indic-conformer",
+        "kn": "indic-conformer",
+        "ta": "indic-conformer",
+        "te": "indic-conformer"
+      },
+      "engines": [
+        {
+          "engine": "faster-whisper",
+          "model": "large-v3-turbo",
+          "ready": true,
+          "device": "cuda",
+          "failed": null,
+          "cpu_rescue": {
+            "model": "medium",
+            "ready": true,
+            "used": 0
+          }
+        },
+        {
+          "engine": "indic-conformer",
+          "model": "IndicConformer-600M",
+          "ready": true,
+          "device": "cpu",
+          "failed": null
+        }
+      ]
+    },
+    "tts": {
+      "default": "local",
+      "engines": [
+        {
+          "id": "local",
+          "label": "PC voice (natural)",
+          "languages": [
+            "en",
+            "hi",
+            "kn",
+            "ta",
+            "te"
+          ]
+        },
+        {
+          "id": "online",
+          "label": "Online natural voice",
+          "languages": [
+            "en",
+            "hi",
+            "kn",
+            "ta",
+            "te"
+          ]
+        }
+      ],
+      "local_engine": "indic-tts+kokoro"
+    }
+  },
+  "note": "Synthetic spoken questions (server TTS, re-encoded to Opus/WebM); one warm-up turn per language is excluded.",
+  "languages": {
+    "en": {
+      "runs": 3,
+      "errors": 0,
+      "transcript_ok": 3,
+      "mean_sentences": 4.3,
+      "client_transcript_s_median": 0.98,
+      "client_transcript_s_max": 1.73,
+      "client_first_token_s_median": 1.63,
+      "client_first_token_s_max": 2.34,
+      "client_first_audio_s_median": 2.95,
+      "client_first_audio_s_max": 5.46,
+      "client_done_s_median": 8.22,
+      "client_done_s_max": 11.08,
+      "server_asr_ms_median": 958,
+      "server_decode_ms_median": 66,
+      "server_intent_ms_median": 7,
+      "server_lid_ms_median": 560,
+      "server_llm_first_token_ms_median": 1611,
+      "server_retrieval_ms_median": 34,
+      "server_safety_ms_median": 52,
+      "server_total_ms_median": 8190,
+      "server_tts_first_audio_ms_median": 2897
+    },
+    "hi": {
+      "runs": 3,
+      "errors": 0,
+      "transcript_ok": 3,
+      "mean_sentences": 5,
+      "client_transcript_s_median": 0.71,
+      "client_transcript_s_max": 0.74,
+      "client_first_token_s_median": 0.76,
+      "client_first_token_s_max": 0.79,
+      "client_first_audio_s_median": 2.59,
+      "client_first_audio_s_max": 2.65,
+      "client_done_s_median": 8.31,
+      "client_done_s_max": 8.45,
+      "server_asr_ms_median": 691,
+      "server_decode_ms_median": 52,
+      "server_intent_ms_median": 11,
+      "server_lid_ms_median": 540,
+      "server_llm_first_token_ms_median": 1257,
+      "server_retrieval_ms_median": 39,
+      "server_safety_ms_median": 35,
+      "server_total_ms_median": 8248,
+      "server_tts_first_audio_ms_median": 2478
+    },
+    "kn": {
+      "runs": 3,
+      "errors": 0,
+      "transcript_ok": 3,
+      "mean_sentences": 4,
+      "client_transcript_s_median": 1.01,
+      "client_transcript_s_max": 1.01,
+      "client_first_token_s_median": 1.46,
+      "client_first_token_s_max": 1.7,
+      "client_first_audio_s_median": 4.21,
+      "client_first_audio_s_max": 4.5,
+      "client_done_s_median": 10.97,
+      "client_done_s_max": 11.23,
+      "server_asr_ms_median": 985,
+      "server_decode_ms_median": 0,
+      "server_intent_ms_median": 10,
+      "server_lid_ms_median": 538,
+      "server_llm_first_token_ms_median": 1449,
+      "server_retrieval_ms_median": 35,
+      "server_safety_ms_median": 36,
+      "server_total_ms_median": 10877,
+      "server_tts_first_audio_ms_median": 4072
+    },
+    "ta": {
+      "runs": 3,
+      "errors": 0,
+      "transcript_ok": 3,
+      "mean_sentences": 4.3,
+      "client_transcript_s_median": 1.0,
+      "client_transcript_s_max": 1.06,
+      "client_first_token_s_median": 1.51,
+      "client_first_token_s_max": 1.52,
+      "client_first_audio_s_median": 3.3,
+      "client_first_audio_s_max": 4.17,
+      "client_done_s_median": 8.43,
+      "client_done_s_max": 8.8,
+      "server_asr_ms_median": 992,
+      "server_decode_ms_median": 0,
+      "server_intent_ms_median": 11,
+      "server_lid_ms_median": 560,
+      "server_llm_first_token_ms_median": 1492,
+      "server_retrieval_ms_median": 36,
+      "server_safety_ms_median": 36,
+      "server_total_ms_median": 8347,
+      "server_tts_first_audio_ms_median": 3254
+    },
+    "te": {
+      "runs": 3,
+      "errors": 0,
+      "transcript_ok": 3,
+      "mean_sentences": 3.7,
+      "client_transcript_s_median": 0.93,
+      "client_transcript_s_max": 0.93,
+      "client_first_token_s_median": 1.37,
+      "client_first_token_s_max": 1.68,
+      "client_first_audio_s_median": 2.8,
+      "client_first_audio_s_max": 2.87,
+      "client_done_s_median": 6.79,
+      "client_done_s_max": 6.97,
+      "server_asr_ms_median": 911,
+      "server_decode_ms_median": 0,
+      "server_intent_ms_median": 11,
+      "server_lid_ms_median": 512,
+      "server_llm_first_token_ms_median": 1352,
+      "server_retrieval_ms_median": 34,
+      "server_safety_ms_median": 35,
+      "server_total_ms_median": 6756,
+      "server_tts_first_audio_ms_median": 2764
+    }
+  }
+}

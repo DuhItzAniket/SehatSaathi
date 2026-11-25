@@ -1,0 +1,79 @@
+{
+  "id": "cuts-and-heavy-bleeding",
+  "kind": "health",
+  "title": "Cuts, wounds and heavy bleeding first aid",
+  "jurisdiction": "India",
+  "audience": "Anyone helping a person with a cut, wound or bleeding injury at home, on the farm or on the road",
+  "summary": "For heavy bleeding, press hard on the wound with a clean cloth and keep pressing for at least 10 minutes without lifting it to check. Lay the person down and raise the injured part. If blood soaks through, put another cloth on top. Get urgent help if bleeding does not stop, blood spurts, or the wound is deep or large.",
+  "sections": [
+    {
+      "heading": "What it is",
+      "text": "Most small cuts and grazes can be cared for at home and start to heal in a few days. Heavy bleeding from a big wound is an emergency, and stopping the bleeding comes first. Bleeding inside the body cannot be stopped at home and needs a doctor. Wounds of the belly, chest, neck or groin can be very serious even if they look small.",
+      "source_ids": ["s2", "s3", "s6"]
+    },
+    {
+      "heading": "Common signs",
+      "text": "Serious bleeding is blood that will not stop, or bright red blood that spurts out. Heavy blood loss can cause shock. Signs of shock are confusion, pale and cold sweaty skin, dizziness, a fast pulse, shortness of breath and weakness.",
+      "source_ids": ["s2", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "For heavy bleeding, wash your hands or wear gloves if you can. Press firmly on the wound with a clean cloth or bandage for at least 10 minutes, and do not lift it to check. Lay the person down and raise the injured part above the level of the heart if possible. If blood soaks through, put another cloth on top and keep pressing; do not remove the first cloth. When bleeding is controlled, tie a bandage firmly but not too tightly. Press the skin beyond the bandage, and if its colour does not come back within 2 seconds, loosen the bandage a little.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "If something like glass, a knife or a stick is stuck in the wound, do not pull it out. Press around it, not on it, and pad around the object. For life-threatening bleeding from an arm or leg that does not stop with firm pressure, a tight band (tourniquet) may be used until medical help arrives. Note the time it was put on and tell the medical team, because leaving it too long can harm the limb.",
+      "source_ids": ["s1", "s2", "s3"]
+    },
+    {
+      "heading": "What you can do at home",
+      "text": "For a small cut, once bleeding stops, rinse it with clean tap or bottled water. Clean the skin around it with soap and water, pat dry, and cover with a clean dressing. Keep the dressing clean and dry and change it when needed. Paracetamol can help with pain; follow the label or ask a doctor or pharmacist, and do not give aspirin to children under 16.",
+      "source_ids": ["s2"]
+    },
+    {
+      "heading": "When to see a doctor",
+      "text": "Get emergency help if bleeding will not stop, blood spurts, the person shows signs of shock, or there is numbness or trouble moving near the wound. Go to a hospital emergency department for a wound that is very large or deep, a bad cut on the face or palm, or a wound with something stuck in it. See a doctor soon if a cut is longer than about 5 cm, if the wound has soil or pus in it, if it was a bite from a person or a stray animal, or if it becomes red, swollen, more painful or you get a fever. You may need an injection to prevent tetanus, or antibiotics only if a doctor prescribes them.",
+      "source_ids": ["s2", "s3"]
+    },
+    {
+      "heading": "Where to get help",
+      "text": "For heavy bleeding or a serious injury, call the emergency ambulance on 108 in most states, or 112, the single emergency number. Do not drive yourself; ask someone else to take you.",
+      "source_ids": ["s2", "s4", "s5"]
+    }
+  ],
+  "red_flags": [
+    "Bleeding that does not stop after 10 minutes of firm pressure",
+    "Bright red blood spurting from the wound",
+    "Pale, cold, sweaty skin, dizziness, confusion or fast pulse after an injury",
+    "Deep wound, or a wound on the belly, chest, neck or groin",
+    "Object stuck in the wound",
+    "Numbness or cannot move the part near the wound",
+    "Wound becoming red, swollen, more painful, with pus or fever"
+  ],
+  "helplines": [
+    { "name": "Emergency ambulance (in most states)", "number": "108", "source_ids": ["s4"] },
+    { "name": "Emergency Response Support System (all emergencies)", "number": "112", "source_ids": ["s5"] }
+  ],
+  "keywords": {
+    "en": ["cut", "deep cut", "bleeding", "heavy bleeding", "blood not stopping", "wound", "knife cut", "sickle cut", "injury", "stitches", "tetanus injection"],
+    "hi": ["कट गया", "खून बहना", "खून नहीं रुक रहा", "घाव", "चोट से खून", "हँसिया से कटा", "गहरा घाव", "khoon beh raha hai", "chot lag gayi", "tanke", "टिटनेस का इंजेक्शन"],
+    "kn": ["ಕತ್ತರಿಸಿದ ಗಾಯ", "ರಕ್ತಸ್ರಾವ", "ರಕ್ತ ನಿಲ್ಲುತ್ತಿಲ್ಲ", "ಗಾಯ", "ಕುಡುಗೋಲು ತಾಗಿದೆ", "ಆಳವಾದ ಗಾಯ", "ಹೊಲಿಗೆ", "ಟಿಟಿ ಇಂಜೆಕ್ಷನ್"],
+    "ta": ["வெட்டுக் காயம்", "ரத்தப்போக்கு", "ரத்தம் நிற்கவில்லை", "காயம்", "அரிவாள் வெட்டு", "ஆழமான காயம்", "தையல்", "டிடி ஊசி"],
+    "te": ["తెగిన గాయం", "రక్తస్రావం", "రక్తం ఆగడం లేదు", "గాయం", "కొడవలి తగిలింది", "లోతైన గాయం", "కుట్లు", "టీటీ ఇంజెక్షన్"]
+  },
+  "sources": [
+    { "id": "s1", "title": "Emergency Care for FLW: Trauma and Burns", "publisher": "National Health Systems Resource Centre (NHSRC), MoHFW", "url": "https://www.nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW-Trauma%20and%20Burns.pdf", "accessed": "2026-11-24" },
+    { "id": "s2", "title": "Cuts and grazes (page last reviewed 2 April 2026)", "publisher": "NHS (UK National Health Service)", "url": "https://www.nhs.uk/conditions/cuts-and-grazes/", "accessed": "2026-11-24" },
+    { "id": "s3", "title": "Bleeding (Medical Encyclopedia)", "publisher": "MedlinePlus, US National Library of Medicine", "url": "https://medlineplus.gov/ency/article/000045.htm", "accessed": "2026-11-24" },
+    { "id": "s4", "title": "National Ambulance Service (NAS)", "publisher": "National Health Mission, MoHFW", "url": "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=1217&lid=189", "accessed": "2026-11-24" },
+    { "id": "s5", "title": "Press release on women's safety measures, including the Emergency Response Support System (ERSS-112), 29 March 2025", "publisher": "Press Information Bureau, Government of India", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2116557", "accessed": "2026-11-24" },
+    { "id": "s6", "title": "Emergency Care for FLW: Management and Prevention of Common Emergency Conditions", "publisher": "National Health Systems Resource Centre (NHSRC), MoHFW", "url": "https://www.nhsrcindia.org/sites/default/files/2022-11/Emergency%20Care%20for%20FLW-%20Management%20and%20Prevention%20of%20Common%20Emergency%20Conditions.pdf", "accessed": "2026-11-24" }
+  ],
+  "unverified": [
+    "Step-by-step instructions for making a tourniquet (MedlinePlus) were left out on purpose; only the rule of using it for life-threatening limb bleeding and noting the time is kept. A tourniquet must never be used for a snakebite.",
+    "The exact tetanus vaccine schedule in India was not checked; only 'you may need a tetanus injection' is stated."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}

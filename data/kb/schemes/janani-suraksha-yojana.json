@@ -1,0 +1,153 @@
+{
+  "id": "janani-suraksha-yojana",
+  "kind": "scheme",
+  "title": "Janani Suraksha Yojana (JSY) cash help for safe delivery",
+  "jurisdiction": "India",
+  "audience": "Poor pregnant women, especially SC, ST and BPL families",
+  "summary": "Janani Suraksha Yojana gives cash help to pregnant women who deliver in a government health centre or an approved private hospital. The aim is safe delivery and fewer deaths of mothers and babies. Your ASHA worker is the link to get it.",
+  "sections": [
+    {
+      "heading": "What it gives",
+      "text": "JSY gives cash help to the mother for delivering in a health facility. In low-performing states, the mother gets ₹1,400 in rural areas and ₹1,000 in urban areas. In the other states, the mother gets ₹700 in rural areas and ₹600 in urban areas. BPL women who choose to deliver at home can get ₹500 per delivery. A woman can get JSY along with the PMMVY maternity benefit.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "heading": "Who can get it",
+      "text": "The low-performing states are Uttar Pradesh, Uttarakhand, Bihar, Jharkhand, Madhya Pradesh, Chhattisgarh, Assam, Rajasthan, Odisha and Jammu and Kashmir; a 2021 government reply also lists Ladakh. In these states, all pregnant women who deliver in a government health centre can get JSY. In all other states, such as Karnataka, Tamil Nadu, Andhra Pradesh and Telangana, it is for BPL, SC and ST women delivering in a government health centre. In every state, BPL, SC and ST women who deliver in an accredited private hospital can get the mother's cash. The ₹500 for home delivery is for BPL women aged 19 or above, and only for up to 2 live births.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "heading": "Documents usually needed",
+      "text": "Each JSY beneficiary should have a JSY card along with the Mother and Child (MCH) card. In high-performing states, BPL women need a BPL certificate; where BPL cards are not available, the state can let the gram pradhan or ward member certify that the family is poor. In low-performing states, no BPL certificate is needed for delivery in a government health centre. For an accredited private hospital, carry a BPL or SC/ST certificate, a referral slip from the ASHA, ANM or doctor, and the JSY card. For home delivery, a BPL certificate is needed.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "text": "Register your pregnancy with your ASHA or ANM; ASHA is the link between you and the government for JSY. The ASHA or ANM makes a birth plan with you and helps arrange transport to the hospital. The money should be paid to the mother herself, not to any other person.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "heading": "Cost to you",
+      "text": "If you choose an accredited private hospital, you must pay the hospital's delivery bill yourself; JSY only gives you the cash amount. In government hospitals, delivery is free under the separate JSSK programme.",
+      "source_ids": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "heading": "Check locally",
+      "text": "Ask your ASHA, ANM or PHC how and when the JSY money is paid in your state. Amounts and rules can be updated, so confirm the current amount at your health centre.",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "red_flags": [],
+  "helplines": [],
+  "keywords": {
+    "en": [
+      "janani suraksha yojana",
+      "jsy money",
+      "delivery money",
+      "cash for hospital delivery",
+      "pregnancy money from government",
+      "1400 rupees delivery",
+      "institutional delivery scheme",
+      "asha delivery payment"
+    ],
+    "hi": [
+      "जननी सुरक्षा योजना",
+      "जेएसवाई",
+      "डिलीवरी का पैसा",
+      "प्रसव सहायता राशि",
+      "अस्पताल में डिलीवरी का पैसा",
+      "1400 रुपये",
+      "janani suraksha",
+      "delivery ka paisa",
+      "jachha bachha yojana"
+    ],
+    "kn": [
+      "ಜನನಿ ಸುರಕ್ಷಾ ಯೋಜನೆ",
+      "ಹೆರಿಗೆ ಹಣ",
+      "ಆಸ್ಪತ್ರೆ ಹೆರಿಗೆ ಸಹಾಯಧನ",
+      "ಗರ್ಭಿಣಿ ಸಹಾಯಧನ",
+      "ಜೆಎಸ್‌ವೈ",
+      "ಆಶಾ ಕಾರ್ಯಕರ್ತೆ ಹೆರಿಗೆ"
+    ],
+    "ta": [
+      "ஜனனி சுரக்ஷா யோஜனா",
+      "பிரசவ உதவித்தொகை",
+      "மருத்துவமனை பிரசவ பணம்",
+      "கர்ப்பிணி உதவித்தொகை",
+      "ஜேஎஸ்ஒய்",
+      "ஆஷா பணியாளர் பிரசவம்"
+    ],
+    "te": [
+      "జననీ సురక్ష యోజన",
+      "ప్రసవ సహాయం డబ్బు",
+      "ఆసుపత్రి ప్రసవ ప్రోత్సాహకం",
+      "గర్భిణీ సహాయధనం",
+      "జేఎస్‌వై",
+      "ఆశా కార్యకర్త ప్రసవం"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Janani Suraksha Yojana",
+      "publisher": "National Health Mission, Ministry of Health and Family Welfare",
+      "url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=841&lid=309",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s2",
+      "title": "Janani Suraksha Yojana guidelines (Maternal Health Division; older document, undated)",
+      "publisher": "Ministry of Health and Family Welfare (hosted on nhm.gov.in)",
+      "url": "https://nhm.gov.in/WriteReadData/l892s/97827133331523438951.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s3",
+      "title": "Benefit to Women Under PMMVY (Rajya Sabha reply listing JSY, JSSK and PMSMA; 15 December 2021)",
+      "publisher": "Press Information Bureau / Ministry of Women and Child Development",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1781676",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s4",
+      "title": "Ministry of Health and Family Welfare: Initiatives and Achievements 2025",
+      "publisher": "Ministry of Health and Family Welfare (via PIB)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "s5",
+      "title": "PMMVY Frequently Asked Questions",
+      "publisher": "Ministry of Women and Child Development",
+      "url": "https://pmmvy.wcd.gov.in/Home/FrequentlyAskedQuestions",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "unverified": [
+    "Whether JSY money is now paid by bank transfer (DBT): the guidelines I read describe payment at the health facility; current practice could not be confirmed on an official page.",
+    "The old JSY guidelines also list an age 19+ condition for BPL women in some institutional-delivery cases; the current NHM page does not mention this, so it is left out of the sections.",
+    "The home-delivery ₹500 rule is from the older guidelines and a 2021 reply; I could not confirm a newer official amount.",
+    "The older JSY guidelines limit the institutional-delivery cash in high-performing states to 2 live births; the current NHM page does not mention this limit, so it is left out of the sections."
+  ],
+  "last_reviewed": "2026-11-24",
+  "review": "AI-compiled from the cited sources on 2026-11-24; not reviewed by a clinician or government official."
+}
