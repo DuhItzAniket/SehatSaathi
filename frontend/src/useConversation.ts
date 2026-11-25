@@ -16,7 +16,7 @@ export function useConversation(language:Language) {
   const clear = () => {cancel();setDraft('');setMessages([]);setError('');retry.current=null;void api.current.clear()}
   useEffect(() => () => {epoch.current++;active.current?.abort();void api.current.clear()}, [])
 
-  async function send(inputMode:'text'|'voice'='text',confirmedText?:string,autoSendConsented=false) {
+  async function send(inputMode:'text'|'voice'='text',confirmedText?:string,autoSendConsented=false,onAnswer?:(answer:Answer)=>void) {
     const question = (confirmedText??draft).trim()
     if (!question || active.current) return
     if(navigator.onLine===false){setError('offline');return}
@@ -33,6 +33,7 @@ export function useConversation(language:Language) {
       const answer=await api.current.send(question,language,turnId,controller.signal,inputMode,autoSendConsented)
       if(current!==epoch.current) return
       setMessages(previous=>[...previous,{id:turnId,question,answer}].slice(-6))
+      onAnswer?.(answer)
       // A fixed topic button or reviewed voice turn must not erase an unrelated typed draft.
       if(confirmedText===undefined)setDraft('')
       retry.current=null

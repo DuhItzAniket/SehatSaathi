@@ -1,0 +1,50 @@
+import type {Language} from '../i18n'
+
+// AI-authored navigation prompts, not medical advice or native-reader validation.
+export const dialogueCopy={
+ en:{
+  schemePerson:'For one person at a time. Changing language or restarting clears these answers. In voice conversation, say the option number or name; otherwise choose a button.',
+  consent:'Voice conversation: I will read replies aloud, then turn the microphone on again for your next answer. Each recording goes to the speech service described below. Say stop or use End voice conversation to finish. I stop after silence, an error, ten recordings or ten minutes. Replies are spoken locally on this device.',
+  end:'End voice conversation',active:'Voice conversation is on',paused:'Voice conversation ended. Tap the microphone to start again.',
+  next:'What else would you like help with? You can also say stop.',
+  menu:'I can help you find care or read general information for adults. I cannot diagnose, prescribe or judge urgency. Say find a hospital, adult fever information, or adult cough information. You can also say stop.',
+  menuLimited:'I can help you find hospital contact details. I cannot diagnose, prescribe or judge urgency. Say find a hospital, ask another question, or say stop.',
+  place:'Which town or village should I search? Say just its name, or say near me.',
+  confirm:(place:string)=>`Search Google Maps for hospitals ${place?'in '+place:'near you'}? Say yes to open Maps and end this voice conversation, or no to change the place.`,
+  uncertain:'I did not understand that choice. Please say one of the options.',
+  choose:'Say the option number or its name.',heard:'I heard',
+ },
+ 'hi-en':{
+  schemePerson:'Ek samay par ek vyakti ke liye. Bhasha badalne ya dobara shuru karne par jawab mitenge. Voice baatcheet mein vikalp ka number ya naam bolein; warna button chunein.',
+  consent:'Voice baatcheet mein main jawab bolunga, phir agle jawab ke liye microphone apne aap shuru hoga. Har recording neeche batayi speech service ko jaayegi. Stop bolein ya Baatcheet band karein dabayein. Khamoshi, galti, das recordings ya das minute par yeh rukegi. Jawab isi device par bole jaate hain.',
+  end:'Baatcheet band karein',active:'Voice baatcheet chal rahi hai',paused:'Baatcheet band hai. Dobara shuru karne ke liye microphone dabayein.',
+  next:'Aur kis baat mein madad chahiye? Stop bhi bol sakte hain.',
+  menu:'Main care dhoondhne ya badon ki aam jaankari mein madad kar sakta hoon. Main bimari, dawa ya urgency tay nahi kar sakta. Hospital, bukhar ki jaankari, ya khansi ki jaankari bolein. Stop bhi bol sakte hain.',
+  menuLimited:'Hospital ke sampark ki jaankari dhoondh sakte hain. Main bimari, dawa ya urgency tay nahi kar sakta. Hospital, naya sawal, ya stop bolein.',
+  place:'Kis shehar ya gaon mein dhoondhein? Sirf jagah ka naam, ya mere paas bolein.',
+  confirm:(place:string)=>`Google Maps par ${place||'aapke paas'} hospital dhoondhein? Haan bolne par Maps khulega aur voice baatcheet band hogi. Jagah badalne ke liye nahin bolein.`,
+  uncertain:'Yeh chunav samajh nahi aaya. Diye gaye vikalpon mein se ek bolein.',choose:'Vikalp ka number ya naam bolein.',heard:'Maine suna',
+ },
+ hi:{
+  schemePerson:'एक समय पर एक व्यक्ति के लिए। भाषा बदलने या फिर शुरू करने पर ये जवाब मिटेंगे। आवाज़ से बातचीत में विकल्प का नंबर या नाम कहें; नहीं तो बटन चुनें।',
+  consent:'आवाज़ से बातचीत में जवाब सुनाने के बाद अगला जवाब लेने के लिए माइक्रोफ़ोन अपने आप चालू होगा। हर रिकॉर्डिंग नीचे बताई गई सेवा को जाएगी। समाप्त करने के लिए बंद करो कहें या बातचीत बंद करें दबाएँ। चुप्पी, गलती, दस रिकॉर्डिंग या दस मिनट के बाद यह रुक जाएगी। जवाब इसी डिवाइस पर सुनाए जाते हैं।',
+  end:'बातचीत बंद करें',active:'आवाज़ से बातचीत चालू है',paused:'बातचीत बंद है। फिर शुरू करने के लिए माइक्रोफ़ोन दबाएँ।',
+  next:'और किस बात में मदद चाहिए? बंद करो भी कह सकते हैं।',
+  menu:'मैं देखभाल खोजने या सामान्य जानकारी में मदद कर सकता हूँ। मैं निदान, दवा या तात्कालिकता तय नहीं कर सकता। अस्पताल खोजो या अपना अगला सवाल कहें। बंद करो भी कह सकते हैं।',
+  menuLimited:'मैं अस्पताल की संपर्क जानकारी खोजने में मदद कर सकता हूँ। मैं निदान, दवा या तात्कालिकता तय नहीं कर सकता। अस्पताल खोजो या नया सवाल कहें। बंद करो भी कह सकते हैं।',
+  place:'किस शहर या गाँव में खोजें? सिर्फ उसका नाम कहें, या मेरे पास कहें।',
+  confirm:(place:string)=>`Google Maps पर ${place||'आपके पास'} अस्पताल खोजें? हाँ कहने पर Maps खुलेगा और यह बातचीत बंद होगी। जगह बदलने के लिए नहीं कहें।`,
+  uncertain:'यह विकल्प समझ नहीं आया। दिए गए विकल्पों में से एक कहें।',choose:'विकल्प का नंबर या नाम कहें।',heard:'मैंने सुना',
+ },
+ kn:{
+  schemePerson:'ಒಂದು ಬಾರಿ ಒಬ್ಬ ವ್ಯಕ್ತಿಗಾಗಿ. ಭಾಷೆ ಬದಲಿಸಿದಾಗ ಅಥವಾ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿದಾಗ ಉತ್ತರಗಳು ಅಳಿಸಿಹೋಗುತ್ತವೆ. ಧ್ವನಿ ಸಂಭಾಷಣೆಯಲ್ಲಿ ಆಯ್ಕೆಯ ಸಂಖ್ಯೆ ಅಥವಾ ಹೆಸರು ಹೇಳಿ; ಇಲ್ಲದಿದ್ದರೆ ಬಟನ್ ಆಯ್ಕೆಮಾಡಿ.',
+  consent:'ಧ್ವನಿ ಸಂಭಾಷಣೆಯಲ್ಲಿ ಉತ್ತರವನ್ನು ಓದಿದ ನಂತರ ಮುಂದಿನ ಉತ್ತರಕ್ಕಾಗಿ ಮೈಕ್ರೊಫೋನ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಚಾಲನೆಗೊಳ್ಳುತ್ತದೆ. ಪ್ರತಿಯೊಂದು ದಾಖಲೆಯೂ ಕೆಳಗೆ ತಿಳಿಸಿದ ಸೇವೆಗೆ ಹೋಗುತ್ತದೆ. ನಿಲ್ಲಿಸಲು ನಿಲ್ಲಿಸು ಎಂದು ಹೇಳಿ ಅಥವಾ ಸಂಭಾಷಣೆ ನಿಲ್ಲಿಸಿ ಒತ್ತಿ. ಮೌನ, ದೋಷ, ಹತ್ತು ದಾಖಲೆಗಳು ಅಥವಾ ಹತ್ತು ನಿಮಿಷಗಳ ನಂತರ ನಿಲ್ಲುತ್ತದೆ. ಉತ್ತರಗಳನ್ನು ಇದೇ ಸಾಧನದಲ್ಲಿ ಓದಲಾಗುತ್ತದೆ.',
+  end:'ಸಂಭಾಷಣೆ ನಿಲ್ಲಿಸಿ',active:'ಧ್ವನಿ ಸಂಭಾಷಣೆ ನಡೆಯುತ್ತಿದೆ',paused:'ಸಂಭಾಷಣೆ ನಿಂತಿದೆ. ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಲು ಮೈಕ್ರೊಫೋನ್ ಒತ್ತಿ.',
+  next:'ಇನ್ನೇನು ಸಹಾಯ ಬೇಕು? ನಿಲ್ಲಿಸು ಎಂದೂ ಹೇಳಬಹುದು.',
+  menu:'ಆಸ್ಪತ್ರೆಯ ಸಂಪರ್ಕ ಮಾಹಿತಿ ಹುಡುಕಲು ಸಹಾಯ ಮಾಡಬಹುದು. ರೋಗ, ಔಷಧಿ ಅಥವಾ ತುರ್ತನ್ನು ನಿರ್ಧರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಆಸ್ಪತ್ರೆ ಹುಡುಕಿ ಅಥವಾ ಮುಂದಿನ ಪ್ರಶ್ನೆ ಹೇಳಿ. ನಿಲ್ಲಿಸು ಎಂದೂ ಹೇಳಬಹುದು.',
+  menuLimited:'ಆಸ್ಪತ್ರೆಯ ಸಂಪರ್ಕ ಮಾಹಿತಿ ಹುಡುಕಲು ಸಹಾಯ ಮಾಡಬಹುದು. ರೋಗ, ಔಷಧಿ ಅಥವಾ ತುರ್ತನ್ನು ನಿರ್ಧರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಆಸ್ಪತ್ರೆ ಹುಡುಕಿ ಅಥವಾ ಹೊಸ ಪ್ರಶ್ನೆ ಹೇಳಿ. ನಿಲ್ಲಿಸು ಎಂದೂ ಹೇಳಬಹುದು.',
+  place:'ಯಾವ ಊರಿನಲ್ಲಿ ಹುಡುಕಲಿ? ಊರಿನ ಹೆಸರನ್ನು ಮಾತ್ರ ಹೇಳಿ, ಅಥವಾ ನನ್ನ ಹತ್ತಿರ ಎಂದು ಹೇಳಿ.',
+  confirm:(place:string)=>`Google Maps ನಲ್ಲಿ ${place||'ನಿಮ್ಮ ಹತ್ತಿರ'} ಆಸ್ಪತ್ರೆ ಹುಡುಕಬೇಕೇ? ಹೌದು ಎಂದರೆ Maps ತೆರೆಯುತ್ತದೆ ಮತ್ತು ಈ ಸಂಭಾಷಣೆ ನಿಲ್ಲುತ್ತದೆ. ಸ್ಥಳ ಬದಲಿಸಲು ಇಲ್ಲ ಎಂದು ಹೇಳಿ.`,
+  uncertain:'ಆ ಆಯ್ಕೆ ಅರ್ಥವಾಗಲಿಲ್ಲ. ನೀಡಿರುವ ಆಯ್ಕೆಗಳಲ್ಲಿ ಒಂದನ್ನು ಹೇಳಿ.',choose:'ಆಯ್ಕೆಯ ಸಂಖ್ಯೆ ಅಥವಾ ಹೆಸರು ಹೇಳಿ.',heard:'ನಾನು ಕೇಳಿದ್ದು',
+ },
+} satisfies Record<Language,{schemePerson:string;consent:string;end:string;active:string;paused:string;next:string;menu:string;menuLimited:string;place:string;confirm:(place:string)=>string;uncertain:string;choose:string;heard:string}>

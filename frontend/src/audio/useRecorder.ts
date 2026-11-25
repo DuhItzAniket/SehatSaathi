@@ -11,7 +11,7 @@ export function useRecorder() {
   const [seconds,setSeconds]=useState(0)
   const [url,setUrl]=useState('')
   const reset=()=>{epoch.current++;upload.current?.abort();recorder.current?.cancel();dispatch({type:'RESET',epoch:epoch.current});setLevel(0);setSeconds(0)}
-  const start=(transcribe?:(blob:Blob,signal:AbortSignal)=>Promise<Transcript>,autoSubmit?:(text:string)=>Promise<boolean|undefined>)=>{
+  const start=(transcribe?:(blob:Blob,signal:AbortSignal)=>Promise<Transcript>,autoSubmit?:(text:string)=>Promise<boolean|undefined>,options?:{idleSeconds?:number;onFailure?:()=>void})=>{
     upload.current?.abort()
     const current=++epoch.current
     // Cleanup can invalidate callbacks without rendering (including StrictMode).
@@ -35,12 +35,12 @@ export function useRecorder() {
             const sent=await autoSubmit(result.text).catch(()=>false)
             if(sent && epoch.current===current)reset()
           }
-        }).catch(()=>{if(epoch.current===current)dispatch({type:'FAIL',epoch:current,error:'voiceError'})})
+        }).catch(()=>{if(epoch.current===current){dispatch({type:'FAIL',epoch:current,error:'voiceError'});options?.onFailure?.()}})
           .finally(()=>{clearTimeout(timeout);if(upload.current===controller)upload.current=null})
       },
-      onError:error=>dispatch({type:'FAIL',epoch:current,error}),
+      onError:error=>{if(epoch.current===current){dispatch({type:'FAIL',epoch:current,error});options?.onFailure?.()}},
       onMeter:(v,s)=>{if(epoch.current===current){setLevel(v);setSeconds(s)}},
-    },30,4194304,Boolean(transcribe))
+    },30,4194304,Boolean(transcribe),options?.idleSeconds??0)
     void recorder.current.start()
   }
   useEffect(()=>{
@@ -54,5 +54,6 @@ export function useRecorder() {
     window.addEventListener('pagehide',leave);document.addEventListener('visibilitychange',hidden)
     return()=>{epoch.current++;upload.current?.abort();recorder.current?.cancel();window.removeEventListener('pagehide',leave);document.removeEventListener('visibilitychange',hidden)}
   },[])
-  return {state,level,seconds,url,start,edit:(text:string)=>dispatch({type:'EDIT',text}),stop:()=>recorder.current?.stop(),reset}
+  const review=(text:string)=>{reset();const current=epoch.current;dispatch({type:'START',epoch:current});dispatch({type:'RECORDING',epoch:current});dispatch({type:'UPLOADING',epoch:current});dispatch({type:'TRANSCRIPT',epoch:current,text})}
+  return {state,level,seconds,url,start,review,edit:(text:string)=>dispatch({type:'EDIT',text}),stop:()=>recorder.current?.stop(),reset}
 }

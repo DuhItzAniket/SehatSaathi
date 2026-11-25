@@ -152,3 +152,10 @@ The draft validator separately requires disabled ASR/playback and an inactive lo
 6. Explain the narrow JSY comparison alongside general coverage limits before expanding available flows. The shared character-limit wording was corrected in this phase; no validation limit changed.
 
 Completion of phase 114 means this documented AI comparison and version-bound engineering checkpoint are complete. It does not complete native review or authorize a public language launch.
+
+
+## 2 November 2026 voice-choice amendment (AI review)
+
+Codex reviewed the changed SchemeCheck component against the canonical mappings above. The same displayed choices and values remain; an opted-in voice session can now choose the active option by its exact label, a listed alias or its number. Ambiguous and unknown answers ask again. Not sure still pauses without supplying a fact. Delivery place, pregnancy/childbirth and facility remain separate questions; no browsing region or symptom inference supplies these facts. Changing person or language still resets the journey.
+
+The scoped navigation copy now explains voice choices instead of claiming that spoken answers are unused. English yes/no aliases and Kannada ಹೌದು/ಇಲ್ಲ select only a matching active choice. These engineering changes and AI-authored prompts are not native-speaker, clinical or speech-accuracy approval. The original inactive draft evidence and later text admission retain their respective scopes. Experimental demo ASR and local playback are documented separately in VOICE_CONVERSATION.md and LOCAL_PLAYBACK.md.

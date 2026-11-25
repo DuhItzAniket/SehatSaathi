@@ -8,14 +8,14 @@ export class BoundedRecorder {
   private timeout:ReturnType<typeof setTimeout>|null=null
   private interval:ReturnType<typeof setInterval>|null=null
   private frame=0
-  constructor(private callbacks:RecordingCallbacks,private maxSeconds=30,private maxBytes=4194304,private stopAfterPause=false){}
+  constructor(private callbacks:RecordingCallbacks,private maxSeconds=30,private maxBytes=4194304,private stopAfterPause=false,private idleSeconds=0){}
   async start() {
     this.cancel()
     const generation=this.generation
     const active=()=>generation===this.generation
     try {
       if(!navigator.mediaDevices?.getUserMedia||typeof MediaRecorder==='undefined') throw new Error('unsupported')
-      const stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1},video:false})
+      const stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true},video:false})
       if(!active()) {stream.getTracks().forEach(t=>t.stop());return}
       this.stream=stream
       const mime=['audio/webm;codecs=opus','audio/ogg;codecs=opus','audio/mp4'].find(x=>MediaRecorder.isTypeSupported(x))
@@ -40,8 +40,13 @@ export class BoundedRecorder {
       recorder.start(250)
       this.callbacks.onStarted()
       const started=performance.now()
+      const pause=new PauseDetector()
       this.timeout=setTimeout(()=>this.stop(),this.maxSeconds*1000)
-      this.interval=setInterval(()=>this.callbacks.onMeter(0,(performance.now()-started)/1000),250)
+      this.interval=setInterval(()=>{
+        const seconds=(performance.now()-started)/1000
+        if(this.idleSeconds&&seconds>=this.idleSeconds&&!pause.heardActivity){this.cancel();this.callbacks.onError('emptyRecording');return}
+        this.callbacks.onMeter(0,seconds)
+      },250)
       try {
         this.context=new AudioContext()
         const analyser=this.context.createAnalyser();analyser.fftSize=2048
@@ -49,7 +54,6 @@ export class BoundedRecorder {
         void this.context.resume().catch(()=>{})
         this.context.createMediaStreamSource(stream).connect(analyser)
         const samples=new Uint8Array(analyser.fftSize)
-        const pause=new PauseDetector()
         const meter=()=>{
           if(!active()||recorder.state!=='recording') return
           analyser.getByteTimeDomainData(samples)

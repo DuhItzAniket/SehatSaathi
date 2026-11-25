@@ -42,10 +42,12 @@ export function useSpeech() {
         const next=()=>{
           if(current!==epoch.current)return
           const chunk=queue.shift();if(!chunk){finish(true);return}
-          const utterance=new SpeechSynthesisUtterance(chunk)
-          utterance.voice=voice;utterance.lang=voice.lang;utterance.rate=.92
-          utterance.onend=next;utterance.onerror=()=>{if(current===epoch.current)finish(false)}
-          window.speechSynthesis.speak(utterance)
+          try {
+            const utterance=new SpeechSynthesisUtterance(chunk)
+            utterance.voice=voice;utterance.lang=voice.lang;utterance.rate=.92
+            utterance.onend=next;utterance.onerror=()=>{if(current===epoch.current)finish(false)}
+            window.speechSynthesis.speak(utterance)
+          } catch {finish(false)}
         }
         next();return
       }

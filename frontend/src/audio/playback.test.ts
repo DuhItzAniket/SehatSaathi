@@ -36,3 +36,11 @@ it('reports synthesis failure and does not claim successful playback',async()=>{
   await act(async()=>{ok=await result.current.read('Synthetic prompt','hi')})
   expect(ok).toBe(false);expect(result.current.error).toBe(true)
 })
+it('reports an installed voice engine throwing synchronously as a playback failure',async()=>{
+  setup()
+  vi.stubGlobal('SpeechSynthesisUtterance',class {})
+  vi.stubGlobal('speechSynthesis',{getVoices:()=>[{localService:true,lang:'en-IN'}],addEventListener:vi.fn(),removeEventListener:vi.fn(),cancel:vi.fn(),speak:()=>{throw new Error('synthetic engine failure')}})
+  const {result}=renderHook(()=>useSpeech());let ok:unknown
+  await act(async()=>{ok=await result.current.read('Synthetic prompt','en')})
+  expect(ok).toBe(false);expect(result.current.error).toBe(true);expect(result.current.speakingId).toBeNull()
+})

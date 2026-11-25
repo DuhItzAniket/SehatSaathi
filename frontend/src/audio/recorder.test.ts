@@ -71,3 +71,18 @@ it('keeps practice manual and discards a cancelled metered recording',async()=>{
   recorder.cancel();meter.step(8000,false)
   expect(callbacks.onComplete).not.toHaveBeenCalled()
 })
+it('discards initial silence after ten seconds without uploading it',async()=>{
+  vi.useFakeTimers();const {callbacks,stop}=fixture();const meter=meterFixture()
+  meter.step(0,false)
+  const recorder=new BoundedRecorder(callbacks,30,4194304,true,10)
+  await recorder.start();meter.step(10000,false);vi.advanceTimersByTime(250)
+  expect(callbacks.onError).toHaveBeenCalledExactlyOnceWith('emptyRecording')
+  expect(callbacks.onComplete).not.toHaveBeenCalled();expect(stop).toHaveBeenCalled()
+})
+it('allows speech to continue beyond the initial-silence deadline',async()=>{
+  vi.useFakeTimers();const {callbacks}=fixture();const meter=meterFixture()
+  const recorder=new BoundedRecorder(callbacks,30,4194304,true,10)
+  await recorder.start();meter.step(250,true);meter.step(11000,true);vi.advanceTimersByTime(250)
+  expect(callbacks.onError).not.toHaveBeenCalled();expect(callbacks.onComplete).not.toHaveBeenCalled()
+  recorder.cancel()
+})

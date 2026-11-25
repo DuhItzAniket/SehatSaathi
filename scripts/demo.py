@@ -99,6 +99,7 @@ def main() -> int:
             return 1
         print(f'\nDemo ready: {address}\nChoose a supported speech language, tap the sphere, agree, then allow the microphone.\n'
               'Speak, then pause for about 3.5 seconds or tap Stop. Your question is sent automatically.\n'
+              'Voice mode reads the reply, then listens again. Use End voice conversation to finish.\n'
               'Keep this terminal open. Press Ctrl+C to stop the demo.\n'
               'Speech recognition is experimental; this preview does not diagnose or prescribe.\n', flush=True)
         if not args.no_browser:

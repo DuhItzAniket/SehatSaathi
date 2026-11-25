@@ -4,9 +4,11 @@ import { text, type Language } from '../i18n'
 import { AnswerEvidence } from './AnswerEvidence'
 import { SchemeDocuments } from './SchemeDocuments'
 import { SchemeApplication } from './SchemeApplication'
+import {dialogueCopy} from '../audio/dialogueCopy'
+import type {VoiceStep} from '../audio/dialogueIntent'
 
 type Field = keyof ScreeningFacts
-export function SchemeCheck({language,online,onClose,initialLocation,onRestart}:{language:Language;online:boolean;onClose:()=>void;initialLocation?:'IN-UP';onRestart?:()=>void}) {
+export function SchemeCheck({language,online,onClose,initialLocation,onRestart,onVoiceStep}:{language:Language;online:boolean;onClose:()=>void;initialLocation?:'IN-UP';onRestart?:()=>void;onVoiceStep?:(step:VoiceStep|null)=>void}) {
   const [api] = useState(()=>new ConversationApi())
   const active=useRef<AbortController|null>(null)
   const epoch=useRef(0)
@@ -50,11 +52,21 @@ export function SchemeCheck({language,online,onClose,initialLocation,onRestart}:
   useEffect(()=>{void check(initialLocation?{delivery_state:initialLocation}:{});return()=>{cancel();void api.clear()}},[])
   useEffect(()=>{if(!online){cancel();setBusy(false);setError('offline');setResult(null)}},[online])
   useEffect(()=>{if(!busy)heading.current?.focus()},[busy,field,paused,result?.status,error])
+  useEffect(()=>{
+    if(busy||!result&&!error){onVoiceStep?.(null);return}
+    const extra:Record<string,string[]>={true:['yes','haan','हाँ','ಹೌದು'],false:['no','nahi','नहीं','ಇಲ್ಲ'],government_phc:['government PHC','PHC'],government_chc:['government CHC','CHC'],government_fru:['FRU'],private:['private hospital'],home:['home'],'IN-UP':['Uttar Pradesh'],other:['other']}
+    const choices=field&&!paused&&!error?[
+      ...options[field].map(([value,label])=>({label,aliases:extra[String(value)],select:()=>void check({...facts,[field]:value})})),
+      {label:t.schemeUnsure,aliases:['not sure','I do not know'],select:()=>setPaused(true)},
+    ]:[{label:t.schemeClose,aliases:['close','close scheme'],select:onClose}]
+    const prompt=error?t.schemeConnection:paused?t.schemeUnknownBody:field?questions[field]:[result?.display_text,...result?.limitations??[]].join(' ')
+    onVoiceStep?.({key:'check-'+(field??result?.status??'error')+'-'+String(paused),prompt,options:choices})
+  },[busy,result,error,paused,language,onVoiceStep])
 
   return <section className="scheme-check" aria-labelledby="scheme-title">
     <h2 id="scheme-title">{t.schemeTitle}</h2>
     <p>{t.schemeScope}</p>
-    <p className="scheme-person">{t.schemePerson}</p>
+    <p className="scheme-person">{onVoiceStep?dialogueCopy[language].schemePerson:t.schemePerson}</p>
     {busy?<p role="status">{t.schemeChecking}</p>:<>
       <h3 ref={heading} tabIndex={-1} id="scheme-question">{error?t.schemeProblem:paused?t.schemeUnknownTitle:field?questions[field]:t.schemeResult}</h3>
       {error?<><p role="alert">{error==='connectionError'?t.schemeConnection:t[error as 'offline'|'expired'|'limitError']}</p>

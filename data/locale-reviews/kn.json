@@ -10,8 +10,8 @@
   "baseline_digest": "2c016ea7228f449abb9ac3cd6fe3089fd91ef041f3647fc076813597ec221e71",
   "draft_digest": "55d315a9081cecaa77899333c12e38f8b7c9ab86e2c0d2930dec47887dcbba0e",
   "resources_digest": "23aa1f6b44696b038997839b1976daf9621f909ddf5d4d5a49e8de983d66de74",
-  "document_digest": "6b04e929bd0b9171c6804eb9c10a903d688354d15678942247925278ef8c8288",
-  "scheme_component_digest": "0052197909dac10ebc172977a5648333dbacdfa8b825218cd4f506f8ac97a3ea",
+  "document_digest": "6ca4d48fe6b24da14dc975125b7cf9b077eb9a8eb7c5615fa74a34ec54e2a574",
+  "scheme_component_digest": "1e7159c5a46a5e4646fb026e3b914aea053ed423048ec722a7b82e5a8d767e1a",
   "reviewed_keys": {
     "ui": [
       "agreeRecord",

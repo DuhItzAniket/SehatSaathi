@@ -1,12 +1,14 @@
 # Current multilingual demo — 2 November 2026
 
-Use **Start Multilingual Demo.cmd** in the repository, or `.venv/Scripts/python.exe -X utf8 scripts/demo.py --speech groq`. Open **http://127.0.0.1:8787/** in normal Edge or Chrome and refresh an older tab. Keep the launcher running. This explicitly selected mode needs internet, the ignored local Groq key and per-recording consent.
+Use **Start Multilingual Demo.cmd** in the repository, or `.venv/Scripts/python.exe -X utf8 scripts/demo.py --speech groq`. Open **http://127.0.0.1:8787/** in normal Edge or Chrome and refresh an older tab. Keep the launcher running. This explicitly selected mode needs internet, the ignored local Groq key and advance voice-conversation consent.
 
-English, Hindi and Kannada are quick choices. Hinglish is in All languages only. Speech is experimental; native-speaker accuracy is unmeasured. Tamil is not enabled. Playback remains optional English with an installed local voice.
+English, Hindi and Kannada are quick choices. Hinglish is in All languages only. Speech is experimental; native-speaker accuracy is unmeasured. Tamil is not enabled. Voice replies now play locally in English, Hindi and Kannada, using an installed local voice or bundled eSpeak. Hinglish uses an English voice; pronunciation is basic and unmeasured.
 
 After agreeing and allowing the microphone, speak and pause about 3.5 seconds. The recognized question submits automatically; manual Stop also submits. No Send click is needed. Check the question shown with its answer. Type a correction or record again if wrong; failed sends retain editable words for retry. Clear cancels the temporary conversation. Background noise can require manual Stop. Capture is capped at 30 seconds.
 
-Hospital questions directly receive navigation and a search action. Opening external Maps remains an explicit click. Groq transcribes; unrestricted medical generation is not enabled.
+In voice mode, replies play automatically before the microphone opens again. Wait for the listening state before answering. Say stop while listening, or press End voice conversation at any time. Ten seconds without detected speech, an error, ten recordings, ten minutes or leaving the page ends the loop. The microphone stays closed during playback; interrupting by talking over the reply is not supported. Scheme prompts accept the current option number or name. Unknown choices ask again. See [voice conversation behavior](evaluation/VOICE_CONVERSATION.md).
+
+Hospital questions directly receive navigation and a search action. Voice mode asks for a town/village or “near me”, then asks for yes/no confirmation before opening Maps in the same tab and ending the session. The manual link remains available. Groq transcribes; unrestricted medical generation is not enabled.
 
 The cloud setup permits at most 50 attempts/1500 reserved seconds before 4 November 2026 at 00:00 UTC and never resets its budget on restart. Provider Free-plan quota may stop requests earlier. See [provider decision](evaluation/GROQ_DEMO_SPEECH.md). Collected participant recordings are not uploaded.
 

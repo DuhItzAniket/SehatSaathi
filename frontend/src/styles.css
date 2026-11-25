@@ -53,3 +53,9 @@ dialog{max-height:calc(100dvh - 32px);overflow-y:auto}
 .hospital-search p { font-size: .9rem; line-height: 1.5; }
 .hospital-search input:focus-visible { outline: 3px solid var(--terra); outline-offset: 3px; }
 .care-actions .text-button, .care-actions > a { white-space: normal; overflow-wrap: anywhere; text-align: left; min-height: 48px; }
+
+/* Keep the voice session's stop control visible and easy to touch on phones. */
+.voice-conversation { width: min(100%, 38rem); margin: .5rem auto 1rem; padding: 1rem; border: 1px solid #c9b894; border-radius: 1rem; background: #fffaf0; overflow-wrap: anywhere; }
+.voice-conversation > p:first-child { display: flex; align-items: center; justify-content: center; gap: .5rem; }
+.voice-conversation .primary-button { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; min-height: 48px; }
+.voice-conversation small { display: block; margin-top: .5rem; }

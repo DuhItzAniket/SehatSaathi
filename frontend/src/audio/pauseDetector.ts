@@ -4,6 +4,7 @@ export class PauseDetector {
   private lastActivity: number | null = null
   private armed = false
   constructor(private quietMs = 3500, private threshold = 0.018, private minimumActivityMs = 250) {}
+  get heardActivity(){return this.armed}
 
   update(rms: number, now: number): boolean {
     if (!Number.isFinite(rms) || !Number.isFinite(now)) return false

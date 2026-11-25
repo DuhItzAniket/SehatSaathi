@@ -19,3 +19,18 @@ coverage/
 test-results/
 playwright-report/
 *.tsbuildinfo
+# SehatSaathi v2 (local AI) — environments, model caches and build outputs
+.venv-ai/
+.venv-tts/
+.venv-*/
+ai_server/.cache/
+mobile/node_modules/
+mobile/dist/
+mobile/release/
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/local.properties
+mobile/android/capacitor-cordova-android-plugins/
+mobile/android/app/src/main/assets/public/
+*.apk
