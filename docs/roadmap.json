@@ -1363,5 +1363,14 @@
       143
     ],
     "status": "complete"
+  },
+  {
+    "id": 145,
+    "title": "Make the SeSha wake word reliable",
+    "acceptance": "Short wake-word bursts reach the PC; a primed Whisper keyword-spotting pass with prompt-echo rejection finds the wake word and cuts the question audio; detection improves on a varied synthetic wake set without false wake-ups",
+    "dependencies": [
+      144
+    ],
+    "status": "complete"
   }
 ]

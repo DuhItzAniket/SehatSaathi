@@ -25,8 +25,14 @@ function calibrated() {
 }
 
 describe('BurstDetector (hands-free speech bursts)', () => {
-  it('uses the contract timings: 0.5 s minimum, 1 s silence, 15 s cap', () => {
-    expect(DEFAULT_BURST).toMatchObject({ minSpeechMs: 500, silenceMs: 1000, maxMs: 15000 })
+  it('uses the contract timings: 0.3 s minimum, 1 s silence, 15 s cap', () => {
+    expect(DEFAULT_BURST).toMatchObject({ minSpeechMs: 300, silenceMs: 1000, maxMs: 15000 })
+  })
+
+  it('keeps a short "SeSha" said on its own (about 0.4 s of loud speech)', () => {
+    const { d, clock } = calibrated()
+    expect(feed(d, clock, 0.08, 400)).toEqual(['onset'])
+    expect(feed(d, clock, 0.004, 1100)).toEqual(['burst'])
   })
 
   it('emits a burst after speech of at least 0.5 s followed by ~1 s of silence', () => {
@@ -38,7 +44,7 @@ describe('BurstDetector (hands-free speech bursts)', () => {
     expect(d.phase).toBe('waiting')
   })
 
-  it('discards speech shorter than 0.5 s (a cough or a door)', () => {
+  it('discards speech shorter than 0.3 s (a cough or a door)', () => {
     const { d, clock } = calibrated()
     expect(feed(d, clock, 0.08, 280)).toEqual(['onset'])
     expect(feed(d, clock, 0.004, 1100)).toEqual(['discard'])

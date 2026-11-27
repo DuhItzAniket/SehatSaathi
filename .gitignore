@@ -38,3 +38,4 @@ output/
 # generated binaries kept out of Git (the boundary check accepts only reviewed binaries)
 docs/ai/*.pptx
 mobile/android/gradle/wrapper/gradle-wrapper.jar
+*.keystore

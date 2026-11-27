@@ -1,6 +1,6 @@
 // Hands-free listening for "SeSha". While the app is open and hands-free is on,
 // the microphone stays open and the on-device energy detector waits for one
-// burst of speech (>= 0.5 s, ends after ~1 s of silence, at most 15 s). That
+// burst of speech (>= 0.3 s, ends after ~1 s of silence, at most 15 s). That
 // burst, with a short pre-roll so the first syllable is not cut, becomes a
 // small 16 kHz WAV clip that is sent only to the person's own PC. Nothing is
 // written to storage; samples outside a burst are dropped as they arrive.

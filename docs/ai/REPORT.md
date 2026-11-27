@@ -102,6 +102,29 @@ Routing decision: English goes to Whisper-turbo on the GPU. Hindi, Kannada, Tami
 
 **Team recordings** (93 private clips, local only; references are best-effort machine-assisted transcripts). Hindi: IndicConformer CER 0.85% / WER 4.3%, against Whisper's 6.9% / 19.8%. For Kannada, Tamil and Telugu every system scored CER above 50%, with hypotheses 1.3–1.9× longer than the references. The English references were found to cover only the first sentence of each recording. We therefore treat the team references as unreliable for kn/ta/te/en and report FLEURS as the primary benchmark. This is a dataset-quality finding, not a model result.
 
+**Wake-word reliability (28 November).** Users reported that "SeSha" was heard but often ignored. A varied synthetic test set (`eval/wake_eval.py`) has 405 clips:
+- 5 languages, PC voices and Microsoft neural voices (male and female);
+- 1.0x, 0.9x with pink noise, and 1.15x speed;
+- "SeSha" alone, "SeSha, <question>" and "Hey SeSha, <question>";
+- ordinary sentences as negatives.
+
+It reproduced the problem: **"SeSha" alone was detected 44% of the time** (72% overall). Two causes were found:
+1. **The phone dropped the burst.** The app discarded bursts with under 0.5 s of loud speech, and a lone "SeSha" with its quiet s/sh sounds often fell under that. The minimum is now 0.3 s.
+2. **The server lost the word.** It looked for the made-up name in the normal transcript, which often came back empty or misspelt.
+
+The server now runs a **keyword-spotting pass**: Whisper-turbo on the first 3.5 s, primed with the name (prompt plus hotword), with word timestamps. The audio after the wake word is transcribed with the normal language-ID and routing. Priming caused prompt echoes on unrelated speech ("Sesha. Hey Sesha…" with zero-length, near-zero-probability words), which produced 8.6% false wakes, mostly on Tamil. Those passes are rejected, and the wake word needs probability ≥ 0.35.
+
+| | Before | After |
+| --- | --- | --- |
+| "SeSha" alone | 44% | **81%** |
+| "SeSha, <question>" | 85% | **93%** |
+| "Hey SeSha, <question>" | 86% | **99%** |
+| Overall detection | 72% | **91%** |
+| Microsoft neural voices only | 77% | **98.8%** |
+| False wakes (ordinary sentences) | 0% | **0%** |
+
+The remaining misses are mostly the PC's own synthetic Tamil/Telugu voices, which pronounce the name unusually. Detection on human speech has not been measured.
+
 **Spoken language identification.** The spoken language chooses the transcription engine and the reply language. This way, a user who has selected English but speaks Hindi is transcribed and answered in Hindi.
 
 A demo rehearsal exposed a failure: a Kannada question was detected as Tamil. We then measured language-ID on FLEURS (40 clips per language, `eval/lid_eval.py`, `eval/results/lid_fleurs.json`):

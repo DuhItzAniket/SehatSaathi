@@ -279,6 +279,36 @@ class FasterWhisperEngine:
             return None
         return {code: round(p / total, 4) for code, p in subset.items()}
 
+    def spot_wake(self, samples: np.ndarray, wait_s: float = 5.0) -> float | None:
+        """Keyword spotting for "SeSha": end time (s) of the wake word, or None.
+
+        Whisper is primed with the name (prompt + hotword) and run on the first 3.5 s only, with
+        word timestamps, so a made-up name that the normal transcript spells unpredictably is
+        recognised reliably and the question audio after it can be cut out exactly.
+        """
+        from .wake import spot_primed_words
+
+        clip = samples[: int(3.5 * SAMPLE_RATE)]
+        if clip.size < int(0.25 * SAMPLE_RATE) or not self._lock.acquire(timeout=wait_s):
+            return None
+        try:
+            model = self._ensure()
+            segments, _info = model.transcribe(
+                clip, language="en", task="transcribe", beam_size=3, vad_filter=False, word_timestamps=True,
+                condition_on_previous_text=False, temperature=0.0,
+                initial_prompt="Sesha. Hey Sesha.", hotwords="Sesha",
+            )
+            raw = [(w.word, float(w.start), float(w.end), float(getattr(w, "probability", 1.0)))
+                   for seg in segments for w in (seg.words or [])][:8]
+        except Exception as exc:  # noqa: BLE001 - never let wake spotting break a voice turn
+            log.warning("wake spotting failed: %s", type(exc).__name__)
+            return None
+        finally:
+            self._lock.release()
+        return spot_primed_words(raw)
+
+    # (wake-word spotting helpers live in wake.py: spot_primed_words)
+
     def gpu_stuck(self) -> bool:
         """True while an earlier GPU job is still running past its own deadline."""
         due = self._gpu_due
@@ -489,6 +519,20 @@ class IndicConformerEngine:
         return ASRResult(text, language, not bool(text), round(duration, 2), timing)
 
 
+def _pcm16_wav(samples: np.ndarray, rate: int = SAMPLE_RATE) -> bytes:
+    import io
+    import wave
+
+    pcm = (np.clip(samples, -1.0, 1.0) * 32767).astype("<i2").tobytes()
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(rate)
+        w.writeframes(pcm)
+    return buf.getvalue()
+
+
 class ASRRouter:
     """Routes each language to an engine (e.g. Whisper for en/hi, IndicConformer for kn/ta/te)."""
 
@@ -570,6 +614,43 @@ class ASRRouter:
         result.language_reason = reason
         result.timing_ms["lid"] = lid_ms
         return result
+
+    def transcribe_wake(self, audio: bytes, mime: str | None, preferred: str, auto: bool = True) -> tuple[ASRResult, bool]:
+        """Hands-free turn: (result, wake_found). result.text is only the question after "SeSha".
+
+        1. Keyword spotting: Whisper primed with the name finds the wake word and where it ends.
+        2. The audio after it is transcribed with the normal language-ID + routing.
+        3. If spotting finds nothing, fall back to the full transcript and the text pattern match.
+        """
+        from .wake import split_wake
+
+        transcribe = self.transcribe_auto if auto else self.transcribe
+        samples = decode_audio(audio, mime)
+        duration = samples.size / SAMPLE_RATE
+        spotter = self.default if hasattr(self.default, "spot_wake") else None
+        if spotter is not None and duration >= 0.3 and float(np.abs(samples).max(initial=0.0)) >= 1e-4:
+            t0 = time.perf_counter()
+            end_s = spotter.spot_wake(samples)
+            spot_ms = int((time.perf_counter() - t0) * 1000)
+            if end_s is not None:
+                rest = samples[int(min(duration, end_s + 0.05) * SAMPLE_RATE):]
+                if rest.size / SAMPLE_RATE >= 0.6 and float(np.abs(rest).max(initial=0.0)) >= 1e-3:
+                    result = transcribe(_pcm16_wav(rest), "audio/wav", preferred)
+                    found, tail = split_wake(result.text or "")  # drop a wake word repeated in the tail
+                    if found:
+                        result.text = tail
+                    result.no_speech = not bool((result.text or "").strip())
+                else:
+                    result = ASRResult("", preferred, True, round(duration, 2), {})
+                result.duration_s = round(duration, 2)
+                result.timing_ms["wake_spot"] = spot_ms
+                return result, True
+        result = transcribe(audio, mime, preferred)
+        found, tail = split_wake(result.text or "") if (result.text or "").strip() else (False, "")
+        if found:
+            result.text = tail
+            result.no_speech = not bool(tail.strip())
+        return result, found
 
     def warmup(self) -> None:
         errors = []

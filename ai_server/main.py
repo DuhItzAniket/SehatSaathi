@@ -582,10 +582,17 @@ def create_app(settings: Settings | None = None, services: Services | None = Non
         transcribe = services.asr.transcribe
         if turn.auto_language and hasattr(services.asr, "transcribe_auto"):
             transcribe = services.asr.transcribe_auto
+        spotted: bool | None = None  # wake mode: result of keyword spotting + transcript check
         try:
-            result = await asyncio.wait_for(
-                loop.run_in_executor(services.asr_pool, transcribe, audio, mime, turn.language),
-                timeout=settings.asr_timeout_s)
+            if wake and hasattr(services.asr, "transcribe_wake"):
+                result, spotted = await asyncio.wait_for(
+                    loop.run_in_executor(services.asr_pool, services.asr.transcribe_wake, audio, mime,
+                                         turn.language, turn.auto_language),
+                    timeout=settings.asr_timeout_s)
+            else:
+                result = await asyncio.wait_for(
+                    loop.run_in_executor(services.asr_pool, transcribe, audio, mime, turn.language),
+                    timeout=settings.asr_timeout_s)
         except asyncio.TimeoutError:
             log.warning("voice ASR timed out after %.0f s (GPU busy?)", settings.asr_timeout_s)
             yield "error", {"code": "asr_failed", "message": "Speech recognition is taking too long. Please try again."}
@@ -609,7 +616,10 @@ def create_app(settings: Settings | None = None, services: Services | None = Non
         timing = {"asr": int(sum(result.timing_ms.values())), "decode": int(result.timing_ms.get("decode", 0)),
                   "lid": int(result.timing_ms.get("lid", 0))}
         if wake:
-            found, rest = (False, "") if no_speech else split_wake(text)
+            if spotted is not None:  # the router already found the wake word and cut it off
+                found, rest = spotted, (text if spotted else "")
+            else:
+                found, rest = (False, "") if no_speech else split_wake(text)
             if not found:
                 # overheard speech that is not addressed to the assistant: return nothing of it
                 timing.update({"retrieval": 0, "llm_first_token": 0, "tts_first_audio": 0,

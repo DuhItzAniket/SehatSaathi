@@ -91,7 +91,7 @@ Open `http://localhost:8790` in Chrome on the PC. The server serves this same ap
 | Conversation engine (in memory, last 6 turns sent as history) | `src/lib/assistant.ts` |
 | End-of-speech detection (AnalyserNode energy VAD: 300 ms calibration, onset check, 1.3 s silence, 30 s cap, 8 s no-speech) | `src/lib/vad.ts`, `src/lib/recorder.ts` |
 | Live loop: listening → thinking → speaking → listening; barge-in by tap; never records while audio plays | `src/lib/live.ts` |
-| Hands-free "SeSha": burst detector (0.5 s min, 1 s silence, 15 s cap), PCM capture with pre-roll to a 16 kHz WAV, wake state machine with 5 s backoff | `src/lib/vad.ts`, `src/lib/burst.ts`, `src/lib/wake.ts` |
+| Hands-free "SeSha": burst detector (0.3 s min, 1 s silence, 15 s cap), PCM capture with pre-roll to a 16 kHz WAV, wake state machine with 5 s backoff | `src/lib/vad.ts`, `src/lib/burst.ts`, `src/lib/wake.ts` |
 | Audio-reactive orb (canvas 2D): mic AnalyserNode while listening, decoded reply clip read at `currentTime` while speaking | `src/lib/meter.ts`, `src/components/VoiceVisual.tsx`, `src/components/Orb.tsx` |
 | Original motifs (lotus mark, diya, mandala) and the Indian home theme | `src/components/Motifs.tsx`, `src/styles.css` |
 | Ordered sentence audio queue (base64 → Blob → Audio), watchdog for a lost `ended` event | `src/lib/audioQueue.ts` |

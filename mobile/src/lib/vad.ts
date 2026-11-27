@@ -160,7 +160,9 @@ export const DEFAULT_BURST: BurstOptions = {
   thresholdFactor: 3,
   onsetMs: 120,
   onsetDropMs: 300,
-  minSpeechMs: 500,
+  // "SeSha" alone is short and its s/sh sounds are quiet, so its loud part can be under
+  // 0.5 s; 0.3 s keeps it, and the PC's wake check rejects other short noises.
+  minSpeechMs: 300,
   silenceMs: 1000,
   maxMs: 15000,
 }
